@@ -128,16 +128,7 @@ npm run dev
 
 ---
 
-## 🗺️ Geliştirme Süreci
 
-Projenin fikri, adı ve tasarım kararları bana ait. Kodlama, metinler ve testlerde yapay zekâdan (Claude) yardım aldım.
-
-- [x] Arayüz tasarımı
-- [x] Kod iskeleti
-- [ ] Birkaç ülke için kaynaklı ve kontrol edilmiş içerik
-- [ ] Yeni ülkeler ve ara yıllar
-
----
 
 ## 📚 Veri Kaynakları
 
