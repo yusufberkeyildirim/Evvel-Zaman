@@ -1,0 +1,394 @@
+{
+  "yil": -500,
+  "kisaAd": "Ahamenişler",
+  "baslik": "Persler ve şehir devletleri",
+  "cag": "İlk Çağ",
+  "metin": [
+    "Dünyanın en büyük devleti, Ahameniş hanedanının yönettiği Pers İmparatorluğu. Topraklar Anadolu’dan İndus Nehri’ne uzanıyor. Büyük Kral I. Darius bu geniş alanı satraplıklara, yani eyaletlere bölerek yönetiyor.",
+    "Ege’nin iki yakasında bağımsız Yunan şehir devletleri var. Atina’da yurttaşların karar aldığı yeni bir düzen yerleşiyor, Sparta ise asker yetiştirmeye dayanıyor. Batı Anadolu’daki şehirlerin Perslere başkaldırması, iki dünyayı elli yıl sürecek savaşlara sürüklüyor.",
+    "Aynı yüzyılda Çin birbiriyle yarışan beyliklere bölünmüş durumda ve Konfüçyüs öğretisini anlatıyor. Kartaca, Batı Akdeniz’in ticaret yollarını elinde tutuyor."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "MÖ 509",
+      "metin": "Roma’da krallık sona erdi ve cumhuriyet kuruldu. Tarih, Roma geleneğine dayanır"
+    },
+    {
+      "tarih": "MÖ 508",
+      "metin": "Atina’da Kleisthenes’in reformları yurttaş meclisini güçlendirdi"
+    },
+    {
+      "tarih": "MÖ 500 dolayı",
+      "metin": "Kral Yolu, Sardes ile Susa’yı birbirine bağlıyordu"
+    },
+    {
+      "tarih": "MÖ 479",
+      "metin": "Konfüçyüs öldü, öğrencileri düşüncelerini yaydı"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "-500-0",
+      "ad": "İyonya Ayaklanması",
+      "tarih": "MÖ 499–493",
+      "yerAdi": "Milet, Batı Anadolu",
+      "konum": [27.28, 37.53],
+      "taraflar": {
+        "a": {
+          "ad": "İyonya şehirleri, Atina ve Eretria",
+          "haritadakiAdlar": ["Yunan şehir devletleri"]
+        },
+        "b": {
+          "ad": "Pers İmparatorluğu",
+          "haritadakiAdlar": ["Ahameniş İmparatorluğu"]
+        }
+      },
+      "sonuc": "Pers zaferi",
+      "neOldu": "Milet’in öncülüğündeki şehirler Pers yönetimine başkaldırdı ve Sardes’i yaktı. Persler Lade deniz savaşını kazandı, ardından Milet’i aldı.",
+      "nedenOnemli": "Atina’nın ayaklanmaya yardım etmesi, Pers ordularının Yunanistan’a yönelmesine yol açtı.",
+      "devletler": ["Ahameniş İmparatorluğu", "Yunan şehir devletleri"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "MÖ 499",
+          "ad": "Milet ayaklanıyor",
+          "metin": "Milet’in çağrısıyla İyonya şehirleri Perslere bağlı yöneticilerini kovdu. Atina ve Eretria birkaç gemi gönderdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [23.7, 37.9],
+              "son": [27.1, 37.7],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Milet",
+              "konum": [27.28, 37.53]
+            },
+            {
+              "ad": "Atina",
+              "konum": [23.72, 37.97]
+            }
+          ]
+        },
+        {
+          "tarih": "MÖ 498",
+          "ad": "Sardes yakılıyor",
+          "metin": "Birleşik kuvvet Efes’ten içeri yürüdü ve satraplık merkezi Sardes’i yaktı. Dönüş yolunda yenildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [27.34, 37.95],
+              "son": [28.04, 38.45],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sardes",
+              "konum": [28.04, 38.49]
+            },
+            {
+              "ad": "Efes",
+              "konum": [27.34, 37.94]
+            }
+          ]
+        },
+        {
+          "tarih": "MÖ 494",
+          "ad": "Lade ve Milet’in düşüşü",
+          "metin": "Pers donanması Lade Adası açıklarında kazandı. Milet kuşatıldı ve alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29.6, 36.2],
+              "son": [27.3, 37.35],
+              "kavis": -0.25
+            },
+            {
+              "taraf": "b",
+              "bas": [28.6, 38.4],
+              "son": [27.45, 37.65],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Lade",
+              "konum": [27.2, 37.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "-500-1",
+      "ad": "Maraton Savaşı",
+      "tarih": "MÖ 490",
+      "yerAdi": "Maraton Ovası, Atina yakını",
+      "konum": [23.97, 38.15],
+      "taraflar": {
+        "a": {
+          "ad": "Atina ve Plataia",
+          "haritadakiAdlar": ["Yunan şehir devletleri"]
+        },
+        "b": {
+          "ad": "Pers İmparatorluğu",
+          "haritadakiAdlar": ["Ahameniş İmparatorluğu"]
+        }
+      },
+      "sonuc": "Atina zaferi",
+      "neOldu": "Persler Atina’yı cezalandırmak için denizden asker çıkardı. Atinalılar ağır silahlı piyadeleriyle hızlı bir saldırı yaptı ve çıkarmayı geri püskürttü.",
+      "nedenOnemli": "Perslerin yenilebileceğini gösterdi ve Atina’nın saygınlığını artırdı.",
+      "devletler": ["Ahameniş İmparatorluğu", "Yunan şehir devletleri"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Yaz",
+          "ad": "Pers donanması Ege’yi geçiyor",
+          "metin": "Datis ve Artaphernes’in gemileri adaları izleyerek batıya ilerledi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [27.1, 37.4],
+              "son": [24.3, 38.2],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Nakşa",
+              "konum": [25.38, 37.1]
+            }
+          ]
+        },
+        {
+          "tarih": "Yaz sonu",
+          "ad": "Eretria düşüyor, ordu Maraton’a çıkıyor",
+          "metin": "Eretria alındıktan sonra Persler Atina’ya yakın Maraton Ovası’na indi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [23.95, 38.38],
+              "son": [24, 38.17],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Eretria",
+              "konum": [23.79, 38.39]
+            },
+            {
+              "ad": "Maraton",
+              "konum": [23.97, 38.15]
+            }
+          ]
+        },
+        {
+          "tarih": "Savaş günü",
+          "ad": "Atinalılar saldırıyor",
+          "metin": "Atina ve Plataia piyadeleri ovada hızla ilerledi. Kanatlar kazandı, merkezdeki Persler gemilere çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [23.74, 37.99],
+              "son": [23.94, 38.13],
+              "kavis": -0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Atina",
+              "konum": [23.72, 37.97]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "-500-2",
+      "ad": "Salamis Deniz Savaşı",
+      "tarih": "MÖ 480",
+      "yerAdi": "Salamis Boğazı",
+      "konum": [23.45, 37.95],
+      "taraflar": {
+        "a": {
+          "ad": "Yunan şehirleri birliği",
+          "haritadakiAdlar": ["Yunan şehir devletleri"]
+        },
+        "b": {
+          "ad": "Pers İmparatorluğu",
+          "haritadakiAdlar": ["Ahameniş İmparatorluğu"]
+        }
+      },
+      "sonuc": "Yunan zaferi",
+      "neOldu": "Atina’yı ele geçiren I. Kserkses’in büyük donanması dar bir boğaza çekildi. Kalabalık Pers gemileri burada manevra yapamadı ve ağır kayıp verdi.",
+      "nedenOnemli": "Pers ordusu denizden destek alamaz hâle geldi. Kserkses ordunun bir bölümüyle geri döndü.",
+      "devletler": ["Ahameniş İmparatorluğu", "Yunan şehir devletleri"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "İlkbahar",
+          "ad": "Kserkses Avrupa’ya geçiyor",
+          "metin": "Büyük ordu Çanakkale Boğazı’nı gemilerden kurulan köprülerle geçti ve kıyıdan ilerledi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [26.6, 40.2],
+              "son": [23, 40.6],
+              "kavis": 0.25
+            },
+            {
+              "taraf": "b",
+              "bas": [23, 40.5],
+              "son": [22.6, 39],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Çanakkale Boğazı",
+              "konum": [26.4, 40.15]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos",
+          "ad": "Termopylai",
+          "metin": "Sparta Kralı Leonidas geçidi birkaç gün tuttu. Geçit aşılınca Orta Yunanistan’ın yolu açıldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [22.5, 39.1],
+              "son": [23.6, 38.1],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Termopylai",
+              "konum": [22.54, 38.8]
+            }
+          ]
+        },
+        {
+          "tarih": "Eylül",
+          "ad": "Dar boğazda savaş",
+          "metin": "Boşaltılan Atina yakıldı. Yunan gemileri dar Salamis Boğazı’nda Pers donanmasını dağıttı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [23.4, 37.95],
+              "son": [23.6, 37.94],
+              "kavis": 0.3
+            },
+            {
+              "taraf": "b",
+              "bas": [23.75, 37.8],
+              "son": [23.6, 37.93],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Salamis",
+              "konum": [23.5, 37.96]
+            },
+            {
+              "ad": "Atina",
+              "konum": [23.72, 37.97]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "-500-3",
+      "ad": "Plataia Savaşı",
+      "tarih": "MÖ 479",
+      "yerAdi": "Plataia, Orta Yunanistan",
+      "konum": [23.27, 38.21],
+      "taraflar": {
+        "a": {
+          "ad": "Yunan şehirleri birliği",
+          "haritadakiAdlar": ["Yunan şehir devletleri"]
+        },
+        "b": {
+          "ad": "Pers İmparatorluğu",
+          "haritadakiAdlar": ["Ahameniş İmparatorluğu"]
+        }
+      },
+      "sonuc": "Yunan zaferi",
+      "neOldu": "Sparta’nın yönettiği birleşik ordu, Yunanistan’da kalan Pers ordusunu yendi. Komutan Mardonios savaşta öldü.",
+      "nedenOnemli": "Perslerin Yunanistan’ı ele geçirme girişimi bununla sona erdi.",
+      "devletler": ["Ahameniş İmparatorluğu", "Yunan şehir devletleri"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "MÖ 480 kışı",
+          "ad": "Mardonios kalıyor",
+          "metin": "Kserkses dönünce Mardonios ordunun bir bölümüyle Teselya’da kışladı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [22.4, 39.6],
+              "son": [23.3, 38.4],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Teselya",
+              "konum": [22.4, 39.6]
+            }
+          ]
+        },
+        {
+          "tarih": "MÖ 479 yazı",
+          "ad": "Birleşik ordu toplanıyor",
+          "metin": "Sparta’nın yönettiği şehirler Kıstak’ı geçip Plataia önüne geldi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [22.43, 37.07],
+              "son": [23.2, 38.15],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [23.72, 37.97],
+              "son": [23.3, 38.18],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sparta",
+              "konum": [22.43, 37.07]
+            },
+            {
+              "ad": "Plataia",
+              "konum": [23.27, 38.21]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos",
+          "ad": "Pers ordusu yeniliyor",
+          "metin": "Mardonios ölünce Pers ordusu dağıldı ve kuzeye çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [23.3, 38.3],
+              "son": [22.6, 39.4],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    }
+  ]
+}

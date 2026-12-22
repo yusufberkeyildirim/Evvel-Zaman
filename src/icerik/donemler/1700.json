@@ -1,0 +1,575 @@
+{
+  "yil": 1700,
+  "kisaAd": "Sömürgecilik",
+  "baslik": "Dengeler değişiyor",
+  "cag": "Yeni Çağ",
+  "metin": [
+    "Avrupa devletleri okyanus ötesinde sömürgeler ve ticaret şirketleri kuruyor. Atlantik’te milyonlarca Afrikalı köleleştirilerek Amerika’ya taşınıyor.",
+    "Osmanlılar 1699’daki Karlofça Antlaşması’yla Macaristan’ın büyük bölümünü bıraktı. Kuzeyde Çar Petro, Rusya’yı denizlere açmak için İsveç’le savaşıyor.",
+    "Asya’da büyük imparatorluklar hâlâ çok güçlü. Çin’de Kangxi İmparatoru, Hindistan’da Babürlü Evrengzib uzun süredir tahtta. Newton’un çalışmaları ise doğayı matematikle anlatmanın yolunu açtı."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "1687",
+      "metin": "Isaac Newton, hareket ve kütleçekim yasalarını yayımladı"
+    },
+    {
+      "tarih": "1699",
+      "metin": "Karlofça Antlaşması imzalandı"
+    },
+    {
+      "tarih": "1703",
+      "metin": "Çar Petro, St. Petersburg’u kurdu"
+    },
+    {
+      "tarih": "1707",
+      "metin": "Evrengzib öldü, Babür İmparatorluğu parçalanmaya başladı"
+    },
+    {
+      "tarih": "1718",
+      "metin": "Pasarofça Antlaşması imzalandı. Ardından gelen yıllar sonradan Lale Devri diye anıldı"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1700-0",
+      "ad": "İkinci Viyana Kuşatması",
+      "tarih": "1683",
+      "yerAdi": "Viyana",
+      "konum": [16.33, 48.25],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar, Kara Mustafa Paşa",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Habsburglar ve Lehistan",
+          "haritadakiAdlar": ["Avusturya İmparatorluğu", "Lehistan-Litvanya", "Kutsal Roma İmparatorluğu"]
+        }
+      },
+      "sonuc": "Osmanlı yenilgisi",
+      "neOldu": "İki ay süren kuşatmanın sonunda Lehistan Kralı Jan Sobieski’nin de katıldığı yardım ordusu Osmanlıları bozguna uğrattı.",
+      "nedenOnemli": "On altı yıl süren savaşları başlattı. Osmanlılar Macaristan’ı bu savaşlarda kaybetti.",
+      "devletler": ["Osmanlı İmparatorluğu", "Kutsal Roma İmparatorluğu", "Avusturya İmparatorluğu", "Lehistan-Litvanya"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "İlkbahar 1683",
+          "ad": "Ordu Belgrad’dan çıkıyor",
+          "metin": "Kara Mustafa Paşa’nın ordusu Macaristan’dan geçerek Viyana’ya yöneldi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [20.46, 44.82],
+              "son": [16.7, 48.05],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Belgrad",
+              "konum": [20.46, 44.82]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz–Eylül 1683",
+          "ad": "Kuşatma",
+          "metin": "Şehir 14 Temmuz’da çevrildi. Lağımlar surların bir bölümünü yıktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [16.65, 48.05],
+              "son": [16.4, 48.18],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Viyana",
+              "konum": [16.37, 48.21]
+            }
+          ]
+        },
+        {
+          "tarih": "12 Eylül 1683",
+          "ad": "Kahlenberg",
+          "metin": "Jan Sobieski’nin komuta ettiği yardım ordusu tepelerden indi ve Osmanlı ordugâhını dağıttı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [19.94, 50.06],
+              "son": [16.35, 48.35],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [14.5, 48.6],
+              "son": [16.2, 48.3],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [16.6, 48],
+              "son": [18.9, 47.5],
+              "kavis": -0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Krakov",
+              "konum": [19.94, 50.06]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1700-1",
+      "ad": "Zenta Savaşı",
+      "tarih": "1697",
+      "yerAdi": "Tisa Nehri, bugünkü Sırbistan",
+      "konum": [20.08, 45.93],
+      "taraflar": {
+        "a": {
+          "ad": "Habsburglar, Prens Eugen",
+          "haritadakiAdlar": ["Avusturya İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Osmanlılar, II. Mustafa",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        }
+      },
+      "sonuc": "Habsburg zaferi",
+      "neOldu": "Osmanlı ordusu nehri geçerken saldırıya uğradı ve ikiye bölündü.",
+      "nedenOnemli": "Osmanlıları barışa zorladı ve Karlofça Antlaşması’na yol açtı.",
+      "devletler": ["Osmanlı İmparatorluğu", "Kutsal Roma İmparatorluğu", "Avusturya İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Yaz 1697",
+          "ad": "II. Mustafa kuzeye çıkıyor",
+          "metin": "Osmanlı ordusu Belgrad’dan Tisa boyunca ilerledi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [20.46, 44.82],
+              "son": [20.12, 45.8],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Belgrad",
+              "konum": [20.46, 44.82]
+            }
+          ]
+        },
+        {
+          "tarih": "11 Eylül 1697",
+          "ad": "Nehir geçişinde baskın",
+          "metin": "Prens Eugen ordu köprüden geçerken saldırdı. Birliklerin çoğu karşı kıyıya ulaşamadı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [19.6, 45.75],
+              "son": [20.02, 45.92],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Zenta",
+              "konum": [20.08, 45.93]
+            }
+          ]
+        },
+        {
+          "tarih": "1699",
+          "ad": "Karlofça Antlaşması",
+          "metin": "Osmanlı Macaristan’ın büyük bölümünü ve Erdel’i bıraktı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Karlofça",
+              "konum": [19.93, 45.2]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1700-2",
+      "ad": "Narva Savaşı",
+      "tarih": "1700",
+      "yerAdi": "Narva, bugünkü Estonya",
+      "konum": [28.19, 59.37],
+      "taraflar": {
+        "a": {
+          "ad": "İsveç, XII. Karl",
+          "haritadakiAdlar": ["İsveç"]
+        },
+        "b": {
+          "ad": "Rusya",
+          "haritadakiAdlar": ["Moskova Çarlığı"]
+        }
+      },
+      "sonuc": "İsveç zaferi",
+      "neOldu": "Genç kral XII. Karl, kar fırtınasını kullanarak sayıca üstün Rus ordusunu yendi.",
+      "nedenOnemli": "Petro bu yenilgiden sonra ordusunu yeniden kurdu.",
+      "devletler": ["İsveç", "Moskova Çarlığı"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Sonbahar 1700",
+          "ad": "Ruslar Narva’yı kuşatıyor",
+          "metin": "I. Petro’nun ordusu İsveç’in elindeki kaleyi çevirdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [31.3, 58.5],
+              "son": [28.35, 59.3],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Novgorod",
+              "konum": [31.27, 58.52]
+            },
+            {
+              "ad": "Narva",
+              "konum": [28.19, 59.37]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim 1700",
+          "ad": "Karl denizi geçiyor",
+          "metin": "XII. Karl Pärnu’ya çıktı ve doğuya yürüdü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [16.5, 57.8],
+              "son": [24.4, 58.35],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [24.6, 58.4],
+              "son": [27.9, 59.3],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pärnu",
+              "konum": [24.5, 58.39]
+            }
+          ]
+        },
+        {
+          "tarih": "30 Kasım 1700",
+          "ad": "Kar fırtınasında saldırı",
+          "metin": "Rüzgâr Rus askerlerinin yüzüne kar savururken İsveçliler iki koldan hattı yardı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [27.8, 59.35],
+              "son": [28.15, 59.36],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1700-3",
+      "ad": "Blenheim Savaşı",
+      "tarih": "1704",
+      "yerAdi": "Tuna kıyısı, Bavyera",
+      "konum": [10.6, 48.64],
+      "taraflar": {
+        "a": {
+          "ad": "İngiltere, Avusturya ve müttefikleri",
+          "haritadakiAdlar": ["İngiltere ve İrlanda", "Avusturya İmparatorluğu", "Kutsal Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Fransa ve Bavyera",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "Müttefik zaferi",
+      "neOldu": "Marlborough Dükü ile Prens Eugen, Viyana’ya yürümeyi planlayan Fransız ordusunu yendi.",
+      "nedenOnemli": "İspanya Veraset Savaşı’nda Fransa’nın üstünlüğünü kırdı.",
+      "devletler": ["Fransa", "İngiltere ve İrlanda", "Kutsal Roma İmparatorluğu", "Avusturya İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "not": "Bavyera bu haritada Kutsal Roma İmparatorluğu’nun içinde. Savaşta ise Fransa’nın yanındaydı.",
+      "evreler": [
+        {
+          "tarih": "Mayıs–Haziran 1704",
+          "ad": "Tuna’ya yürüyüş",
+          "metin": "Marlborough Dükü Hollanda’dan Ren boyunca inip Tuna’ya ulaştı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [5.9, 51.2],
+              "son": [8.3, 49.6],
+              "kavis": -0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [8.4, 49.4],
+              "son": [10.5, 48.75],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Koblenz",
+              "konum": [7.6, 50.36]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz–Ağustos 1704",
+          "ad": "Fransızlar Bavyera’da",
+          "metin": "Mareşal Tallard Kara Orman’ı geçip Bavyera ordusuyla birleşti.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [7.75, 48.58],
+              "son": [10.4, 48.5],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Strazburg",
+              "konum": [7.75, 48.58]
+            }
+          ]
+        },
+        {
+          "tarih": "13 Ağustos 1704",
+          "ad": "Savaş",
+          "metin": "Eugen sağ kanadı oyaladı, Marlborough merkezi yardı. Tallard esir düştü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [10.75, 48.72],
+              "son": [10.62, 48.65],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Blenheim",
+              "konum": [10.6, 48.64]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1700-4",
+      "ad": "Poltava Savaşı",
+      "tarih": "1709",
+      "yerAdi": "Poltava, bugünkü Ukrayna",
+      "konum": [34.55, 49.59],
+      "taraflar": {
+        "a": {
+          "ad": "Rusya, I. Petro",
+          "haritadakiAdlar": ["Moskova Çarlığı"]
+        },
+        "b": {
+          "ad": "İsveç, XII. Karl",
+          "haritadakiAdlar": ["İsveç"]
+        }
+      },
+      "sonuc": "Rus zaferi",
+      "neOldu": "Sert kışla ve ikmal sıkıntısıyla zayıflayan İsveç ordusu yenildi. Karl, Osmanlı topraklarına sığındı.",
+      "nedenOnemli": "Kuzeydoğu Avrupa’da üstünlük İsveç’ten Rusya’ya geçti.",
+      "devletler": ["İsveç", "Moskova Çarlığı"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1708",
+          "ad": "Karl güneye dönüyor",
+          "metin": "İsveç ordusu Rusya’ya girdi. Yiyecek kalmayınca Moskova yerine Ukrayna’ya yöneldi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [26, 54],
+              "son": [31, 54.3],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [31.2, 54.1],
+              "son": [33.5, 50.8],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mogilev",
+              "konum": [30.34, 53.91]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim 1708",
+          "ad": "İkmal kolu yok ediliyor",
+          "metin": "Lesnaya’da Rus süvarileri orduya yiyecek ve barut taşıyan kolu dağıttı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [32.05, 54.78],
+              "son": [31.1, 53.6],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Lesnaya",
+              "konum": [31, 53.5]
+            }
+          ]
+        },
+        {
+          "tarih": "8 Temmuz 1709",
+          "ad": "Poltava",
+          "metin": "Karl yaralıydı. Saldırı Rus tabyalarında kırıldı, ordu dağıldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.3, 49.62],
+              "son": [34.5, 49.63],
+              "kavis": 0.3
+            },
+            {
+              "taraf": "a",
+              "bas": [34.75, 49.75],
+              "son": [34.58, 49.64],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Poltava",
+              "konum": [34.55, 49.59]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz 1709",
+          "ad": "Osmanlı’ya sığınma",
+          "metin": "Ordunun kalanı Perevoloçna’da teslim oldu. Karl Bender’e ulaştı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.3, 49.2],
+              "son": [29.6, 46.9],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bender",
+              "konum": [29.48, 46.83]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1700-5",
+      "ad": "Prut Savaşı",
+      "tarih": "1711",
+      "yerAdi": "Prut Nehri",
+      "konum": [28.2, 46.75],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar ve Kırım Hanlığı",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Rusya, I. Petro",
+          "haritadakiAdlar": ["Moskova Çarlığı"]
+        }
+      },
+      "sonuc": "Osmanlı üstünlüğü, barış",
+      "neOldu": "Rus ordusu nehir kıyısında kuşatıldı. Petro, Azak Kalesi’ni geri vermeyi kabul ederek ordusunu kurtardı.",
+      "nedenOnemli": "Rusya’nın Karadeniz’e inişini bir süre geciktirdi.",
+      "devletler": ["Osmanlı İmparatorluğu", "Moskova Çarlığı"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "İlkbahar 1711",
+          "ad": "Petro Boğdan’a giriyor",
+          "metin": "Rus ordusu Dinyester’i geçip Yaş’a ulaştı. Beklenen yardım ve yiyecek gelmedi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [30.5, 50.4],
+              "son": [27.7, 47.25],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yaş",
+              "konum": [27.59, 47.16]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz 1711",
+          "ad": "Kuşatma",
+          "metin": "Baltacı Mehmed Paşa Tuna’yı geçti, Kırım Hanlığı süvarileri geri yolunu kesti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [28, 45.3],
+              "son": [28.15, 46.6],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [30.5, 46.6],
+              "son": [28.4, 46.9],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Stănileşti",
+              "konum": [28.2, 46.75]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz 1711",
+          "ad": "Antlaşma",
+          "metin": "Petro Azak’ı geri vermeyi ve bazı kaleleri yıkmayı kabul etti. Ordusu geri döndü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [28.1, 47],
+              "son": [30.2, 50],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Azak",
+              "konum": [39.42, 47.11]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

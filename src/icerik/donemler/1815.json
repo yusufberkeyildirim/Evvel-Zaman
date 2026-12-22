@@ -1,0 +1,630 @@
+{
+  "yil": 1815,
+  "kisaAd": "Viyana Kongresi",
+  "baslik": "Devrimlerden sonra düzen arayışı",
+  "cag": "Yakın Çağ",
+  "metin": [
+    "Avrupa, Fransız Devrimi ve Napolyon savaşlarıyla geçen yirmi yılı aşkın bir dönemden çıkıyor. Büyük devletler Viyana’da toplanarak sınırları yeniden çiziyor ve yeni bir devrimi önlemeye çalışıyor.",
+    "Atlantik’in öteki yakasında tersine, eski düzen çözülüyor. Haiti bağımsızlığını kazandı. İspanyol Amerikası’nda Simón Bolívar ve José de San Martín bağımsızlık savaşlarını yönetiyor.",
+    "Britanya’da buhar makinesi fabrikaları değiştiriyor. Osmanlı’da II. Mahmud, merkezî yönetimi güçlendirmenin yollarını arıyor."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "1804",
+      "metin": "Haiti, köleleştirilmiş insanların ayaklanmasının ardından bağımsız oldu"
+    },
+    {
+      "tarih": "1807",
+      "metin": "Britanya köle ticaretini yasakladı"
+    },
+    {
+      "tarih": "1815",
+      "metin": "Endonezya’daki Tambora Yanardağı patladı, ertesi yıl birçok yerde yaz gelmedi"
+    },
+    {
+      "tarih": "1821",
+      "metin": "Yunan ayaklanması başladı, Meksika bağımsızlığını kazandı"
+    },
+    {
+      "tarih": "1826",
+      "metin": "II. Mahmud Yeniçeri Ocağı’nı kaldırdı"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1815-0",
+      "ad": "Trafalgar Deniz Savaşı",
+      "tarih": "1805",
+      "yerAdi": "İspanya’nın güneybatı kıyısı",
+      "konum": [-6.26, 36.29],
+      "taraflar": {
+        "a": {
+          "ad": "Britanya, Amiral Nelson",
+          "haritadakiAdlar": ["Birleşik Krallık"]
+        },
+        "b": {
+          "ad": "Fransa ve İspanya",
+          "haritadakiAdlar": ["Fransa", "İspanya"]
+        }
+      },
+      "sonuc": "Britanya zaferi",
+      "neOldu": "Nelson düşman hattını iki koldan yardı. Savaşı kazandı, ama vurularak öldü.",
+      "nedenOnemli": "Napolyon’un Britanya’ya çıkma planı bitti. Britanya yüzyıl boyunca denizlerde üstün kaldı.",
+      "devletler": ["Birleşik Krallık", "Fransa", "İspanya"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "İlkbahar–yaz 1805",
+          "ad": "Atlas Okyanusu’nda kovalamaca",
+          "metin": "Villeneuve Toulon’dan çıkıp Karayipler’e gitti, Nelson peşinden yelken açtı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-5.9, 36],
+              "son": [-17, 33.5],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [-6.3, 35.7],
+              "son": [-17, 32],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cebelitarık",
+              "konum": [-5.35, 36.14]
+            }
+          ]
+        },
+        {
+          "tarih": "19–20 Ekim 1805",
+          "ad": "Birleşik donanma Cádiz’den çıkıyor",
+          "metin": "Fransız ve İspanyol gemileri Akdeniz’e geçmek istedi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-6.35, 36.53],
+              "son": [-6.15, 36.2],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cádiz",
+              "konum": [-6.29, 36.53]
+            }
+          ]
+        },
+        {
+          "tarih": "21 Ekim 1805",
+          "ad": "İki koldan yarma",
+          "metin": "Nelson hattı dik açıyla iki yerden kesti. Britanya tek gemi kaybetmedi, Nelson öldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-6.75, 36.36],
+              "son": [-6.3, 36.32],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [-6.75, 36.24],
+              "son": [-6.28, 36.25],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Trafalgar",
+              "konum": [-6.03, 36.18]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1815-1",
+      "ad": "Austerlitz Savaşı",
+      "tarih": "1805",
+      "yerAdi": "Bugünkü Çekya",
+      "konum": [16.76, 49.13],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa, Napolyon",
+          "haritadakiAdlar": ["Fransa"]
+        },
+        "b": {
+          "ad": "Rusya ve Avusturya",
+          "haritadakiAdlar": ["Rus İmparatorluğu", "Avusturya İmparatorluğu"]
+        }
+      },
+      "sonuc": "Fransız zaferi",
+      "neOldu": "Napolyon sağ kanadını bilerek zayıf gösterdi. Müttefikler oraya yönelince merkezlerini yardı.",
+      "nedenOnemli": "Avusturya savaştan çekildi ve bir yıl sonra Kutsal Roma İmparatorluğu sona erdi.",
+      "devletler": ["Fransa", "Rus İmparatorluğu", "Avusturya İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Eylül–Ekim 1805",
+          "ad": "Ulm",
+          "metin": "Napolyon orduyu Manş kıyısından Tuna’ya taşıdı ve bir Avusturya ordusunu kuşattı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [1.6, 50.7],
+              "son": [9.8, 48.6],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Boulogne",
+              "konum": [1.61, 50.73]
+            },
+            {
+              "ad": "Ulm",
+              "konum": [9.99, 48.4]
+            }
+          ]
+        },
+        {
+          "tarih": "Kasım 1805",
+          "ad": "Viyana alınıyor",
+          "metin": "Fransızlar Tuna boyunca ilerledi. Rus ve Avusturya orduları Moravya’da birleşti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [10.2, 48.4],
+              "son": [16.2, 48.2],
+              "kavis": -0.08
+            },
+            {
+              "taraf": "b",
+              "bas": [24, 49.8],
+              "son": [17.3, 49.5],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Viyana",
+              "konum": [16.37, 48.21]
+            }
+          ]
+        },
+        {
+          "tarih": "2 Aralık 1805",
+          "ad": "Merkez yarılıyor",
+          "metin": "Müttefikler zayıf görünen sağ kanada indi. Fransızlar boşalan Pratzen tepesini aldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [16.95, 49.05],
+              "son": [16.78, 49.08],
+              "kavis": 0.3
+            },
+            {
+              "taraf": "a",
+              "bas": [16.6, 49.17],
+              "son": [16.75, 49.14],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Austerlitz",
+              "konum": [16.76, 49.13]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1815-2",
+      "ad": "Borodino Savaşı",
+      "tarih": "1812",
+      "yerAdi": "Moskova yakını",
+      "konum": [35.82, 55.52],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa, Napolyon",
+          "haritadakiAdlar": ["Fransa"]
+        },
+        "b": {
+          "ad": "Rusya, General Kutuzov",
+          "haritadakiAdlar": ["Rus İmparatorluğu"]
+        }
+      },
+      "sonuc": "Kesin sonuç yok, Ruslar çekildi",
+      "neOldu": "Bir günde on binlerce asker öldü ya da yaralandı. Napolyon Moskova’ya girdi, ama barış elde edemedi.",
+      "nedenOnemli": "Kışın yapılan geri çekilme Büyük Ordu’yu yok etti. Savaşı kimin kazandığı hâlâ tartışılıyor.",
+      "devletler": ["Fransa", "Rus İmparatorluğu"],
+      "kesinlik": "tartismali",
+      "evreler": [
+        {
+          "tarih": "Haziran 1812",
+          "ad": "Niemen geçiliyor",
+          "metin": "Yarım milyona yakın askerden oluşan büyük ordu Rusya’ya girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [21, 54.5],
+              "son": [25.2, 54.7],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Vilnius",
+              "konum": [25.28, 54.69]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos 1812",
+          "ad": "Smolensk",
+          "metin": "Ruslar savaşarak ve ardındaki erzakı yakarak çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [25.4, 54.7],
+              "son": [31.9, 54.8],
+              "kavis": -0.08
+            },
+            {
+              "taraf": "b",
+              "bas": [32.2, 54.85],
+              "son": [35.5, 55.5],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Smolensk",
+              "konum": [32.05, 54.78]
+            }
+          ]
+        },
+        {
+          "tarih": "7 Eylül 1812",
+          "ad": "Borodino",
+          "metin": "İki ordu gün boyu çarpıştı. Kutuzov gece çekildi, Napolyon bir hafta sonra Moskova’ya girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [32.3, 54.9],
+              "son": [35.7, 55.5],
+              "kavis": -0.08
+            },
+            {
+              "taraf": "a",
+              "bas": [35.95, 55.55],
+              "son": [37.4, 55.75],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Borodino",
+              "konum": [35.82, 55.52]
+            },
+            {
+              "ad": "Moskova",
+              "konum": [37.62, 55.75]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim–Aralık 1812",
+          "ad": "Geri çekiliş",
+          "metin": "Şehir yandı, barış gelmedi. Açlık, soğuk ve saldırılar ordunun büyük bölümünü yok etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [37.4, 55.5],
+              "son": [32.2, 54.6],
+              "kavis": -0.18
+            },
+            {
+              "taraf": "a",
+              "bas": [31.8, 54.6],
+              "son": [25.4, 54.5],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Berezina",
+              "konum": [28.4, 54.3]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1815-3",
+      "ad": "Leipzig Savaşı",
+      "tarih": "1813",
+      "yerAdi": "Leipzig",
+      "konum": [12.39, 51.31],
+      "taraflar": {
+        "a": {
+          "ad": "Rusya, Prusya, Avusturya ve İsveç",
+          "haritadakiAdlar": ["Rus İmparatorluğu", "Prusya", "Avusturya İmparatorluğu", "İsveç-Norveç"]
+        },
+        "b": {
+          "ad": "Fransa, Napolyon",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "Müttefik zaferi",
+      "neOldu": "Yarım milyona yakın askerin katıldığı üç günlük savaş, Birinci Dünya Savaşı’na kadar Avrupa’nın en büyük çarpışmasıydı.",
+      "nedenOnemli": "Napolyon Almanya’dan çekildi ve ertesi yıl tahttan ayrıldı.",
+      "devletler": ["Fransa", "Rus İmparatorluğu", "Prusya", "Avusturya İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "not": "İsveç ve Norveç 1814’te birleşti. Harita 1815’i gösterdiği için ikisi tek renkte.",
+      "evreler": [
+        {
+          "tarih": "Ağustos–Eylül 1813",
+          "ad": "Dresden",
+          "metin": "Napolyon Dresden’de kazandı, ama komutanları başka yerlerde yenildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [12.4, 51.3],
+              "son": [13.7, 51.07],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dresden",
+              "konum": [13.74, 51.05]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim başı 1813",
+          "ad": "Çember daralıyor",
+          "metin": "Prusya ve İsveç orduları kuzeyden, Avusturya ve Rusya güneyden yaklaştı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [13.2, 52.4],
+              "son": [12.4, 51.5],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [13.9, 50.4],
+              "son": [12.5, 51.15],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Leipzig",
+              "konum": [12.39, 51.34]
+            }
+          ]
+        },
+        {
+          "tarih": "16–19 Ekim 1813",
+          "ad": "Milletler Savaşı",
+          "metin": "Kalabalık müttefikler şehre girdi. Fransız ordusu batıya, Ren’e çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [12.2, 51.32],
+              "son": [8.4, 50.05],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mainz",
+              "konum": [8.27, 50]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1815-4",
+      "ad": "Waterloo Savaşı",
+      "tarih": "1815",
+      "yerAdi": "Brüksel’in güneyi",
+      "konum": [4.41, 50.68],
+      "taraflar": {
+        "a": {
+          "ad": "Britanya, Hollanda ve Prusya",
+          "haritadakiAdlar": ["Birleşik Krallık", "Hollanda Krallığı", "Prusya"]
+        },
+        "b": {
+          "ad": "Fransa, Napolyon",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "Müttefik zaferi",
+      "neOldu": "Wellington’ın ordusu gün boyu direndi. Akşama doğru Blücher’in Prusya birlikleri yetişince Fransız ordusu dağıldı.",
+      "nedenOnemli": "Napolyon dönemi kapandı. Napolyon, Saint Helena Adası’na sürüldü.",
+      "devletler": ["Fransa", "Birleşik Krallık", "Prusya"],
+      "kesinlik": "kayitli",
+      "not": "Belçika 1815’te Hollanda Krallığı’na bağlandı. Haritanın kaynağı burayı hâlâ Avusturya’ya ait gösteriyor.",
+      "evreler": [
+        {
+          "tarih": "15 Haziran 1815",
+          "ad": "Napolyon Belçika’ya giriyor",
+          "metin": "Britanya ve Prusya ordularını birleşmeden ayrı ayrı yenmek istedi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [3.9, 49.95],
+              "son": [4.44, 50.4],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Charleroi",
+              "konum": [4.44, 50.41]
+            }
+          ]
+        },
+        {
+          "tarih": "16 Haziran 1815",
+          "ad": "Ligny ve Quatre Bras",
+          "metin": "Prusyalılar Ligny’de yenildi ama düzenli çekildi. Wellington Quatre Bras’ı tuttu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [4.46, 50.43],
+              "son": [4.57, 50.5],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [4.6, 50.53],
+              "son": [4.6, 50.7],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Ligny",
+              "konum": [4.58, 50.51]
+            },
+            {
+              "ad": "Quatre Bras",
+              "konum": [4.45, 50.57]
+            }
+          ]
+        },
+        {
+          "tarih": "18 Haziran 1815",
+          "ad": "Waterloo",
+          "metin": "Fransız saldırıları Wellington’ın hattını kıramadı. Blücher akşama doğru yandan geldi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [4.41, 50.6],
+              "son": [4.41, 50.67],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [4.6, 50.72],
+              "son": [4.44, 50.68],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Waterloo",
+              "konum": [4.41, 50.68]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1815-5",
+      "ad": "Ayacucho Savaşı",
+      "tarih": "1824",
+      "yerAdi": "Ayacucho, Peru",
+      "konum": [-74.13, -13.04],
+      "taraflar": {
+        "a": {
+          "ad": "Bağımsızlık yanlıları, General Sucre",
+          "haritadakiAdlar": ["Yeni Granada", "Río de la Plata Birleşik Eyaletleri"]
+        },
+        "b": {
+          "ad": "İspanyol kraliyet ordusu",
+          "haritadakiAdlar": ["Peru Genel Valiliği"]
+        }
+      },
+      "sonuc": "Bağımsızlık yanlılarının zaferi",
+      "neOldu": "Sucre’nin ordusu And Dağları’nda kendisinden kalabalık kraliyet ordusunu yendi.",
+      "nedenOnemli": "İspanya’nın Güney Amerika anakarasındaki yönetimi fiilen sona erdi.",
+      "devletler": ["Peru Genel Valiliği", "İspanya"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1822–1824",
+          "ad": "Bolívar ve Sucre Peru’da",
+          "metin": "Kuzeyden gelen ordu Peru kıyısına ulaştı ve dağlara çıktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-79.9, -2.2],
+              "son": [-77.2, -11.5],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Guayaquil",
+              "konum": [-79.9, -2.19]
+            },
+            {
+              "ad": "Lima",
+              "konum": [-77.03, -12.05]
+            }
+          ]
+        },
+        {
+          "tarih": "6 Ağustos 1824",
+          "ad": "Junín",
+          "metin": "Yüksek ovadaki kısa süvari çarpışmasını bağımsızlık yanlıları kazandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-76.6, -10.9],
+              "son": [-76.05, -11.15],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [-75.9, -11.3],
+              "son": [-74, -13.1],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Junín",
+              "konum": [-76, -11.16]
+            }
+          ]
+        },
+        {
+          "tarih": "9 Aralık 1824",
+          "ad": "Ayacucho",
+          "metin": "Sucre kraliyet ordusunu yendi. Genel vali esir düştü ve teslim belgesi imzalandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-74.5, -13.35],
+              "son": [-74.17, -13.08],
+              "kavis": 0.25
+            },
+            {
+              "taraf": "b",
+              "bas": [-73.7, -13],
+              "son": [-74.08, -13.02],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Ayacucho",
+              "konum": [-74.13, -13.04]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

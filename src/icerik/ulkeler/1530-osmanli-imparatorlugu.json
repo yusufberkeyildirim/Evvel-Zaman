@@ -1,0 +1,243 @@
+{
+  "yil": 1530,
+  "ad": "Osmanlı İmparatorluğu",
+  "altBaslik": "Hanedan devleti, yaklaşık 1299–1922",
+  "konum": [32.85, 39.93],
+  "baskent": {
+    "ad": "İstanbul",
+    "konum": [28.97, 41.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Osmanlılar 1530’da Avrupa, Asya ve Afrika’da toprağı olan büyük bir güç. Tahtta on yıldır I. Süleyman var. Avrupalılar ona Muhteşem, Osmanlılar Kanuni adını verdi.",
+          "Babası I. Selim’in 1517’de Mısır’ı almasıyla devletin gelirleri çok arttı. Mekke ve Medine de Osmanlı yönetimine girdi. Süleyman ise batıya yöneldi, Belgrad’ı ve Rodos’u aldı, Mohaç’ta Macar ordusunu yendi.",
+          "Batıda Habsburglar, doğuda Safevîler başlıca rakipler. Akdeniz’de ise denizciliğin önemi artıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, yaklaşık",
+            "deger": "12 milyon",
+            "kaynak": "Barkan",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hükümdar, 1520–1566",
+            "deger": "I. Süleyman",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "İstanbul",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprakların yayıldığı alan",
+            "deger": "3 kıta",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1517",
+            "metin": "Mısır Osmanlı yönetimine girdi"
+          },
+          {
+            "tarih": "1521",
+            "metin": "Belgrad alındı"
+          },
+          {
+            "tarih": "1526",
+            "metin": "Mohaç Savaşı kazanıldı"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Viyana kuşatması sonuçsuz kaldı"
+          },
+          {
+            "tarih": "1534",
+            "metin": "Bağdat alındı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devletin başında padişah var. Yüksek görevlilerin birçoğu devşirme yoluyla saraya alınıp yetiştirilmiş kişilerden seçiliyor. Bu düzen, gücü eski aileler yerine doğrudan padişaha bağlıyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Padişah",
+            "not": "Son söz ondadır, yetki hanedandan gelir"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Divan-ı Hümayun",
+            "not": "Sadrazam ve vezirler devlet işlerini görüşür"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Kadılar",
+            "not": "Şer’i hukuku ve kanunnameleri uygular"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Sadrazam",
+            "deger": "Pargalı İbrahim Paşa",
+            "not": "1523–1536 arasında görevde kaldı",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Taşra",
+            "deger": "Beylerbeyilikler ve sancaklar",
+            "not": "Bölgeleri merkezden atanan yöneticiler yönetir",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Halifeliğin devri",
+            "deger": "1517’de tören yapıldı mı?",
+            "not": "Dönem kaynaklarında açık bir devir töreni yer almaz, anlatı sonraki yüzyıllarda yaygınlaşır",
+            "kaynak": "İnalcık",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonominin temeli tarımdı. Devlet, köylünün ödediği verginin bir bölümünü asker beslemeleri karşılığında sipahilere bırakıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak",
+            "deger": "Tımar sistemi",
+            "not": "Tarım toprağının çoğu devlete aittir, köylü işler ve vergi öder",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para",
+            "deger": "Gümüş akçe, altın sultani",
+            "not": "Mısır ve Suriye’de yerel paralar da kullanılır",
+            "kaynak": "Pamuk",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ticaret",
+            "deger": "İpek ve baharat",
+            "not": "Bursa, Halep ve Kahire başlıca duraklardır",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorlukta farklı dinlerden ve dillerden topluluklar birlikte yaşıyordu. Vergi defterleri bu toplulukları ayrı ayrı yazıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dinler",
+            "deger": "Müslüman, Hristiyan, Yahudi",
+            "not": "Oranlar bölgeden bölgeye çok değişir",
+            "kaynak": "Barkan",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Diller",
+            "deger": "Türkçe, Arapça, Rumca, Slav dilleri",
+            "not": "Ermenice, Kürtçe ve başka diller de konuşulur",
+            "kaynak": "İnalcık",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Topraklar Macaristan sınırından Mısır’a ve Kızıldeniz kıyılarına uzanıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Irak",
+            "deger": "Harita düzeltilecek",
+            "not": "Harita Bağdat’ı Osmanlı’da gösteriyor. Şehir 1534’te alındı",
+            "kaynak": "Harita verisi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600)",
+      "not": "Sayfa numaraları eklenecek",
+      "karsilastirildi": false
+    },
+    {
+      "ad": "Ömer Lütfi Barkan, tahrir defterleri üzerine çalışmalar",
+      "not": "Nüfus tahmini karşılaştırılacak",
+      "karsilastirildi": false
+    },
+    {
+      "ad": "Şevket Pamuk, Osmanlı İmparatorluğu’nda Paranın Tarihi",
+      "not": "Sayfa numaraları eklenecek",
+      "karsilastirildi": false
+    },
+    {
+      "ad": "historical-basemaps, 1530 sınırları",
+      "not": "Irak sınırında hata bulundu",
+      "karsilastirildi": true
+    }
+  ]
+}

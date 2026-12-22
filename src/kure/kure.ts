@@ -1,0 +1,494 @@
+// Dönen küre. Her yılın haritası önceden hazırlanmış bir resimdir. Küre dönerken yalnızca bu resim
+// bir topun üzerine giydirilir, bu yüzden hızlıdır. Küre durunca keskin sınırlar bir kez üstüne çizilir.
+//   harita tuvali: resim giydirilmiş küre
+//   sinir tuvali : küre dururken sınırlar ve nehirler
+//   yazi tuvali  : adlar ve savaş okları
+import type { Konum, Savas } from '../model/turler';
+import { maskeHazirla, type Boya } from './boya';
+import { cizgileriCiz, yakinPlanCiz } from './cizgiler';
+import { dokunmayiDinle } from './dokunma';
+import { EkranKartiRessami } from './ekranKartiRessami';
+import { sinirla, type Bakis } from './geometri';
+import { IslemciRessami } from './islemciRessami';
+import { Izdusum } from './izdusum';
+import type { Renk, Ressam } from './ressam';
+import { savasCiz } from './savasOklari';
+import {
+  dogaAl,
+  haritaAl,
+  ilAl,
+  kimlikAl,
+  kimlikYeri,
+  kiyiAl,
+  yakinPlanAl,
+  type Cizgi,
+  type DogaVerisi,
+  type HaritaUlkesi,
+  type IlVerisi,
+  type YakinPlan,
+  type YilHaritasi
+} from './veri';
+import { Adlar, YaziDeposu, YerTutucu } from './yazilar';
+
+const SECILI: Renk = [242, 193, 90];
+const TARAF_RENGI: Record<'a' | 'b', Renk> = { a: [52, 138, 142], b: [196, 84, 58] };
+const EN_UZAK = 0.8;
+const EN_YAKIN = 14;
+const EN_YAKIN_SAVAS = 80;
+
+interface Ucus {
+  bas: Bakis;
+  son: Bakis;
+  dLon: number;
+  gecen: number;
+  sure: number;
+}
+interface AcikSavas {
+  savas: Savas;
+  evre: number;
+  /** Okların çizilme oranı, 0 ile 1 arası. */
+  ilerleme: number;
+  yakinPlan: YakinPlan | null;
+}
+
+export class Kure {
+  readonly iz = new Izdusum();
+  harita: YilHaritasi | null = null;
+  tutuluyor = false;
+
+  private ressam: Ressam;
+  private sinirC: CanvasRenderingContext2D;
+  private yaziC: CanvasRenderingContext2D;
+  private azHareketIstegi = matchMedia('(prefers-reduced-motion: reduce)');
+  private depo = new YaziDeposu();
+  private adlar = new Adlar(this.depo);
+
+  private kimlik: Uint16Array = new Uint16Array(0);
+  private kiyi: Cizgi[] = [];
+  private doga: DogaVerisi | null = null;
+  private iller: IlVerisi | null = null;
+  private secili: string | null = null;
+  private boya: Boya | null = null;
+  private disSinir: Cizgi[] = [];
+  private savas: AcikSavas | null = null;
+  private fare: [number, number] | null = null;
+  private ustunde: HaritaUlkesi | null = null;
+
+  // Boyutlar
+  private en = 0;
+  private boy = 0;
+  private olcek = 1;
+  /** Sayfanın sağdan kapattığı genişlik. */
+  private sagPay = 0;
+  private hedefYer: { cx: number; cy: number; r: number } | null = null;
+
+  // Hareketler
+  private ucus: Ucus | null = null;
+  private hiz: [number, number] | null = null;
+  private hedefYakinlik: number | null = null;
+  private gecis = 1;
+  private secim = 0;
+
+  // Kare döngüsü
+  private kare = 0;
+  private sonKare = 0;
+  private sonKonum = '';
+  private durmaSayaci = 0;
+  private sinirGizli = false;
+  private yenidenBoya = false;
+  private yilIstegi = 0;
+  /** Bilgisayar yavaş kalırsa küre daha düşük çözünürlükte çizilir. */
+  private kalite = 1;
+  private ortalamaSure = 16;
+  private olculenKare = 0;
+
+  constructor(
+    private haritaT: HTMLCanvasElement,
+    private sinirT: HTMLCanvasElement,
+    private yaziT: HTMLCanvasElement,
+    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum) => void
+  ) {
+    this.sinirC = sinirT.getContext('2d')!;
+    this.yaziC = yaziT.getContext('2d')!;
+    this.ressam = EkranKartiRessami.dene(haritaT, () => this.iste()) ?? new IslemciRessami(haritaT);
+    dogaAl()
+      .then((doga) => {
+        this.doga = doga;
+        this.yenile();
+      })
+      .catch(() => {}); // nehirler gelmezse harita onlarsız çalışır
+    dokunmayiDinle(yaziT, this, (nokta) => {
+      const ulke = this.bul(nokta);
+      if (ulke) ulkeTiklandi(ulke, nokta);
+    });
+    new ResizeObserver(() => this.boyutla()).observe(haritaT.parentElement!);
+    this.boyutla();
+  }
+
+  // ---------- Dışarıdan kullanılanlar ----------
+
+  get azHareket(): boolean {
+    return this.azHareketIstegi.matches;
+  }
+
+  /** Haritayı verilen yıla çevirir. Bu arada başka bir yıl istendiyse null döner. */
+  async yilAyarla(yil: number): Promise<YilHaritasi | null> {
+    const istek = ++this.yilIstegi;
+    const [harita, kimlik, kiyi] = await Promise.all([haritaAl(yil), kimlikAl(yil), kiyiAl('kiyi'), this.ressam.hazirla(yil)]);
+    if (istek !== this.yilIstegi) return null;
+    this.harita = harita;
+    this.kimlik = kimlik;
+    this.kiyi = kiyi;
+    this.gecis = this.ressam.goster(yil) && !this.azHareket ? 0 : 1;
+    this.secili = this.savas = this.ustunde = this.iller = null;
+    this.boyaAyarla(null);
+    this.adlar.temizle();
+    return harita;
+  }
+
+  /** Bir ülkeyi seçer, ad null ise seçimi kaldırır. */
+  sec(ad: string | null): void {
+    if (ad === this.secili && !this.savas) return;
+    this.secili = ad;
+    this.savas = this.iller = null;
+    this.boyaAyarla(ad ? new Map([[ad, SECILI]]) : null);
+    const kod = this.harita?.ulkeler.find((u) => u.ad === ad)?.ilKodu;
+    if (!kod) return;
+    ilAl(kod)
+      .then((iller) => {
+        if (this.secili !== ad) return;
+        this.iller = iller;
+        this.yenile();
+      })
+      .catch(() => {});
+  }
+
+  /** Savaşın iki tarafını boyar, okları seçilen evreye kadar çizer. */
+  savasGoster(savas: Savas, evre: number): void {
+    const ayni = this.savas?.savas === savas;
+    if (!ayni) {
+      this.secili = this.iller = null;
+      const boya: Boya = new Map();
+      for (const taraf of ['a', 'b'] as const) for (const ad of savas.taraflar[taraf].haritadakiAdlar) boya.set(ad, TARAF_RENGI[taraf]);
+      this.boyaAyarla(boya);
+    }
+    this.savas = { savas, evre, ilerleme: this.azHareket ? 1 : 0, yakinPlan: ayni ? this.savas!.yakinPlan : null };
+    this.iste();
+    if (this.savas.yakinPlan) return;
+    yakinPlanAl(savas.id)
+      .then((plan) => {
+        if (!plan || this.savas?.savas !== savas) return;
+        this.savas.yakinPlan = plan;
+        this.sonKonum = '';
+        this.iste();
+      })
+      .catch(() => {});
+  }
+
+  bul([lon, lat]: Konum): HaritaUlkesi | null {
+    return this.harita?.ulkeler[this.kimlik[kimlikYeri(lon, lat)] - 1] ?? null;
+  }
+
+  uc(hedef: Bakis, sure?: number): void {
+    this.hareketiDurdur();
+    const bas = { ...this.iz.bakis };
+    const dLon = ((((hedef.lon - bas.lon + 540) % 360) + 360) % 360) - 180; // kısa yoldan dön
+    if (this.azHareket) this.iz.bakis = { ...hedef };
+    else this.ucus = { bas, son: hedef, dLon, gecen: 0, sure: sure ?? sinirla(420 + Math.hypot(dLon, hedef.lat - bas.lat) * 4, 480, 900) };
+    this.iste();
+  }
+
+  ulkeyeUc(ulke: HaritaUlkesi): void {
+    const [lon, lat] = ulke.merkez;
+    this.uc({ lon, lat, k: sinirla(0.74 / Math.sin(Math.min(ulke.yaricap, 1.3)), 1, 5.2) });
+  }
+
+  /** Yumuşak yakınlaşma (tekerlek ve düğmeler). */
+  zum(carpan: number): void {
+    this.ucus = null;
+    this.hedefYakinlik = sinirla((this.hedefYakinlik ?? this.iz.bakis.k) * carpan, EN_UZAK, this.enYakin);
+    this.iste();
+  }
+
+  /** Sayfa haritanın sağını kapatınca küre boş kalan yerin ortasına kayar. */
+  sagPayAyarla(pay: number): void {
+    if (pay === this.sagPay) return;
+    this.sagPay = pay;
+    this.hedefYer = this.ortaYer();
+    if (this.azHareket || !this.harita) this.hedefeOtur();
+    this.iste();
+  }
+
+  yaziTipiGeldi(): void {
+    this.depo.temizle();
+    this.iste();
+  }
+
+  // ---------- Dokunma için ----------
+
+  hareketiDurdur(): void {
+    this.ucus = this.hiz = this.hedefYakinlik = null;
+  }
+  cevir(dLon: number, dLat: number): void {
+    const b = this.iz.bakis;
+    b.lon += dLon;
+    b.lat = sinirla(b.lat + dLat, -85, 85);
+    this.iste();
+  }
+  savur(lonHizi: number, latHizi: number): void {
+    if (!this.azHareket) this.hiz = [lonHizi, latHizi];
+  }
+  yakinlastir(carpan: number): void {
+    this.iz.bakis.k = sinirla(this.iz.bakis.k * carpan, EN_UZAK, this.enYakin);
+    this.iste();
+  }
+  fareUstunde(p: [number, number] | null): void {
+    const nokta = p && this.iz.konum(...p);
+    this.fare = p;
+    this.ustunde = nokta && this.bul(nokta);
+    this.yaziT.style.cursor = this.ustunde ? 'pointer' : '';
+    this.iste();
+  }
+
+  // ---------- Boyutlar ve boya ----------
+
+  private get enYakin(): number {
+    return this.savas ? EN_YAKIN_SAVAS : EN_YAKIN;
+  }
+
+  private boyutla(): void {
+    const { clientWidth: en, clientHeight: boy } = this.haritaT.parentElement!;
+    if (!en || !boy) return;
+    this.en = en;
+    this.boy = boy;
+    this.olcek = this.depo.olcek = Math.min(2, window.devicePixelRatio || 1);
+    this.depo.temizle();
+    this.hedefYer = this.ortaYer();
+    this.hedefeOtur();
+    for (const tuval of [this.sinirT, this.yaziT]) {
+      tuval.width = Math.round(en * this.olcek);
+      tuval.height = Math.round(boy * this.olcek);
+    }
+    this.sonKonum = '';
+    this.iste();
+  }
+
+  private ortaYer() {
+    const en = this.en - this.sagPay;
+    return { cx: en / 2, cy: this.boy / 2, r: Math.max(60, Math.min(en, this.boy) / 2 - Math.min(36, en * 0.05)) };
+  }
+  private hedefeOtur(): void {
+    if (this.hedefYer) Object.assign(this.iz, this.hedefYer);
+    this.hedefYer = null;
+  }
+
+  private boyaAyarla(boya: Boya | null): void {
+    this.boya = boya;
+    this.disSinir = [];
+    if (boya && this.harita) {
+      const maske = maskeHazirla(this.harita, this.kimlik, this.kiyi, boya);
+      this.disSinir = maske.disSinir;
+      this.ressam.maskeKoy(maske.tuval);
+      this.secim = this.ressam.tur === 'ekranKarti' && !this.azHareket && this.secim < 0.5 ? 0.2 : 1;
+    } else this.ressam.maskeKoy(null);
+    this.yenidenBoya = true;
+    this.sonKonum = '';
+    this.iste();
+  }
+
+  // ---------- Kare döngüsü ----------
+
+  /** Bir kare çizilmesini ister. Hareket yoksa hiçbir şey çizilmez, bilgisayar yorulmaz. */
+  iste(): void {
+    if (this.kare) return;
+    this.sonKare = performance.now();
+    this.kare = requestAnimationFrame((t) => this.dongu(t));
+  }
+
+  /** Küre dururken yeni bir veri geldiyse sınırları ve adları yeniden çizer. */
+  private yenile(): void {
+    this.iste();
+    if (!this.sinirGizli) this.sinirlariCiz();
+  }
+
+  private dongu(t: number): void {
+    this.kare = 0;
+    if (!this.harita) return;
+    const gecen = Math.max(1, t - this.sonKare);
+    const dt = Math.min(50, gecen);
+    this.sonKare = t;
+
+    const suruyor = this.hareketEttir(dt);
+    const { bakis, cx, r } = this.iz;
+    const konum = [bakis.lon, bakis.lat, bakis.k, this.en, this.boy, cx, r].join();
+    const degisti = konum !== this.sonKonum;
+    this.sonKonum = konum;
+    if (degisti) this.ustunde = null;
+    this.iz.guncelle();
+
+    const hizli = this.ressam.tur === 'ekranKarti';
+    if (suruyor && hizli) this.hiziOlc(gecen);
+    if (suruyor || degisti) this.sinirlariBeklet();
+    if (hizli) this.ressam.ciz(this.gorunum(), this.olcek * this.kalite);
+    else if (suruyor || degisti || this.yenidenBoya) this.ressam.ciz(this.gorunum(), 0.5);
+    this.yenidenBoya = false;
+
+    const yaziSuruyor = this.yazilariCiz(dt, suruyor);
+    if ((suruyor || yaziSuruyor) && !this.kare) this.kare = requestAnimationFrame((s) => this.dongu(s));
+  }
+
+  /** Süren hareketleri bir adım ilerletir. Hareket bitmediyse true döner. */
+  private hareketEttir(dt: number): boolean {
+    const b = this.iz.bakis;
+    let suruyor = false;
+    if (this.ucus) {
+      const u = this.ucus;
+      u.gecen += dt;
+      const x = Math.min(1, u.gecen / u.sure);
+      const e = 1 - (1 - x) ** 3; // hızlı başlar, yumuşak durur
+      b.lon = u.bas.lon + u.dLon * e;
+      b.lat = u.bas.lat + (u.son.lat - u.bas.lat) * e;
+      b.k = u.bas.k * (u.son.k / u.bas.k) ** e;
+      if (x >= 1) this.ucus = null;
+      suruyor = true;
+    }
+    if (this.hiz && !this.tutuluyor) {
+      b.lon += this.hiz[0] * dt;
+      b.lat = sinirla(b.lat + this.hiz[1] * dt, -85, 85);
+      const surtunme = Math.exp(-dt * 0.004);
+      this.hiz = [this.hiz[0] * surtunme, this.hiz[1] * surtunme];
+      if (Math.hypot(...this.hiz) * this.iz.yaricap < 0.7) this.hiz = null;
+      suruyor = true;
+    }
+    if (this.hedefYakinlik) {
+      b.k += (this.hedefYakinlik - b.k) * (1 - Math.exp(-dt * 0.016));
+      if (Math.abs(this.hedefYakinlik - b.k) < 0.003 * b.k) {
+        b.k = this.hedefYakinlik;
+        this.hedefYakinlik = null;
+      }
+      suruyor = true;
+    }
+    if (this.hedefYer) {
+      const oran = 1 - Math.exp(-dt * 0.013);
+      let fark = 0;
+      for (const ad of ['cx', 'cy', 'r'] as const) {
+        this.iz[ad] += (this.hedefYer[ad] - this.iz[ad]) * oran;
+        fark = Math.max(fark, Math.abs(this.hedefYer[ad] - this.iz[ad]));
+      }
+      if (fark < 0.4) this.hedefeOtur();
+      suruyor = true;
+    }
+    if (this.gecis < 1) {
+      this.gecis = Math.min(1, this.gecis + dt / 260);
+      suruyor = true;
+    }
+    if (this.boya ? this.secim < 1 : this.secim > 0) {
+      const aninda = this.ressam.tur === 'islemci';
+      this.secim = aninda ? (this.boya ? 1 : 0) : sinirla(this.secim + (this.boya ? dt : -dt) / 180, 0, 1);
+      suruyor = true;
+    }
+    return suruyor;
+  }
+
+  private gorunum() {
+    const { matris, cx, cy, yaricap } = this.iz;
+    return { matris, cx, cy, yaricap, en: this.en, boy: this.boy, gecis: this.gecis, secim: this.secim };
+  }
+
+  /** Kareler yetişmiyorsa çözünürlüğü düşürür. */
+  private hiziOlc(ms: number): void {
+    this.ortalamaSure += (Math.min(120, ms) - this.ortalamaSure) * 0.2;
+    if (++this.olculenKare > 8 && this.ortalamaSure > 24 && this.kalite > 0.5) {
+      this.kalite = this.kalite > 0.75 ? 0.7 : 0.5;
+      this.olculenKare = 0;
+      this.ortalamaSure = 16;
+    }
+  }
+
+  // ---------- Sınırlar: hareket ederken gizlenir, durunca çizilir ----------
+
+  private sinirlariBeklet(): void {
+    const plan = this.savas?.yakinPlan;
+    if (plan && this.ressam.tur === 'ekranKarti' && this.kalite === 1) {
+      // Hızlı bilgisayarda savaşın yakın planı hareket ederken de görünür
+      this.sinirTemizle();
+      yakinPlanCiz(this.sinirC, this.iz, plan, this.en, this.boy, this.olcek);
+      this.sinirGoster(true);
+    } else if (!this.sinirGizli) this.sinirGoster(false);
+    clearTimeout(this.durmaSayaci);
+    this.durmaSayaci = window.setTimeout(() => this.durdu(), 110);
+  }
+
+  private durdu(): void {
+    if (this.kare && (this.ucus || this.hiz || this.hedefYakinlik || this.hedefYer)) return;
+    if (this.ressam.tur === 'islemci') this.ressam.ciz(this.gorunum(), 1);
+    this.sinirlariCiz();
+    this.sinirGoster(true, 'opacity .14s');
+  }
+
+  private sinirGoster(gorunsun: boolean, gecis = 'none'): void {
+    this.sinirGizli = !gorunsun;
+    this.sinirT.style.transition = gecis;
+    this.sinirT.style.opacity = gorunsun ? '1' : '0';
+  }
+  private sinirTemizle(): void {
+    this.sinirC.setTransform(this.olcek, 0, 0, this.olcek, 0, 0);
+    this.sinirC.clearRect(0, 0, this.en, this.boy);
+  }
+  private sinirlariCiz(): void {
+    if (!this.harita) return;
+    this.sinirTemizle();
+    cizgileriCiz(
+      this.sinirC,
+      this.iz,
+      {
+        harita: this.harita,
+        kiyi: this.kiyi,
+        doga: this.doga,
+        iller: this.iller,
+        disSinir: this.disSinir,
+        yakinPlan: this.savas?.yakinPlan ?? null
+      },
+      this.en,
+      this.boy,
+      this.olcek
+    );
+  }
+
+  // ---------- Yazılar ve savaş okları ----------
+
+  private yazilariCiz(dt: number, hareketVar: boolean): boolean {
+    const c = this.yaziC;
+    const yer = new YerTutucu(this.en - this.sagPay, this.boy);
+    c.setTransform(this.olcek, 0, 0, this.olcek, 0, 0);
+    c.clearRect(0, 0, this.en, this.boy);
+    c.strokeStyle = '#5B4637'; // kürenin kenarı
+    c.lineWidth = 2;
+    c.beginPath();
+    c.arc(this.iz.cx, this.iz.cy, this.iz.yaricap, 0, 7);
+    c.stroke();
+
+    let suruyor = false;
+    const s = this.savas;
+    if (s?.savas.evreler.length) {
+      if (!this.ucus && !this.hedefYer) s.ilerleme = Math.min(1, s.ilerleme + dt / 1000);
+      savasCiz(c, this.iz, s.savas.evreler, s.evre, s.ilerleme, this.depo, yer);
+      suruyor = s.ilerleme < 1;
+    }
+    const sahne = {
+      harita: this.harita!,
+      doga: this.doga,
+      iller: this.iller,
+      secili: this.secili,
+      savasAcik: !!s,
+      boyali: (ad: string) => !!this.boya?.has(ad)
+    };
+    if (this.adlar.ciz(c, this.iz, sahne, yer, dt, this.azHareket)) suruyor = true;
+
+    if (this.ustunde && this.fare && !this.tutuluyor && !hareketVar) {
+      const { tuval, w, h } = this.depo.al(this.ustunde.ad, 16, 'ipucu');
+      c.drawImage(tuval, sinirla(this.fare[0] + 12, 0, yer.en - w - 6), Math.min(yer.boy - h, this.fare[1] + 14), w, h);
+    }
+    return suruyor;
+  }
+}

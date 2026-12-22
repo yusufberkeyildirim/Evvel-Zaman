@@ -1,0 +1,505 @@
+{
+  "yil": 1000,
+  "kisaAd": "Bizans ve Song",
+  "baslik": "Yeni krallıklar, yeni güçler",
+  "cag": "Orta Çağ",
+  "metin": [
+    "Bizans, II. Basileios’un yönetiminde yüzyıllardır görülmeyen bir güce ulaşıyor. İslam dünyasında ise tek bir merkez yok. Kahire’de Fâtımîler, Bağdat’ta Büveyhîler, Kurtuba’da Endülüs Emevîleri öne çıkıyor.",
+    "Çin’de Song hanedanı büyük şehirleri, kâğıt parası ve matbaasıyla dünyanın en zengin toplumlarından birini yönetiyor. Kuzeyde ise güçlü komşusu Liao ile barış yapmak zorunda kalıyor.",
+    "Avrupa’nın kuzeyinde ve doğusunda yeni krallıklar Hristiyanlığı kabul ediyor. Orta Asya’da Türk devletleri güçleniyor. Gazneliler Hindistan’a sefer yapıyor, Selçuklular İran’a yaklaşıyor."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "988",
+      "metin": "Kiev Knezi Vladimir Hristiyanlığı kabul etti"
+    },
+    {
+      "tarih": "1000 dolayı",
+      "metin": "İskandinavlar Kuzey Amerika kıyılarına ulaştı"
+    },
+    {
+      "tarih": "1000 dolayı",
+      "metin": "Macar hükümdarı István kral olarak taç giydi"
+    },
+    {
+      "tarih": "1025 dolayı",
+      "metin": "İbn Sina, El-Kanun fi’t-Tıb adlı tıp kitabını tamamladı"
+    },
+    {
+      "tarih": "1040’lar",
+      "metin": "Çin’de Bi Sheng hareketli harflerle baskıyı geliştirdi"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1000-0",
+      "ad": "Svolder Savaşı",
+      "tarih": "1000 dolayı",
+      "yerAdi": "Batı Baltık, kesin yeri tartışmalı",
+      "konum": [13.4, 54.5],
+      "taraflar": {
+        "a": {
+          "ad": "Norveç Kralı Olaf Tryggvason",
+          "haritadakiAdlar": ["Danimarka-Norveç"]
+        },
+        "b": {
+          "ad": "Danimarka, İsveç ve Lade kontları",
+          "haritadakiAdlar": ["İsveç"]
+        }
+      },
+      "sonuc": "Olaf yenildi",
+      "neOldu": "Kral Olaf’ın gemileri dönüş yolunda pusuya düştü. Destanlara göre kral yenilince denize atladı.",
+      "nedenOnemli": "Norveç bir süre Danimarka ve İsveç’in etkisine girdi. Bilgilerin çoğu daha sonra yazılmış destanlardan geliyor.",
+      "devletler": ["Danimarka-Norveç", "İsveç"],
+      "kesinlik": "tartismali",
+      "not": "Haritada Danimarka ile Norveç tek renkte görünüyor. Savaşta ise Danimarka, Norveç kralının karşısındaydı.",
+      "evreler": [
+        {
+          "tarih": "1000 dolayı",
+          "ad": "Olaf Baltık’tan dönüyor",
+          "metin": "Norveç kralının gemileri güney Baltık kıyısından batıya yelken açtı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [18, 54.8],
+              "son": [13.8, 54.6],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": []
+        },
+        {
+          "tarih": "Savaş günü",
+          "ad": "Pusu",
+          "metin": "Danimarka, İsveç ve Lade kontlarının gemileri kralın gemisini çevirdi. Yer kaynaklara göre değişiyor.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [12.6, 55.4],
+              "son": [13.3, 54.6],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [14.2, 55.4],
+              "son": [13.6, 54.6],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Olası savaş yeri",
+              "konum": [13.4, 54.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1000-1",
+      "ad": "Peşaver Savaşı",
+      "tarih": "1001",
+      "yerAdi": "Peşaver",
+      "konum": [71.55, 34.01],
+      "taraflar": {
+        "a": {
+          "ad": "Gazneliler, Sultan Mahmud",
+          "haritadakiAdlar": ["Gazneliler"]
+        },
+        "b": {
+          "ad": "Hinduşahiler, Kral Caypal",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Gazneli zaferi",
+      "neOldu": "Gazneli Mahmud, Hinduşahi hükümdarı Caypal’ı yendi ve esir aldı.",
+      "nedenOnemli": "Gaznelilerin Kuzey Hindistan’a yapacağı uzun seferler dizisinin yolunu açtı.",
+      "devletler": ["Gazneliler"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1001 sonbaharı",
+          "ad": "Gazne’den yola çıkış",
+          "metin": "Mahmud süvarileriyle Hayber yönünden Peşaver Ovası’na indi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [68.42, 33.55],
+              "son": [71.3, 34.1],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gazne",
+              "konum": [68.42, 33.55]
+            }
+          ]
+        },
+        {
+          "tarih": "Kasım 1001",
+          "ad": "Caypal esir düşüyor",
+          "metin": "Hinduşahi ordusu ovada yenildi, hükümdar ve yakınları esir alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [72.9, 33.7],
+              "son": [71.75, 34],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Peşaver",
+              "konum": [71.55, 34.01]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1000-2",
+      "ad": "Song ve Liao Savaşı",
+      "tarih": "1004–1005",
+      "yerAdi": "Chanyuan, Kuzey Çin",
+      "konum": [115.03, 35.76],
+      "taraflar": {
+        "a": {
+          "ad": "Song",
+          "haritadakiAdlar": ["Song İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Liao",
+          "haritadakiAdlar": ["Liao"]
+        }
+      },
+      "sonuc": "Barış antlaşması",
+      "neOldu": "Liao ordusu Sarı Irmak’a kadar indi. İki taraf kesin üstünlük sağlayamayınca Chanyuan Antlaşması yapıldı.",
+      "nedenOnemli": "Song her yıl ipek ve gümüş göndermeyi kabul etti. Karşılığında yüzyıldan uzun süren bir barış kazanıldı.",
+      "devletler": ["Song İmparatorluğu", "Liao"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1004 sonbaharı",
+          "ad": "Liao ordusu güneye iniyor",
+          "metin": "Liao imparatoru ve annesi İmparatoriçe Xiao orduyla birlikte yürüdü. Yoldaki kalelerin bir bölümü alınmadan geçildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [116.4, 39.9],
+              "son": [115.1, 36],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yan (Pekin)",
+              "konum": [116.4, 39.9]
+            }
+          ]
+        },
+        {
+          "tarih": "1004 kışı",
+          "ad": "Song imparatoru cepheye geliyor",
+          "metin": "İmparator Zhenzong başkentten kuzeye çıktı. Bir Liao komutanı surlar önünde öldürüldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [114.35, 34.8],
+              "son": [115, 35.65],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kaifeng",
+              "konum": [114.35, 34.8]
+            },
+            {
+              "ad": "Chanyuan",
+              "konum": [115.03, 35.76]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak 1005",
+          "ad": "Antlaşma",
+          "metin": "İki taraf sınırı kabul etti. Liao ordusu kuzeye döndü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [115.2, 36.1],
+              "son": [116.7, 39.2],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1000-3",
+      "ad": "Kleidion Savaşı",
+      "tarih": "1014",
+      "yerAdi": "Belasitsa Dağları",
+      "konum": [23.02, 41.36],
+      "taraflar": {
+        "a": {
+          "ad": "Bizans, II. Basileios",
+          "haritadakiAdlar": ["Bizans İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Bulgar Devleti, Çar Samuil",
+          "haritadakiAdlar": ["Bulgar Devleti"]
+        }
+      },
+      "sonuc": "Bizans zaferi",
+      "neOldu": "Bizans askerleri dağ geçidini tutan Bulgar ordusunu arkadan kuşattı. Kaynaklar binlerce esirin gözlerinin kör edildiğini yazar, sayılar tartışmalıdır.",
+      "nedenOnemli": "Bulgar Devleti’nin 1018’de yıkılmasına giden yolu açtı.",
+      "devletler": ["Bizans İmparatorluğu", "Bulgar Devleti"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Yaz 1014",
+          "ad": "Geçit kapanıyor",
+          "metin": "Samuil’in askerleri Struma vadisindeki geçide duvarlar ördü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [23.5, 41],
+              "son": [23.1, 41.33],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kleidion",
+              "konum": [23.02, 41.36]
+            }
+          ]
+        },
+        {
+          "tarih": "29 Temmuz",
+          "ad": "Arkadan kuşatma",
+          "metin": "Komutan Nikephoros Xiphias dağları dolaşıp Bulgar ordusunun arkasına çıktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [23.2, 41.2],
+              "son": [22.95, 41.42],
+              "kavis": 0.5
+            }
+          ],
+          "yerler": []
+        },
+        {
+          "tarih": "Sonrası",
+          "ad": "Samuil’in ölümü",
+          "metin": "Çar Samuil Pirlepe’ye kaçtı ve ekimde öldü. Direniş 1018’e kadar sürdü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [22.9, 41.36],
+              "son": [21.6, 41.33],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pirlepe",
+              "konum": [21.55, 41.35]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1000-4",
+      "ad": "Dandanakan Savaşı",
+      "tarih": "1040",
+      "yerAdi": "Merv yakını, bugünkü Türkmenistan",
+      "konum": [61.6, 37.1],
+      "taraflar": {
+        "a": {
+          "ad": "Selçuklular",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "Gazneliler, Sultan Mesud",
+          "haritadakiAdlar": ["Gazneliler"]
+        }
+      },
+      "sonuc": "Selçuklu zaferi",
+      "neOldu": "Susuz ve yorgun düşen Gazneli ordusu, Tuğrul ve Çağrı beylerin hızlı süvarilerine yenildi.",
+      "nedenOnemli": "Horasan Selçuklulara geçti ve Büyük Selçuklu Devleti kuruldu.",
+      "devletler": ["Gazneliler"],
+      "kesinlik": "tahmin",
+      "evreler": [
+        {
+          "tarih": "1035–1038",
+          "ad": "Selçuklular Horasan’da",
+          "metin": "Tuğrul ve Çağrı beyler Ceyhun’u geçip Horasan’a yerleşti. Tuğrul Bey Nişabur’a girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [63, 39.2],
+              "son": [58.9, 36.4],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Nişabur",
+              "konum": [58.8, 36.21]
+            }
+          ]
+        },
+        {
+          "tarih": "Mayıs 1040",
+          "ad": "Çöl yürüyüşü",
+          "metin": "Sultan Mesud Merv’e doğru ilerledi. Selçuklular kuyuları tutarak orduyu susuz bıraktı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [61.05, 36.55],
+              "son": [61.55, 37],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Serahs",
+              "konum": [61.05, 36.55]
+            },
+            {
+              "ad": "Dandanakan",
+              "konum": [61.6, 37.1]
+            }
+          ]
+        },
+        {
+          "tarih": "23 Mayıs 1040",
+          "ad": "Gazneli ordusu dağılıyor",
+          "metin": "Selçuklu süvarileri yorgun orduyu bozguna uğrattı. Mesud Gazne’ye çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [61.6, 37.6],
+              "son": [61.6, 37.15],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [61.8, 36.9],
+              "son": [68.2, 33.7],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gazne",
+              "konum": [68.42, 33.55]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1000-5",
+      "ad": "Malazgirt Savaşı",
+      "tarih": "1071",
+      "yerAdi": "Malazgirt, bugünkü Muş",
+      "konum": [42.54, 39.14],
+      "taraflar": {
+        "a": {
+          "ad": "Büyük Selçuklular, Sultan Alparslan",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "Bizans İmparatorluğu, IV. Romanos Diogenes",
+          "haritadakiAdlar": ["Bizans İmparatorluğu"]
+        }
+      },
+      "sonuc": "Selçuklu zaferi",
+      "neOldu": "Bizans ordusu dağıldı ve İmparator Romanos Diogenes esir düştü. Alparslan onu bir anlaşma karşılığında serbest bıraktı.",
+      "nedenOnemli": "Bizans içindeki taht kavgası büyüdü, Türkler Anadolu’ya hızla yerleşti.",
+      "devletler": ["Bizans İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "İlkbahar 1071",
+          "ad": "Romanos doğuya yürüyor",
+          "metin": "İmparator büyük bir orduyla İstanbul’dan çıktı ve Sivas ile Erzurum üzerinden ilerledi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29, 41],
+              "son": [37, 39.75],
+              "kavis": -0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [37, 39.75],
+              "son": [42.3, 39.3],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Konstantinopolis",
+              "konum": [28.98, 41.01]
+            },
+            {
+              "ad": "Sebasteia (Sivas)",
+              "konum": [37.02, 39.75]
+            }
+          ]
+        },
+        {
+          "tarih": "Yaz 1071",
+          "ad": "Alparslan geri dönüyor",
+          "metin": "Suriye’de olan sultan haberi alınca hızla kuzeydoğuya yöneldi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [37.16, 36.2],
+              "son": [42.7, 38.7],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Halep",
+              "konum": [37.16, 36.2]
+            }
+          ]
+        },
+        {
+          "tarih": "26 Ağustos 1071",
+          "ad": "Savaş",
+          "metin": "Selçuklu süvarileri geri çekilir gibi yapıp Bizans ordusunu ayırdı ve kuşattı. İmparator esir düştü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [43.3, 39],
+              "son": [42.65, 39.12],
+              "kavis": 0.3
+            },
+            {
+              "taraf": "a",
+              "bas": [42.6, 38.7],
+              "son": [42.5, 39.05],
+              "kavis": -0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Malazgirt",
+              "konum": [42.54, 39.14]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

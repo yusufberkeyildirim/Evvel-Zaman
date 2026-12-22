@@ -1,0 +1,757 @@
+{
+  "yil": 1530,
+  "kisaAd": "Kanuni dönemi",
+  "baslik": "Denizler ve imparatorluklar",
+  "cag": "Yeni Çağ",
+  "metin": [
+    "Dünya ilk kez bütün kıtalarıyla birbirine bağlanıyor. İspanyollar Aztek Devleti’ni yıktı, birkaç yıl içinde İnka ülkesine de girecekler. Avrupa’dan gelen hastalıklar Amerika’da milyonlarca insanın ölümüne yol açıyor.",
+    "Osmanlılar I. Süleyman’ın yönetiminde Orta Avrupa’ya ilerliyor. Batıda Habsburg hükümdarı V. Karl ile, doğuda Safevîlerle mücadele ediyorlar. Hindistan’da ise Babür yeni bir imparatorluk kuruyor.",
+    "Avrupa’da Martin Luther’in başlattığı hareket Hristiyan dünyasını bölüyor. Matbaa bu tartışmaların hızla yayılmasını sağlıyor."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "1517",
+      "metin": "Martin Luther tezlerini yayımladı, Reform hareketi başladı"
+    },
+    {
+      "tarih": "1522",
+      "metin": "Magellan’ın filosundan kalan gemi dünya turunu tamamladı"
+    },
+    {
+      "tarih": "1533",
+      "metin": "Barbaros Hayreddin Osmanlı donanmasının başına geçti"
+    },
+    {
+      "tarih": "1543",
+      "metin": "Kopernik, Dünya’nın Güneş çevresinde döndüğünü savunan kitabını yayımladı"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1530-0",
+      "ad": "İstanbul’un Fethi",
+      "tarih": "1453",
+      "yerAdi": "İstanbul",
+      "konum": [28.95, 41.01],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar, II. Mehmed",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Bizans İmparatorluğu, XI. Konstantinos",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Osmanlı ordusu şehri yaklaşık elli üç gün kuşattı. Büyük toplar surları dövdü, gemilerin bir bölümü karadan Haliç’e indirildi. Şehir 29 Mayıs’ta alındı.",
+      "nedenOnemli": "Bizans İmparatorluğu sona erdi ve İstanbul Osmanlı başkenti oldu. Birçok tarihçi bu olayı Orta Çağ’ın sonu sayar.",
+      "devletler": ["Osmanlı İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "not": "Harita 1530 yılını gösterdiği için Bizans toprağı ayrı görünmüyor.",
+      "evreler": [
+        {
+          "tarih": "1452",
+          "ad": "Rumeli Hisarı",
+          "metin": "II. Mehmed Boğaz’ın en dar yerine kale yaptırdı ve Karadeniz yolunu denetim altına aldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [26.56, 41.68],
+              "son": [28.95, 41.12],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Edirne",
+              "konum": [26.56, 41.68]
+            },
+            {
+              "ad": "Rumeli Hisarı",
+              "konum": [29.056, 41.085]
+            }
+          ]
+        },
+        {
+          "tarih": "6 Nisan 1453",
+          "ad": "Kuşatma başlıyor",
+          "metin": "Ordu kara surlarının önüne yerleşti, büyük toplar ateşe başladı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [28.6, 41.05],
+              "son": [28.9, 41.02],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Konstantinopolis",
+              "konum": [28.95, 41.01]
+            }
+          ]
+        },
+        {
+          "tarih": "22 Nisan 1453",
+          "ad": "Gemiler Haliç’te",
+          "metin": "Zinciri aşamayan gemilerin bir bölümü Galata’nın ardından karadan çekilerek Haliç’e indirildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [29.02, 41.045],
+              "son": [28.955, 41.035],
+              "kavis": 0.6
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Haliç",
+              "konum": [28.955, 41.03]
+            }
+          ]
+        },
+        {
+          "tarih": "29 Mayıs 1453",
+          "ad": "Son saldırı",
+          "metin": "Gece başlayan saldırı sabaha doğru surları aştı. XI. Konstantinos savaşta öldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [28.8, 41],
+              "son": [28.94, 41.012],
+              "kavis": -0.3
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1530-1",
+      "ad": "Çaldıran Savaşı",
+      "tarih": "1514",
+      "yerAdi": "Çaldıran Ovası",
+      "konum": [44, 39.05],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar, I. Selim",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Safevîler, Şah İsmail",
+          "haritadakiAdlar": ["Safevîler"]
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Osmanlı topları ve tüfekli yeniçerileri, Safevî süvarilerine karşı üstünlük sağladı. Selim kısa süre Tebriz’e girdi.",
+      "nedenOnemli": "Doğu Anadolu’nun büyük bölümü Osmanlılara geçti. İki devlet arasındaki uzun rekabetin yönü belli oldu.",
+      "devletler": ["Osmanlı İmparatorluğu", "Safevîler"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "İlkbahar 1514",
+          "ad": "Selim doğuya yürüyor",
+          "metin": "Ordu Edirne ve İstanbul’dan çıktı, Sivas ve Erzincan üzerinden ilerledi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [29, 41],
+              "son": [39.5, 39.75],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "İstanbul",
+              "konum": [28.98, 41.01]
+            },
+            {
+              "ad": "Erzincan",
+              "konum": [39.5, 39.75]
+            }
+          ]
+        },
+        {
+          "tarih": "23 Ağustos 1514",
+          "ad": "Çaldıran Ovası",
+          "metin": "Şah İsmail’in süvarileri iki kanattan saldırdı. Toplar ve tüfekler merkezi korudu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [42.5, 39.4],
+              "son": [43.85, 39.08],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [45.3, 38.5],
+              "son": [44.15, 39],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Çaldıran",
+              "konum": [44, 39.05]
+            }
+          ]
+        },
+        {
+          "tarih": "Eylül 1514",
+          "ad": "Tebriz’e giriş",
+          "metin": "Selim Safevî başkentine girdi. Asker kışlamak istemeyince ordu geri döndü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [44.2, 38.95],
+              "son": [46.1, 38.15],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tebriz",
+              "konum": [46.3, 38.08]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1530-2",
+      "ad": "Ridaniye Savaşı",
+      "tarih": "1517",
+      "yerAdi": "Kahire yakını",
+      "konum": [31.32, 30.12],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar, I. Selim",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Memlûkler, Tumanbay",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Bir yıl önce Mercidabık’ta kazanan Selim, Kahire önünde Memlûklerin son büyük ordusunu yendi.",
+      "nedenOnemli": "Memlûk Devleti sona erdi. Mısır, Suriye ve Hicaz Osmanlı yönetimine girdi.",
+      "devletler": ["Osmanlı İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "not": "Memlûk toprakları 1517’den sonra Osmanlı’ya geçtiği için bu haritada ayrı görünmüyor.",
+      "evreler": [
+        {
+          "tarih": "24 Ağustos 1516",
+          "ad": "Mercidabık",
+          "metin": "Selim Halep’in kuzeyinde Memlûk ordusunu yendi. Sultan Kansu Gavri savaşta öldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [37, 38],
+              "son": [37.25, 36.6],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mercidabık",
+              "konum": [37.27, 36.53]
+            }
+          ]
+        },
+        {
+          "tarih": "1516 sonbaharı",
+          "ad": "Suriye ve Filistin",
+          "metin": "Halep, Şam ve Kudüs Osmanlı yönetimine geçti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [37.1, 36.2],
+              "son": [36.3, 33.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [36.2, 33.4],
+              "son": [34.5, 31.5],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Şam",
+              "konum": [36.3, 33.51]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak 1517",
+          "ad": "Sina geçiliyor, Kahire düşüyor",
+          "metin": "Ordu çölü birkaç günde geçti. Tumanbay Ridaniye’de yenildi, Kahire sokaklarındaki direniş de kırıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [34.4, 31.4],
+              "son": [31.5, 30.2],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Ridaniye",
+              "konum": [31.32, 30.12]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1530-3",
+      "ad": "Tenochtitlan’ın düşüşü",
+      "tarih": "1521",
+      "yerAdi": "Bugünkü Meksiko",
+      "konum": [-99.13, 19.43],
+      "taraflar": {
+        "a": {
+          "ad": "İspanyollar, Tlaxcala ve öteki yerli müttefikler",
+          "haritadakiAdlar": ["Yeni İspanya"]
+        },
+        "b": {
+          "ad": "Aztekler",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "İspanya ve müttefiklerinin zaferi",
+      "neOldu": "Hernán Cortés ve on binlerce yerli müttefik, çiçek hastalığıyla sarsılan şehri aylarca kuşattı.",
+      "nedenOnemli": "Aztek Devleti yıkıldı ve bölgede İspanyol yönetimi başladı.",
+      "devletler": ["Yeni İspanya", "İspanya"],
+      "kesinlik": "kayitli",
+      "not": "Aztek ülkesi 1521’den sonra Yeni İspanya’ya katıldığı için haritada ayrı görünmüyor.",
+      "evreler": [
+        {
+          "tarih": "1519",
+          "ad": "Kıyıdan içeriye",
+          "metin": "Cortés Veracruz’a çıktı. Tlaxcalalılarla ittifak kurup Tenochtitlan’a girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-96.15, 19.2],
+              "son": [-98.1, 19.33],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [-98.25, 19.3],
+              "son": [-99, 19.42],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Veracruz",
+              "konum": [-96.13, 19.2]
+            },
+            {
+              "ad": "Tlaxcala",
+              "konum": [-98.24, 19.32]
+            }
+          ]
+        },
+        {
+          "tarih": "30 Haziran 1520",
+          "ad": "Hüzünlü Gece",
+          "metin": "Şehirde çıkan ayaklanma İspanyolları ağır kayıpla kaçmaya zorladı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-99.13, 19.44],
+              "son": [-98.35, 19.4],
+              "kavis": -0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tenochtitlan",
+              "konum": [-99.13, 19.43]
+            }
+          ]
+        },
+        {
+          "tarih": "Mayıs–Ağustos 1521",
+          "ad": "Kuşatma",
+          "metin": "Göle indirilen küçük gemiler ve müttefik ordular şehrin su ve yiyecek yollarını kesti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-98.9, 19.52],
+              "son": [-99.08, 19.45],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [-99.1, 19.28],
+              "son": [-99.13, 19.38],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1530-4",
+      "ad": "Birinci Panipat Savaşı",
+      "tarih": "1526",
+      "yerAdi": "Panipat, Kuzey Hindistan",
+      "konum": [76.97, 29.39],
+      "taraflar": {
+        "a": {
+          "ad": "Babür",
+          "haritadakiAdlar": ["Babür İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Delhi Sultanı İbrahim Lûdî",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Babür zaferi",
+      "neOldu": "Babür, sayıca çok daha büyük bir orduyu toplar, tüfekler ve kanatlardan saran süvarilerle yendi.",
+      "nedenOnemli": "Delhi Sultanlığı sona erdi ve Babür İmparatorluğu kuruldu.",
+      "devletler": ["Babür İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1525 sonu",
+          "ad": "Babür Kabil’den çıkıyor",
+          "metin": "Babür Hayber yönünden Pencap’a indi ve Lahor’u aldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [69.17, 34.53],
+              "son": [74.2, 31.65],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kabil",
+              "konum": [69.17, 34.53]
+            },
+            {
+              "ad": "Lahor",
+              "konum": [74.34, 31.55]
+            }
+          ]
+        },
+        {
+          "tarih": "Nisan 1526",
+          "ad": "İki ordu karşılaşıyor",
+          "metin": "İbrahim Lûdî Delhi’den kuzeye yürüdü. Babür arabalarını birbirine bağlayıp topları arkasına koydu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [74.5, 31.4],
+              "son": [76.85, 29.5],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [77.22, 28.65],
+              "son": [77, 29.3],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Panipat",
+              "konum": [76.97, 29.39]
+            },
+            {
+              "ad": "Delhi",
+              "konum": [77.22, 28.65]
+            }
+          ]
+        },
+        {
+          "tarih": "21 Nisan 1526",
+          "ad": "Kanatlardan kuşatma",
+          "metin": "Süvariler iki yandan sardı. İbrahim Lûdî öldü, Babür Delhi ve Agra’ya girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [77, 29.2],
+              "son": [77.95, 27.3],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Agra",
+              "konum": [78.01, 27.18]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1530-5",
+      "ad": "Mohaç Savaşı",
+      "tarih": "1526",
+      "yerAdi": "Mohaç, Güney Macaristan",
+      "konum": [18.65, 45.94],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar, I. Süleyman",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Macaristan, II. Lajos",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Macar ağır süvarisi Osmanlı topçusunun ateşinde dağıldı. Savaş birkaç saat sürdü, Kral Lajos kaçarken öldü.",
+      "nedenOnemli": "Orta Çağ Macar Krallığı çöktü. Osmanlılar ile Habsburglar bu topraklar için karşı karşıya geldi.",
+      "devletler": ["Osmanlı İmparatorluğu", "Kutsal Roma İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "not": "Haritadaki sınırlar savaştan birkaç yıl sonrasına aittir.",
+      "evreler": [
+        {
+          "tarih": "Nisan–Temmuz 1526",
+          "ad": "Tuna boyunca ilerleyiş",
+          "metin": "I. Süleyman İstanbul’dan çıktı, Belgrad üzerinden kuzeye yürüdü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [28.9, 41.1],
+              "son": [20.6, 44.7],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Belgrad",
+              "konum": [20.46, 44.82]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos 1526",
+          "ad": "Drava geçiliyor",
+          "metin": "Ordu Osijek’te kurulan köprüyle ırmağı aştı. Macar ordusu Mohaç Ovası’nda bekledi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [20.4, 44.9],
+              "son": [18.75, 45.75],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [19.04, 47.5],
+              "son": [18.68, 46.1],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Osijek",
+              "konum": [18.69, 45.55]
+            },
+            {
+              "ad": "Mohaç",
+              "konum": [18.65, 45.94]
+            }
+          ]
+        },
+        {
+          "tarih": "29 Ağustos 1526",
+          "ad": "Savaş ve Budin",
+          "metin": "Ağır süvari saldırısı topçu ateşinde kırıldı. Osmanlı ordusu eylülde Budin’e girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [18.7, 46.1],
+              "son": [19, 47.35],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Budin",
+              "konum": [19.04, 47.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1530-6",
+      "ad": "Birinci Viyana Kuşatması",
+      "tarih": "1529",
+      "yerAdi": "Viyana",
+      "konum": [16.37, 48.21],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlılar, I. Süleyman",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Habsburglar",
+          "haritadakiAdlar": ["Kutsal Roma İmparatorluğu"]
+        }
+      },
+      "sonuc": "Kuşatma kaldırıldı",
+      "neOldu": "Yağmurlar ağır topların yolda kalmasına neden oldu. Haftalar süren saldırılar sonuç vermeyince ordu kış gelmeden döndü.",
+      "nedenOnemli": "Osmanlı ilerleyişinin Orta Avrupa’daki sınırını gösterdi.",
+      "devletler": ["Osmanlı İmparatorluğu", "Kutsal Roma İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Mayıs–Eylül 1529",
+          "ad": "Uzun yürüyüş",
+          "metin": "Ordu mayısta yola çıktı. Yağmur ve çamur ağır topları yolda bıraktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [28.9, 41.1],
+              "son": [20.5, 44.7],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [20.4, 44.9],
+              "son": [19, 47.3],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Belgrad",
+              "konum": [20.46, 44.82]
+            }
+          ]
+        },
+        {
+          "tarih": "Eylül 1529",
+          "ad": "Viyana önünde",
+          "metin": "Budin geri alındı ve ordu eylül sonunda Viyana’yı çevirdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [19, 47.6],
+              "son": [16.6, 48.1],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Budin",
+              "konum": [19.04, 47.5]
+            },
+            {
+              "ad": "Viyana",
+              "konum": [16.37, 48.21]
+            }
+          ]
+        },
+        {
+          "tarih": "14–15 Ekim 1529",
+          "ad": "Son saldırı ve dönüş",
+          "metin": "Lağım savaşları ve son hücum sonuç vermedi. Ordu kardan önce geri çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [16.6, 48],
+              "son": [18.8, 47.4],
+              "kavis": -0.25
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1530-7",
+      "ad": "Cajamarca Baskını",
+      "tarih": "1532",
+      "yerAdi": "Cajamarca, bugünkü Peru",
+      "konum": [-78.52, -7.16],
+      "taraflar": {
+        "a": {
+          "ad": "İspanyollar, Francisco Pizarro",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "İnkalar, Atahualpa",
+          "haritadakiAdlar": ["İnka İmparatorluğu"]
+        }
+      },
+      "sonuc": "İspanyol zaferi",
+      "neOldu": "İç savaştan yeni çıkmış İnka hükümdarı Atahualpa, görüşme için geldiği meydanda esir alındı. Fidye ödendiği hâlde ertesi yıl öldürüldü.",
+      "nedenOnemli": "İnka Devleti’nin çözülmesini başlattı.",
+      "devletler": ["İnka İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1532",
+          "ad": "Pizarro kıyıya çıkıyor",
+          "metin": "Küçük birlik Tumbes’ten güneye indi. İnka ülkesi iki kardeşin taht savaşından yeni çıkmıştı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-80.45, -3.6],
+              "son": [-80.4, -5.1],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tumbes",
+              "konum": [-80.45, -3.57]
+            }
+          ]
+        },
+        {
+          "tarih": "Kasım 1532",
+          "ad": "And Dağları’na tırmanış",
+          "metin": "İspanyollar Atahualpa’nın ordusuyla kaldığı Cajamarca’ya çıktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-80.4, -5.2],
+              "son": [-78.6, -7.05],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cajamarca",
+              "konum": [-78.52, -7.16]
+            }
+          ]
+        },
+        {
+          "tarih": "1533",
+          "ad": "Cusco’ya yürüyüş",
+          "metin": "Atahualpa öldürüldü. İspanyollar ve yerli müttefikleri başkente girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-78.4, -7.3],
+              "son": [-72.1, -13.4],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cusco",
+              "konum": [-71.97, -13.53]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

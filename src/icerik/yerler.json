@@ -1,0 +1,1504 @@
+{
+  "sehirler": [
+    {
+      "ad": "Atina",
+      "konum": [23.72, 37.97],
+      "onem": 4,
+      "ilkYil": -800,
+      "sonYil": 1950
+    },
+    {
+      "ad": "Sparta",
+      "konum": [22.43, 37.07],
+      "onem": 5,
+      "ilkYil": -800,
+      "sonYil": 390
+    },
+    {
+      "ad": "Korinthos",
+      "konum": [22.88, 37.91],
+      "onem": 5.6,
+      "ilkYil": -800,
+      "sonYil": 1200
+    },
+    {
+      "ad": "Milet",
+      "konum": [27.28, 37.53],
+      "onem": 5,
+      "ilkYil": -800,
+      "sonYil": 200
+    },
+    {
+      "ad": "Efes",
+      "konum": [27.34, 37.94],
+      "onem": 5,
+      "ilkYil": -800,
+      "sonYil": 600
+    },
+    {
+      "ad": "Sardes",
+      "konum": [28.04, 38.49],
+      "onem": 5,
+      "ilkYil": -700,
+      "sonYil": 600
+    },
+    {
+      "ad": "Byzantion",
+      "konum": [28.98, 41.01],
+      "onem": 4.6,
+      "ilkYil": -650,
+      "sonYil": 329
+    },
+    {
+      "ad": "Konstantinopolis",
+      "konum": [28.98, 41.01],
+      "onem": 3.8,
+      "ilkYil": 330,
+      "sonYil": 1452
+    },
+    {
+      "ad": "İstanbul",
+      "konum": [28.98, 41.01],
+      "onem": 3.8,
+      "ilkYil": 1453,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Roma",
+      "konum": [12.49, 41.89],
+      "onem": 3.8,
+      "ilkYil": -700,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kartaca",
+      "konum": [10.32, 36.85],
+      "onem": 4,
+      "ilkYil": -800,
+      "sonYil": 690
+    },
+    {
+      "ad": "Tunus",
+      "konum": [10.18, 36.8],
+      "onem": 4.6,
+      "ilkYil": 700,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Siraküza",
+      "konum": [15.29, 37.07],
+      "onem": 5,
+      "ilkYil": -700,
+      "sonYil": 1200
+    },
+    {
+      "ad": "Massalia",
+      "konum": [5.37, 43.3],
+      "onem": 5,
+      "ilkYil": -600,
+      "sonYil": 400
+    },
+    {
+      "ad": "İskenderiye",
+      "konum": [29.9, 31.2],
+      "onem": 4,
+      "ilkYil": -331,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Memfis",
+      "konum": [31.25, 29.85],
+      "onem": 4.2,
+      "ilkYil": -3000,
+      "sonYil": 640
+    },
+    {
+      "ad": "Teb",
+      "konum": [32.64, 25.7],
+      "onem": 4.8,
+      "ilkYil": -2000,
+      "sonYil": 300
+    },
+    {
+      "ad": "Kahire",
+      "konum": [31.26, 30.04],
+      "onem": 4,
+      "ilkYil": 969,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kudüs",
+      "konum": [35.23, 31.78],
+      "onem": 4.4,
+      "ilkYil": -1000,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Sur",
+      "konum": [35.2, 33.27],
+      "onem": 5.2,
+      "ilkYil": -1000,
+      "sonYil": 1291
+    },
+    {
+      "ad": "Antakya",
+      "konum": [36.16, 36.2],
+      "onem": 4.6,
+      "ilkYil": -300,
+      "sonYil": 1600
+    },
+    {
+      "ad": "Halep",
+      "konum": [37.16, 36.2],
+      "onem": 4.8,
+      "ilkYil": -500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Şam",
+      "konum": [36.3, 33.51],
+      "onem": 4.2,
+      "ilkYil": -900,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Palmira",
+      "konum": [38.27, 34.55],
+      "onem": 5,
+      "ilkYil": -100,
+      "sonYil": 600
+    },
+    {
+      "ad": "Babil",
+      "konum": [44.42, 32.54],
+      "onem": 4,
+      "ilkYil": -1800,
+      "sonYil": 100
+    },
+    {
+      "ad": "Ktesiphon",
+      "konum": [44.58, 33.09],
+      "onem": 4,
+      "ilkYil": -100,
+      "sonYil": 640
+    },
+    {
+      "ad": "Bağdat",
+      "konum": [44.4, 33.33],
+      "onem": 4,
+      "ilkYil": 762,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Susa",
+      "konum": [48.25, 32.19],
+      "onem": 4.2,
+      "ilkYil": -2000,
+      "sonYil": 700
+    },
+    {
+      "ad": "Persepolis",
+      "konum": [52.89, 29.93],
+      "onem": 4,
+      "ilkYil": -515,
+      "sonYil": -330
+    },
+    {
+      "ad": "Ekbatana",
+      "konum": [48.52, 34.8],
+      "onem": 4.6,
+      "ilkYil": -700,
+      "sonYil": 600
+    },
+    {
+      "ad": "Tebriz",
+      "konum": [46.3, 38.08],
+      "onem": 4.4,
+      "ilkYil": 900,
+      "sonYil": 2000
+    },
+    {
+      "ad": "İsfahan",
+      "konum": [51.67, 32.65],
+      "onem": 4.2,
+      "ilkYil": 900,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Şiraz",
+      "konum": [52.53, 29.6],
+      "onem": 5,
+      "ilkYil": 700,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Nişabur",
+      "konum": [58.8, 36.21],
+      "onem": 4.6,
+      "ilkYil": 400,
+      "sonYil": 1250
+    },
+    {
+      "ad": "Merv",
+      "konum": [62.19, 37.66],
+      "onem": 4.4,
+      "ilkYil": -500,
+      "sonYil": 1221
+    },
+    {
+      "ad": "Tahran",
+      "konum": [51.42, 35.7],
+      "onem": 4.2,
+      "ilkYil": 1786,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Buhara",
+      "konum": [64.42, 39.77],
+      "onem": 4.4,
+      "ilkYil": -300,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Semerkant",
+      "konum": [66.97, 39.65],
+      "onem": 4.2,
+      "ilkYil": -600,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kaşgar",
+      "konum": [75.99, 39.47],
+      "onem": 5,
+      "ilkYil": -100,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Gazne",
+      "konum": [68.42, 33.55],
+      "onem": 4.6,
+      "ilkYil": 960,
+      "sonYil": 1200
+    },
+    {
+      "ad": "Herat",
+      "konum": [62.2, 34.34],
+      "onem": 5,
+      "ilkYil": -500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kabil",
+      "konum": [69.17, 34.53],
+      "onem": 4.6,
+      "ilkYil": 700,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Lahor",
+      "konum": [74.34, 31.55],
+      "onem": 4.8,
+      "ilkYil": 1000,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Delhi",
+      "konum": [77.22, 28.65],
+      "onem": 4,
+      "ilkYil": 1100,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Pataliputra",
+      "konum": [85.14, 25.6],
+      "onem": 4.2,
+      "ilkYil": -490,
+      "sonYil": 600
+    },
+    {
+      "ad": "Taxila",
+      "konum": [72.83, 33.75],
+      "onem": 4.8,
+      "ilkYil": -600,
+      "sonYil": 500
+    },
+    {
+      "ad": "Agra",
+      "konum": [78.01, 27.18],
+      "onem": 5,
+      "ilkYil": 1500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kalküta",
+      "konum": [88.36, 22.57],
+      "onem": 4.4,
+      "ilkYil": 1690,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Bombay",
+      "konum": [72.85, 18.95],
+      "onem": 4.4,
+      "ilkYil": 1660,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Goa",
+      "konum": [73.9, 15.5],
+      "onem": 5,
+      "ilkYil": 1510,
+      "sonYil": 1960
+    },
+    {
+      "ad": "Thanjavur",
+      "konum": [79.13, 10.79],
+      "onem": 4.8,
+      "ilkYil": 850,
+      "sonYil": 1700
+    },
+    {
+      "ad": "Vijayanagara",
+      "konum": [76.47, 15.33],
+      "onem": 4.6,
+      "ilkYil": 1336,
+      "sonYil": 1565
+    },
+    {
+      "ad": "Luoyang",
+      "konum": [112.45, 34.62],
+      "onem": 4.2,
+      "ilkYil": -770,
+      "sonYil": 1127
+    },
+    {
+      "ad": "Chang’an",
+      "konum": [108.95, 34.27],
+      "onem": 4.2,
+      "ilkYil": -200,
+      "sonYil": 904
+    },
+    {
+      "ad": "Kaifeng",
+      "konum": [114.35, 34.8],
+      "onem": 4,
+      "ilkYil": 960,
+      "sonYil": 1230
+    },
+    {
+      "ad": "Hangzhou",
+      "konum": [120.16, 30.27],
+      "onem": 4.4,
+      "ilkYil": 700,
+      "sonYil": 1700
+    },
+    {
+      "ad": "Dadu",
+      "konum": [116.4, 39.9],
+      "onem": 3.9,
+      "ilkYil": 1271,
+      "sonYil": 1367
+    },
+    {
+      "ad": "Pekin",
+      "konum": [116.4, 39.9],
+      "onem": 3.9,
+      "ilkYil": 1403,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Nankin",
+      "konum": [118.8, 32.06],
+      "onem": 4.4,
+      "ilkYil": 1368,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Guangzhou",
+      "konum": [113.26, 23.13],
+      "onem": 4.6,
+      "ilkYil": -200,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Şanghay",
+      "konum": [121.47, 31.23],
+      "onem": 4.4,
+      "ilkYil": 1842,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Karakurum",
+      "konum": [102.84, 47.2],
+      "onem": 4.4,
+      "ilkYil": 1235,
+      "sonYil": 1380
+    },
+    {
+      "ad": "Lhasa",
+      "konum": [91.13, 29.65],
+      "onem": 4.6,
+      "ilkYil": 650,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kyoto",
+      "konum": [135.77, 35.01],
+      "onem": 4.2,
+      "ilkYil": 794,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kamakura",
+      "konum": [139.55, 35.32],
+      "onem": 4.8,
+      "ilkYil": 1185,
+      "sonYil": 1400
+    },
+    {
+      "ad": "Edo",
+      "konum": [139.75, 35.68],
+      "onem": 4.2,
+      "ilkYil": 1603,
+      "sonYil": 1867
+    },
+    {
+      "ad": "Tokyo",
+      "konum": [139.75, 35.68],
+      "onem": 4,
+      "ilkYil": 1868,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kaesong",
+      "konum": [126.55, 37.97],
+      "onem": 4.8,
+      "ilkYil": 918,
+      "sonYil": 1392
+    },
+    {
+      "ad": "Hanyang (Seul)",
+      "konum": [126.98, 37.57],
+      "onem": 4.6,
+      "ilkYil": 1394,
+      "sonYil": 1910
+    },
+    {
+      "ad": "Seul",
+      "konum": [126.98, 37.57],
+      "onem": 4.6,
+      "ilkYil": 1911,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Angkor",
+      "konum": [103.87, 13.41],
+      "onem": 4.4,
+      "ilkYil": 850,
+      "sonYil": 1431
+    },
+    {
+      "ad": "Pagan",
+      "konum": [94.86, 21.17],
+      "onem": 4.6,
+      "ilkYil": 850,
+      "sonYil": 1300
+    },
+    {
+      "ad": "Ayutthaya",
+      "konum": [100.57, 14.35],
+      "onem": 4.6,
+      "ilkYil": 1351,
+      "sonYil": 1767
+    },
+    {
+      "ad": "Bangkok",
+      "konum": [100.5, 13.75],
+      "onem": 4.4,
+      "ilkYil": 1782,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Malakka",
+      "konum": [102.25, 2.19],
+      "onem": 4.8,
+      "ilkYil": 1400,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Batavia",
+      "konum": [106.85, -6.2],
+      "onem": 4.4,
+      "ilkYil": 1619,
+      "sonYil": 1942
+    },
+    {
+      "ad": "Singapur",
+      "konum": [103.85, 1.29],
+      "onem": 4.6,
+      "ilkYil": 1819,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Manila",
+      "konum": [120.98, 14.6],
+      "onem": 4.4,
+      "ilkYil": 1571,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Mekke",
+      "konum": [39.83, 21.42],
+      "onem": 4.2,
+      "ilkYil": 400,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Medine",
+      "konum": [39.61, 24.47],
+      "onem": 4.8,
+      "ilkYil": 622,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Marib",
+      "konum": [45.33, 15.43],
+      "onem": 4.8,
+      "ilkYil": -800,
+      "sonYil": 575
+    },
+    {
+      "ad": "Aden",
+      "konum": [45.03, 12.79],
+      "onem": 5,
+      "ilkYil": 100,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Aksum",
+      "konum": [38.72, 14.13],
+      "onem": 4.6,
+      "ilkYil": 50,
+      "sonYil": 950
+    },
+    {
+      "ad": "Meroe",
+      "konum": [33.75, 16.94],
+      "onem": 4.6,
+      "ilkYil": -600,
+      "sonYil": 350
+    },
+    {
+      "ad": "Kilwa",
+      "konum": [39.5, -8.96],
+      "onem": 4.8,
+      "ilkYil": 950,
+      "sonYil": 1700
+    },
+    {
+      "ad": "Zanzibar",
+      "konum": [39.2, -6.16],
+      "onem": 4.8,
+      "ilkYil": 1500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Timbuktu",
+      "konum": [-3.01, 16.77],
+      "onem": 4.4,
+      "ilkYil": 1100,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Gao",
+      "konum": [-0.04, 16.27],
+      "onem": 5,
+      "ilkYil": 900,
+      "sonYil": 1600
+    },
+    {
+      "ad": "Büyük Zimbabve",
+      "konum": [30.93, -20.27],
+      "onem": 4.6,
+      "ilkYil": 1100,
+      "sonYil": 1450
+    },
+    {
+      "ad": "Fes",
+      "konum": [-5, 34.03],
+      "onem": 4.8,
+      "ilkYil": 808,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Marakeş",
+      "konum": [-8, 31.63],
+      "onem": 4.6,
+      "ilkYil": 1070,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Kap",
+      "konum": [18.42, -33.93],
+      "onem": 4.4,
+      "ilkYil": 1652,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Addis Ababa",
+      "konum": [38.75, 9.03],
+      "onem": 4.4,
+      "ilkYil": 1886,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Londra",
+      "konum": [-0.13, 51.51],
+      "onem": 4,
+      "ilkYil": 50,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Paris",
+      "konum": [2.35, 48.86],
+      "onem": 4,
+      "ilkYil": 500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Lutetia",
+      "konum": [2.35, 48.86],
+      "onem": 4.6,
+      "ilkYil": -50,
+      "sonYil": 400
+    },
+    {
+      "ad": "Kurtuba",
+      "konum": [-4.78, 37.88],
+      "onem": 4.2,
+      "ilkYil": -150,
+      "sonYil": 1492
+    },
+    {
+      "ad": "Toledo",
+      "konum": [-4.03, 39.86],
+      "onem": 5,
+      "ilkYil": 500,
+      "sonYil": 1560
+    },
+    {
+      "ad": "Granada",
+      "konum": [-3.6, 37.18],
+      "onem": 5,
+      "ilkYil": 1013,
+      "sonYil": 1600
+    },
+    {
+      "ad": "Lizbon",
+      "konum": [-9.14, 38.72],
+      "onem": 4.4,
+      "ilkYil": 1147,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Madrid",
+      "konum": [-3.7, 40.42],
+      "onem": 4.2,
+      "ilkYil": 1561,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Sevilla",
+      "konum": [-5.99, 37.39],
+      "onem": 5,
+      "ilkYil": 800,
+      "sonYil": 1800
+    },
+    {
+      "ad": "Venedik",
+      "konum": [12.33, 45.44],
+      "onem": 4.4,
+      "ilkYil": 800,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Floransa",
+      "konum": [11.26, 43.77],
+      "onem": 5,
+      "ilkYil": 1100,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Milano",
+      "konum": [9.19, 45.46],
+      "onem": 4.8,
+      "ilkYil": -200,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Napoli",
+      "konum": [14.25, 40.85],
+      "onem": 4.8,
+      "ilkYil": 1000,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Aachen",
+      "konum": [6.08, 50.78],
+      "onem": 5,
+      "ilkYil": 790,
+      "sonYil": 1500
+    },
+    {
+      "ad": "Köln",
+      "konum": [6.96, 50.94],
+      "onem": 5,
+      "ilkYil": 50,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Viyana",
+      "konum": [16.37, 48.21],
+      "onem": 4.2,
+      "ilkYil": 1150,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Prag",
+      "konum": [14.42, 50.09],
+      "onem": 4.6,
+      "ilkYil": 950,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Budin",
+      "konum": [19.04, 47.5],
+      "onem": 4.6,
+      "ilkYil": 1250,
+      "sonYil": 1872
+    },
+    {
+      "ad": "Budapeşte",
+      "konum": [19.04, 47.5],
+      "onem": 4.4,
+      "ilkYil": 1873,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Krakov",
+      "konum": [19.94, 50.06],
+      "onem": 4.8,
+      "ilkYil": 1000,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Varşova",
+      "konum": [21, 52.23],
+      "onem": 4.4,
+      "ilkYil": 1596,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Berlin",
+      "konum": [13.4, 52.52],
+      "onem": 4.2,
+      "ilkYil": 1500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Hamburg",
+      "konum": [10, 53.55],
+      "onem": 5,
+      "ilkYil": 1100,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Amsterdam",
+      "konum": [4.9, 52.37],
+      "onem": 4.6,
+      "ilkYil": 1400,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Brugge",
+      "konum": [3.22, 51.21],
+      "onem": 5.2,
+      "ilkYil": 1100,
+      "sonYil": 1550
+    },
+    {
+      "ad": "Kopenhag",
+      "konum": [12.57, 55.68],
+      "onem": 4.6,
+      "ilkYil": 1250,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Stockholm",
+      "konum": [18.07, 59.33],
+      "onem": 4.6,
+      "ilkYil": 1252,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Uppsala",
+      "konum": [17.64, 59.86],
+      "onem": 4.8,
+      "ilkYil": 700,
+      "sonYil": 1200
+    },
+    {
+      "ad": "Kiev",
+      "konum": [30.52, 50.45],
+      "onem": 4.2,
+      "ilkYil": 860,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Novgorod",
+      "konum": [31.27, 58.52],
+      "onem": 4.4,
+      "ilkYil": 860,
+      "sonYil": 1570
+    },
+    {
+      "ad": "Moskova",
+      "konum": [37.62, 55.75],
+      "onem": 4,
+      "ilkYil": 1270,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Sankt Petersburg",
+      "konum": [30.32, 59.94],
+      "onem": 4.2,
+      "ilkYil": 1703,
+      "sonYil": 1914
+    },
+    {
+      "ad": "Leningrad",
+      "konum": [30.32, 59.94],
+      "onem": 4.2,
+      "ilkYil": 1924,
+      "sonYil": 1991
+    },
+    {
+      "ad": "Saray",
+      "konum": [47.4, 48.4],
+      "onem": 4.4,
+      "ilkYil": 1250,
+      "sonYil": 1480
+    },
+    {
+      "ad": "Bulgar",
+      "konum": [49.05, 54.98],
+      "onem": 4.6,
+      "ilkYil": 920,
+      "sonYil": 1400
+    },
+    {
+      "ad": "Kazan",
+      "konum": [49.12, 55.79],
+      "onem": 4.6,
+      "ilkYil": 1438,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Belgrad",
+      "konum": [20.46, 44.82],
+      "onem": 4.6,
+      "ilkYil": 900,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Selanik",
+      "konum": [22.94, 40.64],
+      "onem": 4.8,
+      "ilkYil": -315,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Edirne",
+      "konum": [26.56, 41.68],
+      "onem": 4.8,
+      "ilkYil": 130,
+      "sonYil": 1950
+    },
+    {
+      "ad": "Preslav",
+      "konum": [26.82, 43.16],
+      "onem": 5,
+      "ilkYil": 893,
+      "sonYil": 1000
+    },
+    {
+      "ad": "Tırnova",
+      "konum": [25.63, 43.08],
+      "onem": 5,
+      "ilkYil": 1185,
+      "sonYil": 1393
+    },
+    {
+      "ad": "Dubrovnik",
+      "konum": [18.09, 42.65],
+      "onem": 5.2,
+      "ilkYil": 1000,
+      "sonYil": 1815
+    },
+    {
+      "ad": "Bursa",
+      "konum": [29.06, 40.19],
+      "onem": 5,
+      "ilkYil": 1326,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Konya",
+      "konum": [32.49, 37.87],
+      "onem": 4.6,
+      "ilkYil": 1097,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Sivas",
+      "konum": [37.02, 39.75],
+      "onem": 5,
+      "ilkYil": 1080,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Trabzon",
+      "konum": [39.72, 41],
+      "onem": 4.6,
+      "ilkYil": 700,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Trapezus",
+      "konum": [39.72, 41],
+      "onem": 5,
+      "ilkYil": -700,
+      "sonYil": 600
+    },
+    {
+      "ad": "İzmir",
+      "konum": [27.14, 38.42],
+      "onem": 4.8,
+      "ilkYil": 1400,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Ankara",
+      "konum": [32.85, 39.93],
+      "onem": 4.2,
+      "ilkYil": 1923,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Ankyra",
+      "konum": [32.85, 39.93],
+      "onem": 5,
+      "ilkYil": -300,
+      "sonYil": 1070
+    },
+    {
+      "ad": "Erzurum",
+      "konum": [41.27, 39.91],
+      "onem": 5,
+      "ilkYil": 1080,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Diyarbakır",
+      "konum": [40.23, 37.91],
+      "onem": 5,
+      "ilkYil": 1920,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Amid",
+      "konum": [40.23, 37.91],
+      "onem": 5,
+      "ilkYil": 300,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Ani",
+      "konum": [43.57, 40.51],
+      "onem": 5,
+      "ilkYil": 960,
+      "sonYil": 1330
+    },
+    {
+      "ad": "Tiflis",
+      "konum": [44.79, 41.71],
+      "onem": 4.8,
+      "ilkYil": 500,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Teotihuacan",
+      "konum": [-98.84, 19.69],
+      "onem": 4.2,
+      "ilkYil": -100,
+      "sonYil": 750
+    },
+    {
+      "ad": "Tula",
+      "konum": [-99.34, 20.06],
+      "onem": 4.8,
+      "ilkYil": 900,
+      "sonYil": 1170
+    },
+    {
+      "ad": "Tikal",
+      "konum": [-89.62, 17.22],
+      "onem": 4.6,
+      "ilkYil": -300,
+      "sonYil": 900
+    },
+    {
+      "ad": "Chichén Itzá",
+      "konum": [-88.57, 20.68],
+      "onem": 4.6,
+      "ilkYil": 700,
+      "sonYil": 1250
+    },
+    {
+      "ad": "Monte Albán",
+      "konum": [-96.77, 17.04],
+      "onem": 5,
+      "ilkYil": -500,
+      "sonYil": 850
+    },
+    {
+      "ad": "Tenochtitlan",
+      "konum": [-99.13, 19.43],
+      "onem": 4.2,
+      "ilkYil": 1325,
+      "sonYil": 1521
+    },
+    {
+      "ad": "Meksiko",
+      "konum": [-99.13, 19.43],
+      "onem": 4.2,
+      "ilkYil": 1522,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Cusco",
+      "konum": [-71.97, -13.53],
+      "onem": 4.4,
+      "ilkYil": 1200,
+      "sonYil": 1700
+    },
+    {
+      "ad": "Lima",
+      "konum": [-77.03, -12.05],
+      "onem": 4.4,
+      "ilkYil": 1535,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Potosí",
+      "konum": [-65.75, -19.58],
+      "onem": 4.8,
+      "ilkYil": 1545,
+      "sonYil": 1850
+    },
+    {
+      "ad": "Havana",
+      "konum": [-82.37, 23.11],
+      "onem": 4.6,
+      "ilkYil": 1519,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Bogotá",
+      "konum": [-74.08, 4.61],
+      "onem": 4.6,
+      "ilkYil": 1538,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Buenos Aires",
+      "konum": [-58.38, -34.6],
+      "onem": 4.2,
+      "ilkYil": 1580,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Rio de Janeiro",
+      "konum": [-43.2, -22.91],
+      "onem": 4.2,
+      "ilkYil": 1565,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Salvador",
+      "konum": [-38.5, -12.97],
+      "onem": 4.8,
+      "ilkYil": 1549,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Boston",
+      "konum": [-71.06, 42.36],
+      "onem": 4.8,
+      "ilkYil": 1630,
+      "sonYil": 2000
+    },
+    {
+      "ad": "New York",
+      "konum": [-74, 40.71],
+      "onem": 4,
+      "ilkYil": 1664,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Philadelphia",
+      "konum": [-75.16, 39.95],
+      "onem": 5,
+      "ilkYil": 1682,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Washington",
+      "konum": [-77.04, 38.9],
+      "onem": 4.2,
+      "ilkYil": 1800,
+      "sonYil": 2000
+    },
+    {
+      "ad": "New Orleans",
+      "konum": [-90.07, 29.95],
+      "onem": 4.8,
+      "ilkYil": 1718,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Québec",
+      "konum": [-71.21, 46.81],
+      "onem": 4.6,
+      "ilkYil": 1608,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Cahokia",
+      "konum": [-90.06, 38.66],
+      "onem": 4.6,
+      "ilkYil": 1000,
+      "sonYil": 1350
+    },
+    {
+      "ad": "Chicago",
+      "konum": [-87.63, 41.88],
+      "onem": 4.6,
+      "ilkYil": 1837,
+      "sonYil": 2000
+    },
+    {
+      "ad": "San Francisco",
+      "konum": [-122.42, 37.77],
+      "onem": 4.6,
+      "ilkYil": 1847,
+      "sonYil": 2000
+    },
+    {
+      "ad": "Sidney",
+      "konum": [151.21, -33.87],
+      "onem": 4.2,
+      "ilkYil": 1788,
+      "sonYil": 2000
+    }
+  ],
+  "bolgeler": [
+    {
+      "ad": "Trakya",
+      "konum": [26.9, 41.5],
+      "onem": 4.9,
+      "ilkYil": -900,
+      "sonYil": 2100
+    },
+    {
+      "ad": "Makedonya",
+      "konum": [21.8, 41.2],
+      "onem": 5.2,
+      "ilkYil": -800,
+      "sonYil": 2100
+    },
+    {
+      "ad": "Peloponnesos",
+      "konum": [22.2, 37.5],
+      "onem": 5,
+      "ilkYil": -900,
+      "sonYil": 1200
+    },
+    {
+      "ad": "Mora",
+      "konum": [22.2, 37.5],
+      "onem": 5,
+      "ilkYil": 1201,
+      "sonYil": 2100
+    },
+    {
+      "ad": "İyonya",
+      "konum": [27.6, 38.3],
+      "onem": 5.1,
+      "ilkYil": -900,
+      "sonYil": 300
+    },
+    {
+      "ad": "Lidya",
+      "konum": [28.5, 38.7],
+      "onem": 5.1,
+      "ilkYil": -900,
+      "sonYil": 300
+    },
+    {
+      "ad": "Frigya",
+      "konum": [30.8, 39.1],
+      "onem": 5,
+      "ilkYil": -900,
+      "sonYil": 600
+    },
+    {
+      "ad": "Kapadokya",
+      "konum": [34.9, 38.5],
+      "onem": 4.8,
+      "ilkYil": -600,
+      "sonYil": 2100
+    },
+    {
+      "ad": "Kilikya",
+      "konum": [35, 37],
+      "onem": 5.2,
+      "ilkYil": -900,
+      "sonYil": 1400
+    },
+    {
+      "ad": "Karya",
+      "konum": [28.3, 37.2],
+      "onem": 5.4,
+      "ilkYil": -900,
+      "sonYil": 300
+    },
+    {
+      "ad": "Likya",
+      "konum": [29.7, 36.5],
+      "onem": 5.4,
+      "ilkYil": -900,
+      "sonYil": 300
+    },
+    {
+      "ad": "Pontos",
+      "konum": [37.5, 40.7],
+      "onem": 5,
+      "ilkYil": -400,
+      "sonYil": 1461
+    },
+    {
+      "ad": "Galatya",
+      "konum": [32.7, 39.6],
+      "onem": 5,
+      "ilkYil": -270,
+      "sonYil": 600
+    },
+    {
+      "ad": "Bitinya",
+      "konum": [30.7, 40.6],
+      "onem": 5.2,
+      "ilkYil": -400,
+      "sonYil": 1330
+    },
+    {
+      "ad": "Çukurova",
+      "konum": [35.4, 37],
+      "onem": 5.4,
+      "ilkYil": 1401,
+      "sonYil": 2100
+    },
+    {
+      "ad": "Horasan",
+      "konum": [59.5, 35.5],
+      "onem": 4.6,
+      "ilkYil": 500,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Harezm",
+      "konum": [60, 42],
+      "onem": 4.8,
+      "ilkYil": -600,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Maveraünnehir",
+      "konum": [66, 40.6],
+      "onem": 4.5,
+      "ilkYil": 700,
+      "sonYil": 1700
+    },
+    {
+      "ad": "Soğdiana",
+      "konum": [66, 40.4],
+      "onem": 4.5,
+      "ilkYil": -600,
+      "sonYil": 700
+    },
+    {
+      "ad": "Baktriya",
+      "konum": [67, 36.6],
+      "onem": 4.6,
+      "ilkYil": -600,
+      "sonYil": 600
+    },
+    {
+      "ad": "Fars",
+      "konum": [53, 29],
+      "onem": 4.8,
+      "ilkYil": -600,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Azerbaycan",
+      "konum": [47, 38.6],
+      "onem": 5,
+      "ilkYil": 640,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Hicaz",
+      "konum": [39, 23.6],
+      "onem": 4.8,
+      "ilkYil": 500,
+      "sonYil": 1930
+    },
+    {
+      "ad": "Filistin",
+      "konum": [35, 31.4],
+      "onem": 5.4,
+      "ilkYil": 130,
+      "sonYil": 1948
+    },
+    {
+      "ad": "Fenike",
+      "konum": [35.6, 34],
+      "onem": 5.4,
+      "ilkYil": -1500,
+      "sonYil": 300
+    },
+    {
+      "ad": "Nübye",
+      "konum": [31.5, 20.5],
+      "onem": 4.6,
+      "ilkYil": -2000,
+      "sonYil": 1500
+    },
+    {
+      "ad": "Endülüs",
+      "konum": [-4.5, 38.3],
+      "onem": 4.4,
+      "ilkYil": 711,
+      "sonYil": 1300
+    },
+    {
+      "ad": "Galya",
+      "konum": [2.5, 46.6],
+      "onem": 4.2,
+      "ilkYil": -500,
+      "sonYil": 480
+    },
+    {
+      "ad": "İberya",
+      "konum": [-4, 40.2],
+      "onem": 4.4,
+      "ilkYil": -500,
+      "sonYil": 480
+    },
+    {
+      "ad": "Britanya",
+      "konum": [-1.8, 52.8],
+      "onem": 4.4,
+      "ilkYil": -100,
+      "sonYil": 450
+    },
+    {
+      "ad": "Germania",
+      "konum": [10.5, 51.5],
+      "onem": 4.4,
+      "ilkYil": -200,
+      "sonYil": 500
+    },
+    {
+      "ad": "Dalmaçya",
+      "konum": [16.8, 43.6],
+      "onem": 5.2,
+      "ilkYil": -100,
+      "sonYil": 1900
+    },
+    {
+      "ad": "Eflak",
+      "konum": [25.3, 44.6],
+      "onem": 5,
+      "ilkYil": 1310,
+      "sonYil": 1860
+    },
+    {
+      "ad": "Boğdan",
+      "konum": [27.7, 47],
+      "onem": 5,
+      "ilkYil": 1346,
+      "sonYil": 1860
+    },
+    {
+      "ad": "Erdel",
+      "konum": [24, 46.5],
+      "onem": 5,
+      "ilkYil": 1000,
+      "sonYil": 1920
+    },
+    {
+      "ad": "Rumeli",
+      "konum": [24.5, 42.2],
+      "onem": 4.7,
+      "ilkYil": 1361,
+      "sonYil": 1913
+    },
+    {
+      "ad": "Bohemya",
+      "konum": [14.4, 49.7],
+      "onem": 5,
+      "ilkYil": 850,
+      "sonYil": 1918
+    },
+    {
+      "ad": "Flandre",
+      "konum": [3.5, 51],
+      "onem": 5.4,
+      "ilkYil": 860,
+      "sonYil": 1795
+    },
+    {
+      "ad": "Pencap",
+      "konum": [73.5, 31],
+      "onem": 5,
+      "ilkYil": -500,
+      "sonYil": 2100
+    },
+    {
+      "ad": "Bengal",
+      "konum": [89, 23.6],
+      "onem": 5,
+      "ilkYil": 300,
+      "sonYil": 1947
+    },
+    {
+      "ad": "Mançurya",
+      "konum": [125.5, 45.5],
+      "onem": 4.6,
+      "ilkYil": 1600,
+      "sonYil": 1949
+    }
+  ]
+}

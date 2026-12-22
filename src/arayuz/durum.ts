@@ -1,0 +1,20 @@
+import type { Konum } from '../model/turler';
+
+/** Ekranda neyin açık olduğunu tutar. Sayfa her zaman bu bilgilere bakılarak yeniden yazılır. */
+export interface Durum {
+  yil: number;
+  ulke: string | null;
+  /** Tıklanan yer. Yıl değişince aynı yerde o yıl hangi ülke varsa o açılır. */
+  nokta: Konum | null;
+  sekme: string;
+  savasId: string | null;
+  /** Savaşın kaçıncı evresi gösteriliyor, 0'dan başlar. */
+  evre: number;
+  genis: boolean;
+  /** "Dönem bilgisi" açık mı? */
+  donemAcik: boolean;
+}
+
+export function bosSecim(): Omit<Durum, 'yil'> {
+  return { ulke: null, nokta: null, sekme: '', savasId: null, evre: 0, genis: false, donemAcik: false };
+}

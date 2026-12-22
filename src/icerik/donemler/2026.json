@@ -1,0 +1,831 @@
+{
+  "yil": 2026,
+  "kisaAd": "Güncel veriler",
+  "baslik": "Bugünün dünyası",
+  "cag": "Yakın Çağ",
+  "metin": [
+    "Dünyada sekiz milyardan fazla insan yaşıyor. Ülkelerin çoğu Birleşmiş Milletler üyesi ve ekonomileri birbirine sıkıca bağlı. Bir ülkeye tıklayarak bugünkü durumunu, yılı değiştirerek geçmişini görebilirsin.",
+    "Soğuk Savaş’ın 1991’de bitmesinin ardından ABD öne çıktı. Son yirmi yılda Çin’in ekonomisi hızla büyüdü. Bölgesel güçlerin ağırlığı da arttı.",
+    "Birçok bölgede savaşlar sürüyor. Savaşlar sekmesi 22 Aralık 2026’daki durumu özetliyor. Bu bilgiler hızla değişebilir."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "1991",
+      "metin": "Sovyetler Birliği dağıldı"
+    },
+    {
+      "tarih": "2020",
+      "metin": "COVID-19 salgını bütün dünyaya yayıldı"
+    },
+    {
+      "tarih": "2022",
+      "metin": "Dünya nüfusu sekiz milyarı geçti"
+    },
+    {
+      "tarih": "6 Şubat 2023",
+      "metin": "Kahramanmaraş depremleri Türkiye ve Suriye’de on binlerce insanın ölümüne yol açtı"
+    },
+    {
+      "tarih": "2024",
+      "metin": "İsveç, Finlandiya’nın ardından NATO’ya katıldı"
+    }
+  ],
+  "savasNotu": "Güncel savaş bilgileri 22 Aralık 2026’da taranan haberlerden ve conflicttoday.com özetinden alındı.",
+  "savaslar": [
+    {
+      "id": "2026-0",
+      "ad": "Rusya–Ukrayna Savaşı",
+      "tarih": "2022’den beri",
+      "yerAdi": "Ukrayna",
+      "konum": [36.2, 48.5],
+      "taraflar": {
+        "a": {
+          "ad": "Ukrayna",
+          "haritadakiAdlar": ["Ukrayna"]
+        },
+        "b": {
+          "ad": "Rusya",
+          "haritadakiAdlar": ["Rusya"]
+        }
+      },
+      "sonuc": "Sürüyor",
+      "neOldu": "Rusya, 2014’te Kırım’ı ilhak etmesinin ardından Şubat 2022’de geniş çaplı işgali başlattı. Kasım 2026’da Abu Dabi’de görüşmeler yeniden başladı. Yılbaşı ve Ortodoks Noeli için kısa ateşkesler açıklandı.",
+      "nedenOnemli": "İkinci Dünya Savaşı’ndan sonra Avrupa’daki en büyük savaş oldu.",
+      "devletler": ["Ukrayna", "Rusya"],
+      "kesinlik": "guncel",
+      "evreler": [
+        {
+          "tarih": "2014",
+          "ad": "Kırım ve Donbas",
+          "metin": "Rusya Kırım’ı ilhak etti. BM Genel Kurulu bunu geçersiz saydı. Donbas’ta çatışmalar başladı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [37.6, 45.2],
+              "son": [34.6, 45.2],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [39.8, 48],
+              "son": [38.4, 48.1],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kırım",
+              "konum": [34.2, 45.3]
+            },
+            {
+              "ad": "Donetsk",
+              "konum": [37.8, 48]
+            }
+          ]
+        },
+        {
+          "tarih": "24 Şubat 2022",
+          "ad": "Geniş çaplı işgal",
+          "metin": "Rus birlikleri kuzeyden, doğudan ve güneyden girdi. Kiev alınamadı ve birlikler nisanda kuzeyden çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [30.6, 52],
+              "son": [30.4, 50.7],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [37, 50.7],
+              "son": [36.4, 50.1],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [34, 46],
+              "son": [32.8, 46.7],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kiev",
+              "konum": [30.52, 50.45]
+            },
+            {
+              "ad": "Harkiv",
+              "konum": [36.23, 50]
+            }
+          ]
+        },
+        {
+          "tarih": "Sonbahar 2022",
+          "ad": "Ukrayna karşı saldırısı",
+          "metin": "Harkiv bölgesinin büyük bölümü ve Herson şehri geri alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [36.4, 49.6],
+              "son": [37.6, 49.3],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [32.2, 47.3],
+              "son": [32.6, 46.75],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Herson",
+              "konum": [32.62, 46.64]
+            }
+          ]
+        },
+        {
+          "tarih": "2023’ten beri",
+          "ad": "Yavaş ilerleyen cephe",
+          "metin": "Doğudaki cephede uzun ve ağır çarpışmalar sürdü. Bahmut 2023’te, Avdiivka 2024 başında Rus denetimine geçti.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [38.6, 48.6],
+              "son": [38.05, 48.6],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bahmut",
+              "konum": [38, 48.6]
+            },
+            {
+              "ad": "Avdiivka",
+              "konum": [37.75, 48.14]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-1",
+      "ad": "Gazze Savaşı",
+      "tarih": "2023’ten beri",
+      "yerAdi": "Gazze Şeridi",
+      "konum": [34.4, 31.45],
+      "taraflar": {
+        "a": {
+          "ad": "İsrail",
+          "haritadakiAdlar": ["İsrail"]
+        },
+        "b": {
+          "ad": "Hamas ve öteki Filistinli gruplar",
+          "haritadakiAdlar": ["Filistin Bölgeleri"]
+        }
+      },
+      "sonuc": "Ekim 2025’ten beri kırılgan ateşkes",
+      "neOldu": "Hamas’ın 7 Ekim 2023 saldırısının ardından İsrail Gazze’de geniş çaplı bir savaş başlattı. Ateşkese rağmen can kayıpları sürüyor.",
+      "nedenOnemli": "Gazze’de on binlerce insan öldü ve nüfusun büyük bölümü yerinden oldu. Savaşın hukuki niteliği uluslararası mahkemelerde tartışılıyor.",
+      "devletler": ["İsrail", "Filistin Bölgeleri"],
+      "kesinlik": "guncel",
+      "not": "Harita Filistin Bölgeleri’nin tamamını tek renkte gösterir. Batı Şeria bu savaşın tarafı değildir.",
+      "evreler": [
+        {
+          "tarih": "7 Ekim 2023",
+          "ad": "Hamas’ın saldırısı",
+          "metin": "Silahlı gruplar sınırı aşıp İsrail’in güneyindeki yerleşimlere saldırdı. Yaklaşık 1.200 kişi öldürüldü, 251 kişi Gazze’ye kaçırıldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.5, 31.48],
+              "son": [34.62, 31.46],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [34.38, 31.33],
+              "son": [34.5, 31.3],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gazze",
+              "konum": [34.46, 31.5]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim 2023–2024",
+          "ad": "Kara harekâtı",
+          "metin": "İsrail ordusu önce kuzeye, sonra Han Yunus’a ve Mayıs 2024’te Refah’a girdi. On binlerce Filistinli öldü, nüfusun çoğu yerinden oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [34.6, 31.55],
+              "son": [34.49, 31.53],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [34.45, 31.3],
+              "son": [34.33, 31.34],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Han Yunus",
+              "konum": [34.31, 31.35]
+            },
+            {
+              "ad": "Refah",
+              "konum": [34.25, 31.29]
+            }
+          ]
+        },
+        {
+          "tarih": "2025",
+          "ad": "Ateşkesler",
+          "metin": "Ocaktaki ateşkes martta bozuldu. Ekim 2025’te yeni bir ateşkes yürürlüğe girdi.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Gazze",
+              "konum": [34.46, 31.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-2",
+      "ad": "Sudan İç Savaşı",
+      "tarih": "2023’ten beri",
+      "yerAdi": "Kordofan ve Darfur, Sudan",
+      "konum": [30.2, 13.2],
+      "taraflar": {
+        "a": {
+          "ad": "Sudan Ordusu",
+          "haritadakiAdlar": ["Sudan"]
+        },
+        "b": {
+          "ad": "Hızlı Destek Kuvvetleri",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Sürüyor",
+      "neOldu": "Nisan 2023’te iki askerî güç arasında başladı. Arabulucuların ateşkes girişimleri kalıcı sonuç vermedi.",
+      "nedenOnemli": "Milyonlarca insan yerinden oldu ve ülkenin bazı bölgelerinde açlık baş gösterdi.",
+      "devletler": ["Sudan"],
+      "kesinlik": "guncel",
+      "not": "Bu bir iç savaş. Harita ülkeyi tek renkte gösterir, okların rengi tarafları ayırır.",
+      "evreler": [
+        {
+          "tarih": "15 Nisan 2023",
+          "ad": "Hartum’da başlıyor",
+          "metin": "Ordu ile Hızlı Destek Kuvvetleri başkentte çatışmaya başladı. Yönetim Port Sudan’a taşındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [32.9, 15.9],
+              "son": [36.9, 19.4],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Hartum",
+              "konum": [32.55, 15.55]
+            },
+            {
+              "ad": "Port Sudan",
+              "konum": [37.22, 19.62]
+            }
+          ]
+        },
+        {
+          "tarih": "2023–2024",
+          "ad": "Darfur ve Cezire",
+          "metin": "Hızlı Destek Kuvvetleri Darfur’un çoğunu ve Vad Medeni’yi aldı, El Faşir’i kuşattı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [32.3, 15.3],
+              "son": [25.6, 13.75],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [32.6, 15.3],
+              "son": [33.4, 14.5],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "El Faşir",
+              "konum": [25.35, 13.63]
+            },
+            {
+              "ad": "Vad Medeni",
+              "konum": [33.52, 14.4]
+            }
+          ]
+        },
+        {
+          "tarih": "2025",
+          "ad": "Hartum ve El Faşir",
+          "metin": "Ordu martta Hartum’u geri aldı. Hızlı Destek Kuvvetleri ekimde El Faşir’e girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [33.5, 14.5],
+              "son": [32.7, 15.4],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [24.6, 13],
+              "son": [25.25, 13.55],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "2026-3",
+      "ad": "İran Savaşı",
+      "tarih": "2026",
+      "yerAdi": "İran",
+      "konum": [51.4, 35.7],
+      "taraflar": {
+        "a": {
+          "ad": "ABD ve İsrail",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri", "İsrail"]
+        },
+        "b": {
+          "ad": "İran",
+          "haritadakiAdlar": ["İran"]
+        }
+      },
+      "sonuc": "Kırılgan duraklama",
+      "neOldu": "ABD ve İsrail 28 Şubat 2026’da İran’a geniş çaplı saldırılar başlattı. Haziranda anlaşma açıklandı, temmuzda saldırılar yeniden görüldü.",
+      "nedenOnemli": "Katar ve Pakistan’ın arabuluculuğu sürüyor.",
+      "devletler": ["İran", "İsrail", "Amerika Birleşik Devletleri"],
+      "kesinlik": "guncel",
+      "cerceve": [
+        [34.8, 32],
+        [51.4, 35.7],
+        [60, 30],
+        [46, 38]
+      ],
+      "evreler": []
+    },
+    {
+      "id": "2026-4",
+      "ad": "Myanmar İç Savaşı",
+      "tarih": "2021’den beri",
+      "yerAdi": "Myanmar",
+      "konum": [95.9, 21.5],
+      "taraflar": {
+        "a": {
+          "ad": "Ordu",
+          "haritadakiAdlar": ["Myanmar (Burma)"]
+        },
+        "b": {
+          "ad": "Muhalif güçler ve etnik silahlı gruplar",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Sürüyor",
+      "neOldu": "Ordunun Şubat 2021’de yönetime el koymasının ardından ülke çapında silahlı direniş başladı. Ordu 2026’da bazı bölgeleri geri aldı.",
+      "nedenOnemli": "Çatışmalar ülkenin birçok bölgesinde devam ediyor.",
+      "devletler": ["Myanmar (Burma)"],
+      "kesinlik": "guncel",
+      "not": "Bu bir iç savaş. Harita ülkeyi tek renkte gösterir, okların rengi tarafları ayırır.",
+      "evreler": [
+        {
+          "tarih": "1 Şubat 2021",
+          "ad": "Darbe",
+          "metin": "Ordu seçilmiş hükûmeti devirdi. Protestolar sert biçimde bastırıldı, silahlı direniş başladı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Nepido",
+              "konum": [96.13, 19.75]
+            },
+            {
+              "ad": "Yangon",
+              "konum": [96.16, 16.8]
+            }
+          ]
+        },
+        {
+          "tarih": "27 Ekim 2023",
+          "ad": "1027 Harekâtı",
+          "metin": "Üç silahlı grubun ittifakı Şan eyaletinin kuzeyinde birçok kasabayı ve sınır kapısını aldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [98.6, 23.8],
+              "son": [97.8, 23],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Laukkai",
+              "konum": [98.77, 23.69]
+            },
+            {
+              "ad": "Laşio",
+              "konum": [97.75, 22.94]
+            }
+          ]
+        },
+        {
+          "tarih": "2024",
+          "ad": "Arakan",
+          "metin": "Arakan Ordusu batıdaki eyaletin büyük bölümünü ele geçirdi. Laşio da ağustosta düştü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [92.8, 20.9],
+              "son": [93.9, 19.3],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Arakan",
+              "konum": [93.3, 20.2]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-5",
+      "ad": "Kongo’nun doğusundaki savaş",
+      "tarih": "2020’lerde yeniden",
+      "yerAdi": "Kuzey ve Güney Kivu",
+      "konum": [28.9, -2.1],
+      "taraflar": {
+        "a": {
+          "ad": "Kongo Ordusu ve müttefikleri",
+          "haritadakiAdlar": ["Kongo - Kinşasa"]
+        },
+        "b": {
+          "ad": "M23",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Sürüyor",
+      "neOldu": "M23, 2025’te Goma ve Bukavu şehirlerini aldı. Barış anlaşmaları imzalandı, ama çatışmalar durmadı.",
+      "nedenOnemli": "Komşu ülkelerin de karıştığı uzun bir krizin son halkası.",
+      "devletler": ["Kongo - Kinşasa"],
+      "kesinlik": "guncel",
+      "evreler": [
+        {
+          "tarih": "2021 sonu–2022",
+          "ad": "M23 yeniden ortaya çıkıyor",
+          "metin": "Grup Uganda sınırındaki Bunagana’yı aldı. BM uzmanları Ruanda’nın destek verdiğini yazdı, Ruanda bunu reddetti.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29.62, -1.35],
+              "son": [29.3, -1.25],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bunagana",
+              "konum": [29.6, -1.3]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak 2025",
+          "ad": "Goma",
+          "metin": "M23, Kuzey Kivu’nun merkezi Goma’yı ele geçirdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29.3, -1.3],
+              "son": [29.23, -1.6],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Goma",
+              "konum": [29.23, -1.67]
+            }
+          ]
+        },
+        {
+          "tarih": "Şubat 2025",
+          "ad": "Bukavu",
+          "metin": "İlerleyiş gölün batısından güneye indi ve Bukavu alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29.05, -1.7],
+              "son": [28.85, -2.42],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bukavu",
+              "konum": [28.86, -2.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Türkiye-0",
+      "ad": "Sakarya Meydan Muharebesi",
+      "tarih": "1921",
+      "yerAdi": "Polatlı ve çevresi",
+      "konum": [31.9, 39.55],
+      "taraflar": {
+        "a": {
+          "ad": "Ankara Hükûmeti, Mustafa Kemal Paşa",
+          "haritadakiAdlar": ["Türkiye"]
+        },
+        "b": {
+          "ad": "Yunanistan",
+          "haritadakiAdlar": ["Yunanistan"]
+        }
+      },
+      "sonuc": "Türk zaferi",
+      "neOldu": "Yunan ordusunun Ankara’ya ilerleyişi, 22 gün süren savaşla durduruldu.",
+      "nedenOnemli": "Kurtuluş Savaşı’nın dönüm noktası oldu. Ankara Hükûmeti’nin uluslararası tanınırlığı arttı.",
+      "devletler": ["Türkiye"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir.",
+      "evreler": [
+        {
+          "tarih": "Temmuz 1921",
+          "ad": "Doğuya çekilme",
+          "metin": "Kütahya ve Eskişehir savaşlarından sonra Türk ordusu Sakarya’nın doğusuna çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29.1, 40.1],
+              "son": [30.4, 39.75],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [30.6, 39.7],
+              "son": [31.7, 39.6],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Eskişehir",
+              "konum": [30.52, 39.78]
+            }
+          ]
+        },
+        {
+          "tarih": "23 Ağustos 1921",
+          "ad": "Yunan saldırısı",
+          "metin": "Saldırı Haymana yönünden Ankara’yı hedef aldı. Çal Dağı eylül başında el değiştirdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [30.9, 39.2],
+              "son": [32.1, 39.45],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Haymana",
+              "konum": [32.5, 39.43]
+            },
+            {
+              "ad": "Ankara",
+              "konum": [32.85, 39.93]
+            }
+          ]
+        },
+        {
+          "tarih": "10–13 Eylül 1921",
+          "ad": "Karşı saldırı",
+          "metin": "Türk ordusu saldırıya geçti, Yunan ordusu ırmağın batısına döndü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [32.3, 39.7],
+              "son": [31.7, 39.62],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [31.6, 39.5],
+              "son": [30.6, 39.35],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sakarya",
+              "konum": [31.9, 39.55]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Türkiye-1",
+      "ad": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi",
+      "tarih": "Ağustos–Eylül 1922",
+      "yerAdi": "Afyonkarahisar ve Dumlupınar",
+      "konum": [30.05, 38.9],
+      "taraflar": {
+        "a": {
+          "ad": "Ankara Hükûmeti, Mustafa Kemal Paşa",
+          "haritadakiAdlar": ["Türkiye"]
+        },
+        "b": {
+          "ad": "Yunanistan",
+          "haritadakiAdlar": ["Yunanistan"]
+        }
+      },
+      "sonuc": "Türk zaferi",
+      "neOldu": "26 Ağustos’ta başlayan saldırı, 30 Ağustos’ta Yunan ordusunun büyük bölümünün dağılmasıyla sonuçlandı.",
+      "nedenOnemli": "Lozan Barış Antlaşması’na ve 1923’te Cumhuriyet’in ilanına giden yolu açtı.",
+      "devletler": ["Türkiye"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir.",
+      "evreler": [
+        {
+          "tarih": "26–27 Ağustos 1922",
+          "ad": "Kocatepe ve Afyon",
+          "metin": "Saldırı Afyon’un güneyinden başladı. Şehir ertesi gün geri alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [30.5, 38.55],
+              "son": [30.45, 38.72],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Afyonkarahisar",
+              "konum": [30.54, 38.76]
+            }
+          ]
+        },
+        {
+          "tarih": "30 Ağustos 1922",
+          "ad": "Dumlupınar",
+          "metin": "Çekilen Yunan ordusunun büyük bölümü kuşatıldı ve dağıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [30.5, 38.72],
+              "son": [30.1, 38.86],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [30.5, 39.2],
+              "son": [30.08, 38.95],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dumlupınar",
+              "konum": [29.98, 38.85]
+            }
+          ]
+        },
+        {
+          "tarih": "9 Eylül 1922",
+          "ad": "İzmir",
+          "metin": "Birlikler iki haftada Ege kıyısına ulaştı ve İzmir’e girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [29.8, 38.8],
+              "son": [27.3, 38.45],
+              "kavis": -0.08
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "İzmir",
+              "konum": [27.14, 38.42]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Türkiye-2",
+      "ad": "Kıbrıs Harekâtı",
+      "tarih": "Temmuz–Ağustos 1974",
+      "yerAdi": "Kıbrıs",
+      "konum": [33.32, 35.33],
+      "taraflar": {
+        "a": {
+          "ad": "Türkiye",
+          "haritadakiAdlar": ["Türkiye"]
+        },
+        "b": {
+          "ad": "Kıbrıs Ulusal Muhafızları ve Yunan birlikleri",
+          "haritadakiAdlar": ["Kıbrıs", "Yunanistan"]
+        }
+      },
+      "sonuc": "Ada ikiye bölündü",
+      "neOldu": "Yunanistan’daki cuntanın desteklediği darbenin ardından Türkiye adaya asker çıkardı.",
+      "nedenOnemli": "Türkiye harekâtı garantörlük hakkına dayandırır. BM kararları ve birçok devlet adanın kuzeyini işgal altında sayar.",
+      "devletler": ["Türkiye"],
+      "yalnizUlkede": true,
+      "kesinlik": "tartismali",
+      "not": "Harita bugünkü durumu gösterir. Kuzey Kıbrıs’ı yalnızca Türkiye tanıyor.",
+      "evreler": [
+        {
+          "tarih": "15 Temmuz 1974",
+          "ad": "Darbe",
+          "metin": "Yunanistan’daki cuntanın desteklediği darbe Cumhurbaşkanı Makarios’u devirdi.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Lefkoşa",
+              "konum": [33.36, 35.17]
+            }
+          ]
+        },
+        {
+          "tarih": "20–22 Temmuz 1974",
+          "ad": "Birinci harekât",
+          "metin": "Türk birlikleri Girne’nin batısına çıktı ve Lefkoşa yolunu açtı. Ardından ateşkes yapıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [33.6, 36.2],
+              "son": [33.2, 35.4],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Girne",
+              "konum": [33.32, 35.34]
+            },
+            {
+              "ad": "Mersin",
+              "konum": [34.64, 36.8]
+            }
+          ]
+        },
+        {
+          "tarih": "14–16 Ağustos 1974",
+          "ad": "İkinci harekât",
+          "metin": "Cenevre görüşmeleri sonuçsuz kalınca birlikler doğuya ve batıya ilerledi. Bugünkü ayrım çizgisi oluştu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [33.45, 35.22],
+              "son": [33.92, 35.13],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [33.2, 35.25],
+              "son": [32.87, 35.13],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gazimağusa",
+              "konum": [33.94, 35.12]
+            },
+            {
+              "ad": "Lefke",
+              "konum": [32.85, 35.11]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

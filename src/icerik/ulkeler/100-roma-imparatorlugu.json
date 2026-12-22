@@ -1,0 +1,243 @@
+{
+  "yil": 100,
+  "ad": "Roma İmparatorluğu",
+  "altBaslik": "İmparatorluk, MÖ 27’den sonra",
+  "konum": [12.5, 41.9],
+  "baskent": {
+    "ad": "Roma",
+    "konum": [12.5, 41.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Roma, MS 100’de Akdeniz’in bütün kıyılarını yönetiyor. Romalılar bu denize “bizim deniz” diyor. Tahtta iki yıldır İspanya doğumlu Traianus var.",
+          "Yollar, limanlar, su kemerleri ve ortak para, birbirinden uzak eyaletleri bağlıyor. Lejyonlar daha çok sınırlarda, Ren, Tuna ve Fırat boyunda bekliyor.",
+          "Vatandaşlık giderek yaygınlaşıyor, ama toplumda büyük eşitsizlikler var. Zengin evlerinin ve büyük çiftliklerin işini çoğunlukla köleler yapıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1. ve 2. yüzyıl",
+            "deger": "59–76 milyon",
+            "kaynak": "Scheidel",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 98–117",
+            "deger": "Traianus",
+            "kaynak": "Cassius Dio",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Roma",
+            "kaynak": "Cassius Dio",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Roma şehrinin nüfusu, yaklaşık",
+            "deger": "1 milyon",
+            "kaynak": "Scheidel",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "79",
+            "metin": "Vezüv patladı, Pompeii gömüldü"
+          },
+          {
+            "tarih": "98",
+            "metin": "Traianus imparator oldu"
+          },
+          {
+            "tarih": "101",
+            "metin": "Dacia savaşları başladı"
+          },
+          {
+            "tarih": "106",
+            "metin": "Dacia eyalet yapıldı"
+          },
+          {
+            "tarih": "117",
+            "metin": "Traianus öldü, yerine Hadrianus geçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kâğıt üzerinde Roma hâlâ bir cumhuriyet. Senato toplanıyor, konsüller seçiliyor. Gerçekte ordu ve hazine imparatorun elinde."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Orduyu ve sınır eyaletlerini yönetir"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Senato",
+            "not": "Saygınlığı sürer, asıl güç imparatordadır"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "Valiler",
+            "not": "Vergi, düzen ve yargıdan sorumludur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Sistem",
+            "deger": "Principatus",
+            "not": "Cumhuriyet kurumları görünüşte korunur",
+            "kaynak": "Cassius Dio",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "İki tür eyalet",
+            "not": "Bir bölümünü Senato, sınırdakileri imparator yönetir",
+            "kaynak": "Cassius Dio",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Ekonomi tarıma dayanıyordu. Akdeniz’deki deniz yolları tahılı, zeytinyağını ve şarabı şehirlere taşıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Gümüş denarius",
+            "not": "Altın aureus ve bronz sikkeler de kullanılır",
+            "kaynak": "Sikkeler",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tahıl",
+            "deger": "Mısır ve Kuzey Afrika",
+            "not": "Başkentin tahılı büyük ölçüde denizden gelir",
+            "kaynak": "Cassius Dio",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Doğuşta beklenen ömür",
+            "deger": "20–33 yıl",
+            "kaynak": "Scheidel",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Şehirde yaşayanlar",
+            "deger": "%20–25",
+            "kaynak": "Hanson ve Ortman",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Diller",
+            "deger": "Batıda Latince, doğuda Yunanca",
+            "not": "Yerel diller yaşamaya devam eder",
+            "kaynak": "Yazıtlar",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Köle nüfusu",
+            "deger": "Toplamın yaklaşık %15’i",
+            "not": "Frier’in tahmini. Başka çalışmalar İtalya için çok daha yüksek oranlar verir",
+            "kaynak": "Frier",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Sınırlar Britanya’dan Mısır’a uzanıyordu. Ren ve Tuna nehirleri kuzey sınırını oluşturuyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Dacia",
+            "deger": "Henüz sınırın dışında",
+            "not": "Bugünkü Romanya’nın bir bölümü 106’da katılır",
+            "kaynak": "Cassius Dio",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Walter Scheidel, Roma nüfusu üzerine çalışmalar, 2007",
+      "not": "Vikipedi derlemesinden aktarıldı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Bruce Frier, Roma nüfusu, 2000",
+      "not": "Vikipedi derlemesinden aktarıldı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Hanson ve Ortman, Roma şehirleri, 2017",
+      "not": "Vikipedi derlemesinden aktarıldı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Cassius Dio, Roma Tarihi",
+      "not": "Kitap ve bölüm numaraları eklenecek",
+      "karsilastirildi": false
+    },
+    {
+      "ad": "Yazıtlar ve sikkeler",
+      "not": "Örnek kataloglar eklenecek",
+      "karsilastirildi": false
+    }
+  ]
+}

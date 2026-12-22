@@ -1,0 +1,375 @@
+{
+  "yil": 2026,
+  "ad": "Türkiye",
+  "altBaslik": "Cumhuriyet, 1923’ten bugüne",
+  "konum": [32.85, 39.93],
+  "baskent": {
+    "ad": "Ankara",
+    "konum": [32.85, 39.93]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Türkiye, Anadolu ile Trakya’da yer alan bir cumhuriyet. Osmanlı Devleti’nin Birinci Dünya Savaşı’nda yenilmesinin ardından yürütülen Kurtuluş Savaşı’yla kuruldu.",
+          "Cumhuriyetin ilk yıllarında hukuk, eğitim ve yazı değişti, kadınlar 1934’te milletvekili seçme ve seçilme hakkı kazandı. Ülke 1946’da çok partili seçimlere geçti. 1960 ve 1980’de ordu yönetime el koydu.",
+          "Karadeniz ile Akdeniz’i bağlayan Boğazlar Türkiye’nin denetiminde. Bu konum, ülkeye Avrupa, Orta Doğu ve Kafkasya arasında özel bir rol veriyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 2025 sonu",
+            "deger": "86,1 milyon",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kişi başına gelir, 2025",
+            "deger": "18.103 $",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortanca yaş",
+            "deger": "34,9",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Ankara",
+            "kaynak": "Anayasa",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1923",
+            "metin": "Cumhuriyet ilan edildi"
+          },
+          {
+            "tarih": "1946",
+            "metin": "Çok partili dönemin ilk genel seçimi yapıldı"
+          },
+          {
+            "tarih": "1952",
+            "metin": "NATO’ya katıldı"
+          },
+          {
+            "tarih": "1982",
+            "metin": "Bugünkü anayasa kabul edildi"
+          },
+          {
+            "tarih": "2018",
+            "metin": "Cumhurbaşkanlığı sistemine geçildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Türkiye 2018’den beri cumhurbaşkanlığı sistemiyle yönetiliyor. Bu sistemde başbakanlık yok. Bakanları cumhurbaşkanı atıyor, yasaları Meclis yapıyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Cumhurbaşkanı",
+            "not": "Halk seçer, görev süresi beş yıl"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Büyük Millet Meclisi",
+            "not": "600 milletvekili, beş yılda bir seçim"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Mahkemeler",
+            "not": "Yasaları Anayasa Mahkemesi denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Sistem",
+            "deger": "Cumhurbaşkanlığı sistemi",
+            "not": "2017 halk oylamasıyla kabul edildi, 2018’de yürürlüğe girdi",
+            "kaynak": "Anayasa",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İdari yapı",
+            "deger": "81 il",
+            "not": "Her ilin başında atanmış bir vali, belediyelerde seçilmiş başkanlar bulunur",
+            "kaynak": "Anayasa",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yargı bağımsızlığı",
+            "deger": "Uygulaması tartışılıyor",
+            "not": "Anayasa mahkemelerin bağımsız olduğunu söyler. Avrupa Komisyonu raporları uygulamayı eleştirir, hükûmet bu eleştirilere katılmaz",
+            "kaynak": "Avrupa Komisyonu",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonomide hizmetler ve sanayi öne çıkıyor. Otomotiv, makine, tekstil ve turizm önemli gelir kaynakları. Türkiye dışarıya sattığından fazlasını alıyor. Bunda enerji ithalatının payı büyük."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%3,7",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%8,3",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İhracat, 2025",
+            "deger": "273,4 milyar $",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İthalat, 2025",
+            "deger": "365,4 milyar $",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "İnsanlar hangi alanda çalışıyor?",
+        "kaynak": "TÜİK",
+        "cubuklar": [
+          {
+            "ad": "Hizmet",
+            "deger": 59,
+            "yazi": "%59"
+          },
+          {
+            "ad": "Sanayi",
+            "deger": 20.2,
+            "yazi": "%20,2"
+          },
+          {
+            "ad": "Tarım",
+            "deger": 14,
+            "yazi": "%14"
+          },
+          {
+            "ad": "İnşaat",
+            "deger": 6.8,
+            "yazi": "%6,8"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan ülkeler",
+        "kaynak": "TÜİK",
+        "cubuklar": [
+          {
+            "ad": "Almanya",
+            "deger": 22.2,
+            "yazi": "22,2 milyar $"
+          },
+          {
+            "ad": "Birleşik Krallık",
+            "deger": 16.8,
+            "yazi": "16,8 milyar $"
+          },
+          {
+            "ad": "ABD",
+            "deger": 16.3,
+            "yazi": "16,3 milyar $"
+          },
+          {
+            "ad": "İtalya",
+            "deger": 13.2,
+            "yazi": "13,2 milyar $"
+          },
+          {
+            "ad": "Irak",
+            "deger": 12.4,
+            "yazi": "12,4 milyar $"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nüfusun büyük bölümü şehirlerde yaşıyor ve ülke yaşlanıyor. 2007’de her yüz kişiden yedisi 65 yaşın üzerindeyken bu sayı 2025’te on biri buldu."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Nüfusun yaşa göre dağılımı",
+        "kaynak": "TÜİK",
+        "cubuklar": [
+          {
+            "ad": "0–14 yaş",
+            "deger": 20.4,
+            "yazi": "%20,4"
+          },
+          {
+            "ad": "15–64 yaş",
+            "deger": 68.5,
+            "yazi": "%68,5"
+          },
+          {
+            "ad": "65 ve üzeri",
+            "deger": 11.1,
+            "yazi": "%11,1"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En kalabalık beş il",
+        "kaynak": "TÜİK",
+        "cubuklar": [
+          {
+            "ad": "İstanbul",
+            "deger": 15.8,
+            "yazi": "15,8 milyon"
+          },
+          {
+            "ad": "Ankara",
+            "deger": 5.9,
+            "yazi": "5,9 milyon"
+          },
+          {
+            "ad": "İzmir",
+            "deger": 4.5,
+            "yazi": "4,5 milyon"
+          },
+          {
+            "ad": "Bursa",
+            "deger": 3.3,
+            "yazi": "3,3 milyon"
+          },
+          {
+            "ad": "Antalya",
+            "deger": 2.8,
+            "yazi": "2,8 milyon"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Şehirleşme",
+            "deger": "%93,6",
+            "not": "İl ve ilçe merkezlerinde yaşayanların oranı",
+            "kaynak": "TÜİK",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "Türkçe",
+            "kaynak": "Anayasa",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Üç yanı denizle çevrili, ortalama yüksekliği fazla olan bir ülke. İç kesimlerde yazlar sıcak ve kurak, kışlar soğuk geçiyor. Kıyılar daha ılıman. Ülke etkin fay hatlarının üzerinde yer alıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "783.562 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıyı uzunluğu",
+            "deger": "7.200 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Ağrı Dağı",
+            "deger": "5.137 m",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En büyük göl, Van Gölü",
+            "deger": "3.755 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "TÜİK, 2025 nüfus, işgücü, dış ticaret ve milli gelir bültenleri",
+      "not": "Rakamlar bültenleri aktaran haberlerden alındı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Türkiye Cumhuriyeti Anayasası",
+      "not": "Madde numaraları eklenecek",
+      "karsilastirildi": false
+    },
+    {
+      "ad": "Avrupa Komisyonu, Türkiye raporları",
+      "not": "İlgili yıl ve sayfa eklenecek",
+      "karsilastirildi": false
+    },
+    {
+      "ad": "Vikipedi, Geography of Turkey",
+      "not": "Resmî kaynakla değiştirilecek",
+      "karsilastirildi": true
+    }
+  ]
+}

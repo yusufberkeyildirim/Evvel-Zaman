@@ -1,0 +1,645 @@
+{
+  "yil": 1938,
+  "kisaAd": "Savaşın eşiği",
+  "baslik": "Savaşın eşiği",
+  "cag": "Yakın Çağ",
+  "metin": [
+    "Almanya’da Nazi yönetimi komşularına doğru genişliyor. Mart 1938’de Avusturya’yı topraklarına katıyor, sonbaharda Münih’te Çekoslovakya’nın bir bölümünü alıyor. Britanya ve Fransa, savaşı önlemek umuduyla bunu kabul ediyor.",
+    "Asya’da savaş çoktan başladı. Japonya 1937’den beri Çin’in büyük şehirlerini ele geçiriyor. İspanya’da ise iç savaşın son aylarına giriliyor.",
+    "Bir yıl sonra başlayacak İkinci Dünya Savaşı on milyonlarca insanın ölümüne yol açacak. Nazi Almanyası Holokost’ta yaklaşık altı milyon Yahudi’yi öldürecek. Romanlar, engelliler ve birçok başka grup da hedef alınacak."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "1936",
+      "metin": "Montrö Sözleşmesi, Boğazlar’ın denetimini Türkiye’ye verdi"
+    },
+    {
+      "tarih": "Eylül 1938",
+      "metin": "Münih Antlaşması imzalandı"
+    },
+    {
+      "tarih": "10 Kasım 1938",
+      "metin": "Mustafa Kemal Atatürk öldü, İsmet İnönü cumhurbaşkanı oldu"
+    },
+    {
+      "tarih": "1 Eylül 1939",
+      "metin": "Almanya Polonya’ya saldırdı, Avrupa’da savaş başladı"
+    },
+    {
+      "tarih": "1945",
+      "metin": "Hiroşima ve Nagazaki’ye atom bombası atıldı, savaş sona erdi. Birleşmiş Milletler kuruldu"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1938-0",
+      "ad": "İtalya–Etiyopya Savaşı",
+      "tarih": "1935–1936",
+      "yerAdi": "Etiyopya",
+      "konum": [38.75, 9.03],
+      "taraflar": {
+        "a": {
+          "ad": "İtalya",
+          "haritadakiAdlar": ["İtalya", "Eritre (İtalya)", "İtalyan Somalisi"]
+        },
+        "b": {
+          "ad": "Etiyopya",
+          "haritadakiAdlar": ["Etiyopya"]
+        }
+      },
+      "sonuc": "İtalyan işgali",
+      "neOldu": "Mussolini’nin ordusu uçak ve zehirli gaz da kullanarak ülkeyi işgal etti. İmparator Haile Selassie Milletler Cemiyeti’nden yardım istedi.",
+      "nedenOnemli": "Milletler Cemiyeti’nin saldırıyı durduramadığı görüldü. Etiyopya 1941’de yeniden bağımsız oldu.",
+      "devletler": ["İtalya", "Etiyopya"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Ekim 1935",
+          "ad": "İki koldan saldırı",
+          "metin": "İtalyanlar kuzeyde Eritre’den, güneyde Somali’den girdi. Adua ekimde alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [38.9, 15.3],
+              "son": [38.9, 14.25],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [45.3, 5],
+              "son": [43.5, 6.5],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Adua",
+              "konum": [38.9, 14.17]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak–Mart 1936",
+          "ad": "Kuzeyde büyük savaşlar",
+          "metin": "Uçaklar ve zehirli gaz kullanıldı. Etiyopya’nın son büyük saldırısı Maychew’de kırıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [39.3, 14],
+              "son": [39.5, 12.9],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [39.2, 11.3],
+              "son": [39.5, 12.65],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Maychew",
+              "konum": [39.54, 12.78]
+            }
+          ]
+        },
+        {
+          "tarih": "5 Mayıs 1936",
+          "ad": "Addis Ababa",
+          "metin": "İtalyan ordusu başkente girdi. İmparator ülkeden ayrılmıştı, direniş ise sürdü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [39.5, 12.5],
+              "son": [38.85, 9.2],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [43.4, 6.7],
+              "son": [42.2, 9.2],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Addis Ababa",
+              "konum": [38.75, 9.03]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1938-1",
+      "ad": "Çin–Japonya Savaşı",
+      "tarih": "1937–1945",
+      "yerAdi": "Vuhan ve Çin’in doğusu",
+      "konum": [114.3, 30.6],
+      "taraflar": {
+        "a": {
+          "ad": "Çin",
+          "haritadakiAdlar": ["Japon İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Japonya",
+          "haritadakiAdlar": ["Çin (bölünmüş)"]
+        }
+      },
+      "sonuc": "Japonya 1945’te teslim oldu",
+      "neOldu": "Japon ordusu Şanghay’ı, Nankin’i ve Vuhan’ı aldı. Nankin’de siviller ve esirler kitleler hâlinde öldürüldü.",
+      "nedenOnemli": "Çin milyonlarca insanını kaybetti. Savaş, 1941’den sonra dünya savaşının parçası oldu.",
+      "devletler": ["Japon İmparatorluğu", "Çin (bölünmüş)"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Temmuz 1937",
+          "ad": "Kuzeyde başlayan savaş",
+          "metin": "Marco Polo Köprüsü olayının ardından Pekin ve Tianjin alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [121, 41.5],
+              "son": [116.6, 39.95],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pekin",
+              "konum": [116.4, 39.9]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos–Aralık 1937",
+          "ad": "Şanghay ve Nankin",
+          "metin": "Üç aylık savaşın ardından Şanghay, aralıkta başkent Nankin düştü. Nankin’de kitlesel katliam yaşandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [129.5, 32.5],
+              "son": [121.7, 31.3],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [121.3, 31.3],
+              "son": [118.9, 32],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Şanghay",
+              "konum": [121.47, 31.23]
+            },
+            {
+              "ad": "Nankin",
+              "konum": [118.8, 32.06]
+            }
+          ]
+        },
+        {
+          "tarih": "1938",
+          "ad": "Vuhan",
+          "metin": "Ordu Yangtze boyunca ilerledi. Çin hükûmeti Chongqing’e taşındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [118.6, 31.9],
+              "son": [114.5, 30.6],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [114.1, 30.5],
+              "son": [106.8, 29.6],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Vuhan",
+              "konum": [114.3, 30.6]
+            },
+            {
+              "ad": "Chongqing",
+              "konum": [106.55, 29.56]
+            }
+          ]
+        },
+        {
+          "tarih": "1939–1945",
+          "ad": "Uzayan savaş",
+          "metin": "Cephe büyük ölçüde sabit kaldı, 1944’te Japonlar güneyde yeniden ilerledi. Savaş Japonya’nın teslimiyle bitti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [113.6, 34.7],
+              "son": [113, 28.2],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Changsha",
+              "konum": [112.94, 28.23]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1938-2",
+      "ad": "Ebro Savaşı",
+      "tarih": "Temmuz–Kasım 1938",
+      "yerAdi": "Ebro Nehri, İspanya",
+      "konum": [0.45, 41.1],
+      "taraflar": {
+        "a": {
+          "ad": "Cumhuriyetçiler",
+          "haritadakiAdlar": ["İspanya"]
+        },
+        "b": {
+          "ad": "Franco yönetimindeki Milliyetçiler",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Milliyetçilerin zaferi",
+      "neOldu": "İspanya İç Savaşı’nın en uzun ve en kanlı çarpışması. Cumhuriyetçi ordu gücünü burada tüketti.",
+      "nedenOnemli": "Franco birkaç ay sonra savaşı kazandı ve 1975’e kadar ülkeyi yönetti.",
+      "devletler": ["İspanya"],
+      "kesinlik": "kayitli",
+      "not": "Bu bir iç savaş. Harita İspanya’yı tek renkte gösterir, okların rengi tarafları ayırır.",
+      "evreler": [
+        {
+          "tarih": "25 Temmuz 1938",
+          "ad": "Nehir geçiliyor",
+          "metin": "Cumhuriyetçiler gece kayıklarla Ebro’yu geçti ve Gandesa’ya yaklaştı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [0.75, 41.2],
+              "son": [0.47, 41.07],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gandesa",
+              "konum": [0.44, 41.05]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos–Ekim 1938",
+          "ad": "Yıpratma",
+          "metin": "Milliyetçiler uçak ve toplarla tepeleri tek tek geri aldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [0.05, 41.05],
+              "son": [0.4, 41.08],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": []
+        },
+        {
+          "tarih": "16 Kasım 1938",
+          "ad": "Geri çekiliş",
+          "metin": "Cumhuriyetçiler nehrin öte yanına döndü. Birkaç ay sonra Barcelona düştü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [0.5, 41.12],
+              "son": [0.85, 41.2],
+              "kavis": -0.25
+            },
+            {
+              "taraf": "b",
+              "bas": [0.7, 41.35],
+              "son": [2, 41.4],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Barcelona",
+              "konum": [2.17, 41.39]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1938-3",
+      "ad": "Polonya’nın işgali",
+      "tarih": "Eylül–Ekim 1939",
+      "yerAdi": "Polonya",
+      "konum": [21, 52.23],
+      "taraflar": {
+        "a": {
+          "ad": "Almanya ve Sovyetler Birliği",
+          "haritadakiAdlar": ["Almanya", "Sovyetler Birliği"]
+        },
+        "b": {
+          "ad": "Polonya",
+          "haritadakiAdlar": ["Polonya"]
+        }
+      },
+      "sonuc": "Polonya paylaşıldı",
+      "neOldu": "Almanya 1 Eylül’de batıdan, Sovyetler Birliği 17 Eylül’de doğudan girdi. Varşova ay sonunda düştü.",
+      "nedenOnemli": "Britanya ve Fransa Almanya’ya savaş ilan etti. İkinci Dünya Savaşı Avrupa’da böyle başladı.",
+      "devletler": ["Almanya", "Polonya", "Sovyetler Birliği"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1 Eylül 1939",
+          "ad": "Almanya saldırıyor",
+          "metin": "Alman orduları batıdan, Doğu Prusya’dan ve güneyden girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [17, 51.3],
+              "son": [20.5, 52],
+              "kavis": -0.08
+            },
+            {
+              "taraf": "a",
+              "bas": [20.5, 53.6],
+              "son": [21, 52.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [19, 49.5],
+              "son": [21.5, 50.3],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Varşova",
+              "konum": [21, 52.23]
+            }
+          ]
+        },
+        {
+          "tarih": "17 Eylül 1939",
+          "ad": "Sovyetler doğudan giriyor",
+          "metin": "Kızıl Ordu gizli protokoldeki paylaşıma uygun olarak ilerledi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [27.5, 53.5],
+              "son": [24, 53.2],
+              "kavis": 0.08
+            },
+            {
+              "taraf": "a",
+              "bas": [26.8, 50],
+              "son": [24.2, 49.9],
+              "kavis": 0.08
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Lviv",
+              "konum": [24.03, 49.84]
+            }
+          ]
+        },
+        {
+          "tarih": "28 Eylül–6 Ekim 1939",
+          "ad": "Ülke paylaşılıyor",
+          "metin": "Varşova teslim oldu, son birlikler ekimde silah bıraktı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Varşova",
+              "konum": [21, 52.23]
+            },
+            {
+              "ad": "Kock",
+              "konum": [22.45, 51.64]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1938-4",
+      "ad": "Stalingrad Savaşı",
+      "tarih": "1942–1943",
+      "yerAdi": "Bugünkü Volgograd",
+      "konum": [44.5, 48.7],
+      "taraflar": {
+        "a": {
+          "ad": "Sovyetler Birliği",
+          "haritadakiAdlar": ["Sovyetler Birliği"]
+        },
+        "b": {
+          "ad": "Almanya ve müttefikleri",
+          "haritadakiAdlar": ["Almanya"]
+        }
+      },
+      "sonuc": "Sovyet zaferi",
+      "neOldu": "Ev ev süren çarpışmaların ardından Sovyet ordusu Alman 6. Ordusu’nu kuşattı ve teslim aldı.",
+      "nedenOnemli": "Almanya’nın doğudaki ilerleyişi sona erdi ve savaşın gidişi değişti.",
+      "devletler": ["Sovyetler Birliği", "Almanya"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Yaz 1942",
+          "ad": "Volga’ya ilerleyiş",
+          "metin": "Alman 6. Ordusu Don’u geçip ağustosta şehre ulaştı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [38, 50],
+              "son": [43.9, 48.75],
+              "kavis": -0.08
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Harkiv",
+              "konum": [36.23, 50]
+            },
+            {
+              "ad": "Stalingrad",
+              "konum": [44.5, 48.7]
+            }
+          ]
+        },
+        {
+          "tarih": "Eylül–Kasım 1942",
+          "ad": "Şehir içinde savaş",
+          "metin": "Fabrikalar ve evler günde birkaç kez el değiştirdi. Sovyet birliklerine Volga üzerinden yardım geldi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [45.2, 48.75],
+              "son": [44.6, 48.71],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": []
+        },
+        {
+          "tarih": "19–23 Kasım 1942",
+          "ad": "Uranüs Harekâtı",
+          "metin": "Sovyet orduları kuzeyden ve güneyden kanatları yarıp Kalaç’ta birleşti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [42.6, 49.6],
+              "son": [43.45, 48.75],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [44.7, 47.9],
+              "son": [43.6, 48.62],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kalaç",
+              "konum": [43.53, 48.68]
+            }
+          ]
+        },
+        {
+          "tarih": "Aralık 1942–2 Şubat 1943",
+          "ad": "Teslim",
+          "metin": "Dışarıdan gelen kurtarma saldırısı durduruldu. Kuşatılan ordu teslim oldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [43.1, 47.6],
+              "son": [43.9, 48.1],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1938-5",
+      "ad": "Normandiya Çıkarması",
+      "tarih": "Haziran 1944",
+      "yerAdi": "Normandiya kıyıları, Fransa",
+      "konum": [-0.9, 49.36],
+      "taraflar": {
+        "a": {
+          "ad": "ABD, Britanya, Kanada ve müttefikleri",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri", "Birleşik Krallık", "Kanada", "Fransa"]
+        },
+        "b": {
+          "ad": "Almanya",
+          "haritadakiAdlar": ["Almanya"]
+        }
+      },
+      "sonuc": "Müttefik zaferi",
+      "neOldu": "6 Haziran’da yaklaşık 156 bin asker denizden ve havadan karaya çıktı. Haftalar içinde yüz binlercesi daha geldi.",
+      "nedenOnemli": "Batı Avrupa’nın kurtuluşunu başlattı. Almanya bir yıldan kısa süre sonra teslim oldu.",
+      "devletler": ["Amerika Birleşik Devletleri", "Birleşik Krallık", "Kanada", "Almanya", "Fransa"],
+      "kesinlik": "kayitli",
+      "not": "Fransa 1944’te Alman işgali altındaydı. Özgür Fransız birlikleri müttefiklerin yanında savaştı.",
+      "evreler": [
+        {
+          "tarih": "6 Haziran 1944",
+          "ad": "Beş kumsala çıkarma",
+          "metin": "Gece paraşütçüler indi, sabah birlikler Utah, Omaha, Gold, Juno ve Sword kumsallarına çıktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-1.2, 50.65],
+              "son": [-1.1, 49.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [-0.8, 50.6],
+              "son": [-0.4, 49.4],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Portsmouth",
+              "konum": [-1.09, 50.8]
+            },
+            {
+              "ad": "Omaha",
+              "konum": [-0.87, 49.37]
+            }
+          ]
+        },
+        {
+          "tarih": "Haziran–Temmuz 1944",
+          "ad": "Köprübaşı büyüyor",
+          "metin": "Cherbourg haziran sonunda, Caen temmuzda alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-1.2, 49.4],
+              "son": [-1.6, 49.6],
+              "kavis": 0.25
+            },
+            {
+              "taraf": "b",
+              "bas": [0.3, 48.9],
+              "son": [-0.25, 49.12],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cherbourg",
+              "konum": [-1.62, 49.64]
+            },
+            {
+              "ad": "Caen",
+              "konum": [-0.37, 49.18]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos 1944",
+          "ad": "Falaise ve Paris",
+          "metin": "Amerikan birlikleri batıdan çıkıp doğuya döndü. Paris 25 Ağustos’ta kurtuldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-1.4, 48.7],
+              "son": [0.1, 48.7],
+              "kavis": 0.25
+            },
+            {
+              "taraf": "a",
+              "bas": [0.3, 48.75],
+              "son": [2.2, 48.85],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Falaise",
+              "konum": [-0.2, 48.9]
+            },
+            {
+              "ad": "Paris",
+              "konum": [2.35, 48.86]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "yil": 1300,
+  "kisaAd": "Moğol hanlıkları",
+  "baslik": "Moğol yüzyılının ardından",
+  "cag": "Orta Çağ",
+  "metin": [
+    "Cengiz Han’ın torunları Avrasya’nın büyük bölümünü yönetiyor, ama artık tek bir devlet değiller. Çin’de Yuan, İran’da İlhanlılar, Karadeniz’in kuzeyinde Altın Orda ve Orta Asya’da Çağatay hanları hüküm sürüyor.",
+    "Bu hanlıklar birbiriyle savaşsa da kervan yollarını açık tutuyor. Mallar, bilginler ve bir süre sonra salgın hastalıklar da bu yollardan geçiyor.",
+    "Anadolu’da Selçuklu Devleti İlhanlılara bağlı ve dağılmak üzere. Uçlarda beylikler kuruluyor. Bizans sınırındaki küçük beyliklerden biri Osman Bey’in yönetiminde."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "1279",
+      "metin": "Kubilay Han bütün Çin’i yönetimi altında birleştirdi"
+    },
+    {
+      "tarih": "1295",
+      "metin": "İlhanlı hükümdarı Gazan Han Müslüman oldu"
+    },
+    {
+      "tarih": "1299",
+      "metin": "Osmanlı Beyliği’nin kuruluşu için geleneksel olarak kabul edilen yıl"
+    },
+    {
+      "tarih": "1324",
+      "metin": "Mali hükümdarı Mansa Musa Mekke’ye büyük bir hac yolculuğu yaptı"
+    },
+    {
+      "tarih": "1347",
+      "metin": "Kara Ölüm denen veba salgını Avrupa’ya ulaştı"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1300-0",
+      "ad": "Ayn Calut Savaşı",
+      "tarih": "1260",
+      "yerAdi": "Celile, bugünkü İsrail",
+      "konum": [35.36, 32.55],
+      "taraflar": {
+        "a": {
+          "ad": "Memlûkler",
+          "haritadakiAdlar": ["Memlûkler"]
+        },
+        "b": {
+          "ad": "Moğollar",
+          "haritadakiAdlar": ["İlhanlılar"]
+        }
+      },
+      "sonuc": "Memlûk zaferi",
+      "neOldu": "Kutuz ve Baybars’ın yönettiği ordu, Moğol birliğini sahte geri çekilmeyle tuzağa düşürdü.",
+      "nedenOnemli": "Moğolların Mısır’a ilerlemesi durdu ve Memlûkler bölgenin en büyük gücü oldu.",
+      "devletler": ["Memlûkler", "İlhanlılar"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1258–1260",
+          "ad": "Moğollar Suriye’ye giriyor",
+          "metin": "Hülâgu Bağdat’tan sonra Halep’i aldı, Şam teslim oldu. Hülâgu ordusunun büyük bölümüyle doğuya döndü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [44.4, 33.3],
+              "son": [37.3, 36.2],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [37.1, 36],
+              "son": [36.3, 33.6],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bağdat",
+              "konum": [44.4, 33.33]
+            },
+            {
+              "ad": "Halep",
+              "konum": [37.16, 36.2]
+            },
+            {
+              "ad": "Şam",
+              "konum": [36.3, 33.51]
+            }
+          ]
+        },
+        {
+          "tarih": "Yaz 1260",
+          "ad": "Memlûkler Mısır’dan çıkıyor",
+          "metin": "Sultan Kutuz Kahire’den kıyı yoluyla ilerledi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [31.3, 30.1],
+              "son": [35.1, 32.4],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kahire",
+              "konum": [31.26, 30.04]
+            }
+          ]
+        },
+        {
+          "tarih": "3 Eylül 1260",
+          "ad": "Tuzak",
+          "metin": "Baybars’ın öncüleri geri çekilerek Ketboğa’nın birliğini tepelerdeki orduya çekti.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [35.8, 32.85],
+              "son": [35.42, 32.58],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [35.15, 32.45],
+              "son": [35.33, 32.52],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Ayn Calut",
+              "konum": [35.36, 32.55]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1300-1",
+      "ad": "Yamen Deniz Savaşı",
+      "tarih": "1279",
+      "yerAdi": "İnci Nehri ağzı, Güney Çin",
+      "konum": [113.07, 22.25],
+      "taraflar": {
+        "a": {
+          "ad": "Yuan",
+          "haritadakiAdlar": ["Büyük Hanlık (Yuan)"]
+        },
+        "b": {
+          "ad": "Song",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Yuan zaferi",
+      "neOldu": "Song hanedanının son donanması kuşatıldı. Çocuk imparator savaşın sonunda denizde öldü.",
+      "nedenOnemli": "Song hanedanı sona erdi ve Çin Moğol yönetiminde birleşti.",
+      "devletler": ["Büyük Hanlık (Yuan)"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "1276",
+          "ad": "Hangzhou teslim oluyor",
+          "metin": "Yuan ordusu Song başkentini aldı. Sarayın bir bölümü çocuk prenslerle güneye kaçtı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [116.4, 39.9],
+              "son": [120.1, 30.5],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [120.2, 30.2],
+              "son": [118.6, 25],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Hangzhou",
+              "konum": [120.16, 30.27]
+            }
+          ]
+        },
+        {
+          "tarih": "1277–1278",
+          "ad": "Kıyı boyunca kaçış",
+          "metin": "Song donanması Fujian ve Guangdong kıyılarında tutunmaya çalıştı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [118.6, 24.8],
+              "son": [113.3, 22.2],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Quanzhou",
+              "konum": [118.6, 24.9]
+            }
+          ]
+        },
+        {
+          "tarih": "19 Mart 1279",
+          "ad": "Son savaş",
+          "metin": "Yuan gemileri koyu kapattı ve zincirle bağlanmış Song donanmasını yok etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [114.6, 22],
+              "son": [113.2, 22.18],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [113.3, 23],
+              "son": [113.1, 22.35],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yamen",
+              "konum": [113.07, 22.25]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1300-2",
+      "ad": "Vadi’l-Hazindar Savaşı",
+      "tarih": "1299",
+      "yerAdi": "Humus yakını, Suriye",
+      "konum": [36.75, 34.85],
+      "taraflar": {
+        "a": {
+          "ad": "İlhanlılar, Gazan Han",
+          "haritadakiAdlar": ["İlhanlılar"]
+        },
+        "b": {
+          "ad": "Memlûkler",
+          "haritadakiAdlar": ["Memlûkler"]
+        }
+      },
+      "sonuc": "İlhanlı zaferi",
+      "neOldu": "Gazan Han’ın ordusu Memlûkleri yendi ve kısa süre Şam’a girdi. Ordu birkaç ay sonra çekildi.",
+      "nedenOnemli": "İlhanlıların Memlûklere karşı en büyük başarısıydı, ama Suriye kalıcı olarak alınamadı.",
+      "devletler": ["Memlûkler", "İlhanlılar"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Sonbahar 1299",
+          "ad": "Gazan Han Fırat’ı geçiyor",
+          "metin": "İlhanlı ordusu Tebriz’den yola çıktı, Ermeni ve Gürcü birlikleri de katıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [46.3, 38.08],
+              "son": [37.4, 36.1],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tebriz",
+              "konum": [46.3, 38.08]
+            }
+          ]
+        },
+        {
+          "tarih": "Aralık 1299",
+          "ad": "Humus yakınında savaş",
+          "metin": "Memlûk ordusu Mısır’dan geldi ama geri çekilmek zorunda kaldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [33, 31.1],
+              "son": [36.6, 34.6],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [37.1, 35.9],
+              "son": [36.8, 34.95],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Humus",
+              "konum": [36.72, 34.73]
+            }
+          ]
+        },
+        {
+          "tarih": "1300 başı",
+          "ad": "Şam ve geri dönüş",
+          "metin": "İlhanlılar Şam’a girdi. Atlarına yetecek otlak bulmak da zordu, ordu şubatta çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [36.7, 34.6],
+              "son": [36.35, 33.6],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Şam",
+              "konum": [36.3, 33.51]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1300-3",
+      "ad": "Koyunhisar (Bafeus) Savaşı",
+      "tarih": "1302",
+      "yerAdi": "İzmit yakını",
+      "konum": [29.93, 40.72],
+      "taraflar": {
+        "a": {
+          "ad": "Osman Bey",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "Bizans",
+          "haritadakiAdlar": ["Bizans İmparatorluğu"]
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Osman Bey’in kuvvetleri, İznik çevresini korumaya gelen Bizans ordusunu yendi. Savaşı Bizans tarihçisi Pahimeris anlatır.",
+      "nedenOnemli": "Osmanlıların çağdaş bir kaynakta geçen ilk büyük başarısıdır. Bizans, Bitinya kırsalını savunamaz oldu.",
+      "devletler": ["Bizans İmparatorluğu", "Anadolu Selçuklu Devleti"],
+      "kesinlik": "tahmin",
+      "not": "Savaşın tam yeri tartışmalıdır. Osmanlı Beyliği bu haritada ayrı gösterilmiyor.",
+      "evreler": [
+        {
+          "tarih": "1302 öncesi",
+          "ad": "İznik sıkıştırılıyor",
+          "metin": "Osman Bey Söğüt çevresinden kuzeye akınlar yaptı ve İznik’in yollarını tuttu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [30.18, 40.02],
+              "son": [29.75, 40.38],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Söğüt",
+              "konum": [30.18, 40.02]
+            },
+            {
+              "ad": "İznik",
+              "konum": [29.72, 40.43]
+            }
+          ]
+        },
+        {
+          "tarih": "1302 yazı",
+          "ad": "Bizans yardım gönderiyor",
+          "metin": "Komutan Mouzalon’un birlikleri İzmit çevresine geldi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [29, 40.98],
+              "son": [29.85, 40.75],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Konstantinopolis",
+              "konum": [28.98, 41.01]
+            },
+            {
+              "ad": "İzmit",
+              "konum": [29.92, 40.77]
+            }
+          ]
+        },
+        {
+          "tarih": "27 Temmuz 1302",
+          "ad": "Savaş",
+          "metin": "Hafif süvariler Bizans hattını yardı. Kırsal bölge Osmanlı akınlarına açıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [29.8, 40.45],
+              "son": [29.92, 40.68],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Koyunhisar",
+              "konum": [29.93, 40.72]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1300-4",
+      "ad": "Altın Mahmuzlar Savaşı",
+      "tarih": "1302",
+      "yerAdi": "Courtrai, bugünkü Belçika",
+      "konum": [3.27, 50.83],
+      "taraflar": {
+        "a": {
+          "ad": "Flaman şehirleri",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "Fransa Krallığı",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "Flaman zaferi",
+      "neOldu": "Yaya savaşan şehir milisleri, ağır zırhlı Fransız şövalyelerini bataklık arazide yendi. Savaş adını toplanan altın mahmuzlardan aldı.",
+      "nedenOnemli": "İyi yerleşmiş piyadenin şövalyeleri durdurabileceğini gösterdi.",
+      "devletler": ["Fransa"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Mayıs 1302",
+          "ad": "Brugge ayaklanması",
+          "metin": "Şehirliler Fransız askerlerine saldırdı, ayaklanma öteki Flaman şehirlerine yayıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [3.22, 51.21],
+              "son": [3.26, 50.9],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Brugge",
+              "konum": [3.22, 51.21]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz 1302",
+          "ad": "Fransız ordusu geliyor",
+          "metin": "Kont Robert d’Artois Kortrijk’teki kuşatılmış birliğe yardım için kuzeye yürüdü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [2.78, 50.29],
+              "son": [3.2, 50.78],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Arras",
+              "konum": [2.78, 50.29]
+            },
+            {
+              "ad": "Kortrijk",
+              "konum": [3.27, 50.83]
+            }
+          ]
+        },
+        {
+          "tarih": "11 Temmuz 1302",
+          "ad": "Şövalyeler bataklıkta",
+          "metin": "Hendekler ve çamur süvari saldırısını yavaşlattı. Mızraklı yayalar hattı korudu ve kazandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [3.28, 50.9],
+              "son": [3.24, 50.8],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    }
+  ]
+}

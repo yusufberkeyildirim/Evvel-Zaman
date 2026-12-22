@@ -1,0 +1,195 @@
+import { resimAl } from './veri';
+import { tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
+
+// Aşağıdaki iki metin ekran kartında çalışan GLSL programlarıdır.
+// TEPE düz haritayı topun üzerine oturtur, RENK her noktanın rengini ve ışığını hesaplar.
+const TEPE = `attribute vec2 a; uniform mat3 M; uniform vec2 C, R; varying vec2 u; varying float isik;
+void main() {
+  float x = (a.x - .5) * 6.2831853, y = (.5 - a.y) * 3.14159265;
+  vec3 v = M * vec3(cos(y) * cos(x), cos(y) * sin(x), sin(y));
+  u = a;
+  isik = .60 + .52 * max(0., dot(v, vec3(-.42, .45, .788)));
+  gl_Position = vec4(C + v.xy * R, 1. - v.z, 1.); // arka yüz kendiliğinden kırpılır
+}`;
+const RENK = `precision mediump float;
+uniform sampler2D A, B, S; uniform float gecis, sec; varying vec2 u; varying float isik;
+void main() {
+  vec3 c = texture2D(A, u).rgb;
+  if (gecis < 1.) c = mix(texture2D(B, u).rgb, c, gecis);
+  if (sec > 0.) {
+    vec4 s = texture2D(S, u);
+    s = vec4(s.rgb / max(s.a, .01), 1.) * smoothstep(.38, .62, s.a);
+    float l = dot(c, vec3(.3, .59, .11));
+    c = mix(c, mix(vec3(l), c, .62) * .74 * (1. - s.a) + s.rgb * l / .45, sec);
+  }
+  gl_FragColor = vec4(c * isik, 1.);
+}`;
+const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'gecis', 'sec'] as const;
+
+/** Küreyi ekran kartıyla (WebGL) çizer. */
+export class EkranKartiRessami implements Ressam {
+  readonly tur = 'ekranKarti';
+  private yer!: Record<(typeof DEGISKENLER)[number], WebGLUniformLocation | null>;
+  private ucgenSayisi = 0;
+  /** Son üç yılın resimleri ekran kartında tutulur. */
+  private dokular = new Map<number, WebGLTexture>();
+  private simdiki: number | null = null;
+  private onceki: number | null = null;
+  private maskeDokusu: WebGLTexture | null = null;
+  private maske: HTMLCanvasElement | null = null;
+  private kayip = false;
+
+  /** Ekran kartı kullanılamıyorsa null döner. */
+  static dene(tuval: HTMLCanvasElement, geriGeldi: () => void): EkranKartiRessami | null {
+    const zorla = new URLSearchParams(location.search).has('ekranKarti'); // yalnızca denemeler için
+    const gl = tuval.getContext('webgl', {
+      alpha: false,
+      antialias: false,
+      depth: false,
+      powerPreference: 'high-performance',
+      failIfMajorPerformanceCaveat: !zorla
+    });
+    return gl && new EkranKartiRessami(tuval, gl, geriGeldi);
+  }
+
+  private constructor(
+    private tuval: HTMLCanvasElement,
+    private gl: WebGLRenderingContext,
+    geriGeldi: () => void
+  ) {
+    this.kur();
+    tuval.addEventListener('webglcontextlost', (olay) => {
+      olay.preventDefault();
+      this.kayip = true;
+    });
+    tuval.addEventListener('webglcontextrestored', async () => {
+      this.dokular.clear();
+      this.maskeDokusu = this.onceki = null;
+      this.kur();
+      if (this.simdiki !== null) await this.hazirla(this.simdiki);
+      this.kayip = false;
+      this.maskeKoy(this.maske);
+      geriGeldi();
+    });
+  }
+
+  private kur(): void {
+    const gl = this.gl;
+    const program = gl.createProgram()!;
+    for (const [tur, kod] of [
+      [gl.VERTEX_SHADER, TEPE],
+      [gl.FRAGMENT_SHADER, RENK]
+    ] as const) {
+      const parca = gl.createShader(tur)!;
+      gl.shaderSource(parca, kod);
+      gl.compileShader(parca);
+      if (!gl.getShaderParameter(parca, gl.COMPILE_STATUS) && !gl.isContextLost())
+        throw new Error(gl.getShaderInfoLog(parca) ?? 'GLSL hatası');
+      gl.attachShader(program, parca);
+    }
+    gl.bindAttribLocation(program, 0, 'a');
+    gl.linkProgram(program);
+    gl.useProgram(program);
+    this.yer = Object.fromEntries(DEGISKENLER.map((ad) => [ad, gl.getUniformLocation(program, ad)])) as typeof this.yer;
+
+    // Topun yüzeyi: 128 x 64 dörtgen, her biri iki üçgen
+    const [X, Y] = [128, 64];
+    const noktalar: number[] = [];
+    const ucgenler: number[] = [];
+    for (let y = 0; y <= Y; y++) for (let x = 0; x <= X; x++) noktalar.push(x / X, y / Y);
+    for (let y = 0; y < Y; y++) {
+      for (let x = 0; x < X; x++) {
+        const ust = y * (X + 1) + x;
+        const alt = ust + X + 1;
+        ucgenler.push(ust, alt, ust + 1, ust + 1, alt, alt + 1);
+      }
+    }
+    this.ucgenSayisi = ucgenler.length;
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(noktalar), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(ucgenler), gl.STATIC_DRAW);
+    gl.uniform1i(this.yer.A, 0);
+    gl.uniform1i(this.yer.B, 1);
+    gl.uniform1i(this.yer.S, 2);
+    gl.clearColor(ZEMIN[0] / 255, ZEMIN[1] / 255, ZEMIN[2] / 255, 1);
+  }
+
+  async hazirla(yil: number): Promise<void> {
+    const gl = this.gl;
+    const elde = this.dokular.get(yil);
+    if (elde) {
+      this.dokular.delete(yil); // sona alınır ki en son silinsin
+      this.dokular.set(yil, elde);
+      return;
+    }
+    const kucuk = gl.getParameter(gl.MAX_TEXTURE_SIZE) < 4096;
+    const resim = await createImageBitmap(await resimAl(yil), kucuk ? { resizeWidth: 2048, resizeHeight: 1024 } : undefined);
+    const doku = gl.createTexture()!;
+    gl.activeTexture(gl.TEXTURE3);
+    gl.bindTexture(gl.TEXTURE_2D, doku);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, resim);
+    gl.generateMipmap(gl.TEXTURE_2D);
+    this.dokuAyari(gl.LINEAR_MIPMAP_LINEAR);
+    const keskin = gl.getExtension('EXT_texture_filter_anisotropic');
+    if (keskin) gl.texParameterf(gl.TEXTURE_2D, keskin.TEXTURE_MAX_ANISOTROPY_EXT, 4);
+    resim.close();
+    this.dokular.set(yil, doku);
+    for (const [eskiYil, eskiDoku] of this.dokular) {
+      if (this.dokular.size <= 3) break;
+      if (eskiYil === this.simdiki || eskiYil === this.onceki || eskiYil === yil) continue;
+      this.dokular.delete(eskiYil);
+      gl.deleteTexture(eskiDoku);
+    }
+  }
+
+  goster(yil: number): boolean {
+    this.onceki = this.simdiki;
+    this.simdiki = yil;
+    return this.onceki !== null;
+  }
+
+  maskeKoy(maske: HTMLCanvasElement | null): void {
+    this.maske = maske;
+    if (!maske) return;
+    const gl = this.gl;
+    gl.activeTexture(gl.TEXTURE2);
+    this.maskeDokusu ??= gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, this.maskeDokusu);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, maske);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+    this.dokuAyari(gl.LINEAR);
+  }
+
+  private dokuAyari(kucultme: number): void {
+    const gl = this.gl;
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, kucultme);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  }
+
+  ciz(g: Gorunum, olcek: number): void {
+    if (this.kayip || this.simdiki === null) return;
+    const { gl, yer, tuval } = this;
+    const m = g.matris;
+    tuvalBoyu(tuval, g.en, g.boy, olcek);
+    gl.viewport(0, 0, tuval.width, tuval.height);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniformMatrix3fv(yer.M, false, [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]]);
+    gl.uniform2f(yer.C, (2 * g.cx) / g.en - 1, 1 - (2 * g.cy) / g.boy);
+    gl.uniform2f(yer.R, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
+    gl.uniform1f(yer.gecis, g.gecis);
+    gl.uniform1f(yer.sec, g.secim);
+    const simdi = this.dokular.get(this.simdiki)!;
+    const once = this.onceki === null ? simdi : (this.dokular.get(this.onceki) ?? simdi);
+    [simdi, once, this.maskeDokusu ?? simdi].forEach((doku, i) => {
+      gl.activeTexture(gl.TEXTURE0 + i);
+      gl.bindTexture(gl.TEXTURE_2D, doku);
+    });
+    gl.drawElements(gl.TRIANGLES, this.ucgenSayisi, gl.UNSIGNED_SHORT, 0);
+  }
+}

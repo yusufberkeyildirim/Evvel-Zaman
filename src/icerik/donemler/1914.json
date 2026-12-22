@@ -1,0 +1,616 @@
+{
+  "yil": 1914,
+  "kisaAd": "I. Dünya Savaşı",
+  "baslik": "Dünya savaşa giriyor",
+  "cag": "Yakın Çağ",
+  "metin": [
+    "Avrupa’nın büyük devletleri iki karşıt ittifakta toplanmış durumda. Sömürgeleriyle birlikte dünyanın büyük bölümünü yönetiyorlar. Saraybosna’daki bir suikast, birkaç hafta içinde bu ittifakları savaşa sürüklüyor.",
+    "Hızlı biteceği sanılan savaş, batıda siperlere saplanıyor. Makineli tüfek, ağır top ve zehirli gaz daha önce görülmemiş kayıplara yol açıyor. Osmanlı Devleti yılın sonbaharında Almanya’nın yanında savaşa giriyor.",
+    "Dört yılın sonunda Osmanlı, Avusturya-Macaristan, Alman ve Rus imparatorlukları yıkılacak. Bugünkü Orta Doğu ve Doğu Avrupa’nın sınırları büyük ölçüde bu savaşın ardından çizilecek."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "28 Haziran 1914",
+      "metin": "Arşidük Franz Ferdinand Saraybosna’da öldürüldü"
+    },
+    {
+      "tarih": "Ağustos 1914",
+      "metin": "Panama Kanalı açıldı"
+    },
+    {
+      "tarih": "1915",
+      "metin": "Osmanlı Ermenileri tehcir edildi, yüz binlerce insan öldü. Tarihçilerin çoğu ve birçok devlet bunu soykırım olarak niteler, Türkiye bu nitelemeyi reddeder"
+    },
+    {
+      "tarih": "1917",
+      "metin": "Rusya’da iki devrim oldu, Bolşevikler yönetimi aldı"
+    },
+    {
+      "tarih": "11 Kasım 1918",
+      "metin": "Almanya ateşkes imzaladı, savaş sona erdi"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "1914-0",
+      "ad": "Tannenberg Savaşı",
+      "tarih": "Ağustos 1914",
+      "yerAdi": "Doğu Prusya, bugünkü Polonya",
+      "konum": [20.2, 53.5],
+      "taraflar": {
+        "a": {
+          "ad": "Almanya",
+          "haritadakiAdlar": ["Alman İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Rusya",
+          "haritadakiAdlar": ["Rus İmparatorluğu"]
+        }
+      },
+      "sonuc": "Alman zaferi",
+      "neOldu": "Alman ordusu demiryolunu kullanarak hızla yer değiştirdi ve Rus 2. Ordusu’nu kuşattı.",
+      "nedenOnemli": "Rusya’nın Almanya’ya ilerleyişi durdu. Hindenburg ve Ludendorff ün kazandı.",
+      "devletler": ["Alman İmparatorluğu", "Rus İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "17–20 Ağustos 1914",
+          "ad": "İki Rus ordusu ilerliyor",
+          "metin": "1. Ordu doğudan, 2. Ordu güneyden Doğu Prusya’ya girdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [23.2, 54.6],
+              "son": [21.8, 54.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [21, 52.7],
+              "son": [20.5, 53.4],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Königsberg",
+              "konum": [20.5, 54.7]
+            }
+          ]
+        },
+        {
+          "tarih": "21–26 Ağustos 1914",
+          "ad": "Trenlerle yer değiştirme",
+          "metin": "Almanlar doğudaki birliklerin çoğunu güneydeki orduya karşı taşıdı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [21.3, 54.5],
+              "son": [20.7, 53.8],
+              "kavis": -0.25
+            },
+            {
+              "taraf": "a",
+              "bas": [20.5, 54.6],
+              "son": [19.7, 53.5],
+              "kavis": 0.3
+            }
+          ],
+          "yerler": []
+        },
+        {
+          "tarih": "26–30 Ağustos 1914",
+          "ad": "Kuşatma",
+          "metin": "2. Ordu iki yandan sarıldı, on binlerce asker esir düştü. Komutan Samsonov canına kıydı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [19.7, 53.45],
+              "son": [20.4, 53.35],
+              "kavis": 0.3
+            },
+            {
+              "taraf": "a",
+              "bas": [20.9, 53.8],
+              "son": [20.7, 53.4],
+              "kavis": -0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tannenberg",
+              "konum": [20.2, 53.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1914-1",
+      "ad": "Birinci Marne Savaşı",
+      "tarih": "Eylül 1914",
+      "yerAdi": "Paris’in doğusu",
+      "konum": [3.4, 48.95],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa ve Britanya",
+          "haritadakiAdlar": ["Fransa", "Birleşik Krallık"]
+        },
+        "b": {
+          "ad": "Almanya",
+          "haritadakiAdlar": ["Alman İmparatorluğu"]
+        }
+      },
+      "sonuc": "Müttefik zaferi",
+      "neOldu": "Paris’e yaklaşan Alman orduları arasında açılan boşluğa saldıran müttefikler, Almanları geri çekilmeye zorladı.",
+      "nedenOnemli": "Kısa savaş planı çöktü ve batı cephesinde siper savaşı başladı.",
+      "devletler": ["Fransa", "Birleşik Krallık", "Alman İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Ağustos 1914",
+          "ad": "Belçika üzerinden saldırı",
+          "metin": "Alman orduları Belçika’dan geçip Paris’in kuzeydoğusuna indi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [6.1, 50.75],
+              "son": [4.3, 50.75],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [4.2, 50.6],
+              "son": [3.1, 49.2],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Liège",
+              "konum": [5.57, 50.63]
+            }
+          ]
+        },
+        {
+          "tarih": "5–9 Eylül 1914",
+          "ad": "Karşı saldırı",
+          "metin": "Paris’ten çıkan birlikler yandan vurdu. Britanyalılar iki Alman ordusunun arasındaki boşluğa girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [2.45, 48.9],
+              "son": [2.95, 49.05],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [3, 48.65],
+              "son": [3.3, 48.95],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Paris",
+              "konum": [2.35, 48.86]
+            },
+            {
+              "ad": "Marne",
+              "konum": [3.4, 48.95]
+            }
+          ]
+        },
+        {
+          "tarih": "9–14 Eylül 1914",
+          "ad": "Siperler",
+          "metin": "Almanlar Aisne Nehri’ne çekildi ve kazıldı. Batı cephesi yıllarca neredeyse yerinde kaldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [3.3, 49],
+              "son": [3.4, 49.4],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Aisne",
+              "konum": [3.4, 49.42]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1914-2",
+      "ad": "Sarıkamış Harekâtı",
+      "tarih": "Aralık 1914–Ocak 1915",
+      "yerAdi": "Sarıkamış, Kars",
+      "konum": [42.57, 40.33],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlı 3. Ordusu, Enver Paşa",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Rusya",
+          "haritadakiAdlar": ["Rus İmparatorluğu"]
+        }
+      },
+      "sonuc": "Rus zaferi",
+      "neOldu": "Osmanlı birlikleri ağır kış koşullarında dağları aşarak Rusları kuşatmaya çalıştı. Kayıpların büyük bölümü soğuk ve hastalıktan oldu.",
+      "nedenOnemli": "Doğu cephesi Rus ilerleyişine açıldı. Kayıp sayısı için verilen rakamlar kaynaklara göre çok değişir.",
+      "devletler": ["Osmanlı İmparatorluğu", "Rus İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Kasım 1914",
+          "ad": "Köprüköy",
+          "metin": "Ruslar Erzurum yönünde ilerledi, Osmanlı ordusu onları durdurdu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [42.5, 40.25],
+              "son": [41.95, 39.98],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Köprüköy",
+              "konum": [41.87, 39.97]
+            },
+            {
+              "ad": "Erzurum",
+              "konum": [41.27, 39.91]
+            }
+          ]
+        },
+        {
+          "tarih": "22–25 Aralık 1914",
+          "ad": "Dağları aşma",
+          "metin": "İki kolordu Oltu ve Bardız üzerinden kuzeyden dolandı. Dağlarda dondurucu soğuk vardı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [41.5, 40.15],
+              "son": [42, 40.55],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [42.05, 40.55],
+              "son": [42.5, 40.37],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Oltu",
+              "konum": [41.99, 40.55]
+            },
+            {
+              "ad": "Sarıkamış",
+              "konum": [42.57, 40.33]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak 1915",
+          "ad": "Geri çekiliş",
+          "metin": "Sarıkamış alınamadı. Ruslar karşı saldırıya geçti, ordunun büyük bölümü yok oldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [43.1, 40.6],
+              "son": [42.65, 40.37],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [42.4, 40.28],
+              "son": [41.5, 39.95],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kars",
+              "konum": [43.1, 40.6]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1914-3",
+      "ad": "Çanakkale Savaşı",
+      "tarih": "1915–1916",
+      "yerAdi": "Gelibolu Yarımadası",
+      "konum": [26.28, 40.23],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlı Devleti ve Almanya",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu", "Alman İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Britanya, Fransa, Avustralya ve Yeni Zelanda",
+          "haritadakiAdlar": ["Birleşik Krallık", "Fransa", "Avustralya"]
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Boğaz’ı gemilerle geçemeyen müttefikler Nisan 1915’te karaya asker çıkardı. Sekiz ay süren siper savaşından sonra yarımadayı boşalttılar.",
+      "nedenOnemli": "İstanbul yolu kapalı kaldı. Mustafa Kemal burada tanındı. Savaş Türkiye, Avustralya ve Yeni Zelanda’nın ulusal belleğinde önemli bir yer tutar.",
+      "devletler": ["Osmanlı İmparatorluğu", "Birleşik Krallık", "Fransa", "Avustralya"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "18 Mart 1915",
+          "ad": "Boğaz’a deniz saldırısı",
+          "metin": "Birleşik donanma Boğaz’ı zorladı. Mayınlar ve toplar üç zırhlıyı batırdı, saldırı durdu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [25.7, 39.95],
+              "son": [26.33, 40.08],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Çanakkale",
+              "konum": [26.41, 40.15]
+            }
+          ]
+        },
+        {
+          "tarih": "25 Nisan 1915",
+          "ad": "Kara çıkarması",
+          "metin": "Britanyalılar Seddülbahir’e, Anzaklar Arıburnu’na çıktı. Fransızlar Kumkale’ye bir oyalama çıkarması yaptı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [25.8, 40.02],
+              "son": [26.17, 40.05],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [25.8, 40.25],
+              "son": [26.26, 40.24],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Seddülbahir",
+              "konum": [26.19, 40.04]
+            },
+            {
+              "ad": "Arıburnu",
+              "konum": [26.28, 40.24]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos 1915",
+          "ad": "Anafartalar",
+          "metin": "Suvla’ya yeni birlikler çıktı. Mustafa Kemal’in yönettiği karşı saldırılar ilerleyişi durdurdu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [25.9, 40.4],
+              "son": [26.23, 40.31],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [26.5, 40.3],
+              "son": [26.31, 40.28],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Anafartalar",
+              "konum": [26.33, 40.3]
+            }
+          ]
+        },
+        {
+          "tarih": "Aralık 1915–Ocak 1916",
+          "ad": "Boşaltma",
+          "metin": "Müttefikler yarımadadan gizlice çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [26.2, 40.28],
+              "son": [25.75, 40.4],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "b",
+              "bas": [26.15, 40.05],
+              "son": [25.75, 39.95],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1914-4",
+      "ad": "Verdun Savaşı",
+      "tarih": "Şubat–Aralık 1916",
+      "yerAdi": "Kuzeydoğu Fransa",
+      "konum": [5.38, 49.16],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa",
+          "haritadakiAdlar": ["Fransa"]
+        },
+        "b": {
+          "ad": "Almanya",
+          "haritadakiAdlar": ["Alman İmparatorluğu"]
+        }
+      },
+      "sonuc": "Fransız savunması başarılı",
+      "neOldu": "On ay süren savaşta iki taraf yüz binlerce kayıp verdi, cephe ise neredeyse hiç değişmedi.",
+      "nedenOnemli": "Yıpratma savaşının simgesi oldu.",
+      "devletler": ["Fransa", "Alman İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "21 Şubat 1916",
+          "ad": "Alman saldırısı",
+          "metin": "Yoğun top ateşinin ardından Almanlar Meuse’ün doğu yakasında ilerledi ve Douaumont’u aldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [5.5, 49.36],
+              "son": [5.43, 49.23],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Douaumont",
+              "konum": [5.44, 49.22]
+            },
+            {
+              "ad": "Verdun",
+              "konum": [5.38, 49.16]
+            }
+          ]
+        },
+        {
+          "tarih": "Mart–Temmuz 1916",
+          "ad": "İki yakada çarpışma",
+          "metin": "Fransa birlikleri sırayla cepheye sürdü. İkmal tek yoldan, sonradan Kutsal Yol denen yoldan geldi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [5.2, 49.33],
+              "son": [5.25, 49.22],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [5.16, 48.78],
+              "son": [5.35, 49.13],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bar-le-Duc",
+              "konum": [5.16, 48.77]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim–Aralık 1916",
+          "ad": "Fransızlar geri alıyor",
+          "metin": "Kaleler geri alındı. Cephe başladığı yere yakın bir çizgide kaldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [5.39, 49.17],
+              "son": [5.45, 49.27],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "1914-5",
+      "ad": "Kut Kuşatması",
+      "tarih": "Aralık 1915–Nisan 1916",
+      "yerAdi": "Kutü’l-Amâre, Irak",
+      "konum": [45.82, 32.51],
+      "taraflar": {
+        "a": {
+          "ad": "Osmanlı Devleti",
+          "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Britanya ve Hindistan birlikleri",
+          "haritadakiAdlar": ["Birleşik Krallık", "Britanya Hindistanı"]
+        }
+      },
+      "sonuc": "Osmanlı zaferi",
+      "neOldu": "Bağdat’a ilerlerken geri çekilen Britanya ordusu Kut’ta kuşatıldı. Yiyeceği biten yaklaşık 13 bin asker teslim oldu.",
+      "nedenOnemli": "Britanya’nın savaştaki en ağır yenilgilerinden biriydi. Bağdat ertesi yıl Britanya’nın eline geçti.",
+      "devletler": ["Osmanlı İmparatorluğu", "Birleşik Krallık", "Britanya Hindistanı"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "Kasım 1915",
+          "ad": "Selmanpak",
+          "metin": "General Townshend Dicle boyunca Bağdat’a yürüdü, Selmanpak’ta durduruldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [47.8, 30.5],
+              "son": [44.75, 33],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Basra",
+              "konum": [47.8, 30.5]
+            },
+            {
+              "ad": "Selmanpak",
+              "konum": [44.58, 33.09]
+            }
+          ]
+        },
+        {
+          "tarih": "Aralık 1915",
+          "ad": "Kut’ta kuşatma",
+          "metin": "Britanyalılar Kut’a çekildi. Osmanlı birlikleri kasabayı çevirdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [44.7, 33],
+              "son": [45.75, 32.56],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [44.5, 33.3],
+              "son": [45.75, 32.62],
+              "kavis": -0.3
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kut",
+              "konum": [45.82, 32.51]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak–Nisan 1916",
+          "ad": "Yardım ulaşamıyor",
+          "metin": "Güneyden gelen yardım birlikleri nehir boyunda durduruldu. Kut 29 Nisan’da teslim oldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [47.1, 31.6],
+              "son": [46.15, 32.45],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    }
+  ]
+}

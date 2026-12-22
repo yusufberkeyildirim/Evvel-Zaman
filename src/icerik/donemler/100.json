@@ -1,0 +1,441 @@
+{
+  "yil": 100,
+  "kisaAd": "Roma ve Han",
+  "baslik": "Roma ve Han dünyası",
+  "cag": "İlk Çağ",
+  "metin": [
+    "Avrasya’nın iki ucunda iki büyük devlet var. Batıda Roma, Akdeniz’in bütün kıyılarını yönetiyor. Doğuda Han İmparatorluğu, Çin’i merkezî bir memur düzeniyle bir arada tutuyor.",
+    "İkisinin arasında Partlar ve Kuşanlar yer alıyor. İpek, cam, baharat ve fikirler bu devletlerin topraklarından geçiyor. Roma ile Han birbirinin varlığını biliyor, ama düzenli bir ilişki kuramıyor.",
+    "Roma’da 98’de başa geçen Traianus genişleme siyasetine dönüyor. Kısa süre içinde Tuna’nın ötesine, ardından Mezopotamya’ya sefer yapılacak."
+  ],
+  "gelismeler": [
+    {
+      "tarih": "79",
+      "metin": "Vezüv Yanardağı patladı, Pompeii ve Herculaneum gömüldü"
+    },
+    {
+      "tarih": "97",
+      "metin": "Han elçisi Gan Ying, Roma’ya ulaşmak için yola çıktı ama varamadı"
+    },
+    {
+      "tarih": "105",
+      "metin": "Çin’de Cai Lun, geliştirdiği kâğıt yapım yöntemini saraya sundu"
+    },
+    {
+      "tarih": "117",
+      "metin": "Roma İmparatorluğu en geniş sınırlarına ulaştı"
+    }
+  ],
+  "savaslar": [
+    {
+      "id": "100-0",
+      "ad": "Kudüs Kuşatması",
+      "tarih": "70",
+      "yerAdi": "Kudüs",
+      "konum": [35.23, 31.78],
+      "taraflar": {
+        "a": {
+          "ad": "Roma",
+          "haritadakiAdlar": ["Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Yahudi isyancılar",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Roma zaferi",
+      "neOldu": "Yahudiye’de 66’da başlayan ayaklanma sırasında Titus’un ordusu şehri aylarca kuşattı. Şehir alındı ve İkinci Tapınak yıkıldı.",
+      "nedenOnemli": "Yahudi dinî yaşamının merkezi tapınaktan sinagoglara ve bilginlere kaydı.",
+      "devletler": ["Roma İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "67",
+          "ad": "Celile’den başlayan sefer",
+          "metin": "Vespasianus ayaklanmayı bastırmak için kuzeydeki Celile’den ilerledi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [35.07, 32.92],
+              "son": [35.3, 32.7],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Akka",
+              "konum": [35.07, 32.92]
+            }
+          ]
+        },
+        {
+          "tarih": "69",
+          "ad": "Vespasianus imparator oluyor",
+          "metin": "Roma’daki taht kavgasını kazanan Vespasianus kuşatmayı oğlu Titus’a bıraktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [34.9, 32.5],
+              "son": [35.1, 31.95],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Caesarea",
+              "konum": [34.89, 32.5]
+            }
+          ]
+        },
+        {
+          "tarih": "70",
+          "ad": "Kudüs kuşatılıyor",
+          "metin": "Titus’un lejyonları surları aşama aşama geçti. Tapınak yandı, şehir alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [35, 32.05],
+              "son": [35.21, 31.82],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [35.42, 31.86],
+              "son": [35.27, 31.79],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kudüs",
+              "konum": [35.23, 31.78]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "100-1",
+      "ad": "Mons Graupius Savaşı",
+      "tarih": "83 ya da 84",
+      "yerAdi": "İskoçya, kesin yeri bilinmiyor",
+      "konum": [-2.6, 57.3],
+      "taraflar": {
+        "a": {
+          "ad": "Roma",
+          "haritadakiAdlar": ["Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Kaledonyalılar",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Roma kaynaklarına göre Roma zaferi",
+      "neOldu": "Vali Agricola’nın kuzey seferinin son büyük çarpışması. Ayrıntıları yalnızca damadı Tacitus’un eserinden biliyoruz.",
+      "nedenOnemli": "Tek ve taraflı bir kaynağa dayandığı için yeri, sayıları ve etkisi tartışılıyor.",
+      "devletler": ["Roma İmparatorluğu"],
+      "kesinlik": "tartismali",
+      "evreler": [
+        {
+          "tarih": "80–82",
+          "ad": "Kuzeye ilerleyiş",
+          "metin": "Agricola İskoçya’nın güneyine girdi ve Forth ile Clyde arasında kaleler kurdu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-2.7, 55],
+              "son": [-3.9, 56],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Forth–Clyde hattı",
+              "konum": [-3.9, 56]
+            }
+          ]
+        },
+        {
+          "tarih": "83 ya da 84",
+          "ad": "Son çarpışma",
+          "metin": "Donanma kıyıdan, ordu karadan ilerledi. Savaşın yeri bilinmiyor, harita bir tahmini gösterir.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-3.6, 56.2],
+              "son": [-2.7, 57.2],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [-2.6, 56],
+              "son": [-1.7, 57.3],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Olası savaş yeri",
+              "konum": [-2.6, 57.3]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "100-2",
+      "ad": "Birinci Dacia Savaşı",
+      "tarih": "101–102",
+      "yerAdi": "Tapae, bugünkü Romanya",
+      "konum": [22.72, 45.5],
+      "taraflar": {
+        "a": {
+          "ad": "Roma",
+          "haritadakiAdlar": ["Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Dacia Krallığı",
+          "haritadakiAdlar": ["Dacia"]
+        }
+      },
+      "sonuc": "Roma zaferi",
+      "neOldu": "Traianus, Kral Decebalus’un üzerine Tuna’yı geçerek yürüdü. Decebalus ağır koşullarla barış istedi ve tahtını korudu.",
+      "nedenOnemli": "Barış kısa sürdü ve üç yıl sonra ikinci savaş çıktı.",
+      "devletler": ["Roma İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "101",
+          "ad": "Tuna geçiliyor",
+          "metin": "Traianus’un ordusu gemilerden kurulan köprülerle Tuna’yı aştı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [21.2, 44.6],
+              "son": [22.6, 45.45],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Viminacium",
+              "konum": [21.22, 44.74]
+            }
+          ]
+        },
+        {
+          "tarih": "101",
+          "ad": "Tapae",
+          "metin": "Dacialılar Tapae geçidinde savaştı, kış gelince ilerleyiş durdu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [23.3, 45.65],
+              "son": [22.8, 45.52],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tapae",
+              "konum": [22.72, 45.5]
+            }
+          ]
+        },
+        {
+          "tarih": "102",
+          "ad": "Barış",
+          "metin": "Roma ordusu dağ kalelerine yaklaşınca Decebalus koşulları kabul etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [24.3, 44.5],
+              "son": [23.5, 45.4],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [22.75, 45.48],
+              "son": [23.2, 45.6],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sarmizegetusa",
+              "konum": [23.31, 45.62]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "100-3",
+      "ad": "İkinci Dacia Savaşı",
+      "tarih": "105–106",
+      "yerAdi": "Sarmizegetusa, bugünkü Romanya",
+      "konum": [23.31, 45.62],
+      "taraflar": {
+        "a": {
+          "ad": "Roma",
+          "haritadakiAdlar": ["Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Dacia Krallığı",
+          "haritadakiAdlar": ["Dacia"]
+        }
+      },
+      "sonuc": "Roma zaferi",
+      "neOldu": "Romalılar başkent Sarmizegetusa’yı aldı. Decebalus yakalanmamak için canına kıydı.",
+      "nedenOnemli": "Dacia eyalet oldu, altın madenleri Roma hazinesine geçti. Seferler Traianus Sütunu’na işlendi.",
+      "devletler": ["Roma İmparatorluğu"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "105",
+          "ad": "Decebalus barışı bozuyor",
+          "metin": "Dacialılar Roma birliklerine saldırdı. Traianus, Tuna üzerine yapılan taş ayaklı köprüyle geri döndü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [22.6, 44.5],
+              "son": [23.2, 45.3],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Traianus Köprüsü",
+              "konum": [22.67, 44.62]
+            }
+          ]
+        },
+        {
+          "tarih": "106",
+          "ad": "Başkent kuşatılıyor",
+          "metin": "Birkaç koldan gelen ordu Sarmizegetusa’yı aldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [21.5, 44.8],
+              "son": [23.1, 45.62],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [24.4, 44.5],
+              "son": [23.45, 45.55],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sarmizegetusa",
+              "konum": [23.31, 45.62]
+            }
+          ]
+        },
+        {
+          "tarih": "106",
+          "ad": "Yeni eyalet",
+          "metin": "Decebalus kaçarken canına kıydı. Dacia bir Roma eyaleti oldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [23.35, 45.7],
+              "son": [23.9, 46.6],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    },
+    {
+      "id": "100-4",
+      "ad": "Traianus’un Part Seferi",
+      "tarih": "114–117",
+      "yerAdi": "Ktesiphon, bugünkü Irak",
+      "konum": [44.58, 33.09],
+      "taraflar": {
+        "a": {
+          "ad": "Roma",
+          "haritadakiAdlar": ["Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Part İmparatorluğu",
+          "haritadakiAdlar": ["Part İmparatorluğu"]
+        }
+      },
+      "sonuc": "Roma ilerledi, toprakların çoğu geri verildi",
+      "neOldu": "Traianus Ermenistan’ı ve Mezopotamya’yı aldı, Part başkentine girdi. Ayaklanmalar başlayınca ordu çekilmeye başladı.",
+      "nedenOnemli": "Yeni imparator Hadrianus fetihlerin çoğundan vazgeçti ve sınırları savunmaya yöneldi.",
+      "devletler": ["Roma İmparatorluğu", "Part İmparatorluğu", "Ermenistan"],
+      "kesinlik": "kayitli",
+      "evreler": [
+        {
+          "tarih": "114",
+          "ad": "Ermenistan",
+          "metin": "Traianus Antakya’dan yola çıktı ve Ermenistan’ı eyalet yaptı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [36.16, 36.2],
+              "son": [41, 39.7],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Antakya",
+              "konum": [36.16, 36.2]
+            }
+          ]
+        },
+        {
+          "tarih": "115–116",
+          "ad": "Mezopotamya ve Ktesiphon",
+          "metin": "Ordu Fırat ve Dicle boyunca indi, Part başkentine girdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [38.8, 37.1],
+              "son": [44.4, 33.2],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Nisibis",
+              "konum": [41.22, 37.07]
+            },
+            {
+              "ad": "Ktesiphon",
+              "konum": [44.58, 33.09]
+            }
+          ]
+        },
+        {
+          "tarih": "116–117",
+          "ad": "Körfez ve geri çekiliş",
+          "metin": "Traianus Basra Körfezi’ne ulaştı. Ardında ayaklanmalar çıkınca ordu geri döndü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [44.7, 32.9],
+              "son": [47.6, 30.6],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [44.2, 33.6],
+              "son": [40.5, 35.5],
+              "kavis": 0.25
+            }
+          ],
+          "yerler": []
+        }
+      ]
+    }
+  ]
+}

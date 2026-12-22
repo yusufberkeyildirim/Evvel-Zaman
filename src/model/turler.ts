@@ -1,0 +1,119 @@
+// Projedeki bilgilerin biçimi. Java'daki sınıf alanları gibi düşünebilirsin:
+// src/icerik klasöründeki JSON dosyaları bu kalıplara uyar.
+
+/** [boylam, enlem] derece olarak. Doğu ve kuzey artı, batı ve güney eksi. */
+export type Konum = [boylam: number, enlem: number];
+
+/** Bilginin ne kadar kesin olduğu. */
+export type Kesinlik = 'kayitli' | 'tahmin' | 'tartismali' | 'guncel';
+
+// ---------- Savaşlar ----------
+export type TarafKodu = 'a' | 'b';
+
+export interface Taraf {
+  ad: string;
+  /** Haritada boyanacak ülkeler, o yılın haritasındaki adlarıyla. */
+  haritadakiAdlar: string[];
+}
+
+export interface Ok {
+  taraf: TarafKodu;
+  bas: Konum;
+  son: Konum;
+  /** Okun eğriliği. 0 düz, eksi değer öteki yana büker. */
+  kavis: number;
+}
+
+export interface AdliYer {
+  ad: string;
+  konum: Konum;
+}
+
+export interface Evre {
+  tarih: string;
+  ad: string;
+  metin: string;
+  oklar: Ok[];
+  yerler: AdliYer[];
+}
+
+export interface Savas {
+  id: string;
+  ad: string;
+  tarih: string;
+  yerAdi: string;
+  konum: Konum;
+  taraflar: Record<TarafKodu, Taraf>;
+  sonuc: string;
+  neOldu: string;
+  nedenOnemli: string;
+  /** Savaşın hangi ülkelerin sayfasında listeleneceği. */
+  devletler: string[];
+  /** true ise dönemin genel listesinde değil, yalnızca ülkenin sayfasında görünür. */
+  yalnizUlkede?: boolean;
+  kesinlik: Kesinlik;
+  not?: string;
+  /** Evresi olmayan savaşta haritanın göstereceği alan. */
+  cerceve?: Konum[];
+  evreler: Evre[];
+}
+
+// ---------- Dönemler ----------
+export interface Olay {
+  tarih: string;
+  metin: string;
+}
+
+export interface Donem {
+  /** Milattan önceki yıllar eksi yazılır: MÖ 500 için -500. */
+  yil: number;
+  kisaAd: string;
+  baslik: string;
+  cag: string;
+  metin: string[];
+  gelismeler: Olay[];
+  savasNotu?: string;
+  savaslar: Savas[];
+}
+
+// ---------- Ülke yazıları ----------
+export interface Satir {
+  ad: string;
+  deger: string;
+  not?: string;
+  kaynak?: string;
+  kesinlik?: Kesinlik;
+}
+
+/** Bir sekme, alt alta dizilen bloklardan oluşur. "tur" alanı bloğun nasıl çizileceğini söyler. */
+export type Blok =
+  | { tur: 'metin'; baslik?: string; paragraflar: string[] }
+  | { tur: 'rakam' | 'satir' | 'guc'; baslik?: string; satirlar: Satir[] }
+  | { tur: 'cubuk'; baslik?: string; kaynak: string; cubuklar: { ad: string; deger: number; yazi: string }[] }
+  | { tur: 'olay'; baslik?: string; olaylar: Olay[] };
+
+export interface Kaynak {
+  ad: string;
+  not: string;
+  /** Bilgi bu kaynakla karşılaştırıldı mı? */
+  karsilastirildi: boolean;
+}
+
+export interface UlkeYazisi {
+  yil: number;
+  /** Ülkenin o yılın haritasındaki adı. */
+  ad: string;
+  altBaslik: string;
+  konum: Konum;
+  baskent: AdliYer;
+  sekmeler: Partial<Record<string, Blok[]>>;
+  kaynaklar: Kaynak[];
+}
+
+// ---------- Haritadaki adlar ----------
+export interface HaritaYeri extends AdliYer {
+  /** Küçük olan daha uzaktan görünür. */
+  onem: number;
+  ilkYil: number;
+  sonYil: number;
+}
