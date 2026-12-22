@@ -15,8 +15,13 @@ export class DonemOzeti {
   /** Dönemin genel listesindeki savaş sayısı. "yalnizUlkede" işaretli olanlar sayılmaz. */
   savasSayisi(): number {
     // İpucu: this.donem.savaslar bir dizi. for ile dolaşıp sayabilirsin.
-    throw new Error('savasSayisi henüz yazılmadı');
-  }
+    let sayi = 0;
+    for (const s of this.donem.savaslar){
+      if(!s.yalnizUlkede) sayi++;
+      //s.yalnizUlkede doğru değilse sayi'yi bir artır
+    }
+    return sayi;
+  } 
 
   /**
    * Dönemin yüzyılı: 1530 için "16. yüzyıl", 100 için "1. yüzyıl", -500 için "MÖ 5. yüzyıl".
