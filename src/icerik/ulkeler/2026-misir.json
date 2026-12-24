@@ -1,0 +1,362 @@
+{
+  "yil": 2026,
+  "ad": "Mısır",
+  "altBaslik": "Cumhuriyet, 1953’ten bugüne",
+  "konum": [31.24, 30.04],
+  "baskent": {
+    "ad": "Kahire",
+    "konum": [31.24, 30.04]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mısır, Afrika’nın kuzeydoğu köşesinde, Sina Yarımadası’yla Asya’ya da uzanan bir cumhuriyet. Ülkenin neredeyse tamamı çöl. İnsanların çok büyük bölümü Nil’in kıyısında ve deltasında yaşıyor.",
+          "Ülke 1922’de Britanya’dan bağımsızlığını kazandı, ama Britanya’nın etkisi sürdü. 1952’de subaylar yönetimi devirdi, ertesi yıl cumhuriyet ilan edildi. Cumhurbaşkanı Nâsır 1956’da Süveyş Kanalı’nı millîleştirdi.",
+          "2011’deki kitlesel protestolar Hüsnü Mübarek’in uzun yönetimini bitirdi. 2013’te ordu, seçilmiş cumhurbaşkanı Muhammed Mursi’yi görevden aldı. Bugünkü anayasa 2014’te kabul edildi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, Eylül 2026",
+            "deger": "109,5 milyon",
+            "not": "Yurt dışında yaşayanlar sayılmaz",
+            "kaynak": "CAPMAS",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 2024/25 mali yılı",
+            "deger": "%4,4",
+            "kaynak": "Planlama Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%6,3",
+            "kaynak": "CAPMAS",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kahire",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1922",
+            "metin": "Britanya, Mısır’ın bağımsızlığını tanıdı"
+          },
+          {
+            "tarih": "1953",
+            "metin": "Krallık kaldırıldı, cumhuriyet ilan edildi"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Süveyş Kanalı millîleştirildi, kriz savaşa dönüştü"
+          },
+          {
+            "tarih": "1979",
+            "metin": "İsrail ile barış antlaşması imzalandı"
+          },
+          {
+            "tarih": "2011",
+            "metin": "Protestoların ardından Mübarek görevi bıraktı"
+          },
+          {
+            "tarih": "2014",
+            "metin": "Bugünkü anayasa halk oylamasıyla kabul edildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mısır’da en güçlü makam cumhurbaşkanlığı. 2019’daki anayasa değişikliği görev süresini dört yıldan altı yıla çıkardı, ikinci bir meclis kurdu ve cumhurbaşkanının yüksek yargıya atama yetkilerini genişletti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Cumhurbaşkanı",
+            "not": "Halk seçer, görev süresi altı yıl"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Temsilciler Meclisi ve Senato",
+            "not": "Meclis 596, Senato 300 üyeli. Bazı üyeleri cumhurbaşkanı atar"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Mahkemeler",
+            "not": "Yasaları Yüksek Anayasa Mahkemesi denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "İdari yapı",
+            "deger": "27 il",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadın temsili",
+            "deger": "Meclisin en az dörtte biri",
+            "not": "2019 değişikliğiyle anayasaya girdi",
+            "kaynak": "TIMEP",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Senato",
+            "deger": "200 seçilmiş, 100 atanmış üye",
+            "not": "Atananları cumhurbaşkanı belirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "2013’teki yönetim değişikliği",
+            "deger": "Darbe mi, halk hareketi mi?",
+            "not": "Mursi’nin yanındakiler olayı askerî darbe sayar. Karşıtları, ordunun kitlesel protestolara yanıt verdiğini söyler. Afrika Birliği o dönem Mısır’ın üyeliğini askıya aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "2019 anayasa değişikliği",
+            "deger": "Yargının bağımsızlığı",
+            "not": "Araştırma kuruluşu TIMEP, cumhurbaşkanının atama yetkilerinin yargı bağımsızlığına ciddi zarar verdiğini savunur",
+            "kaynak": "TIMEP",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mısır’ın döviz geliri büyük ölçüde yurt dışında çalışanların gönderdiği paraya, turizme, ihracata ve Süveyş Kanalı’na dayanıyor. Kanal gelirleri 2024/25’te bir önceki yıla göre neredeyse yarıya indi.",
+          "Ülke dışarıya sattığından çok daha fazlasını satın alıyor. Tarım hâlâ en çok insanın çalıştığı alan."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yurt dışından gönderilen para, 2024/25",
+            "deger": "36,5 milyar $",
+            "kaynak": "Mısır Merkez Bankası",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Turizm geliri, 2024/25",
+            "deger": "16,7 milyar $",
+            "kaynak": "Mısır Merkez Bankası",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Süveyş Kanalı geliri, 2024/25",
+            "deger": "3,6 milyar $",
+            "not": "Bir yıl önce 6,6 milyar dolardı",
+            "kaynak": "Mısır Merkez Bankası",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çalışan sayısı, 2025",
+            "deger": "32 milyon",
+            "kaynak": "CAPMAS",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok insanın çalıştığı alanlar, 2024",
+        "kaynak": "CAPMAS",
+        "cubuklar": [
+          {
+            "ad": "Tarım ve balıkçılık",
+            "deger": 18.7,
+            "yazi": "%18,7"
+          },
+          {
+            "ad": "Ticaret",
+            "deger": 15.5,
+            "yazi": "%15,5"
+          },
+          {
+            "ad": "İnşaat",
+            "deger": 13.5,
+            "yazi": "%13,5"
+          },
+          {
+            "ad": "İmalat sanayisi",
+            "deger": 13.2,
+            "yazi": "%13,2"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mısır nüfusu hızla artıyor. Resmî sayaç, son bir milyon kişinin yalnızca 262 günde eklendiğini gösteriyor. İşsizlik kadınlar arasında erkeklere göre çok daha yüksek: 2025’te şehirlerde kadınlarda %22,5, erkeklerde %5,9."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En kalabalık beş il, 2026",
+        "kaynak": "CAPMAS",
+        "cubuklar": [
+          {
+            "ad": "Kahire",
+            "deger": 10.5,
+            "yazi": "10,5 milyon"
+          },
+          {
+            "ad": "Gize",
+            "deger": 9.9,
+            "yazi": "9,9 milyon"
+          },
+          {
+            "ad": "Şarkiye",
+            "deger": 8.2,
+            "yazi": "8,2 milyon"
+          },
+          {
+            "ad": "Dakahliye",
+            "deger": 7.3,
+            "yazi": "7,3 milyon"
+          },
+          {
+            "ad": "Buhayre",
+            "deger": 7.2,
+            "yazi": "7,2 milyon"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Resmî dil",
+            "deger": "Arapça",
+            "not": "Günlük hayatta Mısır Arapçası konuşulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Resmî din",
+            "deger": "İslam",
+            "not": "En büyük azınlık Kıptî Hristiyanlardır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hristiyanların sayısı",
+            "deger": "5 milyon mu, 15 milyon mu?",
+            "not": "Hükûmetin tahmini yaklaşık 5 milyon Kıptî’ydi, Kıptî Ortodoks Kilisesi 15–18 milyon dedi. Sık kullanılan tahmin nüfusun yaklaşık %10’udur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nil, ülkeyi güneyden kuzeye geçip Akdeniz’e dökülüyor. Vadinin batısında Libya Çölü, doğusunda Kızıldeniz’e kadar uzanan Doğu Çölü var. Süveyş Kanalı Akdeniz ile Kızıldeniz’i birleştiriyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "1.010.408 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Katerina Dağı",
+            "deger": "2.642 m",
+            "not": "Bazı kaynaklar 2.629 m verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En alçak nokta, Kattara Çöküntüsü",
+            "deger": "Deniz seviyesinin 133 m altı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfusun yaşadığı alan",
+            "deger": "Toprakların yaklaşık %5,5’i",
+            "not": "Nüfusun yaklaşık %99’u burada yaşar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "CAPMAS, Mısır istatistik kurumu",
+      "not": "Nüfus sayacı 19 Eylül 2026, iş gücü 2024 ve 2025. Egypt Today ile Devlet Enformasyon Servisi’nin (sis.gov.eg) aktardığı rakamlar",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Mısır Planlama Bakanlığı, GDP Note 2024/25",
+      "not": "Belgeden okundu, mped.gov.eg",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Mısır Merkez Bankası, 2024/25 ödemeler dengesi",
+      "not": "Daily News Egypt haberinden aktarıldı, 11 Ekim 2025",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "TIMEP, 2019 anayasa değişiklikleri özeti",
+      "not": "timep.org, 17 Nisan 2019",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): Egypt, Geography of Egypt, Demographics of Egypt, Senate, 2013 coup d’état",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "karsilastirildi": true
+    }
+  ]
+}

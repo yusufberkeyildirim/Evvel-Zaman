@@ -38,6 +38,21 @@ it('ülke yazılarının adı o yılın haritasında var', () => {
   for (const u of ulkeYazilari) expect(haritadakiAdlar.get(u.yil)?.has(u.ad), `${u.yil} ${u.ad}`).toBe(true);
 });
 
+it('ülke yazılarında her sekme dolu, her bilginin kaynağı var', () => {
+  for (const u of ulkeYazilari) {
+    const yer = `${u.yil} ${u.ad}`;
+    expect(Object.keys(u.sekmeler), yer).toEqual(['Özet', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya']);
+    expect(u.kaynaklar.length, yer).toBeGreaterThan(0);
+    for (const blok of Object.values(u.sekmeler).flatMap((bloklar) => bloklar ?? [])) {
+      if (blok.tur !== 'rakam' && blok.tur !== 'satir') continue;
+      expect(
+        blok.satirlar.filter((s) => !s.kaynak || !s.kesinlik).map((s) => s.ad),
+        yer
+      ).toEqual([]);
+    }
+  }
+});
+
 it('tarihî yerlerin yılları ve koordinatları doğru', () => {
   for (const y of [...tarihiYerler.sehirler, ...tarihiYerler.bolgeler]) {
     expect(y.ilkYil, y.ad).toBeLessThanOrEqual(y.sonYil);

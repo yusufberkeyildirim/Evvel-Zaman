@@ -10,7 +10,7 @@ Evvel Zaman, dünya tarihini **döndürülebilen bir küre** üzerinde anlatan b
 
 Kurulum ve hesap gerektirmez, tarayıcıda çalışır.
 
-> 🚧 Proje geliştirme aşamasında. Tarih yazıları henüz kaynaklarla karşılaştırılmadı.
+> 🚧 Proje geliştirme aşamasında. Bugünkü Mısır, İtalya, Çin ve Fransa sayfaları kaynaklarla karşılaştırıldı, eski dönem yazılarının çoğu henüz karşılaştırılmadı.
 
 ---
 
@@ -121,10 +121,10 @@ npm run dev
 
 ## ⚠️ Bilinen Sınırlar
 
-- Tarih yazıları ve savaş evreleri henüz kaynaklardan kontrol edilmedi.
+- Eski dönem yazılarının çoğu ve savaş evreleri henüz kaynaklardan kontrol edilmedi.
 - Eski sınırlar yaklaşıktır. Örneğin 1530 haritası Bağdat'ı Osmanlı'da gösteriyor, oysa şehir 1534'te alındı.
 - Oklar hareketin yönünü anlatır, birliklerin kesin yolunu göstermez.
-- Ayrıntılı ülke sayfası şimdilik üç tane: bugünkü Türkiye, 1530'da Osmanlı ve MS 100'de Roma.
+- Ayrıntılı ülke sayfası şimdilik yedi tane: bugünkü Türkiye, Mısır, İtalya, Çin ve Fransa, 1530'da Osmanlı ve MS 100'de Roma.
 
 ---
 
