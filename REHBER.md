@@ -35,6 +35,7 @@ src/
     yerler.json                 haritadaki tarihî şehir ve bölge adları
   model/             bilgilerin biçimi (turler.ts) ve onları okuyan fonksiyonlar (depo.ts)
   arayuz/            zaman şeridi, arama, sağdaki sayfa ve hepsini bağlayan uygulama.ts
+                     (telefonda alttan açılan sayfa: altSayfa.ts)
   kure/              dönen küre, sınırlar, adlar, savaş okları
 public/veri/         hazır harita resimleri ve sınırlar
 test/                denemeler

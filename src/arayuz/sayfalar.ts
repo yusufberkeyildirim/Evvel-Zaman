@@ -40,7 +40,8 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
     .map((s) => `<button type="button" data-sekme="${s}" aria-pressed="${s === sekme}">${s}</button>`)
     .join('');
   return `<div class="bas">
-      <div class="yol">${ustYol(durum, !!savas)}</div>
+      <button type="button" class="tutamak" data-git="boy" aria-label="Sayfayı büyüt ya da küçült"></button>
+      <div class="yol${savas ? '' : ' sade'}">${ustYol(durum, !!savas)}</div>
       <h2>${temiz(baslik)}</h2><p>${temiz(altBaslik)}</p><div class="sekme">${sekmeDugmeleri}</div>
     </div><div class="govde">${govde}</div>`;
 }

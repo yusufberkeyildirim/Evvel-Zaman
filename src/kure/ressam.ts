@@ -4,6 +4,9 @@
 export type Renk = [r: number, g: number, b: number];
 export const ZEMIN: Renk = [43, 31, 24];
 
+/** Telefon ve tablet: ekran kartı daha zayıf, bellek daha az. */
+export const DOKUNMATIK = matchMedia('(pointer: coarse)').matches;
+
 /** Kürenin o anki görünüşü. */
 export interface Gorunum {
   matris: number[];
@@ -18,6 +21,8 @@ export interface Gorunum {
   gecis: number;
   /** Seçili ülkenin boyasının belirginliği, 0 ile 1 arası. */
   secim: number;
+  /** Alttan bu kadarı bilgi sayfasının arkasında kalır, çizilmesi gerekmez. */
+  gizliAlt: number;
 }
 
 export interface Ressam {
@@ -27,7 +32,7 @@ export interface Ressam {
   /** Hazırlanmış yılı gösterir. Yumuşak geçiş yapılacaksa true döner. */
   goster(yil: number): boolean;
   /** Seçili ülkelerin renklerini taşıyan düz harita, null ise seçim kalkar. */
-  maskeKoy(maske: HTMLCanvasElement | null): void;
+  maskeKoy(maske: ImageData | null): void;
   /** olcek: tuvalin çözünürlüğü. Düşükse daha hızlı, daha bulanık. */
   ciz(gorunum: Gorunum, olcek: number): void;
 }

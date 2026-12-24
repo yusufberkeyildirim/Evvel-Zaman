@@ -24,8 +24,8 @@ export function icinde(halka: number[], x: number, y: number): boolean {
   return ic;
 }
 
-/** Verilen noktaların hepsini gösteren bakışı bulur. */
-export function sigdir(noktalar: Konum[], enCok = 10): Bakis {
+/** Verilen noktaların hepsini gösteren bakışı bulur. enDar: gösterilecek en küçük alan (küre yarıçapına oranı). */
+export function sigdir(noktalar: Konum[], enCok = 10, enDar = 0.01): Bakis {
   const vektorler = noktalar.map(([lon, lat]) => {
     const x = lon * RADYAN;
     const y = lat * RADYAN;
@@ -41,7 +41,7 @@ export function sigdir(noktalar: Konum[], enCok = 10): Bakis {
   return {
     lon: Math.atan2(orta[1], orta[0]) / RADYAN,
     lat: Math.asin(orta[2]) / RADYAN,
-    k: sinirla(0.62 / Math.max(0.01, ...uzaklik), 1.3, enCok)
+    k: sinirla(0.62 / Math.max(enDar, ...uzaklik), 1.3, enCok)
   };
 }
 

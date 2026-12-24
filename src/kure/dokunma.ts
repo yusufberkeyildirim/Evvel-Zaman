@@ -46,7 +46,7 @@ export function dokunmayiDinle(alan: HTMLCanvasElement, kure: Kure, tiklandi: (n
     }
     const dx = p[0] - tutus.son[0];
     const dy = p[1] - tutus.son[1];
-    if (!tutus.oynadi && Math.hypot(dx, dy) < 5) return; // elin titremesi sürükleme sayılmaz
+    if (!tutus.oynadi && Math.hypot(dx, dy) < (e.pointerType === 'touch' ? 10 : 5)) return; // elin titremesi sürükleme sayılmaz
     tutus.oynadi = true;
     tutus.son = p;
     alan.style.cursor = 'grabbing';
@@ -60,7 +60,13 @@ export function dokunmayiDinle(alan: HTMLCanvasElement, kure: Kure, tiklandi: (n
 
   alan.addEventListener('pointerup', (e) => {
     parmaklar.delete(e.pointerId);
-    if (!tutus || parmaklar.size) return;
+    const [kalan] = parmaklar.values();
+    if (tutus && kalan) {
+      // İki parmaktan biri kalktı: küre zıplamasın diye sürükleme kalan parmaktan sürer
+      tutus.son = kalan;
+      tutus.iz = [];
+    }
+    if (!tutus || kalan) return;
     const { oynadi, iz } = tutus;
     tutus = null;
     kure.tutuluyor = false;
