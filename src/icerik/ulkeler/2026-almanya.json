@@ -1,0 +1,348 @@
+{
+  "yil": 2026,
+  "ad": "Almanya",
+  "altBaslik": "Federal Cumhuriyet, 1949’dan bugüne",
+  "konum": [13.4, 52.52],
+  "baskent": {
+    "ad": "Berlin",
+    "konum": [13.4, 52.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Almanya, Avrupa’nın ortasında 16 eyaletten oluşan federal bir cumhuriyet. Çok sayıda Alman devleti 1871’de Prusya’nın önderliğinde tek imparatorlukta birleşti. Birinci Dünya Savaşı’ndaki yenilgiyle imparatorluk yıkıldı, yerine Weimar Cumhuriyeti kuruldu.",
+          "Adolf Hitler 1933’te başbakan oldu ve kısa sürede diktatörlük kurdu. Nazi Almanyası İkinci Dünya Savaşı’nı başlattı. Holokost’ta yaklaşık altı milyon Yahudi’yi, ayrıca yüz binlerce Roman ve engelliyi öldürdü.",
+          "Yenilen ülke 1949’da Batı ve Doğu diye iki devlete ayrıldı. Berlin Duvarı 1989’da yıkıldı, iki Almanya 3 Ekim 1990’da birleşti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 2025 sonu",
+            "deger": "83,5 milyon",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Millî gelir, 2025",
+            "deger": "4.530 milyar €",
+            "not": "Ağustos 2026’da güncellenen hesap",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%0,2",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Berlin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1871",
+            "metin": "Alman İmparatorluğu kuruldu"
+          },
+          {
+            "tarih": "1919",
+            "metin": "Weimar Anayasası kabul edildi"
+          },
+          {
+            "tarih": "1933",
+            "metin": "Hitler başbakan oldu"
+          },
+          {
+            "tarih": "1949",
+            "metin": "Batı ve Doğu Almanya kuruldu"
+          },
+          {
+            "tarih": "1961",
+            "metin": "Berlin Duvarı yapıldı"
+          },
+          {
+            "tarih": "1990",
+            "metin": "İki Almanya birleşti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hükûmetin başında şansölye var. Onu halk değil, Federal Meclis seçiyor. Meclis bir şansölyeyi ancak yerine yenisini seçerek düşürebiliyor. Bu kural hükûmetlerin sık sık yıkılmasını önlemek için kondu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Şansölye",
+            "not": "Federal Meclis salt çoğunlukla seçer"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Federal Meclis ve Federal Konsey",
+            "not": "Meclis 630 üyeli, Konsey eyalet hükûmetlerini temsil eder"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Federal Anayasa Mahkemesi",
+            "not": "Yasaları iptal edebilir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Temsilî görev",
+            "not": "Meclisin seçtiği şansölyeyi atar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İdari yapı",
+            "deger": "16 eyalet",
+            "not": "Her eyaletin kendi meclisi ve hükûmeti var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "AfD partisi",
+            "deger": "Anayasa için tehlike mi?",
+            "not": "Parti 2025 seçiminde %20,8 oyla ikinci oldu. İç istihbarat aynı yıl partiyi aşırı sağcı ilan etti, bu karar daha sonra mahkeme süreci nedeniyle askıya alındı. Parti kararın siyasi olduğunu söylüyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Almanya, Avrupa Birliği’nin en büyük ekonomisi ve önemli bir ihracatçı. İki yıl küçülen ekonomi 2025’te çok az büyüdü. Sanayide çalışan sayısı ise azalmayı sürdürdü. 2025’te en büyük ticaret ortağı yeniden Çin oldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Mal ihracatı, 2025",
+            "deger": "1.563 milyar €",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ithalatı, 2025",
+            "deger": "1.362,5 milyar €",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%3,5",
+            "not": "Uluslararası tanıma göre, ilk tahmin",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çalışan sayısı, 2025",
+            "deger": "46 milyon",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "İnsanlar hangi alanda çalışıyor? 2025",
+        "kaynak": "Destatis",
+        "cubuklar": [
+          {
+            "ad": "Hizmet",
+            "deger": 75.9,
+            "yazi": "%75,9"
+          },
+          {
+            "ad": "Sanayi ve inşaat",
+            "deger": 22.8,
+            "yazi": "%22,8"
+          },
+          {
+            "ad": "Tarım",
+            "deger": 1.2,
+            "yazi": "%1,2"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Öne çıkan ihracat pazarları, 2025",
+        "kaynak": "Destatis",
+        "cubuklar": [
+          {
+            "ad": "ABD",
+            "deger": 146.2,
+            "yazi": "146,2 milyar €"
+          },
+          {
+            "ad": "Fransa",
+            "deger": 117.4,
+            "yazi": "117,4 milyar €"
+          },
+          {
+            "ad": "Hollanda",
+            "deger": 112.5,
+            "yazi": "112,5 milyar €"
+          },
+          {
+            "ad": "Çin",
+            "deger": 81.3,
+            "yazi": "81,3 milyar €"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Almanya’da her yıl ölenlerin sayısı doğanlardan fazla. Göç bu farkı uzun süre kapattı, ama 2025’te yetmedi ve nüfus yaklaşık 100 bin kişi azaldı. 65 yaş ve üzerindekilerin oranı 1990’da %15 iken 2025’te %23’e çıktı."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Nüfusun yaşa göre dağılımı, 2025",
+        "kaynak": "Destatis",
+        "cubuklar": [
+          {
+            "ad": "20 yaş altı",
+            "deger": 19,
+            "yazi": "%19"
+          },
+          {
+            "ad": "20–64 yaş",
+            "deger": 58,
+            "yazi": "%58"
+          },
+          {
+            "ad": "65 ve üzeri",
+            "deger": 23,
+            "yazi": "%23"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Beklenen ömür, 2023–2025",
+            "deger": "Kadınlarda 83,4, erkeklerde 78,8 yıl",
+            "kaynak": "Destatis",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadın başına çocuk, 2025",
+            "deger": "1,32",
+            "kaynak": "Destatis",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "Almanca",
+            "not": "Danca ve Sorbca gibi azınlık dilleri korunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde alçak ovalar ve deniz kıyısı, güneyde Alpler var. Ren, Tuna ve Elbe başlıca nehirler. Ülkenin dokuz komşusu var."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "Yaklaşık 357.000 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Zugspitze",
+            "deger": "2.962 m",
+            "not": "Avusturya sınırında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Ren",
+            "deger": "Almanya’da 865 km",
+            "not": "Toplam uzunluğu 1.230 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En büyük göl, Konstanz",
+            "deger": "536 km²",
+            "not": "İsviçre ve Avusturya ile paylaşılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Destatis, 2025 nüfus tahmini ve demografik değişim sayfası",
+      "not": "Ocak 2026 bülteni, destatis.de",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Destatis, Sommerüberarbeitung 2026",
+      "not": "Güncellenen 2025 millî gelir hesabı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Destatis, 2025 istihdam ve dış ticaret bültenleri",
+      "not": "Ocak ve Şubat 2026",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): Germany, Bundestag, Geography of Germany, Alternative for Germany",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "karsilastirildi": true
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "yil": 2026,
+  "ad": "Japonya",
+  "altBaslik": "Anayasal monarşi, 1947’den bugüne",
+  "konum": [139.69, 35.69],
+  "baskent": {
+    "ad": "Tokyo",
+    "konum": [139.69, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya, Doğu Asya’da 14 binden fazla adadan oluşan bir ülke. 1868’deki Meiji Restorasyonu yönetimi yeniden imparator adına topladı. Ülke kısa sürede sanayileşti ve kendisi de sömürgeci bir güce dönüştü.",
+          "Japonya 1895’te Tayvan’ı, 1910’da Kore’yi topraklarına kattı. 1937’de Çin’i işgale başladı, 1941’de Pearl Harbor’a saldırarak ABD ile savaşa girdi. ABD 1945’te Hiroşima ve Nagazaki’ye atom bombası attı, Japonya teslim oldu.",
+          "1947’de yürürlüğe giren anayasa imparatorun siyasi gücünü kaldırdı ve ülkenin savaşa başvurmasını yasakladı. Savaştan sonra Japonya hızla büyüyerek dünyanın en büyük ekonomilerinden biri oldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1 Ekim 2025",
+            "deger": "123 milyon",
+            "kaynak": "Japonya İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%1,2",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "65 yaş ve üzeri, 2025",
+            "deger": "%29,4",
+            "kaynak": "Japonya İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tokyo",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1868",
+            "metin": "Meiji Restorasyonu başladı"
+          },
+          {
+            "tarih": "1910",
+            "metin": "Kore ilhak edildi"
+          },
+          {
+            "tarih": "1945",
+            "metin": "Atom bombalarının ardından Japonya teslim oldu"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Bugünkü anayasa yürürlüğe girdi"
+          },
+          {
+            "tarih": "1952",
+            "metin": "Müttefik işgali sona erdi"
+          },
+          {
+            "tarih": "2011",
+            "metin": "Büyük deprem, tsunami ve Fukuşima nükleer kazası"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorun görevi törensel. Başbakanı parlamento seçiyor. İki meclis anlaşamazsa başbakan seçiminde ve bütçede Temsilciler Meclisi’nin sözü geçiyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Başbakan ve hükûmet",
+            "not": "Parlamento seçer"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Temsilciler Meclisi ve Danışmanlar Meclisi",
+            "not": "465 ve 248 üyeli"
+          },
+          {
+            "ad": "Devletin simgesi",
+            "deger": "İmparator",
+            "not": "Siyasi yetkisi yok"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "İdari yapı",
+            "deger": "47 il",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Danışmanlar Meclisi",
+            "deger": "Altı yıllığına seçilir",
+            "not": "Yarısı üç yılda bir yenilenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Anayasanın 9. maddesi",
+            "deger": "Ordu anayasaya yazılmalı mı?",
+            "not": "Madde savaşı reddeder. Değişiklik isteyenler Öz Savunma Kuvvetleri’nin anayasada açıkça yer almasını savunur. Karşı çıkanlar barışçı çizginin bozulacağını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ada anlaşmazlıkları",
+            "deger": "Üç komşuyla sorun",
+            "not": "Güney Kuril Adaları Rusya’nın, Liancourt Kayalıkları Güney Kore’nin denetiminde. Japonya’nın yönettiği Senkaku Adaları’nı ise Çin istiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya otomobil, makine ve elektronik üretimiyle tanınıyor. 2025’te ihracat rekor kırdı, ama ABD’ye satılan otomobillerin değeri %11,4 düştü. Devletin borcu millî gelirin iki katından fazla."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Mal ihracatı, 2025",
+            "deger": "110,4 trilyon yen",
+            "kaynak": "Japonya Maliye Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ithalatı, 2025",
+            "deger": "113,1 trilyon yen",
+            "kaynak": "Japonya Maliye Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%2,5",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "ABD’ye ihracat, 2025",
+            "deger": "20,4 trilyon yen",
+            "not": "Beş yıl sonra ilk kez azaldı",
+            "kaynak": "Japonya Maliye Bakanlığı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Millî gelir nereden geliyor? 2022",
+        "kaynak": "Vikipedi, tahmin",
+        "cubuklar": [
+          {
+            "ad": "Hizmetler",
+            "deger": 71.4,
+            "yazi": "%71,4"
+          },
+          {
+            "ad": "Sanayi",
+            "deger": 26.9,
+            "yazi": "%26,9"
+          },
+          {
+            "ad": "Tarım",
+            "deger": 1,
+            "yazi": "%1,0"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya dünyanın en yaşlı toplumlarından biri ve nüfusu hızla azalıyor. 2025’te 671 bin bebek doğdu, 1,59 milyon kişi öldü. Yabancıların sayısı ise beş yılda yaklaşık %40 artarak 3,8 milyona ulaştı."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Nüfusun yaşa göre dağılımı, 2025",
+        "kaynak": "Japonya İstatistik Bürosu",
+        "cubuklar": [
+          {
+            "ad": "0–14 yaş",
+            "deger": 10.9,
+            "yazi": "%10,9"
+          },
+          {
+            "ad": "15–64 yaş",
+            "deger": 59.8,
+            "yazi": "%59,8"
+          },
+          {
+            "ad": "65 ve üzeri",
+            "deger": 29.4,
+            "yazi": "%29,4"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Beklenen ömür, 2024",
+            "deger": "Kadınlarda 87,1, erkeklerde 81,1 yıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Japonca",
+            "not": "Ainu ve Ryukyu dilleri yok olma tehlikesinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Şinto ve Budizm",
+            "not": "Birçok kişi ikisinin geleneklerini birlikte sürdürür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin yaklaşık dörtte üçü dağlık, bu yüzden insanlar kıyıdaki dar ovalarda toplanıyor. Japonya’da yüzden fazla etkin yanardağ var ve yılda 1.500 kadar deprem kaydediliyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "Yaklaşık 378.000 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Fuji Dağı",
+            "deger": "3.776 m",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Shinano",
+            "deger": "367 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En büyük göl, Biwa",
+            "deger": "670 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Japonya İstatistik Bürosu, 2025 Nüfus Sayımı",
+      "not": "29 Eylül 2026’da açıklanan sonuçlar, stat.go.jp",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Japonya Maliye Bakanlığı, 2025 dış ticaret verisi",
+      "not": "Nippon.com haberinden aktarıldı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): Japan, Demographics, Economy, Geography, House of Councillors, Article 9",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "karsilastirildi": true
+    }
+  ]
+}

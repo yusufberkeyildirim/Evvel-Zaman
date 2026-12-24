@@ -1,0 +1,374 @@
+{
+  "yil": 2026,
+  "ad": "Hindistan",
+  "altBaslik": "Cumhuriyet, 1950’den bugüne",
+  "konum": [77.21, 28.61],
+  "baskent": {
+    "ad": "Yeni Delhi",
+    "konum": [77.21, 28.61]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan, dünyanın en kalabalık ülkesi. İndus Vadisi’nde beş bin yıla yaklaşan bir şehir geçmişi var. İngiliz Doğu Hindistan Şirketi zamanla ülkenin büyük bölümünü ele geçirdi, 1857 ayaklanmasının ardından yönetim doğrudan Britanya’ya geçti.",
+          "Mahatma Gandhi’nin öne çıktığı uzun bağımsızlık mücadelesi 1947’de sonuç verdi. Britanya Hindistanı aynı anda Hindistan ve Pakistan diye bölündü. 12–20 milyon insan yerinden oldu, ölenlerin sayısı için tahminler 200 bin ile 2 milyon arasında değişiyor.",
+          "Anayasa 1950’de yürürlüğe girdi. 1975–1977 arasındaki olağanüstü hâlde temel haklar askıya alındı. 1990’lardaki reformlar ekonomiyi dünyaya açtı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 2026",
+            "deger": "Yaklaşık 1,48 milyar",
+            "not": "Son sayım 2011’de yapıldı",
+            "kaynak": "BM",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Büyüme, 2025/26 mali yılı",
+            "deger": "%7,7",
+            "not": "Geçici hesap",
+            "kaynak": "Hindistan İstatistik Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortanca yaş, 2024",
+            "deger": "Yaklaşık 29,8",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yeni Delhi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1858",
+            "metin": "Britanya hükûmeti yönetimi doğrudan üstlendi"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Bağımsızlık ve Hindistan ile Pakistan’ın ayrılması"
+          },
+          {
+            "tarih": "1950",
+            "metin": "Anayasa yürürlüğe girdi, cumhuriyet kuruldu"
+          },
+          {
+            "tarih": "1975",
+            "metin": "Olağanüstü hâl ilan edildi, 1977’ye kadar sürdü"
+          },
+          {
+            "tarih": "2019",
+            "metin": "Cammu ve Keşmir’in özel statüsü kaldırıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan, dünyada en çok seçmenin oy kullandığı parlamenter demokrasi. Ülkeyi başbakan ve hükûmeti yönetiyor. Eyaletlerin de kendi seçilmiş meclisleri var."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Başbakan ve hükûmet",
+            "not": "Halk Meclisi’ndeki çoğunluğa dayanır"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Halk Meclisi ve Eyaletler Meclisi",
+            "not": "Halkın seçtiği 543 üye, eyaletleri temsil eden 245 sandalye"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Yüksek Mahkeme",
+            "not": "Yasaların anayasaya uygunluğunu denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Temsilî görev",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İdari yapı",
+            "deger": "28 eyalet, 8 birlik toprağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Keşmir",
+            "deger": "Kime ait?",
+            "not": "Bölgenin tamamını hem Hindistan hem Pakistan istiyor, ikisi de bir bölümünü yönetiyor. Hindistan 2019’da kendi yönettiği bölümün özel statüsünü kaldırdı. Pakistan kararı yasa dışı sayıyor, Hindistan Yüksek Mahkemesi ise 2023’te onayladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan en hızlı büyüyen büyük ekonomilerden biri. Yazılım ve başka hizmetlerin satışı neredeyse mal ihracatı kadar gelir getiriyor. Yine de çalışan her yüz kişiden 43’ü tarımda."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Mal ihracatı, 2025/26",
+            "deger": "441,7 milyar $",
+            "kaynak": "Hindistan Ticaret Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ithalatı, 2025/26",
+            "deger": "776 milyar $",
+            "kaynak": "Hindistan Ticaret Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hizmet ihracatı, 2025/26",
+            "deger": "418,3 milyar $",
+            "kaynak": "Hindistan Ticaret Bakanlığı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%3,1",
+            "not": "Şehirlerde %4,8, köylerde %2,4",
+            "kaynak": "Hindistan İstatistik Bakanlığı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "İnsanlar hangi alanda çalışıyor? 2025",
+        "kaynak": "Hindistan İstatistik Bakanlığı",
+        "cubuklar": [
+          {
+            "ad": "Tarım",
+            "deger": 43,
+            "yazi": "%43,0"
+          },
+          {
+            "ad": "Diğer hizmetler",
+            "deger": 13.1,
+            "yazi": "%13,1"
+          },
+          {
+            "ad": "Ticaret, otel, lokanta",
+            "deger": 12.9,
+            "yazi": "%12,9"
+          },
+          {
+            "ad": "İmalat",
+            "deger": 12.1,
+            "yazi": "%12,1"
+          },
+          {
+            "ad": "İnşaat",
+            "deger": 12,
+            "yazi": "%12,0"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan’da yüzlerce dil konuşuluyor. Nüfus hâlâ artıyor, ama doğurganlık kadın başına iki çocuğun altına indi. 2011’den beri sayım yapılmadığı için birçok toplumsal veri eski."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En yaygın inançlar, 2011",
+        "kaynak": "2011 Nüfus Sayımı, Vikipedi’den",
+        "cubuklar": [
+          {
+            "ad": "Hindu",
+            "deger": 79.8,
+            "yazi": "%79,8"
+          },
+          {
+            "ad": "Müslüman",
+            "deger": 14.2,
+            "yazi": "%14,2"
+          },
+          {
+            "ad": "Hristiyan",
+            "deger": 2.3,
+            "yazi": "%2,3"
+          },
+          {
+            "ad": "Sih",
+            "deger": 1.7,
+            "yazi": "%1,7"
+          },
+          {
+            "ad": "Budist",
+            "deger": 0.7,
+            "yazi": "%0,7"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En kalabalık beş eyalet, 2011",
+        "kaynak": "2011 Nüfus Sayımı, Vikipedi’den",
+        "cubuklar": [
+          {
+            "ad": "Uttar Pradeş",
+            "deger": 199.8,
+            "yazi": "199,8 milyon"
+          },
+          {
+            "ad": "Maharaştra",
+            "deger": 112.4,
+            "yazi": "112,4 milyon"
+          },
+          {
+            "ad": "Bihar",
+            "deger": 104.1,
+            "yazi": "104,1 milyon"
+          },
+          {
+            "ad": "Batı Bengal",
+            "deger": 91.3,
+            "yazi": "91,3 milyon"
+          },
+          {
+            "ad": "Madya Pradeş",
+            "deger": 72.6,
+            "yazi": "72,6 milyon"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Birlik düzeyinde resmî diller",
+            "deger": "Hintçe ve İngilizce",
+            "not": "Anayasa 22 dili ayrıca listeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okuryazarlık, 2011",
+            "deger": "%74",
+            "not": "Erkeklerde %82, kadınlarda %65",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde Himalayalar, onların güneyinde Ganj’ın suladığı kalabalık ova, daha güneyde Dekkan Platosu var. Yağmurların çoğunu haziran ile eylül arasında güneybatı musonu getiriyor. Tarım büyük ölçüde bu yağışlara bağlı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "3.287.263 km²",
+            "not": "Hindistan’ın yönetmediği ama hak iddia ettiği yerler de sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "En yüksek nokta, Kançencunga",
+            "deger": "8.586 m",
+            "not": "Nepal sınırında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Ganj",
+            "deger": "Yaklaşık 2.525 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Keşmir",
+            "deger": "Sınır tartışmalı",
+            "not": "Harita Natural Earth verisini kullanır, ülkelerin iddialarını ayrı ayrı göstermez",
+            "kaynak": "Harita verisi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Hindistan İstatistik Bakanlığı (MoSPI), 2025/26 geçici millî gelir hesabı",
+      "not": "Basın notundan okundu, mospi.gov.in",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Hindistan İstatistik Bakanlığı (MoSPI), 2025 iş gücü araştırması",
+      "not": "Basın notundan okundu",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Hindistan Ticaret Bakanlığı, 2025/26 dış ticaret verisi",
+      "not": "China Briefing haberinden aktarıldı, ihracat toplamı bakanlık bülteniyle karşılaştırıldı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "BM, Dünya Nüfus Beklentileri 2024",
+      "not": "Vikipedi derlemesinden aktarıldı",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): India, Demographics, Geography, Parliament, Partition, Jammu and Kashmir",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "karsilastirildi": true
+    }
+  ]
+}
