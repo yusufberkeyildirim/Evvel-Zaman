@@ -68,9 +68,9 @@ svg {
 
 .ust {
   flex: none;
-  height: 86px;
+  height: 104px;
   display: grid;
-  grid-template-columns: 1fr minmax(0, 660px) 1fr;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 24px;
   padding: 0 24px;
@@ -107,77 +107,152 @@ svg {
   flex: 1;
   position: relative;
 }
-.cetvel::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  width: 3px;
-  height: 14px;
-  margin-left: -1.5px;
-  background: var(--sari);
-  pointer-events: none;
-}
-.serit {
+/* İki katlı zaman cetveli */
+.ikiKat {
   display: flex;
+  flex-direction: column;
   height: 100%;
-  padding: 0 calc(50% - 66px);
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  cursor: grab;
   user-select: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
 }
-.serit::-webkit-scrollbar {
-  display: none;
-}
-.serit.suruklenen {
-  scroll-snap-type: none;
-  cursor: grabbing;
-}
-.serit:focus-visible {
+.ikiKat:focus-visible {
   outline-offset: -3px;
 }
-.serit button {
+.tumTarih {
   flex: none;
-  width: 132px;
-  padding: 6px 0 0;
-  scroll-snap-align: center;
-  text-align: center;
+  position: relative;
+  height: 27px;
+  margin-top: 7px;
+  border-bottom: 1px solid var(--cizgi-koyu);
+  cursor: pointer;
+  touch-action: none;
+}
+.tumTarih > * {
+  position: absolute;
+  bottom: 0;
+}
+.tumTarih .pencere {
+  top: 0;
+  border-radius: 3px 3px 0 0;
+  background: #46342a;
+}
+.tumTarih i {
+  background: #80644f;
+}
+.tumTarih span {
+  top: 0;
+  padding-left: 7px;
+  border-left: 1px solid var(--cizgi-koyu);
   color: var(--acik-soluk);
-  cursor: inherit;
-  background:
-    repeating-linear-gradient(90deg, #7a6150 0 1px, transparent 1px 13.2px) 65.5px 100%/100% 7px no-repeat,
-    repeating-linear-gradient(270deg, #7a6150 0 1px, transparent 1px 13.2px) -65.5px 100%/100% 7px no-repeat,
-    linear-gradient(#a98c76, #a98c76) 50% 100%/1px 13px no-repeat;
+  font-size: 14px;
+  line-height: 24px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-shadow:
+    0 0 3px var(--ust),
+    0 0 3px var(--ust);
 }
-.serit b {
+.tumTarih .secili {
+  color: var(--acik);
+  font-weight: 600;
+}
+.tumTarih em {
+  top: 0;
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--sari);
+  transition: left 0.3s ease-out;
+}
+.yakinTarih {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.yakinTarih > button {
+  position: absolute;
+  left: 0;
+}
+.yakinTarih .yil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  top: 0;
+  bottom: 0;
+  padding: 1px 4px 0;
+  color: var(--acik-soluk);
+  text-align: center;
+  white-space: nowrap;
+}
+.yakinTarih .yil::after {
+  content: '';
+  position: absolute;
+  left: var(--ucu);
+  bottom: 0;
+  width: 1px;
+  height: 9px;
+  background: #a98c76;
+}
+.yakinTarih b {
   display: block;
-  font: 600 21px/36px var(--serif);
+  font: 600 19px/24px var(--serif);
   font-variant-numeric: lining-nums;
-  white-space: nowrap;
-  transition:
-    transform 0.16s ease-out,
-    color 0.16s;
 }
-.serit span {
+.yakinTarih span {
   display: block;
-  font-size: 15px;
-  line-height: 17px;
-  white-space: nowrap;
+  font-size: 14px;
+  line-height: 14px;
 }
-.serit button:hover {
+.yakinTarih .yil:hover {
   color: var(--acik);
 }
-.serit .orta {
+.yakinTarih .orta {
   color: var(--acik);
 }
-.serit .orta b {
-  transform: scale(1.62);
+.yakinTarih .orta b {
   color: var(--sari);
+  font-size: 26px;
+  line-height: 27px;
+}
+.yakinTarih .orta::after {
+  width: 3px;
+  height: 12px;
+  margin-left: -1px;
+  background: var(--sari);
+}
+.yilCizgileri i {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  height: 4px;
+  background: #7a6150;
+}
+.yilCizgileri .uzun {
+  height: 8px;
+}
+.olayNokta {
+  bottom: 11px;
+  width: 7px;
+  height: 7px;
+  margin-left: -3px;
+  z-index: 1;
+  cursor: default;
+}
+.olayNokta::before {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border-radius: 50%;
+  background: #7fb0ad;
+}
+.olayNokta.savas {
+  cursor: pointer;
+}
+.olayNokta.savas::before {
+  background: #d9694c;
+}
+.olayNokta:hover::before {
+  inset: -1px;
+  outline: 1px solid var(--ust);
 }
 .sagUst {
   justify-self: end;
@@ -768,22 +843,8 @@ main.genis {
   .zaman {
     order: 3;
     grid-column: 1/-1;
-    height: 64px;
+    height: 100px;
     margin: 0 -12px;
-  }
-  .serit b {
-    font-size: 19px;
-    line-height: 32px;
-  }
-  .serit .orta b {
-    transform: scale(1.5);
-  }
-  .serit span {
-    font-size: 14px;
-    line-height: 16px;
-  }
-  .cetvel::after {
-    height: 11px;
   }
 
   main {
@@ -897,6 +958,10 @@ main.genis {
 
 /* Yan tutulan telefon: her şey tek satırda, bilgi sayfası yanda */
 @media (max-height: 500px) and (max-width: 1000px) and (orientation: landscape) {
+  .tumTarih,
+  .olayNokta {
+    display: none;
+  }
   .ust {
     height: 58px;
     grid-template-columns: auto minmax(0, 1fr) auto;
@@ -905,20 +970,6 @@ main.genis {
   }
   .ust h1 {
     font-size: 19px;
-  }
-  .serit button {
-    padding-top: 2px;
-  }
-  .serit b {
-    font-size: 18px;
-    line-height: 29px;
-  }
-  .serit .orta b {
-    transform: scale(1.4);
-  }
-  .serit span {
-    font-size: 14px;
-    line-height: 15px;
   }
   main.acik,
   main.genis {
@@ -975,6 +1026,21 @@ main.genis {
   input {
     touch-action: manipulation; /* çift dokunuş sayfayı büyütmesin */
     -webkit-tap-highlight-color: transparent;
+  }
+  .zaman > button {
+    width: 36px;
+  }
+  .olayNokta {
+    pointer-events: none; /* parmak için çok küçük, savaşlar sayfadan açılır */
+  }
+  .yakinTarih .yil:not(.orta) span {
+    display: none;
+  }
+  .yakinTarih b {
+    font-size: 16px;
+  }
+  .yakinTarih .orta b {
+    font-size: 25px;
   }
   .sagUst {
     gap: 8px;

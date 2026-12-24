@@ -8,7 +8,7 @@ import { AltSayfa } from './altSayfa';
 import { Arama } from './arama';
 import { bosSecim, type Durum } from './durum';
 import { evreleriCiz, gecmisCiz, sayfaCiz } from './sayfalar';
-import { ZamanSeridi } from './zamanSeridi';
+import { ZamanCetveli } from './zamanCetveli';
 
 /** "Sırayla göster" her evrede bu kadar bekler (ms). */
 const EVRE_SURESI = 5000;
@@ -27,7 +27,7 @@ export class Uygulama {
   private yilIstegi = 0;
   private oynatmaSayaci = 0;
   readonly kure: Kure;
-  private serit: ZamanSeridi;
+  private serit: ZamanCetveli;
   private altSayfa = new AltSayfa(this.ana, this.sayfa, () => this.dunyayaDon());
   private arama: Arama;
 
@@ -38,13 +38,11 @@ export class Uygulama {
       bul<HTMLCanvasElement>('#yazi'),
       (ulke, nokta) => this.ulkeAc(ulke, nokta)
     );
-    this.serit = new ZamanSeridi(
-      bul('#serit'),
-      bul<HTMLButtonElement>('#onceki'),
-      bul<HTMLButtonElement>('#sonraki'),
-      (yil) => void this.yilSec(yil),
-      () => this.donemAcKapat()
-    );
+    this.serit = new ZamanCetveli(bul('#serit'), bul<HTMLButtonElement>('#onceki'), bul<HTMLButtonElement>('#sonraki'), {
+      yilSecildi: (yil) => void this.yilSec(yil),
+      ayniYilaBasildi: () => this.donemAcKapat(),
+      savasSecildi: (yil, savas) => void this.aramadanSavasAc(yil, savas)
+    });
     this.arama = new Arama(bul<HTMLFormElement>('#arama'), bul<HTMLInputElement>('#sorgu'), bul('#oneri'), () => this.kure.harita, {
       ulke: (ulke) => this.ulkeAc(ulke),
       savas: (yil, savas) => void this.aramadanSavasAc(yil, savas),
