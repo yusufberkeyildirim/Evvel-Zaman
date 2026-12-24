@@ -340,26 +340,31 @@
     {
       "ad": "Insee, Bilan démographique 2025",
       "not": "Insee Première 2087, Ocak 2026, insee.fr",
+      "adres": "https://www.insee.fr/fr/statistiques/8719824",
       "karsilastirildi": true
     },
     {
       "ad": "Insee, Les comptes de la Nation en 2025",
       "not": "Insee Première 2105, Mayıs 2026",
+      "adres": "https://www.insee.fr/fr/statistiques/fichier/8996855/IP2105.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Insee, işsizlik ve sektörlere göre istihdam",
       "not": "2025’in dördüncü çeyreği ve 2025 yılı",
+      "adres": "https://www.insee.fr/fr/statistiques/8735266",
       "karsilastirildi": true
     },
     {
       "ad": "Fransa Hazinesi, Dış Ticaret Raporu 2026",
       "not": "İhracat, ithalat ve ülkeler için",
+      "adres": "https://www.vie-publique.fr/files/rapport/pdf/302049.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): France, Parliament of France, Constitutional Council, Geography of France, 2023 pension reform",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/France",
       "karsilastirildi": true
     }
   ]

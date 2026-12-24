@@ -325,21 +325,25 @@
     {
       "ad": "ABD Ekonomik Analiz Bürosu (BEA), 2025 büyüme verisi",
       "not": "9 Nisan 2026, bea.gov",
+      "adres": "https://www.bea.gov/sites/default/files/2026-04/gdp4q25-3rd.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "ABD Ekonomik Analiz Bürosu (BEA), 2025 dış ticaret verisi",
       "not": "Sonradan küçük düzeltmeler yapılmış olabilir",
+      "adres": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-december-and-annual-2025",
       "karsilastirildi": true
     },
     {
       "ad": "ABD Nüfus İdaresi, 2025 nüfus tahmini ve 2020 sayımı",
       "not": "Vikipedi derlemesinden aktarıldı",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): United States, Demographics, Economy, Geography, Dobbs v. Jackson, Civil Rights Act of 1964",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/United_States",
       "karsilastirildi": true
     }
   ]

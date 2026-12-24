@@ -352,26 +352,31 @@
     {
       "ad": "Çin Ulusal İstatistik Bürosu, 2025 İstatistik Bildirisi",
       "not": "28 Şubat 2026, stats.gov.cn. Resmî ve ilk hesaplanan rakamlar",
+      "adres": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
       "karsilastirildi": true
     },
     {
       "ad": "Çin Ulusal İstatistik Bürosu, 7. Genel Nüfus Sayımı",
       "not": "11 Mayıs 2021, stats.gov.cn",
+      "adres": "https://www.stats.gov.cn/english/PressRelease/202105/t20210510_1817185.html",
       "karsilastirildi": true
     },
     {
       "ad": "BM Haber, Sincan değerlendirmesi",
       "not": "31 Ağustos 2022, news.un.org. Çin’in yanıtı da bu haberden alındı",
+      "adres": "https://news.un.org/en/story/2022/08/1125932",
       "karsilastirildi": true
     },
     {
       "ad": "Al Jazeera, 11 Mart 2018",
       "not": "Cumhurbaşkanlığı dönem sınırının kaldırılması, 2.958 evet oyu, 2 hayır",
+      "adres": "https://www.aljazeera.com/news/2018/03/11/china-parliament-scraps-presidential-term-limits/",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): China, History of the PRC, National People’s Congress, Taiwan, Geography of China",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/China",
       "karsilastirildi": true
     }
   ]

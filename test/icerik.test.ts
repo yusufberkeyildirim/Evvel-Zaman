@@ -43,6 +43,10 @@ it('ülke yazılarında her sekme dolu, her bilginin kaynağı var', () => {
     const yer = `${u.yil} ${u.ad}`;
     expect(Object.keys(u.sekmeler), yer).toEqual(['Özet', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya']);
     expect(u.kaynaklar.length, yer).toBeGreaterThan(0);
+    expect(
+      u.kaynaklar.filter((k) => k.adres && !k.adres.startsWith('https://')).map((k) => k.ad),
+      yer
+    ).toEqual([]);
     for (const blok of Object.values(u.sekmeler).flatMap((bloklar) => bloklar ?? [])) {
       if (blok.tur !== 'rakam' && blok.tur !== 'satir') continue;
       expect(

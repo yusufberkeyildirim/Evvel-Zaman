@@ -336,26 +336,31 @@
     {
       "ad": "CAPMAS, Mısır istatistik kurumu",
       "not": "Nüfus sayacı 19 Eylül 2026, iş gücü 2024 ve 2025. Egypt Today ile Devlet Enformasyon Servisi’nin (sis.gov.eg) aktardığı rakamlar",
+      "adres": "https://www.egypttoday.com/Article/1/149579/Egypt%E2%80%99s-domestic-population-reaches-109-5-Million-CAPMAS",
       "karsilastirildi": true
     },
     {
       "ad": "Mısır Planlama Bakanlığı, GDP Note 2024/25",
       "not": "Belgeden okundu, mped.gov.eg",
+      "adres": "https://mped.gov.eg/adminpanel/sharedFiles/%5BGDP_Note_Q4_FY24-25%5D_English_version_-_30_Sept._f39.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Mısır Merkez Bankası, 2024/25 ödemeler dengesi",
       "not": "Daily News Egypt haberinden aktarıldı, 11 Ekim 2025",
+      "adres": "https://dailynewsegypt.com/2025/10/11/egypts-balance-of-payments-shows-positive-trends-in-fy-2024-25-cbe/",
       "karsilastirildi": true
     },
     {
       "ad": "TIMEP, 2019 anayasa değişiklikleri özeti",
       "not": "timep.org, 17 Nisan 2019",
+      "adres": "https://timep.org/2019/04/17/timep-brief-2019-constitutional-amendments/",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): Egypt, Geography of Egypt, Demographics of Egypt, Senate, 2013 coup d’état",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Egypt",
       "karsilastirildi": true
     }
   ]

@@ -328,16 +328,19 @@
     {
       "ad": "ONS, 2025 ortası nüfus tahminleri",
       "not": "Bültenden okundu, ons.gov.uk",
+      "adres": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
       "karsilastirildi": true
     },
     {
       "ad": "ONS, 2025 büyüme ve ekonomi bültenleri",
       "not": "Şubat ve Mart 2026",
+      "adres": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/octobertodecember2025",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): United Kingdom, Economy of the UK, Geography of the UK",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/United_Kingdom",
       "karsilastirildi": true
     }
   ]

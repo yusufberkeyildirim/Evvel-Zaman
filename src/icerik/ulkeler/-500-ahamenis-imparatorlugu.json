@@ -1,0 +1,291 @@
+{
+  "yil": -500,
+  "ad": "Ahameniş İmparatorluğu",
+  "altBaslik": "Pers hanedan devleti, MÖ 550–330",
+  "konum": [48.25, 32.19],
+  "baskent": {
+    "ad": "Susa",
+    "konum": [48.25, 32.19]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ahamenişler MÖ 500’de o güne kadar kurulmuş en büyük devleti yönetiyor. Topraklar Trakya ve Mısır’dan İndus Nehri’ne uzanıyor. Devleti MÖ 550’de Büyük Kiros kurdu. Tahtta şimdi I. Darius var.",
+          "Darius MÖ 522’de tartışmalı biçimde başa geçti, ardından gelen ayaklanmaları bastırdı. Ülkeyi satraplık denen eyaletlere böldü, vergileri belirledi, yolları ve parayı düzenledi.",
+          "Bir yıl sonra batıdaki İyonya şehirleri ayaklanacak. Atina bu ayaklanmaya yardım edecek ve Perslerle Yunanlar arasındaki uzun savaşlar başlayacak."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "17–35 milyon",
+            "not": "Araştırmacıların tahminleri birbirinden çok farklı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hükümdar, MÖ 522–486",
+            "deger": "I. Darius",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "Yaklaşık 5,5 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yönetim merkezi",
+            "deger": "Susa",
+            "not": "Persepolis, Babil ve Ekbatana da kraliyet merkezleriydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 550",
+            "metin": "Büyük Kiros devleti kurdu"
+          },
+          {
+            "tarih": "MÖ 522",
+            "metin": "I. Darius tahta geçti"
+          },
+          {
+            "tarih": "MÖ 513",
+            "metin": "Darius, İskitlerin üzerine yürüdü, kesin sonuç alamadı"
+          },
+          {
+            "tarih": "MÖ 499",
+            "metin": "İyonya şehirleri ayaklandı, ayaklanma MÖ 493’te bastırıldı"
+          },
+          {
+            "tarih": "MÖ 497 dolayı",
+            "metin": "Nil’i Kızıldeniz’e bağlayan kanal tamamlandı"
+          },
+          {
+            "tarih": "MÖ 490",
+            "metin": "Pers ordusu Maraton’da Atinalılara yenildi"
+          },
+          {
+            "tarih": "MÖ 330",
+            "metin": "Büyük İskender Persepolis’i aldı, imparatorluk dağıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bütün yetki kraldaydı, ama bu kadar geniş bir ülke tek merkezden yönetilemezdi. Darius ülkeyi eyaletlere ayırdı ve yetkiyi birbirini denetleyen görevliler arasında paylaştırdı. Yerel dinlere ve geleneklere çoğu zaman dokunulmadı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Büyük Kral",
+            "not": "Son sözü söyler, orduya komuta eder"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "Satraplar",
+            "not": "Vergiyi toplar, düzeni sağlar"
+          },
+          {
+            "ad": "Denetim",
+            "deger": "Kâtip, hazinedar, garnizon komutanı",
+            "not": "Satrabı dengeler, kralın müfettişleri de teftişe gelir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Eyalet sayısı",
+            "deger": "20–30 satraplık",
+            "not": "Sayı zamanla değişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yönetim dili",
+            "deger": "Aramice",
+            "not": "Persepolis’teki kayıtların çoğu ise Elamca",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Darius tahta nasıl geçti?",
+            "deger": "Sahtekârı mı devirdi, gerçek kralı mı?",
+            "not": "Darius, Behistun Yazıtı’nda kralın kardeşi Bardiya’nın yerine geçen Gaumata adlı bir sahtekârı devirdiğini anlatır. Birçok tarihçi bu anlatının gerçek Bardiya’nın öldürülmesini gizlediğini düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bağlı halklar vergiyi gümüşle ya da ürünle ödüyordu. Her eyaletin payı, toprağının verimine göre hesaplanıyordu. Yollar ve ortak ölçüler, uzak bölgeler arasında ticareti kolaylaştırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Altın darik, gümüş siglos",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Babil’in vergisi",
+            "deger": "Yılda 1.000 talant gümüş",
+            "not": "Ordu için yiyecek de verirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mısır’ın vergisi",
+            "deger": "Yılda 700 talant gümüş ve tahıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kral Yolu",
+            "deger": "Susa’dan Sardes’e yaklaşık 2.500 km",
+            "not": "Konaklama yerleri ve atlı ulaklar vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorlukta Persler, Medler, Babilliler, Mısırlılar, Yahudiler, Yunanlar ve başka birçok halk yaşıyordu. Bu halkların çoğu kendi dilini konuşmayı ve kendi tanrılarına tapmayı sürdürdü.",
+          "Persepolis’te bulunan binlerce kil tablet, sıradan insanların hayatına bakmamızı sağlıyor. Tabletlerde işçilere, yolculara ve tapınaklara verilen yiyecekler tek tek yazılı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Gündelik hayat",
+        "satirlar": [
+          {
+            "ad": "İşçiler",
+            "deger": "Emeğin karşılığı yiyecekti",
+            "not": "Kayıtlarda kadınlar erkekler kadar sık geçer, bazı kadınlar rütbe ya da ustalıkları için daha çok pay alırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeni anneler",
+            "deger": "Ek yiyecek verilirdi",
+            "not": "Erkek çocuk doğuranlar iki kat pay alırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Vardı",
+            "not": "Ayaklanan ya da yenilen düşmanlar köle olarak satılabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İnançlar",
+            "deger": "Ahura Mazda ve başka tanrılar",
+            "not": "Tabletlerde Elam ve Mezopotamya tanrılarına da sunu yazılıdır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Devletin dini",
+            "deger": "Zerdüştlük müydü?",
+            "not": "Darius yazıtlarında Ahura Mazda’yı över. Bunun Zerdüştlük sayılıp sayılmayacağı ve dinin ne zaman resmîleştiği tartışılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Topraklar İran Platosu’nun çöllerini ve dağlarını, Mezopotamya’nın ve Nil’in verimli ovalarını birleştiriyordu. Kral ve sarayı yıl içinde Susa, Ekbatana, Babil ve Persepolis arasında yer değiştirirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Sınırlar",
+            "deger": "Yaklaşık",
+            "not": "Özellikle doğuda ve bozkırda kesin bir sınır çizgisi bilinmiyor",
+            "kaynak": "Harita verisi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Achaemenid Empire",
+      "not": "Devletin genel yapısı, nüfus ve ekonomi",
+      "adres": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Darius the Great",
+      "not": "Darius dönemi ve taht tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Darius_the_Great",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Persepolis Administrative Archives",
+      "not": "İşçiler, yiyecek payları ve inançlar",
+      "adres": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Behistun Yazıtı ve Herodotos, Tarihler",
+      "not": "Dönemin ana kaynakları. Doğrudan karşılaştırma yapılacak",
+      "karsilastirildi": false
+    }
+  ]
+}

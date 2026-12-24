@@ -289,21 +289,25 @@
     {
       "ad": "Rosstat, 2025 millî gelir verisi",
       "not": "Interfax ve TASS haberlerinden aktarıldı. Rosstat’ın sitesi açılamadı",
+      "adres": "https://interfax.com/newsroom/top-stories/117073/",
       "karsilastirildi": true
     },
     {
       "ad": "BOFIT, Finlandiya Merkez Bankası, 2026/07 bülteni",
       "not": "2025 ekonomisi üzerine, bofit.fi",
+      "adres": "https://www.bofit.fi/en/monitoring/weekly/2026/vw202607_1/",
       "karsilastirildi": true
     },
     {
       "ad": "Rusya Başbakanı’nın Duma raporu, Şubat 2026",
       "not": "İşsizlik rakamı için. Sputnik haberinden, bağımsız doğrulaması yok",
+      "adres": "https://www.globalsecurity.org/wmd/library/news/russia/2026/02/russia-260225-sputnik01.htm",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): Russia, Demographics, Economy, Geography, Federal subjects, 2020 amendments",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Russia",
       "karsilastirildi": true
     }
   ]

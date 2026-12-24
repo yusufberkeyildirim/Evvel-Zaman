@@ -303,16 +303,19 @@
     {
       "ad": "Japonya İstatistik Bürosu, 2025 Nüfus Sayımı",
       "not": "29 Eylül 2026’da açıklanan sonuçlar, stat.go.jp",
+      "adres": "https://www.stat.go.jp/english/info/news/20261130.html",
       "karsilastirildi": true
     },
     {
       "ad": "Japonya Maliye Bakanlığı, 2025 dış ticaret verisi",
       "not": "Nippon.com haberinden aktarıldı",
+      "adres": "https://www.nippon.com/en/japan-data/h02684/",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): Japan, Demographics, Economy, Geography, House of Councillors, Article 9",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Japan",
       "karsilastirildi": true
     }
   ]

@@ -310,31 +310,37 @@
     {
       "ad": "Istat, Demographic Indicators 2025",
       "not": "Mart 2026 bülteninden okundu, istat.it",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/03/Indicatori_demografici_ENG-1.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Istat, Conti economici nazionali 2010–2025",
       "not": "22 Eylül 2026’da güncellenen hesaplar",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/09/CONTI-ECONOMICI-NAZIONALI_2010-2025-22settembre2026.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Istat, Il mercato del lavoro, IV trimestre 2025",
       "not": "Yıllık işsizlik ortalaması için",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/03/Mercato-del-lavoro-IV-trim_2025.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Istat ve ICE, 2026 dış ticaret basın notu",
       "not": "İhracat, ithalat ve ülke payları için",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/07/NOTA-STAMPA_ISTAT-ICE_2026.pdf",
       "karsilastirildi": true
     },
     {
       "ad": "Avvenire, 14 Kasım 2024",
       "not": "Anayasa Mahkemesi’nin özerklik kararı üzerine haber",
+      "adres": "https://www.avvenire.it/attualita/la-corte-costituzionale-boccia-in-parte-lautonomia-differenziata_82722",
       "karsilastirildi": true
     },
     {
       "ad": "Vikipedi (İngilizce): Italy, Italian Parliament, Geography of Italy, 1946 referendum",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Italy",
       "karsilastirildi": true
     }
   ]

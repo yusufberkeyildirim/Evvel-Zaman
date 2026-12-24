@@ -1,0 +1,261 @@
+{
+  "yil": 1300,
+  "ad": "Büyük Hanlık (Yuan)",
+  "altBaslik": "Moğol hanedanı, 1271–1368",
+  "konum": [116.4, 39.9],
+  "baskent": {
+    "ad": "Dadu (bugünkü Pekin)",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Cengiz Han’ın torunu Kubilay 1271’de Yuan hanedanını ilan etti. 1279’da Güney Song’u yenerek Çin’in tamamına hâkim oldu. Böylece bütün Çin ilk kez başka bir halktan gelen bir hanedanın yönetimine girdi.",
+          "1300’de tahtta Kubilay’ın torunu Temür var. Dedesinin seferci siyasetinden uzaklaşıyor: Japonya ve Vietnam’a planlanan seferleri iptal etti, vergileri artırmaya karşı çıkıyor.",
+          "Temür Büyük Han unvanını taşıyor, ama İran, Orta Asya ve Karadeniz’in kuzeyindeki Moğol hanlıkları gerçekte kendi yollarına gidiyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1351",
+            "deger": "Yaklaşık 87,6 milyon",
+            "not": "1300 için güvenilir bir rakam bulunamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hükümdar, 1294–1307",
+            "deger": "Temür Han",
+            "not": "Çince adıyla İmparator Chengzong",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hanedanın kurucusu",
+            "deger": "Kubilay Han",
+            "not": "1294’te öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Dadu",
+            "not": "Bugünkü Pekin. Yazlık başkent Shangdu idi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1271",
+            "metin": "Kubilay, Yuan hanedanını ilan etti"
+          },
+          {
+            "tarih": "1279",
+            "metin": "Güney Song Yamen’de yenildi"
+          },
+          {
+            "tarih": "1281",
+            "metin": "Japonya’ya ikinci sefer bir tayfunla bozguna uğradı"
+          },
+          {
+            "tarih": "1294",
+            "metin": "Kubilay öldü, yerine Temür geçti"
+          },
+          {
+            "tarih": "1299 dolayı",
+            "metin": "Marco Polo’nun anlattıkları Avrupa’da yayılmaya başladı"
+          },
+          {
+            "tarih": "1304 dolayı",
+            "metin": "Batıdaki hanlıklarla kısa süren bir barış yapıldı"
+          },
+          {
+            "tarih": "1368",
+            "metin": "Ming kuvvetleri Dadu’yu aldı, hanedan Moğolistan’a çekildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yuan yönetimi Moğol geleneğini Çin’in memur düzeniyle birleştirdi. En yüksek görevler çoğunlukla Moğollara ve onlara erken katılan Orta Asyalılara verildi. Temür, Konfüçyüs’e saygı gösterilmesini isteyen bir buyruk çıkararak Çinli bilginlere yaklaştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Büyük Han ve imparator",
+            "not": "Hem Moğol hem Çin geleneğine göre yönetir"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Merkez Sekreterliği",
+            "not": "Başkent çevresini doğrudan yönetir"
+          },
+          {
+            "ad": "Taşra",
+            "deger": "Şube sekreterlikleri",
+            "not": "Bugünkü Çin eyaletlerinin öncüsü sayılır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "İdari yapı",
+            "deger": "On bir eyalet",
+            "not": "Başkent çevresi ve Tibet ayrıca yönetilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ulaşım",
+            "deger": "Yam, atlı posta düzeni",
+            "not": "Haberciler menzillerde at değiştirirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kubilay, Büyük Kanal’ı Dadu’ya kadar uzattı. Güneyin tahılı böylece başkente ulaşabildi. Moğol hanlıklarının denetimindeki kervan yolları Çin’i İran’a ve Karadeniz’e bağlıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Kâğıt para",
+            "not": "Dut ağacı kabuğundan yapılır, 1275’ten sonra bronz kalıplarla basılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vergi",
+            "deger": "1302’de sınır kondu",
+            "not": "Temür, belirlenen miktardan fazlasının toplanmasını yasakladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Memur maaşı",
+            "deger": "1303’te pirinç eklendi",
+            "not": "Amaç düşük maaşları yükseltmekti, yolsuzluk yine de sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın büyük çoğunluğu Çinli köylülerdi. Ülkede Moğollar, Uygurlar, İranlılar ve başka halklar da yaşıyordu. Devlet, insanları Moğol yönetimine ne zaman katıldıklarına göre gruplara ayırıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Gündelik hayat",
+        "satirlar": [
+          {
+            "ad": "Gruplar",
+            "deger": "Moğollar, Semular, Kuzeyliler, Güneyliler",
+            "not": "Semu, çoğu Orta ve Batı Asyalı olan topluluklardı. Güneyliler en son katıldıkları için en altta sayıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İnançlar",
+            "deger": "Budizm, Taoizm, İslam, Hristiyanlık",
+            "not": "Saray en çok Tibet Budizmi’ne yakındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İçki yasağı, 1297",
+            "deger": "Moğolistan’da içki üretimi ve satışı",
+            "not": "Temür tarafından yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Dört sınıf düzeni",
+            "deger": "Gerçekten katı mıydı?",
+            "not": "Eski anlatım bunu kesin bir sınıf düzeni sayar. Bazı tarihçiler “sınıf” sözünün yanıltıcı olduğunu ve uygulamanın daha esnek olduğunu savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Topraklar Moğol bozkırlarından Güney Çin Denizi’ne uzanıyordu. Kuzeyde göçebe hayvancılık, güneyde pirinç tarımı yapılıyordu. Tibet de Yuan yönetimine bağlıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Tibet",
+            "deger": "Haritada ayrı görünüyor",
+            "not": "Yuan, Tibet’i ayrı bir daireyle yönetti. Bağlılığın ne kadar sıkı olduğu tartışılıyor",
+            "kaynak": "Harita verisi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Yuan dynasty",
+      "not": "Devlet, ekonomi ve toplum",
+      "adres": "https://en.wikipedia.org/wiki/Yuan_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Temür Khan",
+      "not": "1294–1307 arasındaki olaylar",
+      "adres": "https://en.wikipedia.org/wiki/Tem%C3%BCr_Khan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Yuan Tarihi (Yuan Shi)",
+      "not": "Hanedanın resmî tarihi. Doğrudan karşılaştırma yapılacak",
+      "karsilastirildi": false
+    }
+  ]
+}
