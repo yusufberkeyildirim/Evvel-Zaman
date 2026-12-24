@@ -1,3 +1,5 @@
+import type { CizgiSahnesi } from './cizgiler';
+
 // Kürenin yüzeyini çizen iki sınıfın ortak yüzü (Java'daki interface).
 // EkranKartiRessami hızlı olandır, ekran kartı kullanılamıyorsa IslemciRessami devreye girer.
 
@@ -33,8 +35,11 @@ export interface Ressam {
   goster(yil: number): boolean;
   /** Seçili ülkelerin renklerini taşıyan düz harita, null ise seçim kalkar. */
   maskeKoy(maske: ImageData | null): void;
-  /** olcek: tuvalin çözünürlüğü. Düşükse daha hızlı, daha bulanık. */
-  ciz(gorunum: Gorunum, olcek: number): void;
+  /**
+   * olcek: tuvalin çözünürlüğü. Düşükse daha hızlı, daha bulanık.
+   * cizgiler: küre hareket ederken sınırlar da çizilsin diye verilir. Yalnızca ekran kartı yetişebilir.
+   */
+  ciz(gorunum: Gorunum, olcek: number, cizgiler?: CizgiSahnesi): void;
 }
 
 export function tuvalBoyu(tuval: HTMLCanvasElement, en: number, boy: number, olcek: number): void {

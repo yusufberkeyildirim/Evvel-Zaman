@@ -23,13 +23,16 @@ export function paragraflar(yazilar: string[], baslik?: string): string {
   return bolum(baslik, yazilar.map((y) => `<p>${temiz(y)}</p>`).join(''), 'metin');
 }
 
-export function satirlar(liste: Satir[], baslik?: string): string {
-  const satir = (s: Satir) => {
+export function satirlar(liste: (Satir & { adres?: string })[], baslik?: string): string {
+  const satir = (s: (typeof liste)[number]) => {
     const kesinlik = s.kesinlik ?? 'kayitli';
     const kaynak = s.kaynak
       ? `<small><i class="${kesinlik}"></i>${kesinlik === 'kayitli' ? 'Kayıtlı bilgi' : KESINLIK_ADI[kesinlik]}: ${temiz(s.kaynak)}</small>`
       : '';
-    return `<div><dt>${temiz(s.ad)}</dt><dd><b>${temiz(s.deger)}</b>${temiz(s.not)}${kaynak}</dd></div>`;
+    const deger = s.adres?.startsWith('https://')
+      ? `<a href="${temiz(s.adres)}" target="_blank" rel="noopener">${temiz(s.deger)}</a>`
+      : temiz(s.deger);
+    return `<div><dt>${temiz(s.ad)}</dt><dd><b>${deger}</b>${temiz(s.not)}${kaynak}</dd></div>`;
   };
   return bolum(baslik, `<dl class="kunye">${liste.map(satir).join('')}</dl>`);
 }

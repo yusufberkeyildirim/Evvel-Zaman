@@ -125,7 +125,12 @@ function komsuAdlari(ulke: string, harita: YilHaritasi): string[] {
 }
 
 function kaynaklar(yazi: UlkeYazisi): string {
-  const liste = yazi.kaynaklar.map((k) => ({ ad: k.karsilastirildi ? 'Karşılaştırıldı' : 'Kontrol edilecek', deger: k.ad, not: k.not }));
+  const liste = yazi.kaynaklar.map((k) => ({
+    ad: k.karsilastirildi ? 'Karşılaştırıldı' : 'Kontrol edilecek',
+    deger: k.ad,
+    not: k.not,
+    adres: k.adres
+  }));
   const aciklama: Satir[] = [
     { ad: 'Kayıtlı', deger: 'Belgesi var', not: 'Yazılı kayıt ya da resmî veri var.' },
     { ad: 'Tahmin', deger: 'Hesaplanmış', not: 'Araştırmacıların hesabı, aralık değişebilir.' },

@@ -1,10 +1,8 @@
-// Sınırlar, kıyılar, nehirler ve savaşların yakın plan haritası. Bunlar küre durunca bir kez çizilir.
+// Sınırlar, kıyılar, nehirler ve savaşların yakın plan haritası. Küre durunca bir kez en ince hâliyle çizilir.
+// Küre hareket ederken aynı çizgileri ekran kartı çizer (ekranKartiCizgileri.ts).
 import type { Izdusum } from './izdusum';
 import { RADYAN } from './geometri';
 import { CIZGI, type Cizgi, type DogaVerisi, type IlVerisi, type YakinPlan, type YilHaritasi } from './veri';
-
-const NEHIR = '#3F7078';
-const KENAR = '#FFF6E2';
 
 export interface CizgiSahnesi {
   harita: YilHaritasi;
@@ -15,35 +13,60 @@ export interface CizgiSahnesi {
   yakinPlan: YakinPlan | null;
 }
 
+export interface CizgiKatmani {
+  ad: string;
+  /** Çizgilerin geldiği nesne. Bu değişmedikçe çizgiler de değişmemiştir. */
+  kaynak: object;
+  cizgiler: () => Cizgi[];
+  renk: [r: number, g: number, b: number, saydamlik: number];
+  kalinlik: number;
+  /** Kesik çizginin dolu ve boş parçalarının boyu. */
+  kesik?: [number, number];
+  /** Verilirse yalnızca ilk sayısı bunu aşmayan çizgiler çizilir (nehirler yaklaştıkça belirir). */
+  esik?: number;
+}
+
+/** Alttan üste doğru çizilecek çizgiler. Hem dururken hem hareket ederken aynı liste kullanılır. */
+export function cizgiKatmanlari(sahne: CizgiSahnesi, yakinlik: number): CizgiKatmani[] {
+  const { harita, doga, iller, kiyi, disSinir } = sahne;
+  const tureGore = (tur: number) => () => harita.cizgiler.filter((l) => l[0] === tur);
+  const katmanlar: CizgiKatmani[] = [];
+  if (doga) {
+    const nehir = { ad: 'nehir', kaynak: doga, cizgiler: () => doga.nehir, esik: yakinlik * 1.1 };
+    katmanlar.push(
+      { ...nehir, renk: [63, 112, 120, 1], kalinlik: yakinlik > 4.6 ? 1.5 : 1 },
+      { ad: 'gol', kaynak: doga, cizgiler: () => doga.golH.flat(), renk: [24, 40, 44, 0.7], kalinlik: 0.8 }
+    );
+  }
+  if (iller)
+    katmanlar.push({ ad: 'il', kaynak: iller, cizgiler: () => iller.cizgiler, renk: [48, 30, 20, 0.45], kalinlik: 1, kesik: [3, 3] });
+  katmanlar.push(
+    { ad: 'kiyi', kaynak: kiyi, cizgiler: () => kiyi, renk: [24, 26, 24, 0.75], kalinlik: 1 },
+    { ad: 'eskiKiyi', kaynak: harita, cizgiler: tureGore(CIZGI.eskiKiyi), renk: [48, 30, 20, 0.6], kalinlik: 1 },
+    { ad: 'sinir', kaynak: harita, cizgiler: tureGore(CIZGI.sinir), renk: [48, 30, 20, 0.8], kalinlik: 1.1 },
+    { ad: 'kesinDegil', kaynak: harita, cizgiler: tureGore(CIZGI.kesinDegil), renk: [48, 30, 20, 0.8], kalinlik: 1.1, kesik: [5, 4] }
+  );
+  if (disSinir.length) katmanlar.push({ ad: 'dis', kaynak: disSinir, cizgiler: () => disSinir, renk: [255, 246, 226, 1], kalinlik: 2.2 });
+  return katmanlar;
+}
+
 export function cizgileriCiz(c: CanvasRenderingContext2D, iz: Izdusum, sahne: CizgiSahnesi, en: number, boy: number, olcek: number): void {
-  const cizgiler = (liste: Cizgi[], renk: string, kalinlik: number, kesik: number[] = []) => {
+  c.lineJoin = 'round';
+  for (const { cizgiler, esik = Infinity, renk, kalinlik, kesik = [] } of cizgiKatmanlari(sahne, iz.yakinlik)) {
     c.beginPath();
-    for (const cizgi of liste) yolaEkle(c, iz, cizgi);
-    c.strokeStyle = renk;
+    for (const cizgi of cizgiler()) if (cizgi[0] <= esik) yolaEkle(c, iz, cizgi);
+    c.strokeStyle = `rgba(${renk.join()})`;
     c.lineWidth = kalinlik;
     c.setLineDash(kesik);
     c.stroke();
-  };
-  const tureGore = (tur: number) => sahne.harita.cizgiler.filter((l) => l[0] === tur);
-
-  c.lineJoin = 'round';
-  if (sahne.doga) {
-    const yakinlik = iz.yakinlik;
-    cizgiler(
-      sahne.doga.nehir.filter((n) => n[0] <= yakinlik * 1.1),
-      NEHIR,
-      yakinlik > 4.6 ? 1.5 : 1
-    );
-    cizgiler(sahne.doga.golH.flat(), 'rgba(24,40,44,.7)', 0.8);
   }
-  if (sahne.iller) cizgiler(sahne.iller.cizgiler, 'rgba(48,30,20,.45)', 1, [3, 3]);
-  cizgiler(sahne.kiyi, 'rgba(24,26,24,.75)', 1);
-  cizgiler(tureGore(CIZGI.eskiKiyi), 'rgba(48,30,20,.6)', 1);
-  cizgiler(tureGore(CIZGI.sinir), 'rgba(48,30,20,.8)', 1.1);
-  cizgiler(tureGore(CIZGI.kesinDegil), 'rgba(48,30,20,.8)', 1.1, [5, 4]);
-  if (sahne.disSinir.length) cizgiler(sahne.disSinir, KENAR, 2.2);
   c.setLineDash([]);
   if (sahne.yakinPlan) yakinPlanCiz(c, iz, sahne.yakinPlan, en, boy, olcek);
+}
+
+/** Haritanın sol ve sağ kenarı boyunca giden parça gerçek bir sınır değildir. */
+export function haritaKenari(cizgi: Cizgi, i: number): boolean {
+  return i > 1 && Math.abs(cizgi[i]) > 17998 && Math.abs(cizgi[i - 2]) > 17998;
 }
 
 function yolaEkle(c: CanvasRenderingContext2D, iz: Izdusum, cizgi: Cizgi): void {
@@ -56,8 +79,7 @@ function yolaEkle(c: CanvasRenderingContext2D, iz: Izdusum, cizgi: Cizgi): void 
     const kos = Math.cos(lat);
     const [a, b, d] = [kos * Math.cos(lon), kos * Math.sin(lon), Math.sin(lat)];
     const arkada = m[6] * a + m[7] * b + m[8] * d < 0.02;
-    const haritaKenari = i > 1 && Math.abs(cizgi[i]) > 17998 && Math.abs(cizgi[i - 2]) > 17998;
-    if (arkada || haritaKenari) {
+    if (arkada || haritaKenari(cizgi, i)) {
       kalemInik = false;
       continue;
     }
@@ -70,7 +92,7 @@ function yolaEkle(c: CanvasRenderingContext2D, iz: Izdusum, cizgi: Cizgi): void 
 }
 
 /** Resmi küçük parçalara bölüp kürenin eğimine oturtur. */
-export function yakinPlanCiz(c: CanvasRenderingContext2D, iz: Izdusum, plan: YakinPlan, en: number, boy: number, olcek: number): void {
+function yakinPlanCiz(c: CanvasRenderingContext2D, iz: Izdusum, plan: YakinPlan, en: number, boy: number, olcek: number): void {
   const [X, Y] = [24, 14];
   const { resim } = plan;
   const w = resim.width / X;

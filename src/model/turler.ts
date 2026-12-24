@@ -95,6 +95,8 @@ export type Blok =
 export interface Kaynak {
   ad: string;
   not: string;
+  /** Kaynağın internet adresi (https). Varsa kaynak listesinde bağlantı olur. */
+  adres?: string;
   /** Bilgi bu kaynakla karşılaştırıldı mı? */
   karsilastirildi: boolean;
 }

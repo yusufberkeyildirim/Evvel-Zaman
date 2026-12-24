@@ -487,6 +487,10 @@ main.genis {
   font: 600 21px/1.25 var(--serif);
   font-variant-numeric: lining-nums;
 }
+.kunye a {
+  color: var(--vurgu);
+  text-underline-offset: 3px;
+}
 .kunye small {
   display: flex;
   align-items: center;

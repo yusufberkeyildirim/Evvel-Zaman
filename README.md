@@ -4,30 +4,19 @@
 
 ![Evvel Zaman açılış ekranı](ekran-goruntuleri/dunya.jpg)
 
+> 🚧 Proje geliştirme aşamasında.
+
 ## 🎯 Projenin Amacı
 
-Evvel Zaman, dünya tarihini **döndürülebilen bir küre** üzerinde anlatan bir tarih atlasıdır. Amacı, tarihi geniş kapsamlı ve nesnel biçimde göstermek. Bir ülkeye tıklayınca bugünkü siyaseti, ekonomisi, toplumu ve coğrafyası açılır. Üstteki zaman şeridinden bir yıl seçince **harita, sınırlar ve bilgiler o döneme göre değişir**.
+Tarih çoğu zaman ezberlenen tarihler ve birbirinden kopuk olaylar olarak anlatılır. Evvel Zaman, dünya tarihini **döndürülebilen tek bir küre** üzerinde bir araya getirir: Aynı anda dünyanın başka yerinde neler oluyordu, bir şehir yüzyıllar içinde kimlerin elinden geçti, bir savaş hangi yollardan ilerledi?
 
-Kurulum ve hesap gerektirmez, tarayıcıda çalışır.
+Bir ülkeye tıklayınca siyaseti, ekonomisi, toplumu ve coğrafyası açılır. Zaman şeridinden başka bir dönem seçince **harita, sınırlar ve bilgiler o döneme göre değişir**.
 
-> 🚧 Proje geliştirme aşamasında. Tarih yazıları henüz kaynaklarla karşılaştırılmadı.
+Üç ilkesi var:
 
----
-
-## 🕰️ Zamanda Yolculuk
-
-| Yıl | Dönem |
-| --- | --- |
-| **MÖ 500** | Ahamenişler ve Yunan şehir devletleri |
-| **MS 100** | Roma ve Han |
-| **1000** | Bizans ve Song |
-| **1300** | Moğol hanlıkları |
-| **1530** | Kanuni dönemi |
-| **1700** | Sömürgecilik |
-| **1815** | Viyana Kongresi |
-| **1914** | Birinci Dünya Savaşı |
-| **1938** | Savaşın eşiği |
-| **Bugün** | Güncel sınırlar ve veriler |
+- **Kapsamlı:** Yalnızca savaşlar değil, insanların nasıl yaşadığı, ne ürettiği ve nasıl yönetildiği de anlatılır.
+- **Nesnel:** Tartışmalı konularda tarafların görüşleri yan yana verilir.
+- **Kaynaklı:** Okuyan kişi bilginin nereden geldiğini ve ne kadar kesin olduğunu görebilir.
 
 ---
 
@@ -38,6 +27,7 @@ Kurulum ve hesap gerektirmez, tarayıcıda çalışır.
 - Yakınlaştıkça beliren nehirler, dağlar, şehirler ve bugünkü iller
 - Eski yıllarda o dönemin şehir ve bölge adları
 - Kesin bilinmeyen sınırlar için kesik çizgi
+- Yakınlaşırken de keskin kalan sınırlar ve kıyılar
 
 **📖 Ülkeler**
 - Özet, Savaşlar, Siyaset, Ekonomi, Toplum ve Coğrafya sekmeleri
@@ -45,14 +35,13 @@ Kurulum ve hesap gerektirmez, tarayıcıda çalışır.
 - Bilgilerin yanında kaynak ve kesinlik işareti: kayıtlı, tahmin ya da tartışmalı
 
 **⚔️ Savaşlar**
-- 10 döneme yayılmış 61 savaş
 - Savaş açılınca bölgeye yakınlaşan harita ve ayrı renge boyanan taraflar
 - Oklarla **evre evre** anlatım ve "Sırayla göster" düğmesi
 
 **🔎 Gezinme**
 - Kayan zaman şeridi
 - Ülke, devlet, savaş ve kıta araması
-- Telefona uyumlu düzen
+- Telefonda alttan açılan, parmakla büyüyen bilgi sayfası
 
 ---
 
@@ -98,37 +87,35 @@ Yazılar koddan ayrı tutulur. Yeni bir savaş ya da ülke yazısı eklemek içi
 - 📂 **public/veri/** – Hazır haritalar
 - 📂 **test/** – Testler
 
-Ayrıntılı anlatım [REHBER.md](REHBER.md) dosyasında.
+Kodu çalıştırmak ve geliştirmek için: [REHBER.md](REHBER.md)
 
 ---
 
-## ▶️ Nasıl Çalıştırılır?
+## 🧭 Yol Haritası
 
-1. [Node.js](https://nodejs.org) 22 ya da daha yeni bir sürüm kur.
-2. Yeşil **Code** düğmesinden **Download ZIP** ile indir ve klasöre çıkar.
-3. Klasörde terminal açıp şunları yaz:
+Evvel Zaman herkesin girip gezebileceği bir **internet sitesi** olarak açılacak. Yanında tarihî olayları kısa içeriklerle anlatan bir **sosyal medya hesabı** olacak. Paylaşılan her olayın ayrıntısı sitede, haritanın üzerinde okunabilecek.
 
-```
-npm install
-npm run dev
-```
-
-4. Terminalde çıkan adresi tarayıcıda aç.
-
-**İlk adım:** Bir ülkeye tıkla ya da aramaya "Çanakkale" yaz.
+- [x] Dönen küre, dönemler ve evre evre savaş anlatımı
+- [x] Telefon düzeni
+- [ ] Büyük devletlerden başlayarak bütün ülkelerin kaynaklı sayfaları
+- [ ] Çok daha geniş bir zaman aralığı ve daha sık dönemler
+- [ ] Seçilen yıla göre değişen olaylar ve toplum hayatı
+- [ ] Eski çağların kıyıları ve kara şekilleri
+- [ ] Sitenin herkese açılması ve sosyal medya hesabı
+- [ ] Günlük tarih ve haber sayfası
 
 ---
 
-## ⚠️ Bilinen Sınırlar
+## 🔍 Doğruluk
 
-- Tarih yazıları ve savaş evreleri henüz kaynaklardan kontrol edilmedi.
-- Eski sınırlar yaklaşıktır. Örneğin 1530 haritası Bağdat'ı Osmanlı'da gösteriyor, oysa şehir 1534'te alındı.
-- Oklar hareketin yönünü anlatır, birliklerin kesin yolunu göstermez.
-- Ayrıntılı ülke sayfası şimdilik üç tane: bugünkü Türkiye, 1530'da Osmanlı ve MS 100'de Roma.
+Yanlış bilgi vermemek bu projenin en önemli kuralı. Yazılar kaynaklarla karşılaştırılarak ilerliyor. Ülke sayfalarında her kaynağın karşılaştırılıp karşılaştırılmadığı yazar. Savaş ve dönem yazılarının kaynakları ise ekleniyor.
+
+- Eski sınırlar yaklaşıktır, kesin bilinmeyenler kesik çizgiyle gösterilir.
+- Savaş okları hareketin yönünü anlatır, birliklerin kesin yolunu göstermez.
+
+Bir yanlış görürsen GitHub'da **Issues** bölümünden kaynağıyla birlikte yazabilirsin.
 
 ---
-
-
 
 ## 📚 Veri Kaynakları
 

@@ -1,3 +1,6 @@
+import type { CizgiSahnesi } from './cizgiler';
+import { EkranKartiCizgileri } from './ekranKartiCizgileri';
+import { programKur } from './glsl';
 import { resimAl } from './veri';
 import { DOKUNMATIK, tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
@@ -11,13 +14,7 @@ void main() {
   isik = .60 + .52 * max(0., dot(v, vec3(-.42, .45, .788)));
   gl_Position = vec4(C + v.xy * R, 1. - v.z, 1.); // arka yüz kendiliğinden kırpılır
 }`;
-// highp şart: telefonlarda mediump 4096 noktalık haritayı seçmeye yetmez, görüntü kare kare olur.
-const RENK = `#ifdef GL_FRAGMENT_PRECISION_HIGH
-precision highp float;
-#else
-precision mediump float;
-#endif
-uniform sampler2D A, B, S; uniform float gecis, sec; varying vec2 u; varying float isik;
+const RENK = `uniform sampler2D A, B, S; uniform float gecis, sec; varying vec2 u; varying float isik;
 void main() {
   vec3 c = texture2D(A, u).rgb;
   if (gecis < 1.) c = mix(texture2D(B, u).rgb, c, gecis);
@@ -35,6 +32,10 @@ const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'gecis', 'sec'] as const;
 export class EkranKartiRessami implements Ressam {
   readonly tur = 'ekranKarti';
   private yer!: Record<(typeof DEGISKENLER)[number], WebGLUniformLocation | null>;
+  private program!: WebGLProgram;
+  private noktaDeposu: WebGLBuffer | null = null;
+  private ucgenDeposu: WebGLBuffer | null = null;
+  private cizgiler!: EkranKartiCizgileri;
   private ucgenSayisi = 0;
   /** Son üç yılın (telefonda iki) resimleri ekran kartında tutulur. */
   private dokular = new Map<number, WebGLTexture>();
@@ -80,20 +81,9 @@ export class EkranKartiRessami implements Ressam {
 
   private kur(): void {
     const gl = this.gl;
-    const program = gl.createProgram()!;
-    for (const [tur, kod] of [
-      [gl.VERTEX_SHADER, TEPE],
-      [gl.FRAGMENT_SHADER, RENK]
-    ] as const) {
-      const parca = gl.createShader(tur)!;
-      gl.shaderSource(parca, kod);
-      gl.compileShader(parca);
-      if (!gl.getShaderParameter(parca, gl.COMPILE_STATUS) && !gl.isContextLost())
-        throw new Error(gl.getShaderInfoLog(parca) ?? 'GLSL hatası');
-      gl.attachShader(program, parca);
-    }
-    gl.bindAttribLocation(program, 0, 'a');
-    gl.linkProgram(program);
+    const program = programKur(gl, TEPE, RENK, ['a']);
+    this.program = program;
+    this.cizgiler = new EkranKartiCizgileri(gl);
     gl.useProgram(program);
     this.yer = Object.fromEntries(DEGISKENLER.map((ad) => [ad, gl.getUniformLocation(program, ad)])) as typeof this.yer;
 
@@ -110,11 +100,11 @@ export class EkranKartiRessami implements Ressam {
       }
     }
     this.ucgenSayisi = ucgenler.length;
-    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    this.noktaDeposu = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.noktaDeposu);
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(noktalar), gl.STATIC_DRAW);
-    gl.enableVertexAttribArray(0);
-    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+    this.ucgenDeposu = gl.createBuffer();
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.ucgenDeposu);
     gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(ucgenler), gl.STATIC_DRAW);
     gl.uniform1i(this.yer.A, 0);
     gl.uniform1i(this.yer.B, 1);
@@ -175,7 +165,7 @@ export class EkranKartiRessami implements Ressam {
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
   }
 
-  ciz(g: Gorunum, olcek: number): void {
+  ciz(g: Gorunum, olcek: number, cizgiler?: CizgiSahnesi): void {
     if (this.kayip || this.simdiki === null) return;
     const { gl, yer, tuval } = this;
     const m = g.matris;
@@ -187,6 +177,9 @@ export class EkranKartiRessami implements Ressam {
       gl.enable(gl.SCISSOR_TEST);
       gl.scissor(0, Math.floor(g.gizliAlt * olcek), tuval.width, tuval.height);
     }
+    gl.disable(gl.BLEND);
+    gl.useProgram(this.program);
+    this.yuzeyiBagla();
     gl.uniformMatrix3fv(yer.M, false, [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]]);
     gl.uniform2f(yer.C, (2 * g.cx) / g.en - 1, 1 - (2 * g.cy) / g.boy);
     gl.uniform2f(yer.R, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
@@ -199,5 +192,19 @@ export class EkranKartiRessami implements Ressam {
       gl.bindTexture(gl.TEXTURE_2D, doku);
     });
     gl.drawElements(gl.TRIANGLES, this.ucgenSayisi, gl.UNSIGNED_SHORT, 0);
+    if (!cizgiler) return;
+    gl.enable(gl.BLEND);
+    this.cizgiler.ciz(g, olcek, cizgiler);
+    if (!cizgiler.yakinPlan) return;
+    this.yuzeyiBagla();
+    this.cizgiler.yakinPlanCiz(g, cizgiler.yakinPlan, this.ucgenSayisi);
+  }
+
+  private yuzeyiBagla(): void {
+    const gl = this.gl;
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.noktaDeposu);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.ucgenDeposu);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
   }
 }

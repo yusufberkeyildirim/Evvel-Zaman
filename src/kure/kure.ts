@@ -5,7 +5,7 @@
 //   yazi tuvali  : adlar ve savaş okları
 import type { Konum, Savas } from '../model/turler';
 import { maskeHazirla, type Boya } from './boya';
-import { cizgileriCiz, yakinPlanCiz } from './cizgiler';
+import { cizgileriCiz, type CizgiSahnesi } from './cizgiler';
 import { dokunmayiDinle } from './dokunma';
 import { EkranKartiRessami } from './ekranKartiRessami';
 import { sinirla, type Bakis } from './geometri';
@@ -15,6 +15,7 @@ import { DOKUNMATIK, type Renk, type Ressam } from './ressam';
 import { savasCiz } from './savasOklari';
 import {
   dogaAl,
+  HARITA_EN,
   haritaAl,
   ilAl,
   kimlikAl,
@@ -129,6 +130,8 @@ export class Kure {
       const ulke = this.bul(nokta);
       if (ulke) ulkeTiklandi(ulke, nokta);
     });
+    // İl sınırları önceden iner, böylece ilk ülke açılınca sonradan belirmez
+    setTimeout(() => void ilAl('').catch(() => {}), 2500);
     new ResizeObserver(() => this.boyutla()).observe(haritaT.parentElement!);
     this.boyutla();
   }
@@ -357,7 +360,12 @@ export class Kure {
     // Sayfa yerine oturduysa arkasında kalan bölüm hareket sürerken çizilmez, küre durunca tamamlanır
     const gizliAlt = this.hedefYer ? 0 : Math.max(0, this.altPay - 20);
     // Yalnızca yazılar değişiyorsa küre yeniden çizilmez
-    if (suruyor || degisti || this.yenidenBoya) this.ressam.ciz(this.gorunum(gizliAlt), hizli ? this.olcek * this.kalite : 0.5);
+    if (suruyor || degisti || this.yenidenBoya) {
+      // Telefonda uzaktan bakarken harita resmi zaten keskindir, çizgiler yalnızca yaklaşınca gerekir
+      const resimYeter = DOKUNMATIK && 2 * Math.PI * this.iz.yaricap * this.olcek < HARITA_EN * 2.4;
+      const cizgiler = this.kalite > 0.5 && !resimYeter ? this.cizgiSahnesi() : undefined;
+      this.ressam.ciz(this.gorunum(gizliAlt), hizli ? this.olcek * this.kalite : 0.5, cizgiler);
+    }
     this.yenidenBoya = false;
 
     const yaziSuruyor = this.yazilariCiz(dt, suruyor);
@@ -443,13 +451,7 @@ export class Kure {
   // ---------- Sınırlar: hareket ederken gizlenir, durunca çizilir ----------
 
   private sinirlariBeklet(): void {
-    const plan = this.savas?.yakinPlan;
-    if (plan && this.ressam.tur === 'ekranKarti' && this.kalite === 1) {
-      // Hızlı bilgisayarda savaşın yakın planı hareket ederken de görünür
-      this.sinirTemizle();
-      yakinPlanCiz(this.sinirC, this.iz, plan, this.en, this.boy, this.olcek);
-      this.sinirGoster(true);
-    } else if (!this.sinirGizli) this.sinirGoster(false);
+    if (!this.sinirGizli) this.sinirGoster(false);
     clearTimeout(this.durmaSayaci);
     this.durmaSayaci = window.setTimeout(() => this.durdu(), 110);
   }
@@ -458,9 +460,9 @@ export class Kure {
     if (this.kare && (this.ucus || this.hiz || this.hedefYakinlik || this.hedefYer)) return;
     // Ekran kartı tam çözünürlükle, işlemci pürüzsüz ama tek kat çizer
     if (this.ressam.tur === 'islemci') this.ressam.ciz(this.gorunum(), 1);
-    else if (this.kalite < 1) this.ressam.ciz(this.gorunum(), this.olcek);
+    else this.ressam.ciz(this.gorunum(), this.olcek);
     this.sinirlariCiz();
-    this.sinirGoster(true, 'opacity .14s');
+    this.sinirGoster(true, this.ressam.tur === 'islemci' ? 'opacity .14s' : 'none');
   }
 
   private sinirGoster(gorunsun: boolean, gecis = 'none'): void {
@@ -472,24 +474,20 @@ export class Kure {
     this.sinirC.setTransform(this.olcek, 0, 0, this.olcek, 0, 0);
     this.sinirC.clearRect(0, 0, this.en, this.boy);
   }
+  private cizgiSahnesi(): CizgiSahnesi {
+    return {
+      harita: this.harita!,
+      kiyi: this.kiyi,
+      doga: this.doga,
+      iller: this.iller,
+      disSinir: this.disSinir,
+      yakinPlan: this.savas?.yakinPlan ?? null
+    };
+  }
   private sinirlariCiz(): void {
     if (!this.harita) return;
     this.sinirTemizle();
-    cizgileriCiz(
-      this.sinirC,
-      this.iz,
-      {
-        harita: this.harita,
-        kiyi: this.kiyi,
-        doga: this.doga,
-        iller: this.iller,
-        disSinir: this.disSinir,
-        yakinPlan: this.savas?.yakinPlan ?? null
-      },
-      this.en,
-      this.boy,
-      this.olcek
-    );
+    cizgileriCiz(this.sinirC, this.iz, this.cizgiSahnesi(), this.en, this.boy, this.olcek);
   }
 
   // ---------- Yazılar ve savaş okları ----------
