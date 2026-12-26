@@ -13,6 +13,8 @@ const KESINLIK_NOTU: Record<Kesinlik, string> = {
   tartismali: 'Bazı ayrıntılarda kaynaklar ya da taraflar aynı fikirde değil. ',
   guncel: '22 Aralık 2026’daki durum. Hızla değişebilir.'
 };
+const KONTROL_NOTU =
+  '<section class="dip">Yazılar kaynaklarla karşılaştırılmaya devam ediyor. Eski sınırlar yaklaşıktır, <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> verisine (GPL-3.0) dayanır.</section>';
 /** Devlet olmayan toplulukları "bir yer seç" önerilerinden ayıklar. */
 const TOPLULUK = /avcı|halk|Antarktika|çiftçi|topluluk|göçebe|Aynular|Polinezya|Grönland|Khoisan/;
 
@@ -77,7 +79,7 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
     if (onerilen.size >= 6) break;
     if (!u.topluluk && !TOPLULUK.test(u.ad)) onerilen.add(u.ad);
   }
-  return paragraflar(donem.metin) + donemOzeti(yil) + ulkeDugmeleri('Haritada bir yer seç', [...onerilen]);
+  return paragraflar(donem.metin) + donemOzeti(yil) + ulkeDugmeleri('Haritada bir yer seç', [...onerilen]) + KONTROL_NOTU;
 }
 
 /** src/model/donemOzeti.ts yazılınca kendiliğinden görünür. */
