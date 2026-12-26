@@ -144,10 +144,19 @@
         }
       },
       "sonuc": "Osmanlı zaferi",
-      "neOldu": "Osmanlı topları ve tüfekli yeniçerileri, Safevî süvarilerine karşı üstünlük sağladı. Selim kısa süre Tebriz’e girdi.",
-      "nedenOnemli": "Doğu Anadolu’nun büyük bölümü Osmanlılara geçti. İki devlet arasındaki uzun rekabetin yönü belli oldu.",
+      "neOldu": "Şah İsmail’in Anadolu’daki Kızılbaş Türkmenler arasında çok sayıda yandaşı vardı. I. Selim bunu tahtı için büyük bir tehlike saydı ve ordusunu İran’a yürüttü.\n\nSafevî ordusu süvarilere dayanıyordu ve topu yoktu. Osmanlılar toplarını ve tüfekli yeniçerilerini birbirine bağlanmış arabaların arkasına yerleştirdi. Safevî süvarileri toplardan kaçınmak için kanatlara saldırdı, ama Osmanlılar toplarını çabucak o yöne çevirdi. İsmail yaralandı ve güçlükle kaçtı.",
+      "nedenOnemli": "Selim 7 Eylül’de Tebriz’e girdi. Yeniçeriler daha ileri gitmek istemeyince şehri bırakıp döndü. Yine de Doğu Anadolu ve Yukarı Mezopotamya zamanla Osmanlılara geçti, birçok Kürt beyi taraf değiştirdi.\n\nİsmail bir daha hiçbir sefere çıkmadı. Safevîler bu yenilgiden sonra ateşli silahları ordularının parçası yaptı. İki devlet arasındaki savaş hali 1555’teki Amasya Antlaşması’na kadar sürdü.",
       "devletler": ["Osmanlı İmparatorluğu", "Safevîler"],
       "kesinlik": "kayitli",
+      "not": "Kaynaklar birbirinden çok farklı sayılar verir: Osmanlılar için 60–100 bin, Safevîler için 40–80 bin asker.",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Chaldiran",
+          "not": "Orduların düzeni, sayılar ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Chaldiran",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "İlkbahar 1514",
@@ -748,6 +757,123 @@
             {
               "ad": "Cusco",
               "konum": [-71.97, -13.53]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1530-tumu",
+      "ad": "Tumu Bozgunu",
+      "tarih": "1449",
+      "yerAdi": "Tumu Konağı, Pekin’in kuzeybatısı",
+      "konum": [115.6, 40.39],
+      "taraflar": {
+        "a": {
+          "ad": "Oyrat Moğolları, Esen Tayşi",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "Ming ordusu, Zhengtong İmparatoru",
+          "haritadakiAdlar": ["Ming İmparatorluğu"]
+        }
+      },
+      "sonuc": "Moğol zaferi, Ming imparatoru esir düştü",
+      "neOldu": "Moğol önderi Esen, Temmuz 1449’da üç koldan Ming topraklarına girdi. Yirmi bir yaşındaki imparator orduyu kendisi yönetmeye karar verdi. Bu karar birkaç gün içinde, yeterli hazırlık yapılmadan alındı.\n\nOrdu fırtınalar içinde Datong’a kadar yürüdü, orada önceki yenilginin izlerini görünce geri döndü. Moğollar önce artçıları yok etti. Ana ordu 31 Ağustos’ta Tumu’da konakladı. Ertesi gün yaklaşık 20 bin Moğol atlısı saldırdı ve çok daha kalabalık olan Ming ordusunu dağıttı.\n\nEsen imparatoru esir aldı ama bundan istediği kazancı elde edemedi. Pekin’de Savunma Bakanı Yu Qian direnişi örgütledi, imparatorun kardeşi tahta çıkarıldı. Ekimde Pekin’e gelen Moğollar beş gün kadar savaşıp çekildi.",
+      "nedenOnemli": "İmparator bir yıl kadar sonra geri verildi, ama kardeşi onu sarayın bir köşesinde gözetim altında tuttu. Esen’in başarısızlığı da kendi gücünü sarstı, birkaç yıl sonra öldürüldü.\n\nMing bu olaydan sonra bozkıra büyük seferler yapmaktan uzaklaştı ve savunmaya yöneldi. Bugün gördüğümüz taş Çin Seddi’nin büyük bölümü sonraki yüz elli yılda yapıldı.",
+      "devletler": ["Ming İmparatorluğu"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Ming ordusunun 500 bin kişi olduğu yazılır, ama gerçek sayı büyük olasılıkla çok daha azdı. Okların yolu yaklaşıktır.",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Tumu Crisis",
+          "not": "Günlerin sırası, asker sayıları, Pekin kuşatması ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Tumu_Crisis",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "4–18 Ağustos 1449",
+          "ad": "Batıya yürüyüş",
+          "metin": "İmparator Pekin’den çıktı, Xuanfu üzerinden Datong’a vardı. Ordu yolda yağmur ve açlıkla uğraştı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [116.3, 40],
+              "son": [115.1, 40.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [114.95, 40.55],
+              "son": [113.4, 40.1],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [112.8, 41.6],
+              "son": [113.4, 40.45],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pekin",
+              "konum": [116.4, 39.9]
+            },
+            {
+              "ad": "Xuanfu",
+              "konum": [115.05, 40.6]
+            },
+            {
+              "ad": "Datong",
+              "konum": [113.3, 40.09]
+            }
+          ]
+        },
+        {
+          "tarih": "20 Ağustos – 1 Eylül 1449",
+          "ad": "Dönüş ve bozgun",
+          "metin": "Moğollar geri dönen ordunun artçılarını yok etti. 1 Eylül’de Tumu’da ana ordu dağıldı, imparator esir alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [113.4, 40.15],
+              "son": [115.5, 40.38],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [114.6, 41.3],
+              "son": [115.55, 40.45],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tumu",
+              "konum": [115.6, 40.39]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim 1449",
+          "ad": "Pekin kuşatması",
+          "metin": "Esen 27 Ekim’de Pekin önüne geldi. Şehir direndi ve Moğollar yaklaşık beş gün sonra çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [115.1, 39.4],
+              "son": [116.3, 39.88],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pekin",
+              "konum": [116.4, 39.9]
             }
           ]
         }

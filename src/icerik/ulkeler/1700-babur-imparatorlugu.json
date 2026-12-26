@@ -1,0 +1,252 @@
+{
+  "yil": 1700,
+  "ad": "Babür İmparatorluğu",
+  "altBaslik": "Hindistan’da Türk-Moğol kökenli hanedan, 1526–1857",
+  "konum": [78, 23],
+  "baskent": {
+    "ad": "Delhi",
+    "konum": [77.23, 28.65]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Timur’un soyundan gelen Babür, 1526’da Panipat’ta Delhi sultanını yenerek devleti kurdu. Torunu Ekber imparatorluğu genişletti ve farklı dinlerden insanları yönetime aldı. Şah Cihan, eşi Mümtaz Mahal için Tac Mahal’i yaptırdı.",
+          "1700’de tahtta seksenini geçmiş Evrengzib var. Yaklaşık yirmi yıldır başkentten uzakta, Dekkan’da Marathalarla savaşıyor. Devlet en geniş sınırlarına onunla ulaştı, ama hazinesi ve ordusu yoruldu.",
+          "Yaklaşık 158 milyon kişiyle dünya nüfusunun neredeyse dörtte biri bu imparatorlukta yaşıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1700",
+            "deger": "Yaklaşık 158 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1658–1707",
+            "deger": "Evrengzib",
+            "not": "Tahttaki adı Âlemgîr",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü, 1690",
+            "deger": "Yaklaşık 4 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Delhi",
+            "not": "İmparator savaş yüzünden uzun yıllar Dekkan’da yaşadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1658",
+            "metin": "Evrengzib kardeşlerini yenip tahta çıktı, babası Şah Cihan’ı Agra Kalesi’ne kapattı"
+          },
+          {
+            "tarih": "1675",
+            "metin": "Sih önderi Guru Tegh Bahadur idam edildi"
+          },
+          {
+            "tarih": "1679",
+            "metin": "Müslüman olmayanlardan alınan cizye yeniden kondu"
+          },
+          {
+            "tarih": "1686–1687",
+            "metin": "Bicapur ve Golkonda sultanlıkları alındı"
+          },
+          {
+            "tarih": "1686–1690",
+            "metin": "İngiliz Doğu Hindistan Şirketi’yle savaş, şirket özür dileyerek barış istedi"
+          },
+          {
+            "tarih": "1689",
+            "metin": "Maratha hükümdarı Sambhaci idam edildi, direniş yine sürdü"
+          },
+          {
+            "tarih": "1707",
+            "metin": "Evrengzib 88 yaşında öldü, oğulları taht için savaştı"
+          },
+          {
+            "tarih": "1739",
+            "metin": "Nâdir Şah Delhi’yi yağmaladı"
+          },
+          {
+            "tarih": "1857",
+            "metin": "Son Babür hükümdarı İngilizlerce tahttan indirildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Soylular ve komutanlar “mansab” denen derecelere ayrılıyordu. Derece, kişinin maaşını ve savaşa kaç atlı getireceğini belirliyordu. Görev babadan oğula kendiliğinden geçmiyordu.",
+          "Uzun Dekkan savaşı bu düzeni zorladı. Yeni alınan topraklar, sayısı artan mansab sahiplerine yetmedi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Padişah",
+            "not": "Bütün atamalar onun elindedir"
+          },
+          {
+            "ad": "Ordu ve soylular",
+            "deger": "Mansab sahipleri",
+            "not": "Türk, İranlı, Afgan, Racput ve Maratha kökenliler bir aradadır"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "Subadarlar",
+            "not": "Suba denen eyaletleri yönetir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Evrengzib’in din siyaseti",
+            "deger": "Bağnaz mı, hesapçı mı?",
+            "not": "Cizyeyi geri getirdi ve bazı tapınakları yıktırdı, bazılarına ise bağış yaptı. Döneminde Hindu görevlilerin oranı %31,6’ya çıktı. Tarihçiler bu siyaseti farklı yorumlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dünyadaki sanayi üretiminin yaklaşık dörtte birinin Hindistan’da yapıldığı tahmin edilir. Bengal’in pamukluları ve Dakka’nın incecik muslini Avrupa’dan Japonya’ya kadar alıcı buluyordu.",
+          "Avrupalı şirketler bu kumaşların bedelini büyük ölçüde gümüşle ödüyordu. Vergi de çoğunlukla gümüş rupiyle toplanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Gümüş rupi, bakır dam",
+            "not": "Gümüşün ayarı %96’nın altına düşmezdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yıllık gelir",
+            "deger": "Yaklaşık 450 milyon rupi",
+            "not": "Evrengzib döneminin en yüksek tahmini",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Dünya dokuma ticaretindeki payı",
+            "deger": "Yaklaşık %25",
+            "not": "18. yüzyılın başı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yöneten hanedan Müslümandı, halkın çoğu ise Hindu. Sihler, Caynistler ve Hristiyanlar da vardı. Köylü ürününün önemli bir bölümünü vergi olarak veriyor, saray ise büyük bir zenginlik içinde yaşıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Diller",
+            "deger": "Devlet dili Farsça",
+            "not": "Halk Hindustani, Bengalce ve başka diller konuşurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şehirde yaşayanlar",
+            "deger": "%9 ile %15 arası",
+            "not": "Tarihçiler farklı oranlar verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Din",
+            "deger": "Çoğunluk Hindu, hanedan Müslüman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Delhi, Agra ve Lahor çarşılarında kumaş, mücevher ve baharat satılıyordu. İran ve Hint yemeklerini birleştiren saray mutfağı bugünkü Hint mutfağında yaşamaya devam ediyor.",
+          "Kırmızı kumtaşı, beyaz mermer ve soğan kubbeler bu çağın yapılarını tanıtır. Evrengzib ise sade yaşamayı seçti ve kendisi için gösterişsiz bir mezar istedi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Himalayalar’dan Dekkan Platosu’na uzanıyordu. En kalabalık ve en verimli yerler İndus ile Ganj’ın suladığı ovalardı.",
+          "Dekkan’ın kayalık tepelerindeki kaleler Marathalara sığınak oldu. Babür’ün ağır ordusu buralarda hızlı atlılara karşı zorlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Dekkan",
+            "deger": "Denetim kesintiliydi",
+            "not": "Haritada imparatorluğun içinde görünen bazı yerlerde Marathalar vergi topluyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Mughal Empire",
+      "not": "Yönetim, nüfus, ekonomi ve kültür",
+      "adres": "https://en.wikipedia.org/wiki/Mughal_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Aurangzeb",
+      "not": "1658–1707 arasındaki olaylar ve din siyaseti tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Aurangzeb",
+      "karsilastirildi": true
+    }
+  ]
+}
