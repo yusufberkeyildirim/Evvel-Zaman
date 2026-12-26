@@ -54,7 +54,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
       <button type="button" class="tutamak" data-git="boy" aria-label="Sayfayı büyüt ya da küçült"></button>
       <div class="yol${savas ? '' : ' sade'}">${ustYol(durum, !!savas)}</div>
       <h2>${temiz(baslik)}</h2><p>${temiz(altBaslik)}</p><div class="sekme">${sekmeDugmeleri}</div>
-    </div><div class="govde">${govde}</div>`;
+    </div><div class="govde"><div class="icerik">${govde}</div></div>`;
 }
 
 function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefined): string[] {

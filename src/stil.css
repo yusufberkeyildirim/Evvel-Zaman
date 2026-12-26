@@ -305,6 +305,14 @@ svg {
     width: 40px;
   }
 }
+@container (max-width: 480px) {
+  .ray {
+    display: none; /* geniş okurken yalnızca yıl ve düğmeler kalır */
+  }
+  .simdikiYil {
+    flex: 1;
+  }
+}
 @container (max-width: 640px) {
   .cag span {
     visibility: hidden; /* çağ adları yan yana sığmaz */
@@ -557,11 +565,11 @@ body:has(main.acik) {
   scrollbar-width: thin;
   scrollbar-color: #bba998 transparent;
 }
-.genis .govde {
+.genis .icerik {
   columns: 2;
   column-gap: 52px;
 }
-.govde > section {
+.icerik > section {
   break-inside: avoid;
   margin: 0 0 40px;
 }
@@ -576,8 +584,8 @@ body:has(main.acik) {
   hanging-punctuation: first;
 }
 /* Sayfanın ilk paragrafı konuya giriş yapar, daha iri yazılır */
-.govde > .metin:first-child:not(:has(h3)) p:first-child,
-.govde > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
+.icerik > .metin:first-child:not(:has(h3)) p:first-child,
+.icerik > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
   font-size: 23px;
   line-height: 1.48;
 }
@@ -953,6 +961,7 @@ body:has(main.acik) {
     width: 44px;
   }
   .ray {
+    display: block;
     flex: 0 0 100%;
     height: 56px;
   }
@@ -1236,7 +1245,7 @@ body:has(main.acik) {
     margin-top: 2px;
     font-size: 16px;
   }
-  .govde > section {
+  .icerik > section {
     margin-bottom: 32px;
   }
   .govde h3 {
@@ -1247,8 +1256,8 @@ body:has(main.acik) {
   .liste .olay span {
     font-size: 18px;
   }
-  .govde > .metin:first-child:not(:has(h3)) p:first-child,
-  .govde > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
+  .icerik > .metin:first-child:not(:has(h3)) p:first-child,
+  .icerik > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
     font-size: 20px;
   }
   .rakamlar,
@@ -1289,7 +1298,7 @@ body:has(main.acik) {
   .genisDugme {
     display: none;
   }
-  .genis .govde {
+  .genis .icerik {
     columns: 1;
   }
   /* Altı sekme ekrana sığsın */
@@ -1310,7 +1319,7 @@ body:has(main.acik) {
   .govde:has(#evre) {
     padding-top: 12px;
   }
-  .govde:has(#evre) > section:first-child {
+  .govde:has(#evre) .icerik > section:first-child {
     margin-bottom: 10px;
   }
   /* Evre düğmeleri anlatımın üstünde durur, evre değişince yerinden oynamaz */
