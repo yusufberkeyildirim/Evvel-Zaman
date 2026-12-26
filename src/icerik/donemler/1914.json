@@ -12,12 +12,18 @@
     {
       "tarih": "28 Haziran 1914",
       "metin": "Arşidük Franz Ferdinand Saraybosna’da öldürüldü",
-      "yer": { "ad": "Saraybosna", "konum": [18.43, 43.86] }
+      "yer": {
+        "ad": "Saraybosna",
+        "konum": [18.43, 43.86]
+      }
     },
     {
       "tarih": "Ağustos 1914",
       "metin": "Panama Kanalı açıldı",
-      "yer": { "ad": "Panama Kanalı", "konum": [-79.68, 9.12] }
+      "yer": {
+        "ad": "Panama Kanalı",
+        "konum": [-79.68, 9.12]
+      }
     },
     {
       "tarih": "1915",
@@ -26,14 +32,105 @@
     {
       "tarih": "1917",
       "metin": "Rusya’da iki devrim oldu, Bolşevikler yönetimi aldı",
-      "yer": { "ad": "Petrograd", "konum": [30.31, 59.94] }
+      "yer": {
+        "ad": "Petrograd",
+        "konum": [30.31, 59.94]
+      }
     },
     {
       "tarih": "11 Kasım 1918",
       "metin": "Almanya ateşkes imzaladı, savaş sona erdi",
-      "yer": { "ad": "Compiègne", "konum": [2.91, 49.43] }
+      "yer": {
+        "ad": "Compiègne",
+        "konum": [2.91, 49.43]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Şehirde ve köyde",
+        "metin": "Aynı yıl içinde bambaşka hayatlar yaşanıyordu. Londra, Berlin ve New York’ta elektrik, telefon ve sinema vardı. Rusya’da, Hindistan’da, Çin’de ve Osmanlı topraklarında ise insanların çoğu köydeydi ve hasada bakarak yaşıyordu.\n\n1900’de dünyada doğuşta beklenen ömür yalnızca 31–32 yıldı. Avrupa’da bu sayı 43 dolayındaydı. Aradaki farkın büyük bölümü bebeklikte ve çocuklukta ölenlerden geliyordu."
+      },
+      {
+        "baslik": "İş",
+        "metin": "Fabrikada çalışma temposunu artık makine belirliyordu. Ford’un 1913’te kurduğu yürüyen bant, bir otomobilin montajını 12,5 saatten 93 dakikaya indirdi. 1914’te en ucuz Model T 440 dolardı.\n\nNew York’taki Triangle gömlek atölyesinde işçiler haftada yaklaşık 52 saat çalışıp 7–12 dolar alıyordu. 1911’deki yangında kapılar kilitli olduğu için 146 kişi öldü. Çoğu genç göçmen kadınlardı. Bu acı, iş güvenliği yasalarının önünü açtı.\n\nDaktilo ve telefon, orta sınıftan kadınlara büro işlerinin kapısını araladı. Yine de kadınların ücreti erkeklerinkinden düşüktü."
+      },
+      {
+        "baslik": "Giyim ve eğlence",
+        "metin": "Avrupa’da etekler daralıp sadeleşiyordu. Çin’de 1911 devrimiyle birlikte erkekler, iki yüz elli yılı aşkın süredir zorunlu olan uzun saç örgüsünü kesti. Bir saç biçimi, bir çağın bittiğini gösteriyordu.\n\nİngiltere’de müzikholler dolup taşıyor, parklarda bandolar çalıyordu. Gramofon, müziği ilk kez evde istenildiği an yeniden dinlenebilir kıldı. İstanbul’da kahvehaneler haberlerin konuşulduğu, hikâyelerin anlatıldığı yerler olmayı sürdürüyordu."
+      },
+      {
+        "baslik": "Çocuklar ve okul",
+        "metin": "Birçok ülkede okul zorunlu olmuştu ama çocuk emeği bitmemişti. ABD’de 1910’da 15 yaşın altında iki milyondan çok çocuk işte çalışıyordu. İngiltere ve Galler’de 1911’de 10–14 yaşındaki erkek çocukların %18’i çalışıyordu.\n\nOsmanlı Devleti 1913’te ilkokulu zorunlu ve parasız yapan yeni bir yasa çıkardı. Okul ve öğretmen yetersizdi, savaş da bu yasanın uygulanmasını zorlaştırdı."
+      },
+      {
+        "baslik": "Savaş gelince",
+        "metin": "Ağustos 1914’ten sonra milyonlarca erkek cepheye gitti. Tarlada, fabrikada ve tramvaylarda onların yerini çoğu yerde kadınlar aldı. Ekmek karneye bağlandı, mektup beklemek günlük hayatın parçası oldu.\n\nSavaş yalnızca Avrupalıları etkilemedi. Hindistan’dan, Afrika’dan ve Avustralya’dan gelen askerler evlerinden binlerce kilometre uzakta savaştı."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Life expectancy",
+        "not": "1900 dolayında beklenen ömür",
+        "adres": "https://en.wikipedia.org/wiki/Life_expectancy",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Ford Model T",
+        "not": "Yürüyen bant, montaj süresi ve fiyat",
+        "adres": "https://en.wikipedia.org/wiki/Ford_Model_T",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Triangle Shirtwaist Factory fire",
+        "not": "Çalışma saatleri, ücretler ve yangın",
+        "adres": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Edwardian era",
+        "not": "Kadınların işleri, giyim ve eğlence",
+        "adres": "https://en.wikipedia.org/wiki/Edwardian_era",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Queue (hairstyle)",
+        "not": "Çin’de saç örgüsünün sonu",
+        "adres": "https://en.wikipedia.org/wiki/Queue_(hairstyle)",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Child labour",
+        "not": "Çalışan çocukların sayısı",
+        "adres": "https://en.wikipedia.org/wiki/Child_labour",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Education in the Ottoman Empire",
+        "not": "1913 ilköğretim yasası",
+        "adres": "https://en.wikipedia.org/wiki/Education_in_the_Ottoman_Empire",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Ottoman coffeehouse",
+        "not": "Kahvehanelerin günlük hayattaki yeri",
+        "adres": "https://en.wikipedia.org/wiki/Ottoman_coffeehouse",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Russian Empire",
+        "not": "Nüfusun çoğunun tarımla geçinmesi",
+        "adres": "https://en.wikipedia.org/wiki/Russian_Empire",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Savaş yıllarında cephe gerisi",
+        "not": "Kadın emeği, karne ve sömürge askerleri genel bilgiden yazıldı, henüz tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1914-0",
