@@ -1,0 +1,283 @@
+{
+  "yil": 1938,
+  "ad": "Japon İmparatorluğu",
+  "altBaslik": "Savaşa giden yol, 1931–1945",
+  "konum": [138, 37],
+  "baskent": {
+    "ad": "Tokyo",
+    "konum": [139.75, 35.68]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya 19. yüzyılda birkaç on yılda sanayileşmiş, Çin’i ve Rusya’yı yenmişti. 1938’de Kore, Tayvan ve Mançurya onun denetiminde ve Çin’in içinde büyük bir savaş yürütüyor.",
+          "1930’larda siyasetin ağırlığı seçilmiş partilerden orduya kaydı. 1932’de subaylar başbakanı öldürdü. 1936’da genç subaylar darbe denedi. Darbe bastırıldı, ama ordunun sözü daha da güçlendi.",
+          "Aralık 1937’de Japon askerleri Çin’in başkenti Nanking’i aldı ve haftalarca sivilleri ve esirleri öldürdü. Savaş, 1941’de ABD’ye ve Britanya’ya saldırıyla bütün Büyük Okyanus’a yayılacaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1940",
+            "deger": "105,2 milyon",
+            "not": "Kaynakta sömürgelerin sayılıp sayılmadığı açık değil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1926–1989",
+            "deger": "Hirohito",
+            "not": "Ölümünden sonraki adı Şowa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 1930’lar",
+            "deger": "Yılda yaklaşık %5",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tokyo",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1910",
+            "metin": "Kore ilhak edildi"
+          },
+          {
+            "tarih": "1931",
+            "metin": "Ordu Mançurya’yı işgal etti"
+          },
+          {
+            "tarih": "1932",
+            "metin": "Başbakan İnukai öldürüldü"
+          },
+          {
+            "tarih": "1933",
+            "metin": "Japonya Milletler Cemiyeti’nden çekildi"
+          },
+          {
+            "tarih": "26 Şubat 1936",
+            "metin": "Genç subayların darbe girişimi bastırıldı"
+          },
+          {
+            "tarih": "7 Temmuz 1937",
+            "metin": "Çin’le topyekûn savaş başladı"
+          },
+          {
+            "tarih": "13 Aralık 1937",
+            "metin": "Nanking düştü, katliam başladı"
+          },
+          {
+            "tarih": "Mart 1938",
+            "metin": "Seferberlik yasası devlete ekonomi üzerinde geniş yetki verdi"
+          },
+          {
+            "tarih": "7 Aralık 1941",
+            "metin": "Pearl Harbor’a saldırıldı"
+          },
+          {
+            "tarih": "Ağustos 1945",
+            "metin": "Hiroşima ve Nagazaki’ye atom bombası atıldı, Japonya teslim oldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Anayasaya göre egemenlik imparatorundu. Uygulamada kararlar bakanlar, saray danışmanları ve kendi başına hareket edebilen ordu ile donanma arasında pazarlıkla çıkıyordu. Ordu, bakan vermeyerek hükümeti düşürebiliyordu.",
+          "1938 yasası hükümete fabrikaları, ücretleri, fiyatları ve basını denetleme yetkisi verdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Kutsal sayılır, orduya komuta eder"
+          },
+          {
+            "ad": "Ordu ve donanma",
+            "deger": "Hükümetin dışında ağırlıklı güç",
+            "not": "Doğrudan imparatora bağlıdır"
+          },
+          {
+            "ad": "Hükümet ve meclis",
+            "deger": "Bürokratlar ve partiler",
+            "not": "Etkileri giderek azaldı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Nanking’de öldürülenler",
+            "deger": "100–200 bin yaygın yeni tahmin",
+            "not": "Tahminler 40 binden 340 bine uzanır, Çin 300 bin sayısını kullanır. Japonya’daki bazı milliyetçiler katliamı küçültür ya da inkâr eder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hirohito’nun sorumluluğu",
+            "deger": "Ne kadar biliyor ve yönlendiriyordu?",
+            "not": "Tarihçiler farklı sonuçlara varır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1930’larda Japon ekonomisi birçok ülkeden hızlı büyüdü. Kumaş ve ucuz mallar dünyaya satıldı, ağır sanayi silah için çalıştı. Mitsui ve Mitsubishi gibi büyük aile şirketleri ekonomide çok güçlüydü.",
+          "Ülkenin zayıf yanı ham maddeydi. Petrol, demir ve kauçuk dışarıdan geliyordu, petrolün çoğu da ABD’dendi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Sanayi ve madencilik",
+            "deger": "Millî gelirin %30’undan çoğu",
+            "not": "Tarımın payının iki katından fazla",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Seferberlik yasası, 1938",
+            "deger": "50 madde",
+            "not": "Karneye, fiyat denetimine ve zorunlu çalışmaya izin verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köy ile şehir arasındaki fark çok büyüktü. Bunalım yıllarında köylüler ağır yoksulluk çekti, bazı aileler kızlarını fabrikalara ya da daha kötü koşullara göndermek zorunda kaldı. Büyük şehirlerde ise sinema, kafe ve mağazalar vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okul",
+            "deger": "İmparatora bağlılık dersleri",
+            "not": "Öğrenciler tapınaklara götürülür, imparatorun portresi önünde tören yapılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kore ve Tayvan",
+            "deger": "Dil ve inanç baskısı",
+            "not": "Tapınak ziyareti zorunlu tutuldu. 1939’dan sonra Koreliler Japonca ad almaya zorlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaşın kurbanı kadınlar",
+            "deger": "“Rahatlama kadınları”",
+            "not": "Kore, Çin ve başka ülkelerden çok sayıda kadın askerler için cinsel köleliğe zorlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Mahalle dernekleri askerleri törenle uğurluyor, evde kalanlar cepheye paket hazırlıyordu. Pirinç, balık ve turşu temel yemekti. Savaş uzadıkça sofralar küçüldü.",
+          "Cumartesi günü sinemaya giden bir Tokyolu ile borcunu ödeyemeyen bir köylü aynı ülkede yaşıyordu. İkisinin de radyosunda zafer haberleri vardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Ana adalar dağlıktır, tarıma uygun yer azdır. Yönetim bu durumu yayılmanın gerekçesi olarak anlattı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Sömürgeler",
+            "deger": "Kore, Tayvan ve Güney Sahalin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mançurya",
+            "deger": "Mançukuo adlı kukla devlet",
+            "not": "Başına son Çin imparatoru Puyi getirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Empire of Japan",
+      "not": "Yönetim, olaylar, nüfus ve sömürgeler",
+      "adres": "https://en.wikipedia.org/wiki/Empire_of_Japan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Nanjing Massacre",
+      "not": "Katliamın tarihi, tahminler ve tartışmalar",
+      "adres": "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), State General Mobilization Law",
+      "not": "1938 seferberlik yasası",
+      "adres": "https://en.wikipedia.org/wiki/State_General_Mobilization_Law",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), State Shinto",
+      "not": "Okulda ve sömürgelerde devlet dini",
+      "adres": "https://en.wikipedia.org/wiki/State_Shinto",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of Japan",
+      "not": "1930’larda büyüme ve sanayi",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_Japan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Köydeki yoksulluk, mahalle dernekleri, “rahatlama kadınları” ve ad değiştirme siyaseti tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

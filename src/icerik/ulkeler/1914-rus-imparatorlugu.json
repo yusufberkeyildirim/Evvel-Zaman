@@ -1,0 +1,279 @@
+{
+  "yil": 1914,
+  "ad": "Rus İmparatorluğu",
+  "altBaslik": "Son çarın Rusyası, 1894–1917",
+  "konum": [90, 60],
+  "baskent": {
+    "ad": "Petrograd",
+    "konum": [30.31, 59.94]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914’te Rusya dünyanın en geniş kesintisiz ülkesi. Fabrikaları ve demir yolları hızla büyüyor, edebiyatı ve balesi bütün Avrupa’da hayranlık uyandırıyor. Halkın büyük çoğunluğu ise yoksul köylü.",
+          "1905’te barışçı bir yürüyüşe ateş açılınca ülke ayaklanmıştı. Çar II. Nikola bir meclis kurulmasını kabul etti, ama yetkisini paylaşmaya gönüllü olmadı.",
+          "Ağustos 1914’te savaş coşkuyla karşılandı ve başkentin Almanca adı Petrograd olarak değiştirildi. İki buçuk yıl sonra ekmek kuyruğundaki kadınların başlattığı gösteriler üç yüz yıllık Romanov hanedanını devirecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, savaş öncesi",
+            "deger": "Yaklaşık 164–175 milyon",
+            "not": "1897 sayımında 125,6 milyondu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Çar, 1894–1917",
+            "deger": "II. Nikola",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaş kaybı, Ekim 1916’ya kadar",
+            "deger": "1,6–1,8 milyon ölü",
+            "not": "Ayrıca yaklaşık 2 milyon esir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Petrograd",
+            "not": "Bugünkü Sankt-Peterburg",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1861",
+            "metin": "Köylülerin toprağa bağlılığı kaldırıldı"
+          },
+          {
+            "tarih": "1904–1905",
+            "metin": "Japonya’ya karşı savaş kaybedildi"
+          },
+          {
+            "tarih": "Ocak 1905",
+            "metin": "Kanlı Pazar, askerler yürüyüşçülere ateş açtı"
+          },
+          {
+            "tarih": "1906",
+            "metin": "İlk seçilmiş meclis Duma toplandı, kısa sürede dağıtıldı"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Başbakan Stolipin öldürüldü"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Tannenberg’de ağır yenilgi"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Polonya ve Litvanya Almanlara bırakıldı"
+          },
+          {
+            "tarih": "Mart 1917",
+            "metin": "Şubat Devrimi, çar tahttan ayrıldı"
+          },
+          {
+            "tarih": "7 Kasım 1917",
+            "metin": "Bolşevikler yönetimi aldı"
+          },
+          {
+            "tarih": "17 Temmuz 1918",
+            "metin": "Eski çar ve ailesi kurşuna dizildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1905’ten sonra Duma vardı, ama çar onun kararlarını veto edebiliyor ve meclisi dağıtabiliyordu. Seçim yasası 1907’de değiştirildi ve toprak sahiplerinin ağırlığı arttı.",
+          "Gizli polis devrimcileri izliyor, binlercesini Sibirya’ya sürüyordu. Sosyalistler, liberaller ve milliyetçiler farklı bir gelecek için çalışıyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Çar",
+            "not": "Bakanları ve orduyu yönetir, veto hakkı vardır"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Duma",
+            "not": "Tartışabilir, ama hükümeti belirleyemez"
+          },
+          {
+            "ad": "Devlet",
+            "deger": "Bakanlar, valiler ve gizli polis",
+            "not": "Yalnızca çara karşı sorumludur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Devrim kaçınılmaz mıydı?",
+            "deger": "Savaş mı, düzen mi yıktı?",
+            "not": "Bazı tarihçiler ülkenin reform yolunda olduğunu, bazıları çöküşün savaştan önce başladığını savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya bir yandan tahıl satıyor, bir yandan kıtlık korkusuyla yaşıyordu. Petrograd ve Moskova’daki fabrikalar çok büyüktü. 1914’te işçilerin %40’ı bin kişiden kalabalık fabrikalarda çalışıyordu. Bu, grev örgütlemeyi kolaylaştırdı.",
+          "Savaşı ödemek için para basıldı. 1917’ye gelindiğinde fiyatlar 1914’ün yaklaşık dört katıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Şehirde yaşayanlar, 1897",
+            "deger": "Yaklaşık %13",
+            "not": "Sayım tablosundan hesaplandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Petrograd’ın nüfusu",
+            "deger": "1890’da 1,03 milyon, 1910’da 1,91 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fiyatlar, 1914–1917",
+            "deger": "Yaklaşık dört katına çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorlukta yüzden çok halk yaşıyordu. 1897 sayımında ana dili Rusça olanların oranı %44’tü. Rus olmayanların okullarına ve dillerine sık sık kısıtlama getiriliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yahudiler",
+            "deger": "Çoğu yalnızca batıdaki belirli bölgede oturabiliyordu",
+            "not": "Kişinev’deki gibi kanlı saldırılar yüz binlercesinin göç etmesine yol açtı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Müslümanlar",
+            "deger": "Nüfusun yaklaşık %11’i",
+            "not": "Volga boyu, Kafkasya ve Orta Asya’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Toprak yetersizdi",
+            "not": "Birçoğu kışın şehirde işçilik yapardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köy evinin kalbi büyük fırındı. Aile üzerinde uyur, içinde ekmek pişirirdi. Semaver, konuğa çay sunmanın simgesiydi. Şehirde ise işçi aileleri bir odayı paylaşıyordu.",
+          "1917’ye gelindiğinde Petrograd’da işçi kadınların haftada yaklaşık 40 saatini yiyecek kuyruğunda geçirdiği anlatılır. Devrimin kıvılcımı da bu kuyruklardan çıktı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Polonya’dan Büyük Okyanus’a uzanıyordu. Trans-Sibirya demir yolu iki ucu birbirine bağladı, yine de asker ve yiyecek taşımak haftalar sürüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Batı",
+            "deger": "Polonya, Finlandiya, Baltık ve Ukrayna",
+            "not": "Finlandiya’nın kendi meclisi vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve doğu",
+            "deger": "Kafkasya, Orta Asya ve Sibirya",
+            "not": "19. yüzyılda ele geçirilen geniş topraklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Nicholas II",
+      "not": "1894–1917 arasındaki olaylar, Duma ve hanedanın sonu",
+      "adres": "https://en.wikipedia.org/wiki/Nicholas_II",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Russian Revolution",
+      "not": "İşçiler, savaş kaybı, fiyatlar ve devrimler",
+      "adres": "https://en.wikipedia.org/wiki/Russian_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Russian Empire census",
+      "not": "1897 nüfusu ve diller",
+      "adres": "https://en.wikipedia.org/wiki/Russian_Empire_census",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Russian Empire",
+      "not": "Din oranları ve 1914 nüfusu",
+      "adres": "https://en.wikipedia.org/wiki/Russian_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Köy evi, Trans-Sibirya ve Yahudilerin yerleşim kısıtlaması tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
