@@ -1,0 +1,260 @@
+{
+  "yil": 1700,
+  "ad": "Moskova Çarlığı",
+  "altBaslik": "Petro’nun Rusya’sı, 1547–1721",
+  "konum": [60, 58],
+  "baskent": {
+    "ad": "Moskova",
+    "konum": [37.62, 55.75]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya 1547’den beri çarların yönetiminde. Yüz elli yılda Volga’dan Pasifik kıyısına kadar yayıldı, ama Baltık’ta limanı yok ve Karadeniz Osmanlıların denetiminde.",
+          "1700’de tahtta 28 yaşındaki I. Petro var. İki yıl önce, kimliğini gizleyerek çıktığı Avrupa gezisinden döndü. Hollanda ve İngiltere’de gemi yapımını inceledi. Şimdi ordusunu, takvimini ve sarayının kıyafetlerini değiştiriyor.",
+          "Aynı yıl İsveç’e savaş açtı ve Narva’da ağır yenildi. Yirmi bir yıl sürecek bu savaşın sonunda Rusya, Baltık’ın büyük gücü olacak ve imparatorluk adını alacak."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1646",
+            "deger": "Yaklaşık 14 milyon",
+            "not": "1700 için kaynaklar farklı sayılar verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Çar, 1682–1725",
+            "deger": "I. Petro",
+            "not": "1696’ya kadar üvey ağabeyi V. İvan’la birlikte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 1550–1700",
+            "deger": "Yılda ortalama 35 bin km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Moskova",
+            "not": "1712’de Sankt-Peterburg’a taşındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1649",
+            "metin": "Yeni yasa köylüyü toprağa bağladı"
+          },
+          {
+            "tarih": "1654",
+            "metin": "Kazaklar Pereyaslav’da çarın korumasını kabul etti"
+          },
+          {
+            "tarih": "1667",
+            "metin": "Kilise bölündü, Eski İnançlılar dışlandı"
+          },
+          {
+            "tarih": "1670–1671",
+            "metin": "Stenka Razin’in ayaklanması bastırıldı"
+          },
+          {
+            "tarih": "1696",
+            "metin": "Azak Kalesi Osmanlılardan alındı"
+          },
+          {
+            "tarih": "1697–1698",
+            "metin": "Petro Avrupa’yı gezdi, dönüşte streltsi isyanını kanla bastırdı"
+          },
+          {
+            "tarih": "1 Ocak 1700",
+            "metin": "Yeni takvim uygulanmaya başladı"
+          },
+          {
+            "tarih": "Kasım 1700",
+            "metin": "İsveç, Narva’da Rus ordusunu yendi"
+          },
+          {
+            "tarih": "1703",
+            "metin": "Sankt-Peterburg kuruldu"
+          },
+          {
+            "tarih": "1709",
+            "metin": "Poltava’da İsveç ordusu yenildi"
+          },
+          {
+            "tarih": "1721",
+            "metin": "Savaş bitti, Petro imparator ilan edildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çar mutlak yetkiliydi. Eskiden soyluların meclisi olan Boyar Duması’na ve zaman zaman toplanan Zemski Sobor’a danışılırdı. Petro bu alışkanlıkları bıraktı ve 1711’de kendi atadığı üyelerle Senato’yu kurdu.",
+          "1700’de patrik ölünce yerine yenisini seçtirmedi. 1721’de kiliseyi devletin denetimindeki bir kurula bağladı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Çar",
+            "not": "Yetkisini sınırlayan bir yasa yoktur"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Boyarlar ve hizmet soyluları",
+            "not": "Toprak karşılığında devlete hizmet eder"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Prikaz denen daireler",
+            "not": "17. yüzyıl ortasında sayıları 80’i buldu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Petro’nun reformları",
+            "deger": "İlerleme mi, zorbalık mı?",
+            "not": "Bir görüşe göre Rusya’yı büyük güç yaptı. Bir başka görüşe göre baskıcı bir devlet kurdu ve köylünün yükünü ağırlaştırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya bir tarım ülkesiydi. Çavdar yetiştiren köylüler hem efendilerine hem devlete çalışıyordu. Sibirya’dan gelen kürkler en değerli mallar arasındaydı.",
+          "Savaş için demir gerekiyordu. Petro Urallar’da dökümhaneler kurdurdu. Orduyu ve donanmayı ayakta tutmak için hemen her şeyden vergi alındı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Emek",
+            "deger": "Toprağa bağlı köylüler",
+            "not": "1721’den sonra fabrika sahipleri de köylü satın alabildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sakal vergisi",
+            "deger": "Boyarlar için yılda 100 ruble",
+            "not": "Sakalını kesmek istemeyen öderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çok büyük bölümü köylüydü ve çoğu toprağa bağlıydı. Köyden izinsiz ayrılmak suçtu. Kaçanlar Don boylarındaki Kazakların yanına sığınıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Ortodoks Hristiyanlık",
+            "not": "Eski İnançlılar yeni ayin kurallarını kabul etmedi ve baskı gördü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeni kıyafet",
+            "deger": "Batı tarzı giysi ve tıraşlı yüz",
+            "not": "Saray ve şehir seçkinlerine zorunlu kılındı, köyde hayat pek değişmedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sürgün ve idam",
+            "deger": "1698’de yaklaşık 1.200 streltsi idam edildi",
+            "not": "İsyana katılan eski saray askerleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylüler büyük bir sobanın ısıttığı ahşap evlerde yaşıyordu. Sofrada çavdar ekmeği, lahana çorbası ve lapa vardı. Yılın düzenini kilisenin oruçları ve bayramları belirliyordu.",
+          "Eski takvim yılları dünyanın yaratılışından sayıyordu. Ruslar 7208 yılı sürerken birdenbire 1700’e geçti. Yılbaşı da eylülden ocağa alındı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çarlık Avrupa’nın doğusundan Pasifik’e kadar uzanıyordu. Sibirya’da çok az Rus yaşıyordu. Yollar yazın çamur, kışın kardı, bu yüzden nehirler ve kızaklar önemliydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ukrayna",
+            "deger": "Dinyeper’in doğusu çara bağlıydı",
+            "not": "1667’deki ateşkesle ikiye bölündü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sibirya",
+            "deger": "Yerli halklardan kürk vergisi alınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Tsardom of Russia",
+      "not": "Yönetim, serflik düzeni, kilise ve genişleme",
+      "adres": "https://en.wikipedia.org/wiki/Tsardom_of_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Peter the Great",
+      "not": "1682–1725 arasındaki olaylar ve reform tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Peter_the_Great",
+      "karsilastirildi": true
+    }
+  ]
+}

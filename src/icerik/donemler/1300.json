@@ -52,10 +52,19 @@
         }
       },
       "sonuc": "Memlûk zaferi",
-      "neOldu": "Kutuz ve Baybars’ın yönettiği ordu, Moğol birliğini sahte geri çekilmeyle tuzağa düşürdü.",
-      "nedenOnemli": "Moğolların Mısır’a ilerlemesi durdu ve Memlûkler bölgenin en büyük gücü oldu.",
+      "neOldu": "Moğollar 1258’de Bağdat’ı yıkmış, 1260’ta Suriye’yi almıştı. Hülâgu ordusunun büyük bölümüyle doğuya dönünce geride Ketboğa’nın yönettiği daha küçük bir kuvvet kaldı. Mısır sultanı Kutuz bu fırsatı kullandı.\n\nAkka’daki Haçlılar tarafsız kaldı ve Memlûklerin topraklarından geçmesine izin verdi. Kutuz ordusunun çoğunu tepelere sakladı. Baybars küçük bir birlikle saldırıp geri çekildi, Ketboğa’yı arkasından tuzağa çekti. Moğollar bir ara toparlansa da Ketboğa öldürüldü ve ordusu dağıldı.",
+      "nedenOnemli": "Memlûkler beş gün sonra Şam’ı, bir ay içinde de Halep’i geri aldı. Kutuz dönüş yolunda bir suikastla öldürüldü ve Baybars sultan oldu.\n\nSavaş uzun süre “Moğolları durduran savaş” diye anıldı. Bugün bazı tarihçiler asıl nedenin daha geniş olduğunu söyler. Hülâgu’nun ordusunun otlak sıkıntısı ve kuzeydeki akrabası Berke Han’la savaşı da Moğolların geri dönmesini engelledi.",
       "devletler": ["Memlûkler", "İlhanlılar"],
       "kesinlik": "kayitli",
+      "not": "Asker sayıları tartışmalıdır. İki taraf için de 10–20 bin arası tahminler verilir.",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Ain Jalut",
+          "not": "Savaşın akışı, asker sayıları ve tarihçilerin tartışmaları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "1258–1260",

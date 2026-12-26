@@ -1,0 +1,238 @@
+{
+  "yil": 1530,
+  "ad": "Ming İmparatorluğu",
+  "altBaslik": "Çinli hanedan, 1368–1644",
+  "konum": [112, 32],
+  "baskent": {
+    "ad": "Pekin",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ming hanedanını, yoksul bir köylü ailesinden gelen Zhu Yuanzhang kurdu. 1368’de Moğol yönetimine son verip Hongwu adıyla imparator oldu. Oğlu Yongle başkenti Nankin’den Pekin’e taşıdı ve Yasak Şehir’i yaptırdı.",
+          "1405’ten sonra amiral Zheng He büyük filolarla Arabistan’a ve Doğu Afrika’ya kadar yedi sefer yaptı. Sonra devlet denizden çekildi ve kuzey sınırına yöneldi.",
+          "1530’da tahtta genç Jiajing İmparatoru var. Taoculuğa düşkün ve memurlarıyla sık sık çatışıyor. Ülke ise kalabalık, zengin ve hareketli."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1500",
+            "deger": "Yaklaşık 125 milyon",
+            "not": "Resmî sayımlar güvenilir değildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1521–1567",
+            "deger": "Jiajing",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1600",
+            "deger": "Yaklaşık 160 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pekin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1368",
+            "metin": "Hongwu İmparatoru hanedanı kurdu"
+          },
+          {
+            "tarih": "1405",
+            "metin": "Zheng He’nin deniz seferleri başladı"
+          },
+          {
+            "tarih": "1420",
+            "metin": "Yasak Şehir bitti, Pekin başkent oldu"
+          },
+          {
+            "tarih": "1449",
+            "metin": "Moğollar Tumu’da imparatoru esir aldı"
+          },
+          {
+            "tarih": "1516",
+            "metin": "İlk Portekizli tüccarlar geldi"
+          },
+          {
+            "tarih": "1521",
+            "metin": "Jiajing tahta çıktı"
+          },
+          {
+            "tarih": "1556",
+            "metin": "Shaanxi depremi yaklaşık 830 bin kişiyi öldürdü. Bilinen en ölümcül depremdir"
+          },
+          {
+            "tarih": "1557",
+            "metin": "Portekizliler Makao’ya yerleşti"
+          },
+          {
+            "tarih": "1644",
+            "metin": "İsyancılar Pekin’e girdi, son Ming imparatoru canına kıydı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kurucu imparator 1380’de başbakanlığı kaldırdı ve bütün gücü kendinde topladı. Ama tek kişinin her belgeyi okuması mümkün değildi. Zamanla Büyük Sekreterler ve saraydaki hadımlar söz sahibi oldu.",
+          "Memurluğa giden yol yine sınavdı. Adaylardan belirli bir kalıba uyan “sekiz bölümlü” yazı isteniyordu. Kurallar açıktı, ama okuma imkânı bulamayan büyük çoğunluk için kapı baştan kapalıydı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Başbakan yoktur, son kararı kendisi verir"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Büyük Sekreterlik ve altı bakanlık",
+            "not": "Belgeleri hazırlar, devleti yürütür"
+          },
+          {
+            "ad": "Saray",
+            "deger": "Hadımlar",
+            "not": "Kendi daireleriyle ayrı bir yönetim kurmuştur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Denetim",
+            "deger": "Sansürlük",
+            "not": "Memurların yanlışlarını imparatora bildirir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek sınavı geçenler",
+            "deger": "276 yılda yaklaşık 24.900 kişi",
+            "not": "Yılda ortalama doksan kişi eder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde buğday ve darı, güneyde pirinç yetişiyordu. Aşağı Yangtze’nin şehirleri ipek, pamuk ve porselen ticaretiyle zenginleşti.",
+          "Vergiler giderek gümüşle ödenmeye başladı. Çin’e bu gümüşün büyük bölümü sonraki on yıllarda Japonya’dan ve Amerika’daki İspanyol madenlerinden akacaktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Porselen",
+            "deger": "Jingdezhen fırınları",
+            "not": "Mavi beyaz porselen dünyanın dört yanına satıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Deniz yasağı",
+            "deger": "Özel ticaret kısıtlıydı",
+            "not": "Yasak, korsanlığı azaltacağına kaçakçılığı büyüttü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kâğıt üzerinde toplum bilginler, çiftçiler, zanaatkârlar ve tüccarlar diye sıralanıyordu. Gerçekte zengin tüccarlar oğullarını okutup memur ailelerine karışıyordu. Kimin ne giyeceğini söyleyen eski kurallara da artık pek uyulmuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "İnançlar",
+            "deger": "Budizm, Taoizm ve Konfüçyüsçülük",
+            "not": "Jiajing sarayda Taoculuğu üstün tuttu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Eğitim çoğu kadına kapalıydı",
+            "not": "Bazı anneler kızlarını evde okuttu, düşünür Li Zhi kadınların zekâda erkeklere eşit olduğunu savundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Matbaa ucuzlayınca halk diliyle yazılmış romanlar yayıldı. Su Kıyısı ve Batıya Yolculuk bugünkü biçimini bu çağda aldı. Tiyatro ve hikâye anlatıcıları şehirlerin başlıca eğlencesiydi.",
+          "Şehirlerde hamamlar çoğaldı. Güneyde sofranın temeli pirinç, kuzeyde erişte ve buğday ekmeğiydi. Çay her evde içiliyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Topraklar kuzeydeki bozkır sınırından güneydeki sıcak kıyılara uzanıyordu. Bugün gördüğümüz taş Çin Seddi’nin büyük bölümü 15. yüzyılın sonunda ve 16. yüzyılda, Moğol akınlarına karşı yapıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Büyük Çin Seddi",
+            "deger": "Duvarlar birleştirilip güçlendirildi",
+            "not": "İşçilerin çoğu zorunlu çalıştırıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ming dynasty",
+      "not": "Yönetim, nüfus, sınavlar, ticaret ve toplum",
+      "adres": "https://en.wikipedia.org/wiki/Ming_dynasty",
+      "karsilastirildi": true
+    }
+  ]
+}

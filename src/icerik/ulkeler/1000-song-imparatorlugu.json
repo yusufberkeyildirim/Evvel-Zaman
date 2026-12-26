@@ -1,0 +1,268 @@
+{
+  "yil": 1000,
+  "ad": "Song İmparatorluğu",
+  "altBaslik": "Kuzey Song dönemi, 960–1127",
+  "konum": [113.5, 32],
+  "baskent": {
+    "ad": "Kaifeng",
+    "konum": [114.35, 34.8]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Song hanedanını 960’ta bir ordu komutanı kurdu. İmparator Taizu, darbeyle tahta çıktığı için aynı şeyin tekrarlanmasından korktu. Komutanları güçten uzaklaştırdı, devleti sınavla seçilen memurlara bıraktı.",
+          "1000 yılında tahtta üçüncü imparator Zhenzong var. Kuzeydeki Liao Devleti sık sık akın ediyor. 1005’te yapılan barışla Song her yıl ödeme yapmayı ve Liao’yu eşit bir devlet olarak tanımayı kabul edecek.",
+          "Askerî bakımdan en güçlü Çin hanedanı değil, ama zenginlikte ve bilimde dünyanın önünde. Barut, pusula ve matbaa bu çağda yeni kullanımlar buldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, Kuzey Song’un sonları",
+            "deger": "Yaklaşık 90 milyon",
+            "not": "1000 yılında daha azdı, nüfus hızla artıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 997–1022",
+            "deger": "Zhenzong",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkentin nüfusu",
+            "deger": "Bir milyondan çok",
+            "not": "En kalabalık döneminde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kaifeng",
+            "not": "O dönemdeki adlarından biri Bianjing",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "960",
+            "metin": "Taizu, Song hanedanını kurdu"
+          },
+          {
+            "tarih": "979",
+            "metin": "Son bağımsız krallık da alındı, Çin’in büyük bölümü birleşti"
+          },
+          {
+            "tarih": "1005",
+            "metin": "Liao ile Chanyuan Antlaşması yapıldı, uzun bir barış dönemi başladı"
+          },
+          {
+            "tarih": "1011",
+            "metin": "Yılda iki ürün veren Çampa pirinci güneyden getirildi"
+          },
+          {
+            "tarih": "1044",
+            "metin": "Barut formüllerini yazan ilk bilinen kitap hazırlandı"
+          },
+          {
+            "tarih": "1088",
+            "metin": "Shen Kuo, mıknatıslı iğneyi ve hareketli harfleri anlattı"
+          },
+          {
+            "tarih": "1127",
+            "metin": "Curçenlerin kurduğu Jin Devleti Kaifeng’i aldı, saray güneye kaçtı"
+          },
+          {
+            "tarih": "1279",
+            "metin": "Moğollar Yamen’de hanedana son verdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devletin belkemiği memurlardı. Herkes değilse de çok sayıda erkek sınava girebiliyordu. Böylece soylu ailelerin yerini, okuyarak yükselen yeni bir kesim aldı.",
+          "İmparatorlar ordunun yeniden darbe yapmasını önledi. Bunun bedeli, sınırda ağır davranan bir ordu ve pahalı bir savunma oldu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Son kararı verir, en yüksek sınavı kendi adına yaptırır"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Memurlar ve bakanlar",
+            "not": "Sınavla seçilir, politika üzerine açıkça tartışır"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Başkente bağlı birlikler",
+            "not": "Komutanların uzun süre aynı orduda kalması istenmez"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Bölge sınavına girenler",
+            "deger": "Yaklaşık 30 bin",
+            "not": "11. yüzyılın başında. 13. yüzyılda 400 bini buldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Görevdeki memur",
+            "deger": "Yaklaşık 20 bin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "En kalabalık döneminde bir milyon asker",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Pirinç üretimi arttı, demir ocakları büyüdü, şehirler ticaretle doldu. Yüksek fırınlarda odun kömürünün yerini zamanla taş kömürü aldı.",
+          "Tüccarlar ağır bakır para taşımak yerine senet kullanmaya başlamıştı. Devlet bu senetleri üstlenince dünyanın ilk devlet kâğıt parası doğdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kâğıt para",
+            "deger": "Jiaozi",
+            "not": "Devletin çıkardığı ilk kâğıt para sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bakır para, 1085",
+            "deger": "Yılda yaklaşık 6 milyar sikke",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demir",
+            "deger": "Yılda 100 bin tondan çok",
+            "not": "Hanedanın üretimi için verilen tahmin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Deniz ticareti",
+            "deger": "Aden’e ve Basra Körfezi’ne kadar",
+            "not": "12. yüzyıl coğrafyacısı İdrisî yazar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu köylüydü. Şehirlerde zanaatkârlar, tüccarlar, hizmetçiler ve memurlar yan yana yaşıyordu. Aileler oğullarını okutabilmek için büyük fedakârlık yapıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "İnançlar",
+            "deger": "Budizm, Taoizm, Konfüçyüsçülük ve halk inançları",
+            "not": "Kaifeng’de bir Yahudi topluluğu da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Han ve lokanta işletir, dokuma satardı",
+            "not": "Belirli durumlarda mirastan pay alabilirlerdi. Ayak bağlama Güney Song’da yayıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yoksullara yardım",
+            "deger": "Hastane, eczane ve yaşlı evleri",
+            "not": "Devlet bir bölümünü parasız tuttu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kaifeng geceleri uyumuyordu. Erişteciler gece gündüz açıktı, meyhaneler sabaha karşı ikiye kadar çalışıyordu. Eğlence mahallelerinde elli kadar tiyatro vardı, en büyük dördü binlerce kişi alıyordu.",
+          "Halk kukla oyunlarını, akrobatları, hikâye anlatıcılarını izliyor, rüşvetçi memurlarla alay eden oyunlara gülüyordu. Go ve Çin satrancı oynanıyor, çay evlerinde buluşuluyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet, Sarı Irmak ile Yangtze’nin suladığı ovaları yönetiyordu. Kuzeyde buğday ve darı, güneyde pirinç yetişiyordu. Kanallar güneyin tahılını başkente taşıyordu.",
+          "Kuzeydoğudaki dağ geçitleri ve bugünkü Pekin çevresi Liao’nun elindeydi. Doğal bir engel olmadığı için Song sınıra ağaç dikerek savunma ormanı kurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey komşusu",
+            "deger": "Liao Devleti",
+            "not": "Kitanların kurduğu güçlü bir devlet",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Song dynasty",
+      "not": "Siyaset, nüfus, ekonomi ve buluşlar",
+      "adres": "https://en.wikipedia.org/wiki/Song_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Society of the Song dynasty",
+      "not": "Şehir hayatı, kadınlar, sınavlar ve yardım kurumları",
+      "adres": "https://en.wikipedia.org/wiki/Society_of_the_Song_dynasty",
+      "karsilastirildi": true
+    }
+  ]
+}
