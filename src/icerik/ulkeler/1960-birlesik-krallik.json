@@ -1,0 +1,276 @@
+{
+  "yil": 1960,
+  "ad": "Birleşik Krallık",
+  "altBaslik": "İmparatorluğun sonu ve refah yılları, 1945–1970",
+  "konum": [-2, 54],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.13, 51.51]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şubat 1960’ta başbakan Macmillan Güney Afrika’da “bu kıtada değişim rüzgârı esiyor” dedi. Aynı yıl Nijerya bağımsız oldu. Bir zamanlar dünyanın dörtte birini yöneten imparatorluk hızla dağılıyordu.",
+          "Ülke içinde ise hayat iyileşiyordu. Savaş sonrası karneler bitmiş, herkese parasız sağlık hizmeti kurulmuş, evlere televizyon ve buzdolabı girmişti.",
+          "1956’daki Süveyş Krizi, Britanya’nın artık ABD’ye rağmen büyük bir iş yapamayacağını göstermişti. Britanya kendine dünyada yeni bir yer arıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kraliçe, 1952–2022",
+            "deger": "II. Elizabeth",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1957–1963",
+            "deger": "Harold Macmillan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1959 seçimi",
+            "deger": "Muhafazakârlar 107 sandalye farkla kazandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1945",
+            "metin": "İşçi Partisi seçimi kazandı"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Hindistan ve Pakistan bağımsız oldu"
+          },
+          {
+            "tarih": "1948",
+            "metin": "Ulusal sağlık hizmeti başladı, Karayip göçmenleri Windrush ile geldi"
+          },
+          {
+            "tarih": "1954",
+            "metin": "Son yiyecek karneleri kalktı"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Süveyş Krizi"
+          },
+          {
+            "tarih": "1957",
+            "metin": "Gana ve Malaya bağımsız oldu"
+          },
+          {
+            "tarih": "Ağustos 1958",
+            "metin": "Notting Hill’de siyahlara yönelik saldırılar"
+          },
+          {
+            "tarih": "1960",
+            "metin": "“Değişim rüzgârı” konuşması ve Nijerya’nın bağımsızlığı"
+          },
+          {
+            "tarih": "1963",
+            "metin": "Kenya bağımsız oldu"
+          },
+          {
+            "tarih": "1969",
+            "metin": "Kuzey İrlanda’ya asker gönderildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İki büyük parti refah devletinin korunmasında büyük ölçüde anlaşıyordu. İşçi Partisi’nin kurduğu sağlık hizmetini Muhafazakârlar da sürdürdü, yalnız bazı ücretler ekledi.",
+          "Tartışma daha çok dünyadaki yer üzerineydi. Avrupa Ekonomik Topluluğu’na 1961’de yapılan başvuruyu iki yıl sonra Fransa geri çevirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan Macmillan",
+            "not": "Avam Kamarası’ndaki çoğunluğa dayanır"
+          },
+          {
+            "ad": "Muhalefet",
+            "deger": "İşçi Partisi",
+            "not": "Sendikalarla güçlü bağı vardır"
+          },
+          {
+            "ad": "Taç",
+            "deger": "II. Elizabeth",
+            "not": "Simgesel görev, Milletler Topluluğu’nun başı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "İmparatorluğun sonu",
+            "deger": "Barışçı bir devir mi?",
+            "not": "Birçok ülke görüşmeyle ayrıldı. Kenya, Malaya ve Kıbrıs’ta ise savaş, toplama kampları ve işkence yaşandı. Hükümet 2013’te Kenya’daki kötü muamele için üzüntüsünü bildirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Refah yılları",
+            "deger": "“Hiç bu kadar iyi olmamıştı” sözü",
+            "not": "Gelirler arttı. Ama Almanya ve Fransa daha hızlı büyüyordu, yoksulluk da bitmemişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İşsizlik düşüktü. Otomobil, uçak ve elektrikli ev aletleri üreten fabrikalar işçi arıyordu. Karayipler, Hindistan ve Pakistan’dan gelenler hastanelerde, trenlerde ve dokuma fabrikalarında çalıştı.",
+          "Kömür, gemi ve pamuk gibi eski sanayiler ise geriliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ulusal sağlık hizmeti",
+            "deger": "Vergilerle ödenir",
+            "not": "Reçete ve gözlük için 1950’lerin başında ücret getirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Zorunlu askerlik",
+            "deger": "Son erler Kasım 1960’ta alındı",
+            "not": "1957’den sonra adım adım kaldırıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Gençler ilk kez kendi parası, müziği ve kıyafeti olan ayrı bir grup gibi görülüyordu. Eski sınıf kuralları gevşese de okul ve konuşma biçimi hâlâ kapıları açıyor ya da kapatıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Notting Hill, 1958",
+            "deger": "140’tan çok kişi tutuklandı",
+            "not": "Beyaz gençlerin siyahlara saldırılarıyla başladı. Karşılık olarak düzenlenen şenlik bugünkü karnavalın öncüsü sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Birçoğu evlenince işi bırakırdı",
+            "not": "Doğum kontrol hapı 1961’de geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonraki reformlar",
+            "deger": "1960’ların ikinci yarısında",
+            "not": "Eşcinsellik kısmen suç olmaktan çıktı, kürtaj ve boşanma yasaları gevşedi, idam kaldırıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Cumartesi futbol, pazar rosto günüydü. Aile televizyonda Coronation Street’i izlemeye 1960’ta başladı. Kahve barlarında gençler müzik kutusunun başında toplanırdı.",
+          "Liverpool’dan dört genç aynı yıl adını The Beatles yaptı ve Hamburg’da çalmaya gitti. Kömür dumanı Londra’yı hâlâ sisle kaplıyordu. 1952’deki büyük sis binlerce kişinin ölümüne yol açmıştı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Adanın kendisi değişmedi, ama dünya haritasındaki pembe renk hızla küçüldü."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Londra ve güneydoğu",
+            "deger": "Hizmet ve hafif sanayiyle büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey, İskoçya ve Galler",
+            "deger": "Kömür, çelik ve gemi yapımı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey İrlanda",
+            "deger": "Katolik azınlık konut ve işte ayrımcılığa uğruyordu",
+            "not": "1969’da çatışmalar büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıbrıs",
+            "deger": "Ağustos 1960’ta bağımsız oldu",
+            "not": "Britanya iki üs bölgesini elinde tuttu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Post-war Britain (1945–1979)",
+      "not": "Macmillan, Süveyş, bağımsızlıklar, askerlik ve reformlar",
+      "adres": "https://en.wikipedia.org/wiki/Post-war_Britain_(1945%E2%80%931979)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Notting Hill race riots",
+      "not": "1958 olayları ve karnaval",
+      "adres": "https://en.wikipedia.org/wiki/Notting_Hill_race_riots",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sağlık hizmetinin 1948 tarihi, Kenya, Beatles, televizyon, büyük sis ve Kıbrıs tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "yil": 1960,
+  "ad": "Türkiye",
+  "altBaslik": "Çok partili hayat ve ilk darbe, 1945–1965",
+  "konum": [35, 39],
+  "baskent": {
+    "ad": "Ankara",
+    "konum": [32.85, 39.93]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "27 Mayıs 1960 sabahı radyoda silahlı kuvvetlerin yönetime el koyduğu duyuruldu. Cumhuriyet tarihinin ilk askerî darbesiydi. On yıldır iktidarda olan Demokrat Parti’nin önde gelenleri tutuklandı.",
+          "Demokrat Parti 1950’de sandıktan çıkarak tek parti dönemini bitirmişti. Yollar, traktörler ve barajlarla köyün hayatı değişti. Sonraki yıllarda ise pahalılık, basına baskı ve öğrenci olayları gerilimi artırdı.",
+          "Darbeden sonra eski başbakan Adnan Menderes ile iki bakanı idam edildi. Aynı dönemde daha geniş özgürlükler tanıyan 1961 Anayasası hazırlandı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1960 sayımı",
+            "deger": "27.754.820",
+            "not": "1950’de 20.947.188",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Devlet başkanı, 27 Mayıs’tan sonra",
+            "deger": "Cemal Gürsel",
+            "not": "Öncesinde Celâl Bayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortalama ömür, 1955–1960",
+            "deger": "Yaklaşık 44 yıl",
+            "not": "Bebek ölümleri ortalamayı düşürüyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Ankara",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1946",
+            "metin": "İlk çok partili genel seçim"
+          },
+          {
+            "tarih": "14 Mayıs 1950",
+            "metin": "Demokrat Parti seçimi kazandı"
+          },
+          {
+            "tarih": "1950",
+            "metin": "Kore’ye asker gönderildi"
+          },
+          {
+            "tarih": "1952",
+            "metin": "Türkiye NATO’ya girdi"
+          },
+          {
+            "tarih": "6–7 Eylül 1955",
+            "metin": "İstanbul’da Rumlara ve öteki azınlıklara saldırılar"
+          },
+          {
+            "tarih": "1959",
+            "metin": "Kıbrıs’ın bağımsızlığı için anlaşma"
+          },
+          {
+            "tarih": "27 Mayıs 1960",
+            "metin": "Askerî darbe"
+          },
+          {
+            "tarih": "9 Temmuz 1961",
+            "metin": "Yeni anayasa halk oyuyla kabul edildi"
+          },
+          {
+            "tarih": "16–17 Eylül 1961",
+            "metin": "Zorlu, Polatkan ve Menderes idam edildi"
+          },
+          {
+            "tarih": "Ekim 1961",
+            "metin": "Almanya’yla işçi anlaşması ve genel seçim"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Darbeyi 38 subaylık bir grup yaptı ve başına Orgeneral Gürsel’i getirdi. Demokrat Partililer Yassıada’da özel bir mahkemede yargılandı. Yüzlerce general ile binlerce subay emekli edildi, üniversitelerden çok sayıda öğretim üyesi çıkarıldı.",
+          "1961 Anayasası Anayasa Mahkemesi’ni kurdu, sendikaya, basına ve üniversiteye daha çok güvence verdi. Aynı anayasa ordunun siyasette söz almasının yolunu da açtı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yönetim",
+            "deger": "Millî Birlik Komitesi",
+            "not": "Darbeci subaylardan oluşur"
+          },
+          {
+            "ad": "Partiler",
+            "deger": "CHP ve yeni kurulanlar",
+            "not": "Demokrat Parti kapatıldı"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Yassıada Mahkemesi",
+            "not": "Üyelerini darbeciler atadı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "27 Mayıs",
+            "deger": "Özgürlük hareketi mi, demokrasiye darbe mi?",
+            "not": "Destekleyenler hükümetin baskısını ve yeni anayasayı öne çıkarır. Karşı çıkanlar seçilmiş hükümetin silahla devrildiğini ve idamları hatırlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "6–7 Eylül olayları",
+            "deger": "Ölü sayısı 13 ile 37 arasında verilir",
+            "not": "5.317 yer zarar gördü. 1960’taki yargılamada Menderes ve Zorlu kışkırtmadan suçlu bulundu. Devlet kurumlarının rolü bütünüyle aydınlatılmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1950’lerin ilk yıllarında Amerikan yardımı, traktörler ve iyi hava ürünü artırdı. Sonra dışarıdan alınan mal pahalılaştı, döviz bitti. 1958’de lira büyük değer yitirdi.",
+          "1960’tan sonra planlı kalkınmaya geçildi. Buzdolabından otomobile kadar birçok malın ülkede üretilmesi amaçlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yollar ve traktörler",
+            "deger": "Köyü pazara bağladı",
+            "not": "Bir yandan da birçok tarım işçisini işsiz bıraktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kahve ve parça yokluğu",
+            "deger": "1950’lerin sonunda",
+            "not": "Dövizsizlik kuyruklara yol açtı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köyden şehre büyük göç başlamıştı. İstanbul ve Ankara’nın çevresinde bir gecede kurulan evlere “gecekondu” dendi. 1961’den sonra işçiler Almanya’ya da gitmeye başladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Doğurganlık, 1960",
+            "deger": "Kadın başına yaklaşık 6,4 çocuk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Din",
+            "deger": "Arapça ezan 1950’de yeniden serbest bırakıldı",
+            "not": "Laiklik tartışmasının simgelerinden biri oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İstanbul Rumları",
+            "deger": "1955–1960 arasında Rumca konuşanlar 65 binden 49 bine indi",
+            "not": "1964’te birçok Rum sınır dışı edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Akşamları radyonun çevresinde toplanılır, “Yurttan Sesler” ve tiyatro dinlenirdi. Yazlık sinemalarda çekirdek çıtlatılır, Yeşilçam filmlerinde ağlanır, gülünürdü.",
+          "Mahallede bakkalın veresiye defteri vardı. Köylerin çoğunda ise elektrik ve su henüz yoktu, kadınlar suyu çeşmeden taşırdı. Yaşar Kemal’in İnce Memed’i bu köylerin sesini şehre getirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Türkiye Soğuk Savaş’ta NATO’nun güneydoğu ucuydu ve Sovyetler Birliği’yle sınırı vardı. İncirlik üssü bu yıllarda önem kazandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Büyük şehirler",
+            "deger": "İstanbul, Ankara ve İzmir",
+            "not": "Göçle hızla büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çukurova",
+            "deger": "Pamuk ve mevsimlik işçiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu ve Güneydoğu",
+            "deger": "Yol, okul ve hastane azdı",
+            "not": "1960’ta Kürt ileri gelenlerinden birçoğu Sivas’ta tutuldu, 55 kişi sürüldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), 1960 Turkish coup d'état",
+      "not": "Darbe, yargılama, idamlar ve anayasa",
+      "adres": "https://en.wikipedia.org/wiki/1960_Turkish_coup_d%27%C3%A9tat",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), History of the Republic of Turkey",
+      "not": "1945–1961 arası siyaset ve ekonomi",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_Republic_of_Turkey",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Istanbul pogrom",
+      "not": "6–7 Eylül’de ölenler, zarar ve devletin rolü",
+      "adres": "https://en.wikipedia.org/wiki/Istanbul_pogrom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of Turkey",
+      "not": "Sayımlar, ortalama ömür ve doğurganlık",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_Turkey",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "NATO, Kore, Almanya anlaşması, 1958 devalüasyonu, ezan, gecekondu, sinema ve radyo tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

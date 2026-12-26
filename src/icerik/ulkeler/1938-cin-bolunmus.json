@@ -1,0 +1,296 @@
+{
+  "yil": 1938,
+  "ad": "Çin (bölünmüş)",
+  "altBaslik": "Japon işgaline karşı savaş, 1927–1945",
+  "konum": [104, 34],
+  "baskent": {
+    "ad": "Chongqing",
+    "konum": [106.55, 29.56]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1938’de Çin varlık savaşı veriyor. Temmuz 1937’de başlayan Japon saldırısı Pekin’i, Şanghay’ı ve başkent Nanking’i aldı. Hükümet içerilere, dağlarla korunan Chongqing’e çekildi.",
+          "Ülke daha önce de bölünmüştü. Çan Kay Şek’in Milliyetçi hükümeti, Mao’nun Komünistleri ve yerel komutanlar birbirleriyle savaşıyordu. İşgal onları kırılgan bir ortaklığa itti.",
+          "Haziran 1938’de Çin ordusu Japonları durdurmak için Sarı Irmak’ın setlerini yıktı. Sel düşmanı yavaşlattı, ama yüz binlerce Çinli köylünün ölümüne yol açtı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Savaşta ölenler, 1937–1945",
+            "deger": "Yaklaşık 20 milyon",
+            "not": "Çoğu Çinli sivil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Önder",
+            "deger": "Çan Kay Şek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sarı Irmak selinde ölenler",
+            "deger": "400–500 bin",
+            "not": "Boğulma, açlık ve hastalık birlikte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Savaş başkenti",
+            "deger": "Chongqing",
+            "not": "Aralık 1937’ye kadar Nanking",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1927",
+            "metin": "Milliyetçiler Nanking’de hükümet kurdu, Komünistlerle bağ koptu"
+          },
+          {
+            "tarih": "1931",
+            "metin": "Japonya Mançurya’yı işgal etti"
+          },
+          {
+            "tarih": "1934–1935",
+            "metin": "Komünistlerin Uzun Yürüyüşü"
+          },
+          {
+            "tarih": "Aralık 1936",
+            "metin": "Xi’an Olayı, iki taraf ortak cepheye yöneldi"
+          },
+          {
+            "tarih": "7 Temmuz 1937",
+            "metin": "Marco Polo Köprüsü çatışması, savaş başladı"
+          },
+          {
+            "tarih": "Aralık 1937",
+            "metin": "Nanking düştü, katliam yaşandı"
+          },
+          {
+            "tarih": "Haziran 1938",
+            "metin": "Sarı Irmak setleri yıkıldı"
+          },
+          {
+            "tarih": "Ekim 1938",
+            "metin": "Vuhan boşaltıldı"
+          },
+          {
+            "tarih": "1941",
+            "metin": "Milliyetçi–Komünist ortaklığı fiilen çöktü"
+          },
+          {
+            "tarih": "1945",
+            "metin": "Japonya teslim oldu"
+          },
+          {
+            "tarih": "1949",
+            "metin": "Komünistler iç savaşı kazandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Milliyetçi Parti ülkeyi tek başına yönetiyor, demokrasiye ileride geçileceğini söylüyordu. Gerçekte son sözü Çan söylüyor, birçok bölgede ise yerel komutanlar bildiğini yapıyordu.",
+          "Kuzeyde Komünistler köylerde örgütlendi. İşgal altındaki yerlerde Japonya kendine bağlı yönetimler kurdu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümet",
+            "deger": "Çan Kay Şek ve Milliyetçiler",
+            "not": "Uluslararası alanda tanınan yönetim"
+          },
+          {
+            "ad": "Komünistler",
+            "deger": "Mao Zedong, Yan’an",
+            "not": "Köylüler arasında güçlenir"
+          },
+          {
+            "ad": "İşgal",
+            "deger": "Japon ordusu ve kukla yönetimler",
+            "not": "Doğu kıyısı ile demir yolları"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Nanking’de öldürülenler",
+            "deger": "100 binden 300 binin üstüne",
+            "not": "Çin resmî olarak 300 bin sayısını kullanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Japonlarla kim savaştı?",
+            "deger": "İki taraf da payını büyüttü",
+            "not": "Büyük cephe savaşlarının çoğunu Milliyetçiler verdi. Komünistler daha çok gerilla savaşı yürüttü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Setlerin yıkılması",
+            "deger": "Zorunluluk mu, suç mu?",
+            "not": "Hükümet halkı uyarmadı ve başta Japon bombardımanını suçladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaştan önceki on yılda demir yolu, okul ve fabrika sayısı arttı. Ama köylünün borcu ve toprak sorunu çözülmedi.",
+          "Savaş çıkınca işçiler makineleri söküp ırmak tekneleriyle içerilere taşıdı. Kıyıdaki vergi gelirleri yitirilince hükümet para bastı, fiyatlar yıllar içinde kontrolden çıktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Büyüme, 1929–1941",
+            "deger": "Yılda ortalama %3,9",
+            "not": "Kişi başına %1,8",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kıtlıklar",
+            "deger": "1928–1930 ve 1936–1937",
+            "not": "Milyonlarca kişi öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirlerde yeni bir hayat başlamıştı. Genç kadınlar okula gidiyor, saçını kısa kestiriyor, eşini kendi seçmek istiyordu. Köyde ise geçim ve gelenek ağır basıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Göç",
+            "deger": "Milyonlarca kişi içerilere yürüdü",
+            "not": "Üniversiteler kitaplarıyla birlikte taşındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Ayak bağlama ve çok eşlilik yasaya aykırıydı",
+            "not": "Uygulama köyde yavaş değişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sel bölgesi",
+            "deger": "Milyonlarca kişi evini yitirdi",
+            "not": "Su altındaki topraklar 1947’ye kadar düzelmedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Chongqing’de insanlar kayalara oyulan sığınaklarda geceledi. Uyarı için tepelere fener asılır, renkleri tehlikenin yakınlığını gösterirdi. Çayevleri buna rağmen dolardı.",
+          "Şanghay’ın yabancı bölgeleri 1941’e kadar işgal dışında kaldı. Bir sokakta caz çalınırken ötekinde sığınmacılar kaldırımda uyuyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["1938 haritası bir savaş anını gösterir ve sınırlar kesin değildir."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Doğu kıyısı",
+            "deger": "Japon işgali",
+            "not": "Şehirler ve demir yolları tutulur, köyler çoğu zaman denetlenemezdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güneybatı",
+            "deger": "Milliyetçi hükümet",
+            "not": "Yardım Burma üzerinden gelirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeybatı",
+            "deger": "Komünistlerin merkezi Yan’an",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mançurya",
+            "deger": "1932’den beri Japonya’ya bağlı Mançukuo",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Second Sino-Japanese War",
+      "not": "Olaylar, kayıplar ve ortak cephe",
+      "adres": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Nationalist government",
+      "not": "Siyaset, büyüme, reformlar ve kıtlık",
+      "adres": "https://en.wikipedia.org/wiki/Nationalist_government",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 1938 Yellow River flood",
+      "not": "Ölenler, evsiz kalanlar ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Uzun Yürüyüş, sığınaklar, Şanghay, fiyat artışı ve taşınan fabrikalar tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

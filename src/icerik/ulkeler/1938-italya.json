@@ -1,0 +1,268 @@
+{
+  "yil": 1938,
+  "ad": "İtalya",
+  "altBaslik": "Mussolini’nin faşist yönetimi, 1922–1943",
+  "konum": [12.5, 42.8],
+  "baskent": {
+    "ad": "Roma",
+    "konum": [12.5, 41.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya 1938’de on altı yıldır Benito Mussolini’nin yönetiminde. Faşist Parti dışındaki partiler kapatılmış, basın susturulmuş, okullar rejimin sloganlarıyla doldurulmuştu.",
+          "Mussolini yeni bir Roma İmparatorluğu vaat ediyordu. 1935’te Etiyopya’ya saldırdı ve orada zehirli gaz kullanıldı. İspanya’daki iç savaşa da asker gönderdi.",
+          "1938’de çıkarılan ırk yasaları, yüzyıllardır İtalya’da yaşayan Yahudileri okuldan, işten ve kamu hayatından dışladı. İki yıl sonra ülke Almanya’nın yanında savaşa girdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1936 sayımı",
+            "deger": "42.993.602",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1922–1943",
+            "deger": "Benito Mussolini",
+            "not": "Kendine “Duce”, yani önder dedirtti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kral, 1900–1946",
+            "deger": "III. Vittorio Emanuele",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Roma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "Ekim 1922",
+            "metin": "Roma Yürüyüşü, Mussolini başbakan oldu"
+          },
+          {
+            "tarih": "1924",
+            "metin": "Muhalif milletvekili Matteotti öldürüldü"
+          },
+          {
+            "tarih": "1925–1926",
+            "metin": "Diktatörlük kuruldu, partiler kapatıldı"
+          },
+          {
+            "tarih": "1929",
+            "metin": "Vatikan’la Lateran Antlaşması"
+          },
+          {
+            "tarih": "1935–1936",
+            "metin": "Etiyopya işgal edildi"
+          },
+          {
+            "tarih": "1936",
+            "metin": "Almanya ile yakınlaşma, Berlin–Roma ekseni"
+          },
+          {
+            "tarih": "1938",
+            "metin": "Irk yasaları çıktı"
+          },
+          {
+            "tarih": "Haziran 1940",
+            "metin": "İtalya savaşa girdi"
+          },
+          {
+            "tarih": "Temmuz 1943",
+            "metin": "Mussolini devrildi"
+          },
+          {
+            "tarih": "28 Nisan 1945",
+            "metin": "Mussolini öldürüldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral devlet başkanıydı, ama iktidarı yıllarca Mussolini’ye bıraktı. Seçim yerini, partinin hazırladığı tek listenin onaylanmasına bıraktı.",
+          "Gizli polis OVRA muhalifleri izledi. Birçoğu hapse atıldı ya da uzak adalara sürüldü. Yazar Gramsci bunlardan biriydi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yönetici",
+            "deger": "Mussolini",
+            "not": "Hükümeti ve partiyi yönetir"
+          },
+          {
+            "ad": "Taç",
+            "deger": "Kral",
+            "not": "1943’te onu görevden alacak kişi"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Papalık",
+            "not": "1929 anlaşmasıyla ayrıcalık kazandı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Halk rejimi destekliyor muydu?",
+            "deger": "Rıza mı, korku mu?",
+            "not": "Bazı tarihçiler 1930’ların ortasında geniş bir destek görür. Bazıları sansür ve baskı altında bunun ölçülemeyeceğini söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Irk yasaları",
+            "deger": "Alman baskısı mı, kendi tercihi mi?",
+            "not": "Araştırmalar yasaların İtalyan yönetiminin kendi kararı olduğunu, sömürgelerdeki ırkçılığın zemini hazırladığını vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetim işçi ve işverenleri devlete bağlı birliklerde topladı, grevi yasakladı. “Buğday Savaşı” ile ekmekte kendine yetmeye çalıştı. Bu, başka ürünlerin ve hayvancılığın gerilemesine yol açtı.",
+          "1930’larda batan şirketlerin hisselerini devlet aldı. Savaş hazırlığı ve sömürge seferleri bütçeyi zorladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "İşsizlik",
+            "deger": "300 binden 1933’te 1 milyona çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Toprak dağılımı",
+            "deger": "Nüfusun %0,5’i toprağın %42’sine sahipti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyin fabrikaları ile güneyin yoksul köyleri arasında büyük uçurum vardı. Rejim kadınları çok çocuk doğurmaya çağırıyor, çocuksuz ve bekâr erkeklerden vergi alıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Doğumlar, 1938",
+            "deger": "1.037.180",
+            "not": "Nüfusu artırma kampanyasına rağmen büyük bir sıçrama olmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yahudiler",
+            "deger": "Okuldan ve birçok meslekten çıkarıldı",
+            "not": "Yahudi olmayanlarla evlenmeleri yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gençlik",
+            "deger": "Balilla örgütü",
+            "not": "Spor, kamp ve üniformayla rejime bağlılık öğretilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Pazar günü futbol büyük tutkuydu. İtalya 1934 ve 1938’de Dünya Kupası’nı kazandı, rejim de bunu propagandaya çevirdi. Dopolavoro adlı kurum işçilere ucuz sinema ve gezi sunuyordu.",
+          "Güneyde aileler tek göz evde, hayvanlarıyla birlikte yaşayabiliyordu. Yazar Carlo Levi sürüldüğü bir köyde bu hayatı gördü ve sonradan kitaplaştırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["İtalya o yıllarda bugünkünden genişti. İstria yarımadası ve Rodos da ona bağlıydı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey",
+            "deger": "Milano, Torino ve Cenova’nın sanayisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve adalar",
+            "deger": "Tarım, yoksulluk ve göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürgeler",
+            "deger": "Libya, Eritre, Somali ve Etiyopya",
+            "not": "Libya’da direnenler kamplara kapatılmış, on binlercesi ölmüştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Fascist Italy",
+      "not": "Yönetim, Etiyopya, ırk yasaları, ekonomi ve gençlik",
+      "adres": "https://en.wikipedia.org/wiki/Fascist_Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of Italy",
+      "not": "1936 sayımı ve doğumlar",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Matteotti, Gramsci, futbol, Carlo Levi, bekârlık vergisi ve Libya kampları tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
