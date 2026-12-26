@@ -61,7 +61,10 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
 
 function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefined): string[] {
   if (savasAcik) return [];
-  if (!durum.ulke) return ['Dönem', ...(donemBul(durum.yil).gundelikHayat ? ['Gündelik hayat'] : []), 'Savaşlar'];
+  if (!durum.ulke) {
+    const gundelik = donemBul(durum.yil).gundelikHayat ? ['Gündelik hayat'] : [];
+    return ['Dönem', ...gundelik, 'Savaşlar', ...(durum.yil === BUGUN ? ['Gazete'] : [])];
+  }
   return yazi ? ['Özet', 'Savaşlar', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya'] : ['Özet', 'Savaşlar', 'Coğrafya'];
 }
 
@@ -79,6 +82,7 @@ function ustYol(durum: Durum, savasAcik: boolean): string {
 const gelismeBasligi = (yil: number) => (yil === BUGUN ? 'Son yıllarda dünyada' : 'O yıllarda dünyada');
 
 function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
+  if (sekme === 'Gazete') return '<section id="gazete" class="gazete"></section>'; // gazeteCiz doldurur
   const donem = donemBul(yil);
   if (sekme === 'Savaşlar') {
     return (
