@@ -14,11 +14,11 @@ export interface HaritaUlkesi {
   /** Haritadaki sırası. */
   i: number;
   ad: string;
-  /** Devlet değil de topluluk ya da kültürse adı uzaktan yazılmaz. */
-  topluluk: boolean;
   merkez: Konum;
   /** Yarıçapı 1 olan küredeki alanı. */
   alan: number;
+  /** En büyük parçasının eni ve boyu (radyan). Adının sığıp sığmadığı buna göre bulunur. */
+  govde: [number, number];
   /** Merkezden en uzak noktasına açısı (radyan). */
   yaricap: number;
   renk: string;
@@ -69,7 +69,6 @@ export interface YakinPlan {
 
 interface HamUlke {
   ad: string;
-  g: 0 | 1;
   m: Konum;
   a: number;
   y: number;
@@ -116,14 +115,25 @@ function kutuBul(parcalar: number[][][]): HaritaUlkesi['kutu'] {
   return kutu;
 }
 
+function govdeBul(parcalar: number[][][]): [number, number] {
+  let govde: [number, number] = [0, 0];
+  for (const parca of parcalar) {
+    const [bati, guney, dogu, kuzey] = kutuBul([parca]).map((v) => (v / 10) * (Math.PI / 180));
+    const en = (dogu - bati) * Math.cos((guney + kuzey) / 2);
+    const boy = kuzey - guney;
+    if (en * boy > govde[0] * govde[1]) govde = [en, boy];
+  }
+  return govde;
+}
+
 export const haritaAl = birKez(async (yil: number): Promise<YilHaritasi> => {
   const ham = await jsonAl<{ ulke: HamUlke[]; cizgi: Cizgi[] }>(`${yil}.json`);
   const ulkeler = ham.ulke.map((u, i): HaritaUlkesi => ({
     i,
     ad: u.ad,
-    topluluk: !!u.g,
     merkez: u.m,
     alan: u.a,
+    govde: govdeBul(u.h),
     yaricap: u.y,
     renk: u.r,
     komsular: u.k,

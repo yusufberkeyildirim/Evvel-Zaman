@@ -40,6 +40,11 @@ const OKYANUSLAR: [string, number, number][] = [
 /** Adı ülkenin tam ortasına yazılınca güzel durmayanlar. */
 const AD_YERI: Record<string, Konum> = { 'Osmanlı İmparatorluğu': [34, 38.3], 'Roma İmparatorluğu': [1.8, 46.2], Türkiye: [35.6, 38.4] };
 
+/** Yer dar olunca yazılan ad. */
+const KISA_AD: Record<string, string> = { 'Birleşik Arap Cumhuriyeti': 'Mısır' };
+/** Haritada ülke adları bundan küçük yazılmaz. */
+const EN_KUCUK_AD = 12;
+
 export interface YaziResmi {
   tuval: HTMLCanvasElement;
   w: number;
@@ -71,12 +76,27 @@ export class YerTutucu {
 /** Her yazıyı bir kez çizip saklar, sonraki karelerde hazır resmi kullanır. */
 export class YaziDeposu {
   private resimler = new Map<string, YaziResmi>();
+  private olculer = new Map<string, [number, number]>();
+  private cetvel = tuvalAc(1, 1).getContext('2d')!;
   olcek = 1;
   /** Bu karede daha kaç yeni yazı hazırlanabilir? Küre dönerken sınırlıdır ki kare takılmasın. */
   hak = Infinity;
 
   temizle(): void {
     this.resimler.clear();
+    this.olculer.clear();
+  }
+
+  /** Yazının ekranda kaplayacağı en ve boy. Resmi hazırlamadan bulunur. */
+  olc(metin: string, boy: number): [number, number] {
+    let olcu = this.olculer.get(metin);
+    if (!olcu) {
+      this.cetvel.font = `600 100px ${SANS}`;
+      const satirlar = satirlaraBol(metin);
+      olcu = [Math.max(...satirlar.map((s) => this.cetvel.measureText(s).width)) / 100, satirlar.length];
+      this.olculer.set(metin, olcu);
+    }
+    return [olcu[0] * boy, olcu[1] * boy];
   }
 
   /**
@@ -99,7 +119,7 @@ export class YaziDeposu {
     const hazir = this.resimler.get(anahtar);
     if (hazir) return hazir;
     const b: YaziBicimi = BICIM[tur];
-    const satirlar = b.bol && metin.length > 13 && metin.includes(' ') ? ikiyeBol(metin) : [metin];
+    const satirlar = b.bol ? satirlaraBol(metin) : [metin];
     const aralik = boy * 1.04;
     const yazitipi = `${b.kalin} ${boy}px ${b.aile}`;
     const tuval = tuvalAc(1, 1);
@@ -131,7 +151,9 @@ export class YaziDeposu {
   }
 }
 
-function ikiyeBol(metin: string): string[] {
+/** Uzun adları iki satıra böler. */
+function satirlaraBol(metin: string): string[] {
+  if (metin.length <= 13 || !metin.includes(' ')) return [metin];
   const kelimeler = metin.split(' ');
   const bolumler = kelimeler.slice(1).map((_, i) => [kelimeler.slice(0, i + 1).join(' '), kelimeler.slice(i + 1).join(' ')]);
   return bolumler.reduce((iyi, b) => (Math.abs(b[0].length - b[1].length) < Math.abs(iyi[0].length - iyi[1].length) ? b : iyi));
@@ -196,15 +218,19 @@ export class Adlar {
     const secilen = new Map<string, Yazi>();
     const yakinlik = iz.yakinlik;
 
-    const ortala = (anahtar: string, ad: string, lon: number, lat: number, boy: number, tur: YaziTuru) => {
+    const ortala = (anahtar: string, ad: string, lon: number, lat: number, boy: number, tur: YaziTuru, kaymalar = [0]): boolean => {
       const [x, y, z] = iz.ekran(lon, lat);
-      if (z < 0.42 || !yer.ekrandaMi(x, y)) return;
+      if (z < 0.42 || !yer.ekrandaMi(x, y)) return false;
       const resim = this.depo.hakVarsaAl(ad, boy, tur);
-      if (!resim) return;
+      if (!resim) return false;
       const kutu: Kutu = [x - resim.w / 2, y - resim.h / 2, x + resim.w / 2, y + resim.h / 2];
-      if (!yer.bosMu(kutu)) return;
+      const kay = kaymalar.find((d) => yer.bosMu([kutu[0], kutu[1] + d * resim.h, kutu[2], kutu[3] + d * resim.h]));
+      if (kay === undefined) return false;
+      kutu[1] += kay * resim.h;
+      kutu[3] += kay * resim.h;
       yer.doldur(kutu);
       secilen.set(anahtar, { resim, x: kutu[0], y: kutu[1], belirme: 0 });
+      return true;
     };
     /** Noktanın sağına, sığmazsa soluna yazar. */
     const noktayla = (anahtar: string, ad: string, [lon, lat]: Konum, boy: number, tur: YaziTuru, baskent: boolean): boolean => {
@@ -222,10 +248,22 @@ export class Adlar {
     };
     const ulkeAdi = (u: HaritaUlkesi, vurgulu: boolean) => {
       const genislik = Math.sqrt(u.alan) * iz.yaricap;
-      if (!vurgulu && u.topluluk) return;
       const [lon, lat] = AD_YERI[u.ad] ?? u.merkez;
       const boy = 2 * Math.round(sinirla(genislik / 6.5, vurgulu ? 20 : 13, vurgulu ? 28 : 23) / 2);
-      ortala(u.ad + u.i, u.ad, lon, lat, boy, vurgulu ? 'secili' : 'ulke');
+      if (vurgulu) return void ortala(u.ad + u.i, u.ad, lon, lat, boy, 'secili');
+      // Kenara yakın ülkeler yandan görünür, adlarına daha az yer kalır
+      const pay = (iz.yaricap * (1 + iz.ekran(lon, lat)[2])) / 2;
+      const [en, yukseklik] = [u.govde[0] * pay, u.govde[1] * pay];
+      const kisa = KISA_AD[u.ad] ?? u.ad.replace(/ \(.*\)$/, ''); // yer yetmezse "Cezayir (Fransa)" yerine "Cezayir"
+      const kaymalar = yukseklik > 2 * boy ? [0, -0.6, 0.6] : [0];
+      for (const ad of new Set([u.ad, kisa])) {
+        for (const b of new Set([boy, EN_KUCUK_AD])) {
+          const [w, h] = this.depo.olc(ad, b);
+          // Büyük ama ince uzun ülkelerin adı biraz taşsa da yazılır
+          const sigar = (w <= en * 1.12 && h <= yukseklik * 1.05) || (genislik >= 46 && ad === kisa);
+          if (sigar && ortala(u.ad + u.i, ad, lon, lat, b, 'ulke', kaymalar)) return;
+        }
+      }
     };
 
     const yazi = ulkeYazisiBul(yil, secili);
@@ -237,7 +275,7 @@ export class Adlar {
       genisler(30)
         .filter((u) => sahne.boyali(u.ad))
         .forEach((u) => ulkeAdi(u, true));
-    genisler(46)
+    genisler(12)
       .filter((u) => !sahne.boyali(u.ad))
       .forEach((u) => ulkeAdi(u, false));
     const okyanusBoyu = iz.yaricap < 200 ? 15 : 19;

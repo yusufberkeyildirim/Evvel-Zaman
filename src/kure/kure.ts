@@ -16,7 +16,6 @@ import { olaylariCiz, type OlayYeri } from './olayYerleri';
 import { savasCiz } from './savasOklari';
 import {
   dogaAl,
-  HARITA_EN,
   haritaAl,
   ilAl,
   kimlikAl,
@@ -453,10 +452,8 @@ export class Kure {
     const gizliAlt = this.hedefYer ? 0 : Math.max(0, this.altPay - 20);
     // Yalnızca yazılar değişiyorsa küre yeniden çizilmez
     if (suruyor || degisti || this.yenidenBoya) {
-      // Telefonda uzaktan bakarken harita resmi zaten keskindir, çizgiler yalnızca yaklaşınca gerekir
-      const resimYeter = DOKUNMATIK && 2 * Math.PI * this.iz.yaricap * this.olcek < HARITA_EN * 2.4;
       const hareketli = suruyor || this.tutuluyor;
-      const cizgiler = this.savasiKartCizer || (this.kalite > 0.5 && !resimYeter) ? this.cizgiSahnesi() : undefined;
+      const cizgiler = this.savasiKartCizer || this.kalite > 0.5 ? this.cizgiSahnesi() : undefined;
       const hareketOlcegi = Math.min(2, this.olcek) * this.kalite;
       this.ressam.ciz(this.gorunum(gizliAlt), !hizli ? 0.5 : hareketli ? hareketOlcegi : this.olcek, cizgiler);
     }

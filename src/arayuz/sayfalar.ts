@@ -28,7 +28,7 @@ const KESINLIK_NOTU: Record<Kesinlik, string> = {
 const KONTROL_NOTU =
   '<section class="dip">Yazılar kaynaklarla karşılaştırılmaya devam ediyor. Eski sınırlar yaklaşıktır, <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> verisine (GPL-3.0) dayanır.</section>';
 /** Devlet olmayan toplulukları "bir yer seç" önerilerinden ayıklar. */
-const TOPLULUK = /avcı|halk|Antarktika|çiftçi|topluluk|göçebe|Aynular|Polinezya|Grönland|Khoisan/;
+const TOPLULUK = /avcı|halk|Antarktika|çiftçi|topluluk|göçebe|toplayıcı|kültür|kıyısı|Aynular|Polinezya|Grönland|Khoisan/;
 
 export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
   const donem = donemBul(durum.yil);
@@ -97,7 +97,7 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
   const onerilen = new Set(ulkeYazilari.filter((u) => u.yil === yil).map((u) => u.ad));
   for (const u of harita.buyuktenKucuge) {
     if (onerilen.size >= 14) break;
-    if (!u.topluluk && !TOPLULUK.test(u.ad)) onerilen.add(u.ad);
+    if (!TOPLULUK.test(u.ad)) onerilen.add(u.ad);
   }
   return (
     gorselCiz(gorselBul(yil, null)) +
@@ -156,7 +156,7 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
 
 function komsuAdlari(ulke: string, harita: YilHaritasi): string[] {
   const komsular = harita.ulkeler.filter((u) => u.ad === ulke).flatMap((u) => u.komsular.map((i) => harita.ulkeler[i]));
-  const adlar = komsular.filter((u) => !u.topluluk && u.ad !== ulke).map((u) => u.ad);
+  const adlar = komsular.filter((u) => u.ad !== ulke).map((u) => u.ad);
   return [...new Set(adlar)].sort((a, b) => a.localeCompare(b, 'tr'));
 }
 
