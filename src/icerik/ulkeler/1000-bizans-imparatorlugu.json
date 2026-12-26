@@ -1,0 +1,323 @@
+{
+  "yil": 1000,
+  "ad": "Bizans İmparatorluğu",
+  "altBaslik": "Doğu Roma, Makedon hanedanı dönemi",
+  "konum": [28.95, 41.01],
+  "baskent": {
+    "ad": "Konstantinopolis",
+    "konum": [28.98, 41.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "“Bizans” adını sonraki yüzyıllarda tarihçiler verdi. Bu devletin insanları kendilerine Romalı diyordu, çünkü devletleri Roma İmparatorluğu’nun doğudaki devamıydı. Dilleri ise Yunancaydı.",
+          "1000 yılında tahtta II. Basileios var. Gençliğinde iki büyük komutan ona karşı ayaklandı. İç savaşı Kiev’den gelen Rus savaşçıların yardımıyla kazandı. Bu savaşçılar imparatorun ünlü Vareg Muhafızları’nın çekirdeği oldu.",
+          "Basileios şimdi bütün gücünü Bulgar Çarı Samuil’e karşı kullanıyor. Savaş yıllarca sürecek ve devleti yüzyıllardır görülmeyen sınırlara taşıyacak."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1000 dolayı",
+            "deger": "12–18 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 976–1025",
+            "deger": "II. Basileios",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yıllık gelir, 1025",
+            "deger": "5,9–7 milyon altın",
+            "not": "Nomisma denen altın sikkeyle",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Konstantinopolis",
+            "not": "Bugünkü İstanbul",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "976",
+            "metin": "II. Basileios tek başına hüküm sürmeye başladı, Bardas Skleros ayaklandı"
+          },
+          {
+            "tarih": "986",
+            "metin": "Basileios, Traianus Geçidi’nde Bulgarlara ağır yenildi"
+          },
+          {
+            "tarih": "989",
+            "metin": "İç savaşlar sona erdi. İmparatorun kız kardeşi Anna, Hristiyan olan Kiev Knezi Vladimir ile evlendi"
+          },
+          {
+            "tarih": "992",
+            "metin": "Venedik’e ticaret kolaylığı tanındı, karşılığında gemi desteği alındı"
+          },
+          {
+            "tarih": "996",
+            "metin": "Büyük toprak sahiplerinin köylüden aldığı toprakları geri isteyen yasa çıktı"
+          },
+          {
+            "tarih": "1000 dolayı",
+            "metin": "Fâtımîlerle on yıllık barış yapıldı, Bulgarlara karşı düzenli seferler başladı"
+          },
+          {
+            "tarih": "1014",
+            "metin": "Kleidion Savaşı kazanıldı"
+          },
+          {
+            "tarih": "1018",
+            "metin": "Bulgar Devleti imparatorluğa katıldı, sınır Tuna’ya ulaştı"
+          },
+          {
+            "tarih": "1025",
+            "metin": "Basileios, Sicilya seferine hazırlanırken öldü"
+          },
+          {
+            "tarih": "1054",
+            "metin": "Roma ve Konstantinopolis kiliseleri birbirini aforoz etti"
+          },
+          {
+            "tarih": "1071",
+            "metin": "Malazgirt’te Selçuklulara yenilgi, Anadolu’nun kapılarını açtı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparator hem ordunun hem yönetimin başındaydı ve Tanrı’nın seçtiği hükümdar sayılıyordu. Yine de tahtı koruyan bir kural yoktu, başarılı bir komutan her zaman tehlikeydi.",
+          "Basileios bu tehlikeyi Anadolu’daki büyük toprak sahiplerini zayıflatarak azalttı. Köylünün toprağını koruması yalnızca adalet için değildi, çünkü vergi veren ve askere giden onlardı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Yasa koyar, orduyu yönetir, patrik seçiminde söz sahibidir"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Konstantinopolis patriği",
+            "not": "Hanedanın en önemli dayanaklarından biridir"
+          },
+          {
+            "ad": "Taşra",
+            "deger": "Thema komutanları",
+            "not": "Askerî ve sivil yetkiyi birlikte taşır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Hukuk",
+            "deger": "Basilika",
+            "not": "Justinianus’un yasalarına dayanan 60 kitaplık Yunanca derleme",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "110 ile 140 bin asker",
+            "not": "Kaynaklar farklı sayılar verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hassa birliği",
+            "deger": "Vareg Muhafızları",
+            "not": "Rus ve İskandinav savaşçılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kör edilen esirler",
+            "deger": "8 bin mi, 15 bin mi?",
+            "not": "Kleidion’dan sonra binlerce Bulgar esirin kör edildiği anlatılır. Birçok tarihçi sayıları abartılı bulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylerde tahıl, zeytin ve üzüm yetiştiriliyor, vergilerin büyük bölümü topraktan geliyordu. Başkent, Karadeniz ile Akdeniz arasındaki ticaretin düğüm noktasıydı.",
+          "Bizans altını yüzyıllarca değerini korudu ve uzak ülkelerde bile kabul gördü. Basileios öldüğünde hazinede 14,4 milyon altın olduğu tahmin edilir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Altın nomisma",
+            "not": "Vasıfsız bir işçi yılda yaklaşık 10–12 altın kazanırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gümrük",
+            "deger": "%10",
+            "not": "Giren ve çıkan maldan alınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İpek",
+            "deger": "Devletin sıkı denetiminde",
+            "not": "İpek böceğini 6. yüzyılda iki keşişin Çin’den kaçırdığı anlatılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortak vergi sorumluluğu, 1002",
+            "deger": "Allelengyon",
+            "not": "Yoksul köylünün ödeyemediği vergiyi zengin komşusu tamamlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu köylüydü. Konuşulan başlıca dil Yunancaydı, doğuda Ermenice, Balkanlar’da Slav dilleri de yaşıyordu. Kitaplar eski Yunancaya öykünen ağır bir dille, günlük konuşma ise bambaşka bir dille yürüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Ortodoks Hristiyanlık",
+            "not": "Roma’yla ayrılık 1054’te kesinleşti sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Yunanca",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Yasaldı ama azalıyordu",
+            "not": "İşlerin çoğunu artık özgür işçiler ve bağımlı köylüler yapıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Varlıklı evlerde artık uzanarak değil, temiz örtü serili masada yemek yeniyordu. Peynir, sarma ve tarhana benzeri çorbalar bilinen yiyeceklerdi. Şarap ve darıdan yapılan boza içiliyordu.",
+          "Başkentte halk Hipodrom’da araba yarışlarını izliyor, evde tavla oynuyordu. Ayasofya hem en büyük ibadet yeri hem de devletin gücünün simgesiydi. Eski Yunanca eserler bu dönemde yeniden çoğaltıldı. Bugün okuduğumuz pek çok antik metin bu sayede kurtuldu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devletin kalbi Anadolu, Trakya ve Yunanistan’dı. Güney İtalya’nın bir bölümü ve Girit ile Kıbrıs da imparatorluğundu.",
+          "Doğu sınırı Fırat’ın ötesine ve Antakya’ya uzanıyordu. Basileios sonraki yıllarda Balkanlar’ı, Gürcistan’ın ve Ermenistan’ın bir bölümünü de ekledi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Batı ucu",
+            "deger": "Güney İtalya",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey sınırı",
+            "deger": "1018’den sonra Tuna",
+            "not": "1000 yılında Balkanlar’ın içleri hâlâ Samuil’in elinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Basil II",
+      "not": "976–1025 arasındaki olaylar, ordu ve hazine",
+      "adres": "https://en.wikipedia.org/wiki/Basil_II",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Byzantine Empire under the Macedonian dynasty",
+      "not": "Yönetim, hukuk ve kültür",
+      "adres": "https://en.wikipedia.org/wiki/Byzantine_Empire_under_the_Macedonian_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Byzantine economy",
+      "not": "Nüfus, gelir, para ve ticaret",
+      "adres": "https://en.wikipedia.org/wiki/Byzantine_economy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Byzantine Empire",
+      "not": "Dil, din ve gündelik hayat",
+      "adres": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Battle of Kleidion",
+      "not": "Savaş ve esir sayısı tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Battle_of_Kleidion",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Ioannes Skylitzes, Synopsis Historion",
+      "not": "Dönemin başlıca kroniği. Henüz doğrudan okunmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
