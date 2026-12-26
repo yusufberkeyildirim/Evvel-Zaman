@@ -2,6 +2,11 @@
 
 > Dünyayı çevir, bir ülkeye tıkla, zamanı geri sar.
 
+<a href="https://yusufberkeyildirim.github.io/Evvel-Zaman/"><img src="https://img.shields.io/badge/💻_Bilgisayarda_Aç-17595C?style=for-the-badge" alt="Bilgisayarda Aç"></a>
+<a href="https://yusufberkeyildirim.github.io/Evvel-Zaman/"><img src="https://img.shields.io/badge/📱_Telefonda_Aç-B9812B?style=for-the-badge" alt="Telefonda Aç"></a>
+
+**Telefona uygulama olarak yükle:** Android'de Chrome menüsünden **Ana ekrana ekle**, iPhone'da Safari'nin paylaş düğmesinden **Ana Ekrana Ekle** de. Bilgisayarda Chrome ve Edge, adres çubuğunda yükleme simgesi gösterir.
+
 ![Evvel Zaman açılış ekranı](ekran-goruntuleri/dunya.jpg)
 
 > 🚧 Proje geliştirme aşamasında.
