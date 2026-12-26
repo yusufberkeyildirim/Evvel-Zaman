@@ -1,0 +1,284 @@
+{
+  "yil": 1960,
+  "ad": "Sovyetler Birliği",
+  "altBaslik": "Kruşçev dönemi, 1953–1964",
+  "konum": [70, 58],
+  "baskent": {
+    "ad": "Moskova",
+    "konum": [37.62, 55.75]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960’ta Sovyetler Birliği dünyanın yüz ölçümü en büyük devleti ve iki süper güçten biri. İkinci Dünya Savaşı’nda yirmi milyonu çok aşan insanını yitirdi, yıkılan şehirlerini yeniden kurdu ve nükleer silah yaptı.",
+          "Ülkeyi Nikita Kruşçev yönetiyor. 1956’da Stalin’in suçlarını partinin kapalı oturumunda anlattı. Sonrasında bir milyondan çok mahkûm serbest kaldı, sansür biraz gevşedi. Bu yıllara “Buzların Çözülüşü” dendi.",
+          "Değişimin sınırı vardı. Aynı yıl Macaristan’daki ayaklanma tanklarla bastırıldı. Tek parti düzeni, gizli polis ve devletin ekonomideki tekeli sürdü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1959",
+            "deger": "208,8 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Parti önderi, 1953–1964",
+            "deger": "Nikita Kruşçev",
+            "not": "1958’den sonra başbakandı da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "22,4 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Moskova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1953",
+            "metin": "Stalin öldü"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Kruşçev Stalin’i eleştirdi, Macar ayaklanması bastırıldı"
+          },
+          {
+            "tarih": "1957",
+            "metin": "İlk yapay uydu Sputnik uzaya çıktı"
+          },
+          {
+            "tarih": "1960",
+            "metin": "Sovyetler bir ABD casus uçağını düşürdü, Paris zirvesi dağıldı"
+          },
+          {
+            "tarih": "12 Nisan 1961",
+            "metin": "Yuri Gagarin uzaya giden ilk insan oldu"
+          },
+          {
+            "tarih": "Ağustos 1961",
+            "metin": "Berlin Duvarı yapıldı"
+          },
+          {
+            "tarih": "Haziran 1962",
+            "metin": "Novoçerkassk’ta grev yapan işçilere ateş açıldı"
+          },
+          {
+            "tarih": "Ekim 1962",
+            "metin": "Küba Füze Krizi dünyayı nükleer savaşın eşiğine getirdi"
+          },
+          {
+            "tarih": "Ekim 1964",
+            "metin": "Kruşçev görevden alındı"
+          },
+          {
+            "tarih": "1991",
+            "metin": "Sovyetler Birliği dağıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kâğıt üzerinde on beş cumhuriyetin birliğiydi ve en yüksek organ Yüksek Sovyet’ti. Gerçekte kararları Komünist Parti’nin dar yönetimi alırdı. Seçimlerde tek aday olurdu.",
+          "Kruşçev döneminde kitlesel idamlar durdu, ama yönetimi açıkça eleştirmek yine işini ya da özgürlüğünü yitirmek demek olabilirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Parti",
+            "deger": "Komünist Parti yönetimi",
+            "not": "Bütün önemli atamaları denetler"
+          },
+          {
+            "ad": "Devlet",
+            "deger": "Bakanlar Kurulu ve Yüksek Sovyet",
+            "not": "Parti kararlarını uygular"
+          },
+          {
+            "ad": "Güvenlik",
+            "deger": "KGB ve ordu",
+            "not": "İç muhalefeti izler, Doğu Avrupa’da asker bulundurur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Ekonomik büyüme",
+            "deger": "Resmî sayılar ne kadar doğru?",
+            "not": "Batılı uzmanlar birçok resmî göstergeyi şişirilmiş buldu. Yine de 1950’lerde büyümenin hızlı olduğu kabul edilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Neyin ne kadar üretileceğine Moskova’daki planlama kurumu karar verirdi. Ağır sanayi, silah ve uzay öncelik alıyordu. Ayakkabı, mobilya ve et bulmak ise çoğu zaman sıra beklemek demekti.",
+          "Kruşçev tahıl açığını kapatmak için Kazakistan bozkırlarını tarıma açtırdı. İlk yıllar iyi geçti, sonra kuraklık ve toprak kaybı hasadı düşürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ekonomi düzeni",
+            "deger": "Beş yıllık planlar",
+            "not": "Fabrikalar ve toprak devletin ya da kolektifin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarım ve ormancılıkta çalışanlar",
+            "deger": "1965’te %31",
+            "not": "1940’ta %54’tü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kişi başına gelir",
+            "deger": "1950’de ABD’nin yaklaşık %30’u",
+            "not": "1973’te %36’sı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusların yanında yüzü aşkın halk yaşıyordu. Okul ve sağlık hizmeti parasızdı, kadınların çoğu ücretli bir işte çalışıyordu. Ev işleri ise yine büyük ölçüde onların üzerindeydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Etnik yapı, 1959",
+            "deger": "Ruslar %54,6, Ukraynalılar %17,8",
+            "not": "Geri kalanı Belaruslar, Özbekler, Tatarlar ve başka halklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Beklenen ömür, 1958–1959",
+            "deger": "68,6 yıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Devlet dine karşıydı",
+            "not": "Kruşçev döneminde birçok kilise ve cami kapatıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Birçok aile, mutfağı komşularla paylaşılan evlerden küçük ama kendine ait dairelere taşındı. Mutfak masası, güvenilen dostlarla açık konuşulabilen yer oldu.",
+          "Yazın çocuklar Öncü kamplarına giderdi. Şiir geceleri stadyumları doldurur, Gagarin’in fotoğrafı duvarlara asılırdı. Çarşıda bir kuyruk görenler, ne satıldığını sormadan sıraya girerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Baltık’tan Büyük Okyanus’a on bir saat dilimine yayılıyordu. Nüfusun ve sanayinin çoğu batıdaydı. Petrol, gaz ve madenlerin çoğu ise Sibirya’nın sert ikliminde bulunuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "On beş cumhuriyet",
+            "deger": "Rusya, Ukrayna, Kazakistan, Özbekistan ve ötekiler",
+            "not": "1991’de hepsi bağımsız oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aral Gölü",
+            "deger": "1960’tan sonra küçülmeye başladı",
+            "not": "Nehirlerin suyu pamuk tarlalarına çevrildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), History of the Soviet Union (1953–1964)",
+      "not": "Kruşçev dönemi, uzay ve Novoçerkassk",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_Soviet_Union_(1953%E2%80%931964)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Soviet Union",
+      "not": "Yönetim, cumhuriyetler ve yüz ölçümü",
+      "adres": "https://en.wikipedia.org/wiki/Soviet_Union",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of the Soviet Union",
+      "not": "1959 nüfusu ve beklenen ömür",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_Soviet_Union",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economy of the Soviet Union",
+      "not": "Planlama, büyüme ve kıtlıklar",
+      "adres": "https://en.wikipedia.org/wiki/Economy_of_the_Soviet_Union",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Khrushchevka",
+      "not": "Yeni konutlar",
+      "adres": "https://en.wikipedia.org/wiki/Khrushchevka",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Berlin, U-2, Aral Gölü, savaş kaybı ve gündelik hayattan bazı ayrıntılar tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

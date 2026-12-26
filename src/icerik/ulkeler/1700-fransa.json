@@ -1,0 +1,274 @@
+{
+  "yil": 1700,
+  "ad": "Fransa",
+  "altBaslik": "XIV. Louis’nin krallığı, 1643–1715",
+  "konum": [2.5, 47],
+  "baskent": {
+    "ad": "Versailles",
+    "konum": [2.13, 48.8]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1700’de Fransa, Avrupa’nın en kalabalık ve en güçlü krallığı. XIV. Louis dört yaşında kral oldu ve elli yedi yıldır tahtta. Çocukluğunda soylular ayaklanmış, Paris halkı sarayına girmişti. Bunu hiç unutmadı ve gücü tek elde topladı.",
+          "Sarayını Paris’in dışındaki Versailles’a taşıdı. Soyluları burada yanında tutarak kendi topraklarındaki güçlerini azalttı. Avrupa’nın birçok kralı bu sarayı ve yönetim biçimini örnek aldı.",
+          "Görkemin arkasında yorgun bir ülke var. Savaşlar vergileri artırdı, 1693–1694’teki kıtlıkta nüfusun yaklaşık onda biri öldü. 1700’ün sonunda İspanya tahtı kralın torununa kalınca yeni ve uzun bir savaş kapıya dayandı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 17. yüzyıl",
+            "deger": "Yaklaşık 20 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral, 1643–1715",
+            "deger": "XIV. Louis",
+            "not": "72 yıl tahtta kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıtlık, 1693–1694",
+            "deger": "Nüfusun yaklaşık onda biri öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "not": "Kral ve yönetim 1682’den beri Versailles’daydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1643",
+            "metin": "XIV. Louis dört yaşında kral oldu"
+          },
+          {
+            "tarih": "1648–1653",
+            "metin": "Soyluların ve mahkemelerin Fronde ayaklanması"
+          },
+          {
+            "tarih": "1661",
+            "metin": "Louis yönetimi başbakansız sürdürmeye karar verdi"
+          },
+          {
+            "tarih": "1682",
+            "metin": "Saray resmen Versailles’a taşındı"
+          },
+          {
+            "tarih": "1685",
+            "metin": "Protestanlara tanınan haklar kaldırıldı"
+          },
+          {
+            "tarih": "1693–1694",
+            "metin": "Kötü hasat büyük bir kıtlığa yol açtı"
+          },
+          {
+            "tarih": "1697",
+            "metin": "Dokuz Yıl Savaşı bitti"
+          },
+          {
+            "tarih": "1701",
+            "metin": "İspanya Veraset Savaşı başladı"
+          },
+          {
+            "tarih": "1709",
+            "metin": "Çok sert bir kış yeni bir kıtlık getirdi"
+          },
+          {
+            "tarih": "1713",
+            "metin": "Utrecht Barışı imzalandı"
+          },
+          {
+            "tarih": "1715",
+            "metin": "Louis öldü, tahta torununun oğlu geçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral bakanlarını büyük soylulardan değil, kendisine borçlu olan ailelerden seçti. Taşraya “intendant” denen görevliler yolladı. Bunlar vergiyi, yolları ve düzeni kral adına denetledi.",
+          "Yine de gücü sınırsız değildi. Bölgelerin eski ayrıcalıkları, yüksek mahkemeler ve soyluların vergi bağışıklığı yerinde duruyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kral",
+            "not": "Gücünü Tanrı’dan aldığını söyler, savaş ve barışa kendisi karar verir"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Bakanlar ve intendant’lar",
+            "not": "Kralın buyruklarını taşraya taşır"
+          },
+          {
+            "ad": "Ayrıcalıklılar",
+            "deger": "Din adamları ve soylular",
+            "not": "Birçok vergiden muaftır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Protestanların göçü",
+            "deger": "Yaklaşık 200 bin kişi",
+            "not": "Bazı tarihçiler hem sayının hem ekonomik zararın abartıldığını düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Mutlak monarşi",
+            "deger": "Kral gerçekten her şeye hâkim miydi?",
+            "not": "Birçok tarihçi, yerel güçlerle pazarlık ettiğini vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu toprakla uğraşıyordu ve tarım yavaş gelişiyordu. Bakan Colbert, devletin desteğiyle halı, cam ve kumaş atölyeleri kurdurdu. Fransız lüks malları Avrupa’da moda oldu.",
+          "Vergi yükü köylünün üzerindeydi. 1695’te soyluları da kapsayan bir baş vergisi getirildi, ama bağışıklıklar yüzünden etkisi sınırlı kaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Başlıca vergi",
+            "deger": "Taille",
+            "not": "Soylular ve din adamları çoğunlukla ödemezdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Devlet atölyeleri",
+            "deger": "Gobelins ve Beauvais",
+            "not": "Duvar halılarıyla ünlüydü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürge ticareti",
+            "deger": "Karayip şekeri",
+            "not": "Köle emeğine dayanıyordu. Asıl büyümesi 1715’ten sonradır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Toplum üç zümreye ayrılırdı: din adamları, soylular ve geri kalan herkes. Üçüncü zümrede zengin tüccar da vardı, topraksız köylü de."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Protestanlar",
+            "deger": "İbadetleri 1685’te yasaklandı",
+            "not": "Askerler evlerine yerleştirildi, birçoğu din değiştirdi ya da kaçtı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Versailles’da yaşayanlar",
+            "deger": "5 bin ile 10 bin kişi arası",
+            "not": "Kaynaklar farklı sayılar verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Soyluluk",
+            "deger": "Kralın yanında görünmek önemliydi",
+            "not": "Soyluların yalnızca %5 kadarı aynı anda sarayda bulunurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kralın sabah uyanması ve akşam yatması bile törendi. Saraylılar onu giyinirken izler, yemeğini yerken karşısında dururdu. Ona gömleğini uzatmak büyük bir ayrıcalıktı.",
+          "Köylü evinde ise ekmek ve çorba vardı. Hasat kötü geçince ekmeğin fiyatı katlanır, en yoksullar yollara düşerdi. Molière’in oyunları ve La Fontaine’in masalları bu dönemden kaldı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Krallık bugünkü Fransa’ya oldukça yakındı. Louis savaşlarla Franche-Comté’yi, Alsace’ın büyük bölümünü ve kuzeyde birçok kaleyi aldı.",
+          "Atlas Okyanusu’na ve Akdeniz’e açılan limanları vardı. Geniş ovalar iyi yıllarda ülkeyi doyuruyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Denizaşırı topraklar",
+            "deger": "Kuzey Amerika, Karayipler ve Hint Okyanusu",
+            "not": "Haritada ayrı adlarla görünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Louis XIV",
+      "not": "Saltanatın olayları, maliye ve Protestanlar",
+      "adres": "https://en.wikipedia.org/wiki/Louis_XIV",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of France",
+      "not": "Nüfus, vergiler, atölyeler ve kıtlık",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Palace of Versailles",
+      "not": "Saray hayatı ve orada yaşayanlar",
+      "adres": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+      "karsilastirildi": true
+    }
+  ]
+}
