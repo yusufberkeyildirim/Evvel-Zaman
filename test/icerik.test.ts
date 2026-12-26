@@ -84,6 +84,13 @@ it('tarihî yerlerin yılları ve koordinatları doğru', () => {
   }
 });
 
+it('savaşların yakın plan haritasının hem ayrıntılısı hem hızlı açılan küçüğü var', () => {
+  for (const [dosya] of Object.values(veri('savas.json')) as [string][]) {
+    expect(existsSync(`public/veri/savas/${dosya}.webp`), dosya).toBe(true);
+    expect(existsSync(`public/veri/savas/on/${dosya}.webp`), dosya).toBe(true);
+  }
+});
+
 it('yıl adları', () => {
   expect([-500, 100, 1530, 2026].map(yilAdi)).toEqual(['MÖ 500', 'MS 100', '1530', 'Bugün']);
 });
@@ -106,11 +113,4 @@ it('olayların yeri haritanın içinde', () => {
 it('uzun yazılar boş satırlardan paragraflara ayrılır', () => {
   expect(paragraflaraAyir('Birinci.\n\nİkinci.')).toEqual(['Birinci.', 'İkinci.']);
   expect(paragraflaraAyir('Tek paragraf.')).toEqual(['Tek paragraf.']);
-});
-
-it('savaşların yakın plan haritasının hem ayrıntılısı hem hızlı açılan küçüğü var', () => {
-  for (const [dosya] of Object.values(veri('savas.json')) as [string][]) {
-    expect(existsSync(`public/veri/savas/${dosya}.webp`), dosya).toBe(true);
-    expect(existsSync(`public/veri/savas/on/${dosya}.webp`), dosya).toBe(true);
-  }
 });
