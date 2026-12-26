@@ -829,6 +829,20 @@ body:has(main.acik) {
   gap: 8px;
   margin-top: 14px;
 }
+/* Bilgisayarda liste uzunsa da düğmeler hep elin altında kalır */
+@media (min-width: 821px) and (min-height: 501px) {
+  .govde:has(#evre) {
+    padding-bottom: 24px;
+    scroll-padding-bottom: 72px;
+  }
+  .adim {
+    position: sticky;
+    bottom: -24px; /* sayfanın alt boşluğunu da kaplar */
+    margin-top: 6px;
+    padding: 10px 0;
+    background: var(--sayfa);
+  }
+}
 .adim button {
   min-height: 44px;
   padding: 0 14px;
@@ -1266,6 +1280,7 @@ body:has(main.acik) {
   }
   .govde:has(#evre) {
     padding-top: 12px;
+    scroll-padding: 56px 0 0;
   }
   .govde:has(#evre) .icerik > section:first-child {
     margin-bottom: 10px;
@@ -1287,7 +1302,12 @@ body:has(main.acik) {
   .adim {
     order: -1;
     flex-wrap: nowrap;
-    margin: 0 0 6px;
+    position: sticky;
+    z-index: 1;
+    top: -12px;
+    margin: 0;
+    padding: 4px 0 6px;
+    background: var(--sayfa);
   }
   .adim button {
     flex: 1;

@@ -1,6 +1,6 @@
 // İçerik dosyalarındaki yanlışları yakalar: yanlış yazılmış ülke adı, eksik harita, bozuk koordinat...
 // Yeni bir savaş ya da ülke yazısı ekleyince "npm test" çalıştır.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { donemler, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
 import type { Konum } from '../src/model/turler';
@@ -106,4 +106,11 @@ it('olayların yeri haritanın içinde', () => {
 it('uzun yazılar boş satırlardan paragraflara ayrılır', () => {
   expect(paragraflaraAyir('Birinci.\n\nİkinci.')).toEqual(['Birinci.', 'İkinci.']);
   expect(paragraflaraAyir('Tek paragraf.')).toEqual(['Tek paragraf.']);
+});
+
+it('savaşların yakın plan haritasının hem ayrıntılısı hem hızlı açılan küçüğü var', () => {
+  for (const [dosya] of Object.values(veri('savas.json')) as [string][]) {
+    expect(existsSync(`public/veri/savas/${dosya}.webp`), dosya).toBe(true);
+    expect(existsSync(`public/veri/savas/on/${dosya}.webp`), dosya).toBe(true);
+  }
 });

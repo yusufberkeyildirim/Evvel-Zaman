@@ -23,6 +23,7 @@ import {
   kimlikYeri,
   kiyiAl,
   yakinPlanAl,
+  yakinPlanHazirla,
   type Cizgi,
   type DogaVerisi,
   type HaritaUlkesi,
@@ -40,6 +41,9 @@ const EN_YAKIN_SAVAS = 80;
 /** Bilgisayar ekranında kürenin alışılmış yarıçapı ve küçük ekran sayılan sınır. */
 const OLAGAN_YARICAP = 370;
 const KUCUK_YARICAP = 260;
+
+/** Kullanıcı tarayıcısında veri tasarrufunu açtıysa hiçbir şey önceden indirilmez. */
+const veriTasarrufu = () => !!(navigator as { connection?: { saveData?: boolean } }).connection?.saveData;
 
 interface Ucus {
   bas: Bakis;
@@ -171,14 +175,14 @@ export class Kure {
   /** Verilen yılların haritalarını sırayla ve arka planda hazırlar. */
   onHazirla(yillar: number[]): void {
     const istek = this.yilIstegi;
-    const veriTasarrufu = (navigator as { connection?: { saveData?: boolean } }).connection?.saveData;
-    if (veriTasarrufu) return;
+    if (veriTasarrufu()) return;
     clearTimeout(this.hazirlikSayaci);
     this.hazirlikSayaci = window.setTimeout(async () => {
       for (const yil of yillar) {
         if (istek !== this.yilIstegi) return; // başka bir yıla geçildi, sıra yenisinin komşularında
         await Promise.all([haritaAl(yil), kimlikAl(yil), this.ressam.onHazirla(yil)]).catch(() => {});
       }
+      this.ressam.yakiniHazirla?.();
     }, 700);
   }
 
@@ -210,15 +214,28 @@ export class Kure {
     }
     this.savas = { savas, evre, ilerleme: this.azHareket ? 1 : 0, yakinPlan: ayni ? this.savas!.yakinPlan : null };
     this.iste();
-    if (this.savas.yakinPlan) return;
-    yakinPlanAl(savas.id)
-      .then((plan) => {
-        if (!plan || this.savas?.savas !== savas) return;
-        this.savas.yakinPlan = plan;
-        this.sonKonum = '';
-        this.iste();
-      })
-      .catch(() => {});
+    if (!ayni) this.yakinPlaniGetir(savas);
+  }
+
+  /** Küçük resim hemen görünür, ayrıntılısı inince yerini alır. */
+  private yakinPlaniGetir(savas: Savas): void {
+    let tamGeldi = false;
+    for (const boy of ['on', 'tam'] as const) {
+      yakinPlanAl(savas.id, boy)
+        .then((plan) => {
+          if (!plan || tamGeldi || this.savas?.savas !== savas) return;
+          tamGeldi = boy === 'tam';
+          this.savas.yakinPlan = plan;
+          this.sonKonum = '';
+          this.iste();
+        })
+        .catch(() => {});
+    }
+  }
+
+  /** Listedeki savaşların haritalarını önceden indirir. Telefonda yalnızca küçükleri iner. */
+  savaslariHazirla(savaslar: string[]): void {
+    if (savaslar.length && !veriTasarrufu()) void yakinPlanHazirla(savaslar, DOKUNMATIK ? ['on'] : ['on', 'tam']);
   }
 
   /** Dönemin olaylarını geçtikleri yerde işaretler. Boş liste işaretleri kaldırır. */

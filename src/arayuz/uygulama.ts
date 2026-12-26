@@ -11,8 +11,8 @@ import { Karsilastirma } from './karsilastirma';
 import { evreleriCiz, gecmisCiz, sayfaCiz } from './sayfalar';
 import { ZamanSeridi } from './zamanSeridi';
 
-/** "Sırayla göster" her evrede bu kadar bekler (ms). */
-const EVRE_SURESI = 5000;
+/** "Sırayla göster" her evrede yazısı okunacak kadar bekler (ms). */
+const evreSuresi = (evre: Evre) => Math.max(5000, 2000 + evre.metin.length * 55);
 
 function bul<T extends Element = HTMLElement>(secici: string): T {
   const oge = document.querySelector<T>(secici);
@@ -234,6 +234,7 @@ export class Uygulama {
     this.kure.savasGoster(savas, evre);
     this.evreyeUc();
     this.evreleriYaz(savas);
+    this.altSayfa.evreyeKay(this.sayfa.querySelector<HTMLElement>('#evre .simdi'));
   }
 
   /** Harita, seçilen evrenin oklarına ve yerlerine yakınlaşır. */
@@ -268,7 +269,7 @@ export class Uygulama {
     }
     const goster = (evre: number) => {
       const sonMu = evre >= savas.evreler.length - 1;
-      this.oynatmaSayaci = sonMu ? 0 : window.setTimeout(() => goster(evre + 1), EVRE_SURESI);
+      this.oynatmaSayaci = sonMu ? 0 : window.setTimeout(() => goster(evre + 1), evreSuresi(savas.evreler[evre]));
       this.evreSec(evre);
     };
     goster(this.durum.evre >= savas.evreler.length - 1 ? 0 : this.durum.evre);
@@ -306,6 +307,7 @@ export class Uygulama {
       this.evreleriYaz(savas);
     } else this.kure.sec(this.durum.ulke);
     this.olaylariGoster();
+    this.kure.savaslariHazirla([...this.sayfa.querySelectorAll<HTMLElement>('[data-savas]')].map((d) => d.dataset.savas!));
     void this.gecmisiYaz();
   }
 
