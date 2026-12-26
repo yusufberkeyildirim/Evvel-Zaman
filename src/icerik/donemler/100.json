@@ -11,7 +11,8 @@
   "gelismeler": [
     {
       "tarih": "79",
-      "metin": "Vezüv Yanardağı patladı, Pompeii ve Herculaneum gömüldü"
+      "metin": "Vezüv Yanardağı patladı, Pompeii ve Herculaneum gömüldü",
+      "yer": { "ad": "Pompeii", "konum": [14.49, 40.75] }
     },
     {
       "tarih": "97",
@@ -19,7 +20,8 @@
     },
     {
       "tarih": "105",
-      "metin": "Çin’de Cai Lun, geliştirdiği kâğıt yapım yöntemini saraya sundu"
+      "metin": "Çin’de Cai Lun, geliştirdiği kâğıt yapım yöntemini saraya sundu",
+      "yer": { "ad": "Luoyang", "konum": [112.45, 34.62] }
     },
     {
       "tarih": "117",

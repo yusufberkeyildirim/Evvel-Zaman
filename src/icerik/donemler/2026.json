@@ -11,7 +11,8 @@
   "gelismeler": [
     {
       "tarih": "1991",
-      "metin": "Sovyetler Birliği dağıldı"
+      "metin": "Sovyetler Birliği dağıldı",
+      "yer": { "ad": "Moskova", "konum": [37.62, 55.75] }
     },
     {
       "tarih": "2020",
@@ -23,11 +24,13 @@
     },
     {
       "tarih": "6 Şubat 2023",
-      "metin": "Kahramanmaraş depremleri Türkiye ve Suriye’de on binlerce insanın ölümüne yol açtı"
+      "metin": "Kahramanmaraş depremleri Türkiye ve Suriye’de on binlerce insanın ölümüne yol açtı",
+      "yer": { "ad": "Kahramanmaraş", "konum": [36.92, 37.58] }
     },
     {
       "tarih": "2024",
-      "metin": "İsveç, Finlandiya’nın ardından NATO’ya katıldı"
+      "metin": "İsveç, Finlandiya’nın ardından NATO’ya katıldı",
+      "yer": { "ad": "Washington", "konum": [-77.04, 38.9] }
     }
   ],
   "savasNotu": "Güncel savaş bilgileri 22 Aralık 2026’da taranan haberlerden ve conflicttoday.com özetinden alındı.",

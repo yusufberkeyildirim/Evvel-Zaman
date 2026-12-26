@@ -82,6 +82,12 @@ it('yıl adları', () => {
   expect([-500, 100, 1530, 2026].map(yilAdi)).toEqual(['MÖ 500', 'MS 100', '1530', 'Bugün']);
 });
 
+it('olayların yeri haritanın içinde', () => {
+  for (const d of donemler)
+    for (const { yer, metin } of d.gelismeler)
+      if (yer) expect(Math.abs(yer.konum[0]) <= 180 && Math.abs(yer.konum[1]) <= 85, metin).toBe(true);
+});
+
 it('uzun yazılar boş satırlardan paragraflara ayrılır', () => {
   expect(paragraflaraAyir('Birinci.\n\nİkinci.')).toEqual(['Birinci.', 'İkinci.']);
   expect(paragraflaraAyir('Tek paragraf.')).toEqual(['Tek paragraf.']);

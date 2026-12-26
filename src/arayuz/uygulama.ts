@@ -1,5 +1,5 @@
 // Parçaları birbirine bağlar: tıklamalar durumu değiştirir, "ciz" ekranı duruma göre yeniler.
-import { BUGUN, savasBul, ulkeYazisiBul, YILLAR } from '../model/depo';
+import { BUGUN, donemBul, savasBul, ulkeYazisiBul, YILLAR } from '../model/depo';
 import type { Evre, Konum, Savas } from '../model/turler';
 import { sigdir, sinirla } from '../kure/geometri';
 import { Kure } from '../kure/kure';
@@ -36,7 +36,8 @@ export class Uygulama {
       bul<HTMLCanvasElement>('#harita'),
       bul<HTMLCanvasElement>('#sinir'),
       bul<HTMLCanvasElement>('#yazi'),
-      (ulke, nokta) => this.ulkeAc(ulke, nokta)
+      (ulke, nokta) => this.ulkeAc(ulke, nokta),
+      (sira) => this.olaySec(sira)
     );
     this.serit = new ZamanSeridi(
       bul('#serit'),
@@ -141,6 +142,34 @@ export class Uygulama {
     }
   }
 
+  // ---------- Olaylar ----------
+
+  /** Dönem sayfası açıkken olaylar geçtikleri yerde işaretlenir. */
+  private olaylariGoster(): void {
+    const { yil, donemAcik, ulke, savasId, sekme, olay } = this.durum;
+    const acik = donemAcik && !ulke && !savasId && sekme !== 'Savaşlar';
+    this.kure.olaylariGoster(
+      donemBul(yil).gelismeler.flatMap(({ yer, tarih }, sira) => (acik && yer ? [{ ...yer, tarih, sira, secili: sira === olay }] : []))
+    );
+    this.sayfa.querySelectorAll<HTMLElement>('[data-olay]').forEach((d) => {
+      d.setAttribute('aria-pressed', String(Number(d.dataset.olay) === olay));
+    });
+  }
+
+  private olaySec(sira: number): void {
+    const yer = donemBul(this.durum.yil).gelismeler[sira]?.yer;
+    if (!yer) return;
+    this.durum.olay = sira;
+    this.durum.genis = false; // geniş okurken harita görünmez
+    this.ana.classList.remove('genis');
+    this.altSayfa.ayarla(false);
+    this.kureyiKaydir();
+    this.olaylariGoster();
+    this.sayfa.querySelector(`[data-olay="${sira}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    const [lon, lat] = yer.konum;
+    this.kure.uc({ lon, lat, k: Math.max(this.kure.iz.bakis.k, 3 * this.kure.buyutme) });
+  }
+
   // ---------- Savaşlar ----------
 
   private savasAc(id: string): void {
@@ -237,6 +266,7 @@ export class Uygulama {
       this.kure.savasGoster(savas, this.durum.evre);
       this.evreleriYaz(savas);
     } else this.kure.sec(this.durum.ulke);
+    this.olaylariGoster();
     void this.gecmisiYaz();
   }
 
@@ -274,13 +304,14 @@ export class Uygulama {
   private tiklandi(e: MouseEvent): void {
     const dugme = (e.target as Element).closest<HTMLElement>('button');
     if (!dugme) return;
-    const { sekme, ulke, savas, evre, yil, git } = dugme.dataset;
+    const { sekme, ulke, savas, evre, olay, yil, git } = dugme.dataset;
     if (sekme) {
       this.durum.sekme = sekme;
       this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
       this.ciz();
     } else if (ulke) this.adiylaAc(ulke);
     else if (savas) this.savasAc(savas);
+    else if (olay) this.olaySec(Number(olay));
     else if (evre) {
       this.oynatmayiBitir();
       this.evreSec(Number(evre));

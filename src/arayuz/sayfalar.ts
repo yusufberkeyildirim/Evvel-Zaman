@@ -93,7 +93,7 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
   return (
     paragraflar(donem.metin) +
     donemOzeti(yil) +
-    blokCiz({ tur: 'olay', baslik: gelismeBasligi(yil), olaylar: donem.gelismeler }) +
+    blokCiz({ tur: 'olay', baslik: gelismeBasligi(yil), olaylar: donem.gelismeler, haritada: true }) +
     savasListesiCiz(savasListesi(yil, null), '', 'Dönemin savaşları', 4) +
     ulkeDugmeleri('Haritada bir yer seç', [...onerilen]) +
     KONTROL_NOTU

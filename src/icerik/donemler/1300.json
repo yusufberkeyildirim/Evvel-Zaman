@@ -11,7 +11,8 @@
   "gelismeler": [
     {
       "tarih": "1279",
-      "metin": "Kubilay Han bütün Çin’i yönetimi altında birleştirdi"
+      "metin": "Kubilay Han bütün Çin’i yönetimi altında birleştirdi",
+      "yer": { "ad": "Yamen", "konum": [113.08, 22.3] }
     },
     {
       "tarih": "1295",
@@ -19,15 +20,18 @@
     },
     {
       "tarih": "1299",
-      "metin": "Osmanlı Beyliği’nin kuruluşu için geleneksel olarak kabul edilen yıl"
+      "metin": "Osmanlı Beyliği’nin kuruluşu için geleneksel olarak kabul edilen yıl",
+      "yer": { "ad": "Söğüt", "konum": [30.18, 40.02] }
     },
     {
       "tarih": "1324",
-      "metin": "Mali hükümdarı Mansa Musa Mekke’ye büyük bir hac yolculuğu yaptı"
+      "metin": "Mali hükümdarı Mansa Musa Mekke’ye büyük bir hac yolculuğu yaptı",
+      "yer": { "ad": "Mekke", "konum": [39.83, 21.42] }
     },
     {
       "tarih": "1347",
-      "metin": "Kara Ölüm denen veba salgını Avrupa’ya ulaştı"
+      "metin": "Kara Ölüm denen veba salgını Avrupa’ya ulaştı",
+      "yer": { "ad": "Messina", "konum": [15.55, 38.19] }
     }
   ],
   "savaslar": [

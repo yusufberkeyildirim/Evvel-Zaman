@@ -10,11 +10,13 @@ export interface Durum {
   savasId: string | null;
   /** Savaşın kaçıncı evresi gösteriliyor, 0'dan başlar. */
   evre: number;
+  /** Dönem sayfasında seçilen olayın sırası. */
+  olay: number | null;
   genis: boolean;
   /** "Dönem bilgisi" açık mı? */
   donemAcik: boolean;
 }
 
 export function bosSecim(): Omit<Durum, 'yil'> {
-  return { ulke: null, nokta: null, sekme: '', savasId: null, evre: 0, genis: false, donemAcik: false };
+  return { ulke: null, nokta: null, sekme: '', savasId: null, evre: 0, olay: null, genis: false, donemAcik: false };
 }

@@ -70,7 +70,12 @@ export function blokCiz(blok: Blok): string {
       return bolum(blok.baslik, `${cubuklar.join('')}<small>Kaynak: ${temiz(blok.kaynak)}</small>`, 'cubuk');
     }
     case 'olay': {
-      const olaylar = blok.olaylar.map((o) => `<div class="olay"><time>${temiz(o.tarih)}</time><span>${temiz(o.metin)}</span></div>`);
+      const olaylar = blok.olaylar.map((o, i) => {
+        const icerik = `<time>${temiz(o.tarih)}</time><span>${temiz(o.metin)}`;
+        return blok.haritada && o.yer
+          ? `<button type="button" class="olay" data-olay="${i}" aria-pressed="false">${icerik}<small>${temiz(o.yer.ad)}</small></span>${OK_SIMGESI}</button>`
+          : `<div class="olay">${icerik}</span></div>`;
+      });
       return bolum(blok.baslik, `<div class="liste">${olaylar.join('')}</div>`);
     }
   }

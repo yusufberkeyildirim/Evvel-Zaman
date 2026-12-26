@@ -11,23 +11,28 @@
   "gelismeler": [
     {
       "tarih": "1687",
-      "metin": "Isaac Newton, hareket ve kütleçekim yasalarını yayımladı"
+      "metin": "Isaac Newton, hareket ve kütleçekim yasalarını yayımladı",
+      "yer": { "ad": "Londra", "konum": [-0.12, 51.5] }
     },
     {
       "tarih": "1699",
-      "metin": "Karlofça Antlaşması imzalandı"
+      "metin": "Karlofça Antlaşması imzalandı",
+      "yer": { "ad": "Karlofça", "konum": [19.93, 45.2] }
     },
     {
       "tarih": "1703",
-      "metin": "Çar Petro, St. Petersburg’u kurdu"
+      "metin": "Çar Petro, St. Petersburg’u kurdu",
+      "yer": { "ad": "St. Petersburg", "konum": [30.31, 59.94] }
     },
     {
       "tarih": "1707",
-      "metin": "Evrengzib öldü, Babür İmparatorluğu parçalanmaya başladı"
+      "metin": "Evrengzib öldü, Babür İmparatorluğu parçalanmaya başladı",
+      "yer": { "ad": "Ahmednagar", "konum": [74.74, 19.09] }
     },
     {
       "tarih": "1718",
-      "metin": "Pasarofça Antlaşması imzalandı. Ardından gelen yıllar sonradan Lale Devri diye anıldı"
+      "metin": "Pasarofça Antlaşması imzalandı. Ardından gelen yıllar sonradan Lale Devri diye anıldı",
+      "yer": { "ad": "Pasarofça", "konum": [21.19, 44.62] }
     }
   ],
   "savaslar": [

@@ -12,6 +12,7 @@ import { sinirla, type Bakis } from './geometri';
 import { IslemciRessami } from './islemciRessami';
 import { Izdusum } from './izdusum';
 import { DOKUNMATIK, type Renk, type Ressam } from './ressam';
+import { olaylariCiz, type OlayYeri } from './olayYerleri';
 import { savasCiz } from './savasOklari';
 import {
   dogaAl,
@@ -75,6 +76,7 @@ export class Kure {
   private boya: Boya | null = null;
   private disSinir: Cizgi[] = [];
   private savas: AcikSavas | null = null;
+  private olaylar: OlayYeri[] = [];
   private fare: [number, number] | null = null;
   private ustunde: HaritaUlkesi | null = null;
 
@@ -116,7 +118,8 @@ export class Kure {
     private haritaT: HTMLCanvasElement,
     private sinirT: HTMLCanvasElement,
     private yaziT: HTMLCanvasElement,
-    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum) => void
+    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum) => void,
+    olayTiklandi: (sira: number) => void
   ) {
     this.sinirC = sinirT.getContext('2d')!;
     this.yaziC = yaziT.getContext('2d')!;
@@ -128,6 +131,8 @@ export class Kure {
       })
       .catch(() => {}); // nehirler gelmezse harita onlarsız çalışır
     dokunmayiDinle(yaziT, this, (nokta) => {
+      const olay = this.olayBul(nokta);
+      if (olay) return olayTiklandi(olay.sira);
       const ulke = this.bul(nokta);
       if (ulke) ulkeTiklandi(ulke, nokta);
     });
@@ -211,6 +216,24 @@ export class Kure {
       .catch(() => {});
   }
 
+  /** Dönemin olaylarını geçtikleri yerde işaretler. Boş liste işaretleri kaldırır. */
+  olaylariGoster(olaylar: OlayYeri[]): void {
+    if (!olaylar.length && !this.olaylar.length) return;
+    this.olaylar = olaylar;
+    this.iste();
+  }
+
+  /** Noktaya en yakın olay işareti, parmakla da tutulabilsin diye payı geniştir. */
+  private olayBul(nokta: Konum): OlayYeri | null {
+    const [x, y] = this.iz.ekran(...nokta);
+    const uzaklik = (o: OlayYeri) => {
+      const [ox, oy, z] = this.iz.ekran(...o.konum);
+      return z < 0.2 ? Infinity : Math.hypot(ox - x, oy - y);
+    };
+    const enYakin = this.olaylar.reduce<OlayYeri | null>((iyi, o) => (!iyi || uzaklik(o) < uzaklik(iyi) ? o : iyi), null);
+    return enYakin && uzaklik(enYakin) <= (DOKUNMATIK ? 22 : 12) ? enYakin : null;
+  }
+
   /** Telefonda küre küçük kalır. Aynı ayrıntının görünmesi için yakınlık sınırları bununla çarpılır. */
   get buyutme(): number {
     const { r } = this.ortaYer();
@@ -280,7 +303,7 @@ export class Kure {
     const nokta = p && this.iz.konum(...p);
     this.fare = p;
     this.ustunde = nokta && this.bul(nokta);
-    this.yaziT.style.cursor = this.ustunde ? 'pointer' : '';
+    this.yaziT.style.cursor = this.ustunde || (nokta && this.olayBul(nokta)) ? 'pointer' : '';
     this.iste();
   }
 
@@ -532,6 +555,7 @@ export class Kure {
       savasCiz(c, this.iz, s.savas.evreler, s.evre, s.ilerleme, this.depo, yer);
       suruyor = s.ilerleme < 1;
     }
+    if (this.olaylar.length) olaylariCiz(c, this.iz, this.olaylar, this.depo, yer);
     const sahne = {
       harita: this.harita!,
       doga: this.doga,
