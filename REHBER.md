@@ -38,6 +38,8 @@ src/
                      (telefonda alttan açılan sayfa: altSayfa.ts)
   kure/              dönen küre, sınırlar, adlar, savaş okları
 public/veri/         hazır harita resimleri ve sınırlar
+public/simge/        uygulama simgeleri (manifest.webmanifest bunları kullanır)
+public/sw.js         site telefona kurulunca internetsiz de açılsın diye dosyaları saklar
 test/                denemeler
 ```
 
