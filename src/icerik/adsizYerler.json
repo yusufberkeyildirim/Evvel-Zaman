@@ -1,1 +1,2027 @@
-[]
+[
+  {
+    "ad": "Antarktika",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815],
+    "sinir": [
+      [-180, -90],
+      [180, -90],
+      [180, -60],
+      [-180, -60]
+    ],
+    "metin": [
+      "Burada kimse yaşamıyordu. Bu yıllarda kıtanın varlığını bilen de yoktu.",
+      "Antarktika ilk kez 1820’de görüldü. Buraya ayak basıldığına dair ilk olası kayıt 1821 tarihlidir. Kıtanın büyük bölümü kilometrelerce kalın buzla kaplıdır."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Antarctica",
+        "not": "1820 ve 1821 tarihleri",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Antarctica",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Buzun kalınlığı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Antarktika",
+    "yillar": [1914, 1938, 1960, 2026],
+    "sinir": [
+      [-180, -90],
+      [180, -90],
+      [180, -60],
+      [-180, -60]
+    ],
+    "metin": [
+      "Antarktika’nın yerli halkı yoktur. Kıtaya yalnızca kâşifler, balina avcıları ve bilim insanları geldi. Güney Kutbu’na ilk kez 14 Aralık 1911’de Roald Amundsen’in ekibi ulaştı.",
+      "Birkaç ülke kıtanın bazı bölümlerinde hak iddia etti. 1959’da imzalanan antlaşma bu iddiaları dondurdu ve kıtayı barışçı amaçlara, özellikle de bilime ayırdı. Bu yüzden haritada bir ülkeye ait gösterilmez."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Antarctica",
+        "not": "1911 ve 1959 tarihleri",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Antarctica",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Hak iddiaları ve antlaşmanın içeriği tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Yeni Zelanda",
+    "yillar": [-500, 100, 1000],
+    "sinir": [
+      [165, -48],
+      [179.9, -48],
+      [179.9, -33.5],
+      [165, -33.5]
+    ],
+    "metin": [
+      "Bu yıllarda Yeni Zelanda’da insan yaşamıyordu. Adalar ormanlarla ve uçamayan dev moa kuşlarıyla doluydu.",
+      "Maorilerin ataları olan Polinezyalı denizciler büyük olasılıkla 13. yüzyılın ikinci yarısında geldi. Burası insanların yerleştiği son büyük kara parçalarından biridir."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Māori history",
+        "not": "Yerleşim tarihi hakkındaki araştırmalar",
+        "adres": "https://en.wikipedia.org/wiki/M%C4%81ori_history",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Moa kuşları ve son yerleşilen yerlerden biri olması tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "İzlanda",
+    "yillar": [-500, 100],
+    "sinir": [
+      [-25, 63],
+      [-13, 63],
+      [-13, 67],
+      [-25, 67]
+    ],
+    "metin": [
+      "Bu yıllarda İzlanda’da insan yaşadığını gösteren bir iz bulunmadı.",
+      "Geleneksel anlatı ilk kalıcı yerleşimi 874’e koyar ve İskandinav denizcilere bağlar. Ondan biraz önce adaya İrlandalı keşişlerin geldiği de anlatılır. İlk yerleşimin kesin tarihi tartışmalıdır."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Settlement of Iceland",
+        "not": "874 tarihi, keşişler ve tartışma",
+        "adres": "https://en.wikipedia.org/wiki/Settlement_of_Iceland",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "İzlanda",
+    "yillar": [1700],
+    "sinir": [
+      [-25, 63],
+      [-13, 63],
+      [-13, 67],
+      [-25, 67]
+    ],
+    "metin": [
+      "İzlanda boş ya da sahipsiz değildi. 1700’de Danimarka-Norveç kralına bağlıydı. Kullandığımız harita verisi bu bağı göstermediği için ada renksiz kaldı.",
+      "Halk koyunculuk ve balıkçılıkla geçiniyordu. Ticareti Danimarkalı tüccarlar tekelinde tutuyordu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Danimarka yönetimi, ticaret tekeli ve geçim tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Grönland",
+    "yillar": [-500, 100],
+    "sinir": [
+      [-74, 59],
+      [-11, 59],
+      [-11, 84],
+      [-74, 84]
+    ],
+    "metin": [
+      "Adanın yaklaşık %80’i buzla kaplıydı ve orada kimse yaşayamazdı. Kıyılarda ise zaman zaman küçük avcı toplulukları vardı.",
+      "MÖ 700 ile milat arasında batı kıyılarında, arkeologların Erken Dorset dediği topluluklar yaşadı. Fok, balık ve ren geyiği avlıyorlardı. Miladın başlarında bu izler azalır ve ada yüzyıllarca neredeyse boş görünür. Devlet ya da sınır yoktu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Greenland",
+        "not": "Dorset dönemi ve buz örtüsü",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Greenland",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Av hayvanları tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Grönland",
+    "yillar": [1300],
+    "sinir": [
+      [-74, 59],
+      [-11, 59],
+      [-11, 84],
+      [-74, 84]
+    ],
+    "metin": [
+      "Adanın iç kısmı buzdu ve boştu. Kıyılarda ise üç ayrı topluluk vardı.",
+      "Güneybatıda 980’lerden beri İskandinav çiftçiler yaşıyordu. Kuzeyde Geç Dorset topluluklarının son izleri görülür. Bugünkü Grönlandlıların ataları olan Thule halkı da bu yüzyılda kayıklarıyla geldi. İskandinavların son yazılı kaydı 1408’deki bir düğündür."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Greenland",
+        "not": "İskandinav, Dorset ve Thule tarihleri",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Greenland",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Grönland",
+    "yillar": [1530, 1700],
+    "sinir": [
+      [-74, 59],
+      [-11, 59],
+      [-11, 84],
+      [-74, 84]
+    ],
+    "metin": [
+      "Adanın iç kısmı buzla kaplı ve boştu. Kıyılarda Thule kültürünün devamı olan İnuitler yaşıyordu. Fok, balina ve ren geyiği avlıyor, derinden kayıklar yapıyorlardı.",
+      "İskandinav köyleri 15. yüzyılda sona ermişti. Nedeni kesin değil, soğuyan iklim, azalan ticaret ve göç birlikte düşünülür. Danimarka-Norveç adaya 1721’de bir misyoner grubu gönderdi ve sömürge dönemi başladı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Greenland",
+        "not": "İnuitler, İskandinavların sonu ve 1721",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Greenland",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Kayıklar ve köylerin sona erme nedenleri tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Büyük Göller",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [-92.3, 46.3],
+      [-84.3, 46.3],
+      [-84.3, 49.1],
+      [-92.3, 49.1]
+    ],
+    "metin": [
+      "Bastığın yer büyük olasılıkla Büyük Göller’den birinin suyu ya da kıyısı. Superior, Michigan ve Huron birer iç deniz kadar geniştir.",
+      "Kıyılarında binlerce yıldır Anişinaabe ve başka yerli halklar yaşar. Huş ağacı kabuğundan kanolarla balık tutar, yaban pirinci toplar ve bakır ticareti yaparlardı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Göller, kıyı halkları ve ticaret tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Büyük Göller",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [-88.2, 41.5],
+      [-85.9, 41.5],
+      [-84.8, 45.8],
+      [-87.6, 46]
+    ],
+    "metin": [
+      "Bastığın yer büyük olasılıkla Büyük Göller’den birinin suyu ya da kıyısı. Superior, Michigan ve Huron birer iç deniz kadar geniştir.",
+      "Kıyılarında binlerce yıldır Anişinaabe ve başka yerli halklar yaşar. Huş ağacı kabuğundan kanolarla balık tutar, yaban pirinci toplar ve bakır ticareti yaparlardı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Göller, kıyı halkları ve ticaret tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Büyük Göller",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [-84.3, 43],
+      [-79.6, 43],
+      [-79.6, 46.3],
+      [-84.3, 46.3]
+    ],
+    "metin": [
+      "Bastığın yer büyük olasılıkla Büyük Göller’den birinin suyu ya da kıyısı. Superior, Michigan ve Huron birer iç deniz kadar geniştir.",
+      "Kıyılarında binlerce yıldır Anişinaabe ve başka yerli halklar yaşar. Huş ağacı kabuğundan kanolarla balık tutar, yaban pirinci toplar ve bakır ticareti yaparlardı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Göller, kıyı halkları ve ticaret tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzey Buz Denizi adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [51, 70.4],
+      [58, 70.4],
+      [70, 76],
+      [69, 77.3],
+      [54, 75]
+    ],
+    "metin": [
+      "Bu adalar yılın büyük bölümünde buzla çevrilidir. Eldeki bilgilere göre buralarda sürekli yaşayan bir topluluk yoktu. Güneydeki adalara avcılar mevsimlik olarak gelebiliyordu.",
+      "Bazı adalar çok geç tanındı. Svalbard’ın kesin olarak bilinen ilk ziyareti 1596’dadır. Severnaya Zemlya takımadası ise ancak 1913’te haritaya girdi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Adaların keşif tarihleri ve kullanımı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzey Buz Denizi adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [90, 77.9],
+      [108, 77.9],
+      [108, 82],
+      [90, 82]
+    ],
+    "metin": [
+      "Bu adalar yılın büyük bölümünde buzla çevrilidir. Eldeki bilgilere göre buralarda sürekli yaşayan bir topluluk yoktu. Güneydeki adalara avcılar mevsimlik olarak gelebiliyordu.",
+      "Bazı adalar çok geç tanındı. Svalbard’ın kesin olarak bilinen ilk ziyareti 1596’dadır. Severnaya Zemlya takımadası ise ancak 1913’te haritaya girdi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Adaların keşif tarihleri ve kullanımı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzey Buz Denizi adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [136, 73.2],
+      [152, 73.2],
+      [152, 77],
+      [136, 77]
+    ],
+    "metin": [
+      "Bu adalar yılın büyük bölümünde buzla çevrilidir. Eldeki bilgilere göre buralarda sürekli yaşayan bir topluluk yoktu. Güneydeki adalara avcılar mevsimlik olarak gelebiliyordu.",
+      "Bazı adalar çok geç tanındı. Svalbard’ın kesin olarak bilinen ilk ziyareti 1596’dadır. Severnaya Zemlya takımadası ise ancak 1913’te haritaya girdi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Adaların keşif tarihleri ve kullanımı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzey Buz Denizi adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [9, 76],
+      [35, 76],
+      [35, 82],
+      [9, 82]
+    ],
+    "metin": [
+      "Bu adalar yılın büyük bölümünde buzla çevrilidir. Eldeki bilgilere göre buralarda sürekli yaşayan bir topluluk yoktu. Güneydeki adalara avcılar mevsimlik olarak gelebiliyordu.",
+      "Bazı adalar çok geç tanındı. Svalbard’ın kesin olarak bilinen ilk ziyareti 1596’dadır. Severnaya Zemlya takımadası ise ancak 1913’te haritaya girdi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Adaların keşif tarihleri ve kullanımı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzey Buz Denizi adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700, 1815, 1914, 1938, 1960],
+    "sinir": [
+      [44, 79.5],
+      [66, 79.5],
+      [66, 82.5],
+      [44, 82.5]
+    ],
+    "metin": [
+      "Bu adalar yılın büyük bölümünde buzla çevrilidir. Eldeki bilgilere göre buralarda sürekli yaşayan bir topluluk yoktu. Güneydeki adalara avcılar mevsimlik olarak gelebiliyordu.",
+      "Bazı adalar çok geç tanındı. Svalbard’ın kesin olarak bilinen ilk ziyareti 1596’dadır. Severnaya Zemlya takımadası ise ancak 1913’te haritaya girdi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Adaların keşif tarihleri ve kullanımı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Sovyet Arktiği ve Çukotka",
+    "yillar": [1938],
+    "sinir": [
+      [50, 70],
+      [57, 70],
+      [57, 75],
+      [50, 75]
+    ],
+    "metin": [
+      "Burası sahipsiz değildi, 1938’de Sovyetler Birliği’ne bağlıydı. Kullandığımız harita verisinde eksik kaldığı için renksiz görünüyor.",
+      "Çukotka’da ren geyiği yetiştiren ve deniz avcılığı yapan Çukçiler ile Yupikler yaşar. Sovyet yönetimi bu yıllarda onları ortak çiftliklere geçirmeye çalışıyordu."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin yönetimi ve halkları tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Sovyet Arktiği ve Çukotka",
+    "yillar": [1938],
+    "sinir": [
+      [-180, 64],
+      [-169, 64],
+      [-169, 70],
+      [-180, 70]
+    ],
+    "metin": [
+      "Burası sahipsiz değildi, 1938’de Sovyetler Birliği’ne bağlıydı. Kullandığımız harita verisinde eksik kaldığı için renksiz görünüyor.",
+      "Çukotka’da ren geyiği yetiştiren ve deniz avcılığı yapan Çukçiler ile Yupikler yaşar. Sovyet yönetimi bu yıllarda onları ortak çiftliklere geçirmeye çalışıyordu."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin yönetimi ve halkları tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Çukotka",
+    "yillar": [1300],
+    "sinir": [
+      [-180, 62],
+      [-168, 62],
+      [-168, 70],
+      [-180, 70]
+    ],
+    "metin": [
+      "Asya’nın en doğu ucunda Çukçilerin, Koryakların ve Yupiklerin ataları yaşıyordu. Kıyıdakiler fok, mors ve balina, içeridekiler yaban ren geyiği avlardı.",
+      "Topluluklar küçüktü ve devlet kurmamışlardı. Bering Boğazı’nın iki yakası arasında ticaret ve akrabalık bağları vardı."
+    ],
+    "kaynaklar": [{ "ad": "Genel tarih bilgisi", "not": "Bölge halkları ve geçimleri tek tek karşılaştırılmadı", "karsilastirildi": false }]
+  },
+  {
+    "ad": "Kanada’nın kuzey adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700],
+    "sinir": [
+      [-128, 68.8],
+      [-95, 68.8],
+      [-88, 72.5],
+      [-80, 72.5],
+      [-61, 64.5],
+      [-61, 84],
+      [-128, 84]
+    ],
+    "metin": [
+      "Bu adaların birçoğu soğuk ve ıssızdı, ama bütünüyle boş değildi. Önce Dorset denilen topluluklar, yaklaşık 1000’den sonra ise İnuitlerin ataları olan Thule halkı kıyılarda yaşadı.",
+      "Az sayıda insan çok geniş bir alanda av hayvanlarını izliyordu. Fok ve balina yağı hem yiyecek hem ışıktı. Yerleşik köy ve sınır olmadığı için haritada ad görünmez."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Greenland",
+        "not": "Dorset ve Thule topluluklarının sırası",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Greenland",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Kanada adalarındaki hayat tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kanada’nın kuzey adaları",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1700],
+    "sinir": [
+      [-88, 62],
+      [-79, 62],
+      [-79, 66.5],
+      [-88, 66.5]
+    ],
+    "metin": [
+      "Bu adaların birçoğu soğuk ve ıssızdı, ama bütünüyle boş değildi. Önce Dorset denilen topluluklar, yaklaşık 1000’den sonra ise İnuitlerin ataları olan Thule halkı kıyılarda yaşadı.",
+      "Az sayıda insan çok geniş bir alanda av hayvanlarını izliyordu. Fok ve balina yağı hem yiyecek hem ışıktı. Yerleşik köy ve sınır olmadığı için haritada ad görünmez."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Greenland",
+        "not": "Dorset ve Thule topluluklarının sırası",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Greenland",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Kanada adalarındaki hayat tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Sahra Çölü",
+    "yillar": [100],
+    "sinir": [
+      [-17.5, 15],
+      [37, 15],
+      [37, 31],
+      [25, 32],
+      [10, 34],
+      [-6, 34],
+      [-14, 29]
+    ],
+    "metin": [
+      "Çöl boş değildi. Bugünkü Libya’nın Fizan bölgesinde Garamantlar yaşıyordu. Dağların altına kazdıkları uzun tünellerle eski yer altı sularını çıkarıyor, vahalarda tarım yapıyor ve şehirler kuruyorlardı.",
+      "Çölün geri kalanında Berberî toplulukların ataları sürüleriyle dolaşırdı. Deve bu çağda daha yeni yayılıyordu. Kalıcı su az olduğu için kimse bu genişliğin tamamını yönetmiyordu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Sahara",
+        "not": "Garamantlar ve tünelleri",
+        "adres": "https://en.wikipedia.org/wiki/Sahara",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Trans-Saharan trade",
+        "not": "Deve ve eski yollar",
+        "adres": "https://en.wikipedia.org/wiki/Trans-Saharan_trade",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Sahra Çölü",
+    "yillar": [1000, 1300, 1530, 1700, 1815],
+    "sinir": [
+      [-17.5, 15],
+      [37.4, 15],
+      [37, 24],
+      [33, 31],
+      [25, 32.5],
+      [10, 34.5],
+      [-3, 35],
+      [-9, 33],
+      [-17.5, 24]
+    ],
+    "metin": [
+      "Çöl boş değildi, ama bir ülke de değildi. Batıda ve ortada Sanhaca Berberîleri ile Tuaregler, doğuda Tubular yaşıyordu. Kuyuları, vahaları ve yolları denetliyor, geçen kervanlardan pay alıyorlardı.",
+      "Kuzeye altın, fildişi ve köleleştirilmiş insanlar, güneye tuz, kumaş ve boncuk taşınırdı. İbn Battuta ortalama bir kervanda bin kadar deve olduğunu yazar. Köle ticareti yüzyıllar içinde milyonlarca kişiyi yurdundan kopardı.",
+      "Sınır bir çizgi değil, su başlarıydı. Bu yüzden haritada tek bir devletin rengi yok."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Trans-Saharan trade",
+        "not": "Mallar, kervanlar ve köle ticareti",
+        "adres": "https://en.wikipedia.org/wiki/Trans-Saharan_trade",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Sahara",
+        "not": "Berberî ve Tuareg toplulukları",
+        "adres": "https://en.wikipedia.org/wiki/Sahara",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Tubuların bölgesi ve kuyuların denetimi tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Afrika Boynuzu",
+    "yillar": [100, 1000, 1300, 1530, 1700, 1815],
+    "sinir": [
+      [31.5, 5.5],
+      [40, 4],
+      [41, -2],
+      [52, 9],
+      [52, 12.5],
+      [43, 12.8],
+      [39, 18.5],
+      [36.5, 22],
+      [32, 16]
+    ],
+    "metin": [
+      "Burada Oromo, Somali, Afar ve Beca gibi toplulukların ataları yaşıyordu. Birçoğu deve, sığır ve keçi yetiştiriyor, yağmura göre yer değiştiriyordu. Yaylalarda ise tahıl ekenler vardı.",
+      "Düzeni krallardan çok soy, yaş grubu ve yaşlılar meclisi sağlıyordu. Kıyıdaki limanlar Arabistan, İran ve Hindistan ile ticaret yapardı. Hristiyan ve Müslüman devletlerin sınırları savaşlarla sık sık değiştiği için iç bölgeler haritada adsız kaldı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Bölgenin halkları, toplum düzeni ve ticareti tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Batı Afrika ormanları ve kıyısı",
+    "yillar": [1530, 1700, 1815],
+    "sinir": [
+      [-17.5, 10],
+      [-13, 7],
+      [-7.5, 4],
+      [10, 4],
+      [10, 9],
+      [-10, 10.5]
+    ],
+    "metin": [
+      "Bu kuşak kalabalıktı. Benin, Oyo ve Asante gibi krallıkların arasında, kendi kendini yöneten yüzlerce köy ve şehir vardı.",
+      "Örneğin İgboların çoğunda kral yoktu. Kararlar halk toplantısında ve yaşlılar kurulunda alınırdı. Haritalar kralı ve sınırı olan devletleri göstermeye alışık olduğu için böyle toplumlar çoğu zaman boşluk gibi görünür.",
+      "Atlantik köle ticareti bölgeyi derinden sarstı. Milyonlarca kişi kaçırıldı, savaşlar ve baskınlar arttı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Igbo people",
+        "not": "Kralsız yönetim ve köle ticareti",
+        "adres": "https://en.wikipedia.org/wiki/Igbo_people",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Öteki krallıklar ve köle ticaretinin bölgedeki etkisi tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Sahel kuşağı",
+    "yillar": [1000, 1300, 1530, 1700, 1815],
+    "sinir": [
+      [-17.5, 9],
+      [37, 9],
+      [37.4, 15],
+      [-17.5, 15]
+    ],
+    "metin": [
+      "Çöl ile orman arasındaki bu otlak kuşağında hem çiftçiler hem çobanlar yaşıyordu. Darı ve sorgum ekiliyor, Fulaniler sığırlarını yağmurun ardından götürüyordu.",
+      "Mali, Songay ve Kanem-Bornu gibi devletler büyüyüp küçüldükçe aradaki topraklar el değiştirdi. Birçok topluluk bu devletlerin dışında kaldı ya da yalnızca zaman zaman vergi verdi. Haritada adsız görünen yerler bu ara bölgelerdir."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Sahel’in halkları, ürünleri ve devletleri tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Orta Afrika",
+    "yillar": [1530, 1700, 1815],
+    "sinir": [
+      [8, 5],
+      [8, 9],
+      [31, 9],
+      [29.5, -3],
+      [30, -13],
+      [11, -14],
+      [11, -5]
+    ],
+    "metin": [
+      "Kongo Irmağı’nın yağmur ormanlarında ve çevredeki bozkırlarda çok sayıda topluluk yaşıyordu. Çoğu Bantu dilleri konuşan çiftçiler, balıkçılar ve demircilerdi. Ormanda ise avcı-toplayıcı Batwa ve öteki topluluklar vardı.",
+      "Kongo, Luba ve Lunda krallıkları bu dünyanın büyük devletleriydi. Aralarındaki geniş alanlarda köyler, soylar ve küçük beylikler kendi işini görüyordu.",
+      "Atlantik kıyısındaki köle ticareti iç bölgelere kadar uzandı ve savaşları körükledi. Yazılı kaynak az olduğu için sınırlar bilinmiyor."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Bantu expansion",
+        "not": "Bantu dilli çiftçiler ve orman toplulukları",
+        "adres": "https://en.wikipedia.org/wiki/Bantu_expansion",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Kingdom of Kongo",
+        "not": "Kongo krallığı ve köle ticareti",
+        "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Kongo",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Luba, Lunda ve küçük beylikler tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Doğu Afrika’nın içi",
+    "yillar": [1530, 1700, 1815],
+    "sinir": [
+      [29.5, -13],
+      [41, -13],
+      [41, -2],
+      [42, 4.5],
+      [31, 9],
+      [29.5, -3]
+    ],
+    "metin": [
+      "Kıyıda Mombasa ve Kilva gibi Svahili şehirleri Hint Okyanusu’na açılıyordu. İçeride ise çiftçi ve çoban topluluklar yaşıyordu. Bantu dilli çiftçilerin yanına Nil boyundan gelen sığır yetiştiricileri yerleşmişti.",
+      "Büyük göllerin çevresinde Bunyoro, Buganda ve Ruanda gibi krallıklar yükseldi. Masailer ve birçok başka halk ise kralsız yaşadı, kararları yaşlılar verdi.",
+      "Kıyıya fildişi ve köleleştirilmiş insanlar götürülürdü. Köle ticareti 18. yüzyıldan önce burada küçüktü, sonra çok büyüdü."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Swahili coast",
+        "not": "Kıyı şehirleri, fildişi ve köle ticareti",
+        "adres": "https://en.wikipedia.org/wiki/Swahili_coast",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Bantu expansion",
+        "not": "İç bölgelerin çiftçi toplulukları",
+        "adres": "https://en.wikipedia.org/wiki/Bantu_expansion",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Göller bölgesindeki krallıklar ve Masailer tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Güney Afrika",
+    "yillar": [1530, 1700],
+    "sinir": [
+      [11, -13],
+      [41, -13],
+      [36, -25],
+      [33, -29],
+      [26, -35],
+      [17, -35],
+      [11, -18]
+    ],
+    "metin": [
+      "Bölgenin doğusunda sığır ve sorgum yetiştiren, demir işleyen Bantu dilli çiftçiler yaşıyordu. Kurak batıda ise Koyhoyların sürüleri ve Sanların avcı-toplayıcı toplulukları vardı. Sanların kaya resimleri binlerce yıl geriye gider.",
+      "Beylikler küçüktü ve hayvanlarla birlikte yer değiştirebiliyordu. 1652’de Hollandalılar Ümit Burnu’nda bir ikmal noktası kurdu. Bu yerleşim zamanla büyüdü ve Koyhoyların topraklarını elinden aldı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Bantu expansion",
+        "not": "Çiftçiler ve Koysan toplulukları",
+        "adres": "https://en.wikipedia.org/wiki/Bantu_expansion",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Kaya resimleri, Hollanda yerleşimi ve toprak kayıpları tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Güney Afrika",
+    "yillar": [1815],
+    "sinir": [
+      [11, -13],
+      [41, -13],
+      [36, -25],
+      [33, -30],
+      [26, -35],
+      [16, -35],
+      [11, -18]
+    ],
+    "metin": [
+      "Burası boş değildi, büyük bir çalkantının eşiğindeydi. Kuraklık, sığır ve toprak kavgası, fildişi ve köle ticareti ile sömürgecilerin ilerleyişi topluluklar arasındaki savaşları büyüttü. Ndwandwe ve Mthethwa beylikleri genişliyordu.",
+      "Sonraki yıllarda Zulu devleti yükseldi ve birçok topluluk yurdundan oldu. Bu döneme Mfecane denir. Kaç kişinin öldüğü ve kimin sorumlu olduğu tartışılır. Eskiden yalnız Zulu kralı Şaka suçlanırdı, bugün tarihçilerin çoğu birden çok neden görür.",
+      "Sömürgeciler sonradan bu toprakların “boş” olduğunu söyledi. Bu, el koymayı haklı göstermek için kullanılan yanlış bir anlatıydı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Mfecane",
+        "not": "Nedenler, beylikler ve tartışma",
+        "adres": "https://en.wikipedia.org/wiki/Mfecane",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "“Boş toprak” anlatısı tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Madagaskar’ın kıyıları",
+    "yillar": [1815],
+    "sinir": [
+      [43, -26],
+      [51, -26],
+      [51, -11.5],
+      [43, -11.5]
+    ],
+    "metin": [
+      "Adanın ortasında Merina Krallığı büyüyordu. Kıyılarda ise Sakalava, Betsimisaraka ve başka halkların kendi krallıkları ve beylikleri vardı.",
+      "Adalıların ataları Güneydoğu Asya’dan ve Afrika’dan gelmişti. Pirinç tarlaları ve sığır sürüleri bu iki dünyayı birleştirir. Merina kralı I. Radama 1810’dan sonra kıyıların büyük bölümünü denetimine aldı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Madagaskar’ın krallıkları ve kökenleri tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Arabistan’ın içi",
+    "yillar": [-500, 100],
+    "sinir": [
+      [34.5, 29.5],
+      [36, 34],
+      [41, 35.5],
+      [48, 31],
+      [51, 25],
+      [56.5, 26.5],
+      [60.5, 22.5],
+      [52, 13.5],
+      [43, 12.4],
+      [41.8, 16.5],
+      [38.5, 21.5]
+    ],
+    "metin": [
+      "Yarımadanın ortası göçebe Arap kabilelerinin ve vaha köylerinin yurduydu. Kuzeyde önce Kedarlılar, sonra Nebatîler etkiliydi. Kuzeybatıda Semud topluluğu vardı.",
+      "Develer uzun yolları mümkün kıldı. Teyma, Hayber ve Yesrib gibi vahalar, güneyden gelen günlük ve mür kervanlarının durak yeriydi. Kabileler otlak ve kuyu için anlaşır ya da savaşırdı, çizilmiş bir sınır yoktu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Pre-Islamic Arabia",
+        "not": "Kabileler ve vaha şehirleri",
+        "adres": "https://en.wikipedia.org/wiki/Pre-Islamic_Arabia",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Günlük ve mür yolu tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Arabistan’ın içi",
+    "yillar": [1000, 1300, 1530, 1700],
+    "sinir": [
+      [34.5, 29.5],
+      [36, 34],
+      [41, 35.5],
+      [48, 31],
+      [51, 25],
+      [56.5, 26.5],
+      [60.5, 22.5],
+      [52, 13.5],
+      [43, 12.4],
+      [41.8, 16.5],
+      [38.5, 21.5]
+    ],
+    "metin": [
+      "Necid denen iç bölgede tek bir devlet yoktu. Bedevi kabileler develeriyle otlak ve kuyu arasında dolaşır, vaha kasabalarını yerel aileler yönetirdi. Hurma, deve sütü ve kervanlar geçimin temeliydi.",
+      "Mekke ve Medine’yi elinde tutan büyük devletler, hac yolunun güvenliği için kabilelere para ve armağan verirdi. Ama çölün içini sürekli yönetmediler. Bu yüzden haritada renk yok."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Necid’in kabileleri, vahaları ve hac yolu tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Arabistan’ın çölleri",
+    "yillar": [1815],
+    "sinir": [
+      [34.5, 29.5],
+      [36, 34],
+      [41, 35.5],
+      [48, 31],
+      [51, 25],
+      [56.5, 26.5],
+      [60.5, 22.5],
+      [52, 13.5],
+      [43, 12.4],
+      [41.8, 16.5],
+      [38.5, 21.5]
+    ],
+    "metin": [
+      "Necid’de 18. yüzyılda doğan Suudi devleti geniş bir alana yayılmıştı. Osmanlı adına savaşan Mısır valisi Mehmed Ali Paşa’nın ordusu onu geriletiyordu. Devletin başkenti Diriye 1818’de düştü.",
+      "Kuzeydeki bozkırda Aneze ve Şammar gibi büyük Bedevi kabileleri, güneyde Rubülhali’nin çevresinde ise küçük göçebe toplulukları vardı. Çölde bağlılık bir çizgiyle değil, kabilelerle yapılan anlaşmalarla ölçülürdü."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Suudi devleti, Mısır seferi ve kabileler tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Britanya ve İrlanda",
+    "yillar": [-500],
+    "sinir": [
+      [-11, 49.8],
+      [2, 49.8],
+      [2, 61],
+      [-11, 61]
+    ],
+    "metin": [
+      "Adalarda çiftçi topluluklar yaşıyordu. Tepelerin üstüne hendekli ve surlu yerleşimler kuruyor, demiri yeni yeni kullanıyorlardı. Yazı bilmedikleri için kendilerine ne dediklerini bilmiyoruz.",
+      "Büyük olasılıkla Kelt dilleri konuşuluyordu. Bu dillerin adalara ne zaman geldiği tartışılır. Bazı araştırmacılar Tunç Çağı’nı, eski görüş ise MÖ 6. yüzyıl dolayını gösterir."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Celts",
+        "not": "Kelt dillerinin adalara gelişi tartışması",
+        "adres": "https://en.wikipedia.org/wiki/Celts",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Tepe yerleşimleri tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "İrlanda ve Kaledonya",
+    "yillar": [100],
+    "sinir": [
+      [-11, 51],
+      [-1, 51],
+      [-1, 61],
+      [-11, 61]
+    ],
+    "metin": [
+      "Roma, Britanya’nın güneyini yönetiyordu. İrlanda’ya ise hiç yerleşmedi, bugünkü İskoçya’da da uzun süre tutunamadı.",
+      "Buralarda küçük krallıklar ve kabileler vardı. Sığır zenginliğin ölçüsüydü. Romalılar kuzeydekilere Kaledonyalı diyordu. Haklarında bildiklerimizin çoğu Romalı yazarlardan ve arkeolojiden gelir."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Roma’nın kuzey siyaseti ve İrlanda toplumu tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "İskandinavya ve Baltık kıyısı",
+    "yillar": [-500, 100],
+    "sinir": [
+      [4, 54.8],
+      [13, 54.3],
+      [29, 59.5],
+      [32, 65],
+      [10, 65],
+      [4, 62]
+    ],
+    "metin": [
+      "Burada küçük çiftçi ve balıkçı toplulukları yaşıyordu. Uzun ahşap evlerinde insanlar ve hayvanlar aynı çatı altındaydı. Bataklıklara tanrılar için silah ve başka adaklar bırakırlardı.",
+      "Güneydeki toplulukların Germen dillerinin eski biçimlerini konuştuğu düşünülür. Baltık kehribarı elden ele Akdeniz’e kadar giderdi. Yazılı kayıt çok az olduğu için haritaya sınır çizilemez."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Germanic peoples",
+        "not": "Demir Çağı toplulukları ve diller",
+        "adres": "https://en.wikipedia.org/wiki/Germanic_peoples",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Uzun evler, adaklar ve kehribar ticareti tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "İberya",
+    "yillar": [-500],
+    "sinir": [
+      [-10, 35.8],
+      [0, 36.5],
+      [4, 42],
+      [-1.5, 43.6],
+      [-10, 44]
+    ],
+    "metin": [
+      "Doğu ve güney kıyısında İberler yaşıyordu. Surlu kasabaları, kendi yazıları ve soylu aileleri vardı. Yunan ve Fenikeli tüccarlarla alışveriş yaparlardı.",
+      "İç kesimlerde ve kuzeyde Kelt dilleri konuşan topluluklar ile başka halklar vardı. Güneydeki gümüş madenleri bütün Akdeniz’in ilgisini çekiyordu. Yarımadayı birleştiren bir devlet yoktu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Iberians",
+        "not": "İberlerin yaşadığı yerler, yazı ve toplum",
+        "adres": "https://en.wikipedia.org/wiki/Iberians",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Keltlerin ve komşularının Avrupası",
+    "yillar": [-500],
+    "sinir": [
+      [-5.5, 43.5],
+      [4, 42.5],
+      [8, 45],
+      [17, 46],
+      [20, 49],
+      [18, 55],
+      [8, 55],
+      [2, 51.5],
+      [-5.5, 49]
+    ],
+    "metin": [
+      "Alplerin kuzeyinde Hallstatt kültürü denen zengin topluluklar vardı. Tuz ve demir satıyor, karşılığında Akdeniz’den şarap ve tunç kaplar alıyorlardı. Beyleri arabalar ve altınlarla gömülürdü.",
+      "Birkaç on yıl sonra La Tène denen yeni bir kültür doğdu. Araştırmacılar bu dünyayı Keltlerle ilişkilendirir. Kuzeyde ise Germen dillerini konuşanların ataları sayılan topluluklar yaşıyordu. Yüzlerce kabile vardı, ama ortak bir devlet yoktu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Celts",
+        "not": "Hallstatt ve La Tène kültürleri",
+        "adres": "https://en.wikipedia.org/wiki/Celts",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Germanic peoples",
+        "not": "Kuzeydeki Demir Çağı toplulukları",
+        "adres": "https://en.wikipedia.org/wiki/Germanic_peoples",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Tuz ticareti ve gömüler tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Germanya",
+    "yillar": [100],
+    "sinir": [
+      [4, 51],
+      [8, 49.5],
+      [14, 48.5],
+      [19, 49],
+      [19, 54.8],
+      [7, 55.5],
+      [4, 53.5]
+    ],
+    "metin": [
+      "Ren ile Tuna’nın ötesindeki bu topraklara Romalılar Germanya diyordu. MS 9’da Teutoburg Ormanı’nda üç Roma lejyonu yok edilince Roma burayı eyalet yapmaktan vazgeçti.",
+      "Çok sayıda kabile vardı. Önemli kararlar özgür erkeklerin toplantısında alınır, savaşta seçilen önderler izlenirdi. Romalı yazar Tacitus onları 98 dolayında anlattı. Yazdıkları değerlidir, ama Romalıları eleştirmek için abarttığı da düşünülür."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Germanic peoples",
+        "not": "Teutoburg, Tacitus ve toplum düzeni",
+        "adres": "https://en.wikipedia.org/wiki/Germanic_peoples",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Tacitus’un amacı hakkındaki yorum tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Balkanlar ve Trakya",
+    "yillar": [-500],
+    "sinir": [
+      [13, 46],
+      [20, 49],
+      [29.5, 46.5],
+      [29, 41],
+      [23, 40],
+      [19, 41.5]
+    ],
+    "metin": [
+      "Güneyde ve doğuda Traklar, kuzeyde Tuna boyunda Getler, batıda İliryalılar yaşıyordu. Herodotos Trakları çok kalabalık, ama birleşemeyen bir halk olarak anlatır.",
+      "Pers kralı Dareios MÖ 513’te buradan geçti ve Ege ile Tuna arasındaki kabileleri kendine bağladı. Persler çekildikten sonra 5. yüzyılda Odris Krallığı kuruldu. Halk köylerde oturur, atı ve şarabı severdi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Thracians",
+        "not": "Kabileler, Pers seferi ve Odris Krallığı",
+        "adres": "https://en.wikipedia.org/wiki/Thracians",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Atçılık ve şarap tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Doğu Avrupa ovaları",
+    "yillar": [-500, 100],
+    "sinir": [
+      [17, 46],
+      [29, 46],
+      [33, 50.5],
+      [60, 54.5],
+      [60, 62.5],
+      [29, 62.5],
+      [29, 59],
+      [20, 55]
+    ],
+    "metin": [
+      "Orman ile bozkırın buluştuğu bu geniş ovada Baltık, Slav ve Fin-Ugor dillerini konuşanların ataları olduğu düşünülen topluluklar yaşıyordu. Hangi arkeolojik kültürün hangi halka ait olduğu kesin değil.",
+      "Ağaç kütüğünden evlerde oturur, ormanı açıp ekin eker, balık ve bal toplarlardı. Kürkleri ırmak yollarıyla güneye ulaşırdı. Devlet kurmamışlardı ve yazıları yoktu."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin arkeolojik kültürleri ve geçimi tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Avrasya bozkırı",
+    "yillar": [-500, 100],
+    "sinir": [
+      [28, 45],
+      [33, 44.5],
+      [40, 43],
+      [50, 36.5],
+      [62, 37],
+      [69, 40.5],
+      [80, 41.5],
+      [92, 43.5],
+      [100, 52],
+      [100, 62.5],
+      [60, 62.5],
+      [60, 54.5],
+      [33, 50.5],
+      [26, 47],
+      [26, 44]
+    ],
+    "metin": [
+      "Karadeniz’in kuzeyinden Altay Dağları’na uzanan otlaklar atlı göçebelerin dünyasıydı. MÖ 500’de batıda İskitler, doğuda Sakalar öne çıkıyordu. MS 100’e gelindiğinde batıda Sarmatlar ve Alanlar güçlenmişti.",
+      "Halk koyun, at ve sığır sürüleriyle yılda birkaç kez yer değiştirirdi. İskit mezarlarından çıkan altın işleri çok ünlüdür. Bağlılık toprağa değil, boya ve öndere idi. Bu yüzden sınır çizmek yanıltıcı olur."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Eurasian nomads",
+        "not": "İskitler, Sakalar ve Sarmatlar",
+        "adres": "https://en.wikipedia.org/wiki/Eurasian_nomads",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Göç düzeni ve MS 100’de Alanların konumu tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Tarım Havzası’nın vahaları",
+    "yillar": [-500, 100],
+    "sinir": [
+      [73, 36],
+      [80, 35.5],
+      [90, 36],
+      [95, 40],
+      [93, 44],
+      [80, 42.5],
+      [73, 41]
+    ],
+    "metin": [
+      "Taklamakan Çölü’nün çevresindeki vahalarda küçük şehir devletleri vardı. Kaşgar, Hotan ve Kuça bunların en tanınmışlarıdır. Dağlardan inen suyla tarım yapılırdı. Hint-Avrupa dilleri konuşan Sakalar ve Toharlar burada yaşadı.",
+      "Çok daha eski toplulukların kuru çölde korunan mumyaları da bulundu. MS 1. yüzyılın sonunda Han komutanı Ban Çao vahaları Hiung-nuların elinden aldı. Böylece Han Çini ipek yolunun bu bölümünü bir süre denetledi. Bağlılık sık sık değiştiği için harita burayı boş bırakıyor."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Tarim Basin",
+        "not": "Vahalar, Sakalar, mumyalar ve Ban Çao",
+        "adres": "https://en.wikipedia.org/wiki/Tarim_Basin",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "MÖ 500’de vahaların durumu tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Tibet Yaylası",
+    "yillar": [-500, 100],
+    "sinir": [
+      [72.5, 37],
+      [73, 33],
+      [79, 30],
+      [88, 27.5],
+      [97, 27],
+      [103, 28],
+      [104, 36],
+      [95, 40],
+      [90, 36],
+      [80, 35.5]
+    ],
+    "metin": [
+      "Dünyanın en yüksek yaylasında yak ve koyun yetiştiren çobanlar, vadilerde ise arpa eken köylüler yaşıyordu. Batıda, Kailas Dağı çevresinde Zhangzhung adlı eski bir krallıktan söz edilir. Onun hakkındaki bilgi azdır ve başlangıç tarihi kesin değildir.",
+      "Doğuda Çinlilerin Qiang dediği topluluklar vardı. Yaylanın büyük bölümünü birleştiren Tibet İmparatorluğu ancak 7. yüzyılda ortaya çıkacaktı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Zhangzhung",
+        "not": "Eski krallık ve Qiang toplulukları",
+        "adres": "https://en.wikipedia.org/wiki/Zhangzhung",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Geçim biçimi tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kore ve Güney Mançurya",
+    "yillar": [-500],
+    "sinir": [
+      [118, 39.5],
+      [124.5, 33.5],
+      [130, 34.5],
+      [131.5, 43],
+      [122, 44],
+      [116, 42]
+    ],
+    "metin": [
+      "Burada tunç işleyen çiftçi toplulukları yaşıyordu. Kendilerine özgü tunç hançerleri ve dev taşlardan yapılmış binlerce dolmenleri vardı.",
+      "Kore geleneği Gojoseon adlı ilk devleti çok daha eskiye götürür. Yazılı kaynaklar ve arkeoloji ise onun güçlü bir devlet olarak MÖ 4. yüzyıl dolayında belirginleştiğini düşündürür. MÖ 500 için sınırları bilinmiyor."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Tunç kültürü, dolmenler ve Gojoseon tartışması tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Moğolistan ve Mançurya",
+    "yillar": [-500, 100],
+    "sinir": [
+      [92, 43],
+      [96, 40],
+      [104, 38],
+      [118, 40.5],
+      [131.5, 41.5],
+      [137, 43],
+      [141, 47],
+      [141, 55],
+      [112, 62.5],
+      [100, 62.5],
+      [100, 52]
+    ],
+    "metin": [
+      "Batıdaki otlaklarda atlı göçebeler, doğudaki ormanlarda avcı ve çiftçi topluluklar yaşıyordu. MÖ 500’de burayı birleştiren bir güç bilinmiyor.",
+      "Sonraki yüzyıllarda Hiung-nular büyük bir bozkır devleti kurdu. Han Çini 91’de Kuzey Hiung-nuları yenince Moğol Yaylası’na Siyenpiler yerleşmeye başladı ve on binlerce Hiung-nu onlara katıldı. 100 yılında bölge tam da bu geçişin içindeydi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Xianbei",
+        "not": "91 yenilgisi ve Siyenpilerin yayılması",
+        "adres": "https://en.wikipedia.org/wiki/Xianbei",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Eurasian nomads",
+        "not": "Bozkır göçebeleri",
+        "adres": "https://en.wikipedia.org/wiki/Eurasian_nomads",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "MÖ 500’deki orman toplulukları tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Karahanlılar ve Uygurlar",
+    "yillar": [1000],
+    "sinir": [
+      [53, 37],
+      [69, 32.5],
+      [80, 32.5],
+      [95, 36],
+      [97, 43],
+      [88, 48],
+      [70, 48],
+      [53, 48]
+    ],
+    "metin": [
+      "Burası boş değildi. Harita verimizde eksik olan iki önemli Türk devleti buradaydı.",
+      "Kaşgar ve Balasagun’dan yönetilen Karahanlılar 10. yüzyılda Müslüman olmuş, 999’da Buhara’yı almıştı. 1006 dolayında Hotan’ı da ele geçirdiler. Daha doğuda, Turfan çevresinde Budizmin yaygın olduğu Uygur devleti vardı. Hazar’ın doğusundaki bozkırda ise Oğuzlar yaşıyordu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Kara-Khanid Khanate",
+        "not": "Şehirler, İslam’a geçiş, Buhara ve Hotan",
+        "adres": "https://en.wikipedia.org/wiki/Kara-Khanid_Khanate",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Uygur devleti ve Oğuzlar tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Moğolistan, Baykal ve Amur boyu",
+    "yillar": [1000],
+    "sinir": [
+      [88, 48],
+      [97, 40.5],
+      [118, 40.5],
+      [131, 42],
+      [142, 46],
+      [142, 62.5],
+      [100, 62.5],
+      [70, 52],
+      [70, 48]
+    ],
+    "metin": [
+      "Moğolca, Türkçe ve Tunguzca konuşan birçok boy bu geniş alanda yaşıyordu. Bir bölümü at ve koyun yetiştiriyor, ormandakiler avlanıyor ve balık tutuyordu.",
+      "Güneydeki Liao Devleti bazı boylardan haraç alıyordu. Cengiz Han’ın onları birleştirmesine iki yüzyıl vardı. Amur boyundaki Cürçenler de yüz yıl sonra Kuzey Çin’i alacak bir devlet kuracaktı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Bölgedeki boylar, Liao ile ilişkileri ve Cürçenler tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Doğu Sibirya",
+    "yillar": [1530],
+    "sinir": [
+      [78, 50],
+      [100, 49],
+      [120, 49],
+      [141, 53],
+      [165, 58],
+      [180, 62],
+      [180, 70],
+      [142, 74],
+      [115, 78],
+      [78, 74]
+    ],
+    "metin": [
+      "Tayga ve tundrada birçok halk yaşıyordu. Evenkler ren geyiğiyle ormanda dolaşır, Yakutlar Lena Irmağı boyunda at ve sığır yetiştirir, Buryatlar Baykal çevresinde sürü otlatırdı. Daha kuzeyde Yukagirler avcılıkla geçinirdi.",
+      "Nüfus çok seyrekti ve devlet yoktu. Rus Kazakları 17. yüzyılda kürk peşinde buraya ulaştı. Yakutsk 1632’de kuruldu. Halklar kürk vergisine bağlandı, salgınlar ve çatışmalar çok can aldı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of Siberia",
+        "not": "Evenkler, Buryatlar, Yakutlar ve Rus ilerleyişi",
+        "adres": "https://en.wikipedia.org/wiki/History_of_Siberia",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Yukagirler, geçim biçimleri ve salgınlar tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Finlandiya’nın içi",
+    "yillar": [1300],
+    "sinir": [
+      [20, 59.5],
+      [32, 59.5],
+      [32, 65],
+      [20, 65]
+    ],
+    "metin": [
+      "İsveç krallığı 13. yüzyılda güneybatı kıyısına yerleşmişti. İç kesimlerde Tavastlar ve Kareller, kuzeyde Samiler yaşıyordu.",
+      "İnsanlar ormanı yakıp ekin eker, balık tutar ve kürk satardı. İsveç ile Novgorod bu bölge için çekişiyordu. Aralarındaki ilk sınır antlaşması ancak 1323’te yapıldı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin halkları ve 1323 antlaşması tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kafkasya",
+    "yillar": [1700],
+    "sinir": [
+      [36, 41],
+      [49, 41],
+      [49, 47.5],
+      [36, 47.5]
+    ],
+    "metin": [
+      "Kuzeybatıda Çerkesler yaşıyordu. Bir düzineden çok prensliğe ayrılmışlardı ve önemli kararları halk toplantılarında alıyorlardı. Kırım Tatarlarının akınlarına karşı savaşıyorlardı.",
+      "Dağlarda Çeçenler, Osetler, Avarlar ve daha birçok halk, her biri kendi diliyle yaşıyordu. Osmanlılar, Safevîler ve Rusya bölgede etkili olmak istiyor, ama dağları yönetemiyordu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Circassia",
+        "not": "Çerkeslerin yönetimi ve Kırım akınları",
+        "adres": "https://en.wikipedia.org/wiki/Circassia",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Öteki dağ halkları ve komşu devletlerin etkisi tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Aral Gölü çevresi",
+    "yillar": [1815],
+    "sinir": [
+      [56, 42],
+      [63, 42],
+      [63, 49],
+      [56, 49]
+    ],
+    "metin": [
+      "Aral Gölü’nün çevresinde Kazaklar ile Karakalpaklar yaşıyordu. Sürüleriyle mevsimlik göç eder, ırmak ağzında balık tutup tarım yaparlardı.",
+      "Güneydeki Hive Hanlığı onlardan vergi almaya çalışıyordu. Rusya ise kuzeyden yavaş yavaş ilerliyordu. Göl o zaman bugünkünden kat kat büyüktü."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin halkları ve gölün durumu tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Sahalin",
+    "yillar": [1815],
+    "sinir": [
+      [141, 45.5],
+      [145.5, 45.5],
+      [145.5, 55],
+      [141, 55]
+    ],
+    "metin": [
+      "Adada güneyde Aynular, kuzeyde Nivhler, ortada ise ren geyiği yetiştiren Uiltalar yaşıyordu. Balık, fok ve kürk geçimlerinin temeliydi.",
+      "Japonya ve Çin adayla ticaret yapıyor ve hak iddia ediyordu, ama sürekli yönetmiyordu. Rusya 19. yüzyılın ortasında geldi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Sahalin’in halkları ve komşu devletler tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Tayvan",
+    "yillar": [-500, 100, 1000, 1300, 1530, 1815],
+    "sinir": [
+      [119.3, 21.7],
+      [122.3, 21.7],
+      [122.3, 25.6],
+      [119.3, 25.6]
+    ],
+    "metin": [
+      "Adada binlerce yıldır Avustronezya dilleri konuşan yerli halklar yaşar. Dilbilimcilerin çoğu, Madagaskar’dan Hawaii’ye yayılan bu dil ailesinin çıkış yerini burası sayar.",
+      "Köyler kendi kendini yönetirdi. Darı ve pirinç eker, geyik avlarlardı. Çinliler 17. yüzyıldan sonra kalabalık olarak yerleşti. 1815’te batı ovası Çing yönetimindeydi. Dağlar ise bir sınır çizgisinin ardında yerli halkların elinde kaldı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Taiwanese indigenous peoples",
+        "not": "Diller, yerleşme ve Çing sınırı",
+        "adres": "https://en.wikipedia.org/wiki/Taiwanese_indigenous_peoples",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Ürünler ve avcılık tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Filipinler",
+    "yillar": [-500, 100],
+    "sinir": [
+      [116.5, 4.5],
+      [127, 4.5],
+      [127, 20],
+      [116.5, 20]
+    ],
+    "metin": [
+      "Adalarda Avustronezya dilleri konuşan çiftçi ve denizciler ile çok daha önce gelmiş olan Aeta gibi avcı-toplayıcı topluluklar yaşıyordu.",
+      "Köyler çoğunlukla kıyıda ve ırmak ağzındaydı. Tekneler adaları Vietnam ve Tayvan kıyılarına bağlıyordu, yeşim ve demir eşyalar böyle dolaşırdı. Bu çağdan yazılı bir kayıt kalmadı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Prehistory of Southeast Asia",
+        "not": "Avustronezya göçleri",
+        "adres": "https://en.wikipedia.org/wiki/Prehistory_of_Southeast_Asia",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Aetalar ve yeşim ticareti tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Filipinler",
+    "yillar": [1000, 1300, 1530],
+    "sinir": [
+      [116.5, 4.5],
+      [127, 4.5],
+      [127, 20],
+      [116.5, 20]
+    ],
+    "metin": [
+      "Adalarda “barangay” denen, birkaç on ya da yüz aileden oluşan topluluklar vardı. Her birini bir datu yönetirdi. Bazıları birleşerek Tondo, Butuan ve Cebu gibi güçlü merkezler kurdu.",
+      "Çin’le canlı bir ticaret vardı. Porselen ve metal alınır, balmumu, reçine ve kuş yuvası satılırdı. Bilinen en eski yazılı belge 900 tarihli bir bakır levhadır ve bir borcun silindiğini anlatır. Güneyde 15. yüzyıldan sonra Müslüman sultanlıklar yükseldi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), History of the Philippines (900–1565)",
+        "not": "Barangaylar, ticaret ve bakır levha",
+        "adres": "https://en.wikipedia.org/wiki/History_of_the_Philippines_(900%E2%80%931565)",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Yangtze’nin güneyi",
+    "yillar": [-500],
+    "sinir": [
+      [98, 23],
+      [106, 21.5],
+      [111, 18],
+      [123, 24],
+      [122, 30.5],
+      [112, 27.5],
+      [104, 29],
+      [98, 28]
+    ],
+    "metin": [
+      "Kuzeydeki Çin devletleri bu halkların tümüne Yue ya da Baiyue, yani “Yüz Yue” derdi. Tek bir halk değil, farklı diller konuşan çok sayıda topluluktular.",
+      "Sulak tarlada pirinç eker, kazıklar üzerindeki evlerde oturur, saçlarını kısa keser ve dövme yaptırırlardı. İyi denizci ve usta kılıççıydılar. MÖ 3. yüzyılda Qin orduları güneye indi, sonraki bin yılda birçoğu Çin toplumuna karıştı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Baiyue",
+        "not": "Topluluklar, yaşam ve Çinlileşme",
+        "adres": "https://en.wikipedia.org/wiki/Baiyue",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Güneydoğu Asya anakarası",
+    "yillar": [-500, 100],
+    "sinir": [
+      [91, 28.5],
+      [98, 28],
+      [98, 23],
+      [106, 22.5],
+      [110, 17],
+      [110, 8],
+      [104.5, 0.5],
+      [100, 2],
+      [94, 15]
+    ],
+    "metin": [
+      "Irmak vadilerinde pirinç eken, tunç ve demir işleyen köyler vardı. Kuzey Vietnam’daki Đông Sơn ustaları 70 kiloyu aşan tunç davullar döküyordu. Kuzeydoğu Tayland’daki Ban Chiang da eski bir maden merkeziydi.",
+      "Miladın ilk yüzyıllarında Mekong’un aşağısında Funan adlı bir devlet doğdu ve Hindistan ile Çin arasındaki deniz ticaretinden yararlandı. Kuzey Vietnam ise MÖ 111’den sonra Han yönetimindeydi. Bölgenin çoğunda ise yönetim köyler ve küçük beyliklerdeydi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Prehistory of Southeast Asia",
+        "not": "Maden işçiliği, Đông Sơn ve Funan",
+        "adres": "https://en.wikipedia.org/wiki/Prehistory_of_Southeast_Asia",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Funan’ın doğuş tarihi ve MÖ 111 tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Burma ile Yünnan arası",
+    "yillar": [1000],
+    "sinir": [
+      [92, 16],
+      [104.5, 16],
+      [105, 22],
+      [105, 29],
+      [92, 29]
+    ],
+    "metin": [
+      "Pagan Krallığı ile Dali Krallığı arasındaki dağlarda birçok küçük topluluk yaşıyordu. Şan, Kaçin, Çin ve Karen halklarının ataları yamaçlarda ekim yapıyor, vadilerde pirinç yetiştiriyordu.",
+      "Ovadaki krallıklar dağları nadiren doğrudan yönetti. Dağlılar tuz, at ve orman ürünü satar, gerektiğinde ulaşılmaz yerlere çekilirdi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Bölgenin halkları ve krallıklarla ilişkileri tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Assam ve Doğu Himalaya",
+    "yillar": [1300],
+    "sinir": [
+      [88, 23.5],
+      [99, 23.5],
+      [99, 30],
+      [88, 30]
+    ],
+    "metin": [
+      "Brahmaputra vadisinde Ahom Krallığı bulunuyordu. Geleneğe göre 1228’de, doğudan dağları aşarak gelen Tai dilli bir topluluk tarafından kurulmuştu. Batısında Kamata adlı başka bir krallık vardı.",
+      "Çevredeki tepelerde Naga ve daha birçok halk kendi köylerini kendisi yönetiyordu. Harita verisi bu küçük devletleri göstermiyor."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Ahom ve Kamata krallıkları ile tepe halkları tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Cava",
+    "yillar": [1815],
+    "sinir": [
+      [104.5, -9],
+      [115, -9],
+      [115, -5.5],
+      [104.5, -5.5]
+    ],
+    "metin": [
+      "Cava sahipsiz değildi. Hollanda sömürgesiydi, ama Napolyon Savaşları sırasında 1811’de Britanya tarafından alınmıştı. Vali Raffles adayı 1816’ya kadar yönetti, sonra Hollandalılara geri verildi.",
+      "Adanın ortasında Yogyakarta ve Surakarta saraylarının sınırlı bir gücü sürüyordu. Halkın çoğu pirinç köylerinde yaşıyordu. Aynı yıl doğudaki Tambora Yanardağı patladı ve dünyanın iklimini etkiledi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Britanya yönetimi, saraylar ve Tambora tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Yeni Gine",
+    "yillar": [-500, 100, 1000, 1300],
+    "sinir": [
+      [130, 0.5],
+      [142, -1.5],
+      [151, -3],
+      [155.5, -6],
+      [151, -11.5],
+      [142, -9.7],
+      [137, -9],
+      [130, -4.5]
+    ],
+    "metin": [
+      "Adada en az 40 bin yıldır insan yaşıyor. Dağ vadileri, tarımın dünyada kendi başına doğduğu birkaç yerden biridir. Muz, şeker kamışı, taro ve yam binlerce yıldır burada yetiştirilir.",
+      "Bugün bile yaklaşık bin dil konuşulur. Her vadi neredeyse ayrı bir dünyaydı ve büyük bir devlet kurulmadı. Dış dünya, dağlarda on binlerce çiftçinin yaşadığını ancak 1930’larda öğrendi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), New Guinea",
+        "not": "Yerleşim, tarım, diller ve 1930’lar",
+        "adres": "https://en.wikipedia.org/wiki/New_Guinea",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Endonezya adaları",
+    "yillar": [-500, 100, 1000, 1300, 1815],
+    "sinir": [
+      [94.5, 6.5],
+      [106, 3],
+      [119.5, 7.5],
+      [126.5, 3],
+      [131, -1],
+      [131, -9],
+      [118, -11],
+      [104, -8]
+    ],
+    "metin": [
+      "Adalarda Avustronezya dilleri konuşan çok sayıda topluluk yaşıyordu. Kıyıdakiler denizci, balıkçı ve tüccardı. İç bölgelerdeki Dayak, Toraca ve Batak gibi halklar ormanda tarla açar, uzun evlerde ya da yüksek çatılı köylerde otururdu.",
+      "Karanfil, küçük hindistan cevizi ve kâfur çok uzaklara satılırdı. Kıyı devletleri iç bölgelere pek ulaşamazdı. Hollandalılar da 1815’te adaların çoğunda yalnızca limanlarda etkiliydi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Prehistory of Southeast Asia",
+        "not": "Avustronezya göçleri",
+        "adres": "https://en.wikipedia.org/wiki/Prehistory_of_Southeast_Asia",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "İç bölge halkları, baharat ticareti ve 1815’te Hollanda etkisi tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Tazmanya",
+    "yillar": [1815],
+    "sinir": [
+      [144, -44],
+      [149, -44],
+      [149, -39.5],
+      [144, -39.5]
+    ],
+    "metin": [
+      "Adada en az 30–40 bin yıldır Palawa halkı yaşıyordu. Britanya 1803’te burada bir yerleşim kurdu ve adayı kürek mahkûmlarını göndermek için kullandı.",
+      "Sonraki yıllarda toprak kavgası Kara Savaş denen şiddete dönüştü. Hastalıklar, öldürmeler ve sürgün halkın büyük bölümünü yok etti. Birçok tarihçi yaşananları soykırım olarak niteler, bazıları bu nitelemeyi tartışır. Palawaların torunları bugün de adada yaşıyor."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Tazmanya’nın yerleşim tarihi, şiddet ve niteleme tartışması tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Doğu Kuzey Amerika",
+    "yillar": [100],
+    "sinir": [
+      [-96, 29],
+      [-80, 24.5],
+      [-59, 46],
+      [-59, 50],
+      [-95, 49]
+    ],
+    "metin": [
+      "Ohio Vadisi’nde Hopewell geleneği parlak çağını yaşıyordu. İnsanlar dev toprak setlerle daireler, kareler ve sekizgenler kurdu. Bazıları ayın ve güneşin hareketine göre yerleştirilmiş olabilir.",
+      "Obsidyen, bakır ve deniz kabuğu binlerce kilometre öteden taşınıyordu. Bu bir devlet değil, törenler ve ticaretle bağlı küçük topluluklardı. Çoğu avcılığı, toplayıcılığı ve bahçe tarımını birlikte sürdürürdü."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Hopewell tradition",
+        "not": "Toprak yapılar, ticaret ve toplum",
+        "adres": "https://en.wikipedia.org/wiki/Hopewell_tradition",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Kuebek ve kuzeydoğu ormanları",
+    "yillar": [1300, 1530, 1700],
+    "sinir": [
+      [-93, 49],
+      [-80, 42.3],
+      [-70, 42],
+      [-59, 45],
+      [-59, 59],
+      [-80, 59]
+    ],
+    "metin": [
+      "Burada Algonkinler, Cree ve İnular gibi halklar yaşıyordu. Kışın küçük aile gruplarıyla geyik ve kunduz avlar, yazın ırmak kıyısında toplanırlardı. Huş kabuğundan kano ve kar ayakkabısı onların buluşudur.",
+      "Güneyde mısır eken İrokua köyleri vardı. 17. yüzyılda Fransızlarla kürk ticareti zenginlik getirdi, ama silahlı rekabeti ve salgınları da büyüttü. Topraklar halklarca biliniyor ve paylaşılıyordu, yalnızca Avrupa usulü çizgilerle gösterilmiyordu."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Algonquin people",
+        "not": "Yaşam, kürk ticareti ve savaşlar",
+        "adres": "https://en.wikipedia.org/wiki/Algonquin_people",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Cree ve İnu halkları ile salgınlar tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Appalaşlar ve güneydoğu",
+    "yillar": [1530, 1700],
+    "sinir": [
+      [-97, 29],
+      [-81, 24.5],
+      [-75, 35],
+      [-73.5, 42],
+      [-84, 43],
+      [-92, 42]
+    ],
+    "metin": [
+      "Irmak vadilerinde mısır, fasulye ve kabak yetiştiren kalabalık köyler vardı. Bazıları büyük toprak tepeler çevresinde kurulmuş beyliklerdi. Bunlar Mississippi kültürünün mirasıydı.",
+      "1540 dolayında geçen İspanyol seferi ve ardından gelen hastalıklarla savaşlar bu dünyayı sarstı. 1700’e gelindiğinde İngiliz tüccarlar yerli halkları köle baskınlarına da sürüklüyordu. Kriikler, Çerokiler ve ötekiler bu dönemde yeniden örgütlendi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Mississippi kültürü, İspanyol seferi ve köle baskınları tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Güneybatının çölleri",
+    "yillar": [1000, 1300, 1530, 1700],
+    "sinir": [
+      [-125, 29],
+      [-96.5, 29],
+      [-96.5, 40],
+      [-125, 40]
+    ],
+    "metin": [
+      "Kurak kanyonlarda Pueblo halklarının ataları yaşıyordu. Chaco’da yüzlerce odalı büyük evler yaptılar. 1130’da başlayan uzun kuraklıktan sonra buradan ayrıldılar. 13. yüzyılda Mesa Verde’de kayalıkların içine evler kurdular, ardından güneye göçtüler.",
+      "Batıda Hohokamlar uzun kanallarla mısır tarlalarını suluyordu. Kaliforniya kıyısında meşe palamudu toplayan ve balık tutan birçok halk vardı. Sonraki yüzyıllarda Navaho ve Apaçiler de bölgeye yerleşti. Büyük bir devlet kurulmadığı için harita burayı boş bırakıyor."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Ancestral Puebloans",
+        "not": "Chaco, kayalık evler ve kuraklık",
+        "adres": "https://en.wikipedia.org/wiki/Ancestral_Puebloans",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Hohokamlar, Kaliforniya halkları, Navaho ve Apaçiler tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Meksika’nın içi",
+    "yillar": [100],
+    "sinir": [
+      [-111, 16],
+      [-95.5, 16],
+      [-95.5, 29],
+      [-111, 29]
+    ],
+    "metin": [
+      "Meksika Vadisi’nde Teotihuacan hızla büyüyordu ve haritada ayrıca adı var. Çevresinde mısır, fasulye ve biber yetiştiren pek çok köy ve küçük kasaba bulunuyordu.",
+      "Batıda, bugünkü Jalisco ve Nayarit’te insanlar ölülerini derin kuyu mezarlara, canlı görünen kil heykellerle birlikte koyuyordu. Kuzeydeki kurak topraklarda ise avcı-toplayıcılar yaşıyordu."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Çevre köyler ve kuyu mezarlar tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzey Meksika",
+    "yillar": [1000, 1300],
+    "sinir": [
+      [-118, 17.8],
+      [-97.5, 17.8],
+      [-97.5, 29.5],
+      [-118, 29.5]
+    ],
+    "metin": [
+      "Mezoamerika’nın büyük şehirleri güneydeydi. Kuzeyin bozkır ve çöllerinde ise Meksikalıların sonradan Çiçimek adını verdiği, çoğu avcı-toplayıcı topluluklar yaşıyordu.",
+      "Vadilerde tarım yapan kasabalar da vardı. Bugünkü Chihuahua’daki Paquimé 13. yüzyılda kerpiç evleri, su kanalları ve papağan yetiştiriciliğiyle büyük bir merkez oldu. Azteklerin ataları da kendi anlatılarına göre kuzeyden gelmişti."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Çiçimekler, Paquimé ve Aztek göç anlatısı tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Orta Amerika",
+    "yillar": [100, 1000, 1300],
+    "sinir": [
+      [-93, 14],
+      [-83, 7],
+      [-77, 7],
+      [-77, 10],
+      [-82.5, 16.5],
+      [-89, 17]
+    ],
+    "metin": [
+      "Maya şehirlerinin güneyinde ve doğusunda çok sayıda beylik vardı. Bugünkü Kosta Rika ve Panama’da ustalar altından küçük hayvan figürleri yapıyordu. Diquís bölgesindeki kusursuza yakın taş küreler bugün de merak uyandırır.",
+      "İnsanlar mısır ve manyok yetiştirir, kakao ve yeşim ticareti yapardı. Beylikler küçüktü ve yazılı kayıt bırakmadılar."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Orta Amerika beylikleri, altın işçiliği ve taş küreler tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Kuzey And Dağları",
+    "yillar": [100, 1000, 1300, 1530],
+    "sinir": [
+      [-82, -5],
+      [-76, -3],
+      [-71.5, 4],
+      [-71, 12.8],
+      [-78, 9.5]
+    ],
+    "metin": [
+      "Bugünkü Kolombiya ve Ekvador’da çok sayıda beylik vardı. San Agustín’de dev taş heykeller dikildi, Kimbaya ve Tayrona ustaları altını olağanüstü bir incelikle işledi.",
+      "Yaklaşık 800’den sonra Bogota çevresindeki yaylada Muiskalar güçlü bir birlik kurdu. Altın onlar için paradan çok kutsal bir adaktı. Guatavita Gölü’ndeki tören, El Dorado efsanesine kaynaklık etti. İspanyollar 1537’de geldi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Muisca Confederation",
+        "not": "Muiskalar, altın ve 1537 fethi",
+        "adres": "https://en.wikipedia.org/wiki/Muisca_Confederation",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "San Agustín, Kimbaya ve Tayrona tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Orinoko, Guyana ve Aşağı Amazon",
+    "yillar": [100, 1000, 1300, 1530, 1700],
+    "sinir": [
+      [-78, -3.5],
+      [-60, -5],
+      [-50, -7],
+      [-43.5, -3],
+      [-50, 6],
+      [-60, 10],
+      [-71, 12.8],
+      [-71.5, 4]
+    ],
+    "metin": [
+      "Orman el değmemiş değildi. Aravak ve Karip dilleri konuşan halklar ile birçok başka topluluk ırmak kıyılarında yaşıyor, manyok yetiştiriyor ve balık tutuyordu.",
+      "İnsanlar kömür ve atıkla toprağı zenginleştirdi. Bu koyu toprak bugün de verimlidir. Amazon’un ağzındaki Marajó Adası’nda büyük yapay tepeler ve süslü çömlekler yapan kalabalık bir toplum vardı. Avrupalıların getirdiği hastalıklar nüfusu çok azalttı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Indigenous peoples in Brazil",
+        "not": "Marajó, tarım ve nüfus kaybı",
+        "adres": "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Brazil",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Koyu toprak ile Aravak ve Karip halkları tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Batı Amazon ve And etekleri",
+    "yillar": [100, 1000, 1300, 1530, 1700],
+    "sinir": [
+      [-82, -5],
+      [-78, -3.5],
+      [-60, -3.5],
+      [-60, -20],
+      [-68, -20.5],
+      [-77, -13]
+    ],
+    "metin": [
+      "And Dağları’nın doğu yamaçları ile Amazon ormanı burada buluşur. Halklar ırmaklar boyunca küçük köylerde yaşar, manyok, mısır ve koka yetiştirirdi. Dağlılara tüy, ilaç bitkisi ve odun verir, karşılığında metal ve kumaş alırlardı.",
+      "Dağdaki devletler, İnkalar da dahil, ormana tam olarak giremedi. İspanyol misyonları 17. yüzyılda bazı bölgelere ulaştı, ardından salgınlar ve ayaklanmalar geldi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin halkları, ticareti ve misyonlar tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Atacama kıyısı",
+    "yillar": [1300],
+    "sinir": [
+      [-73, -33],
+      [-67, -33],
+      [-67, -23],
+      [-73, -23]
+    ],
+    "metin": [
+      "Dünyanın en kurak çöllerinden birinin güneyindeki vadilerde Diaguitalar yaşıyordu. Dağdan inen suyla mısır ekiyor, lama yetiştiriyor ve geometrik desenli çömlekler yapıyorlardı.",
+      "Kıyıda ise fok derisinden şişme sallarla denize açılan balıkçılar vardı. İnkalar buraya 15. yüzyılda geldi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Diaguitalar, kıyı balıkçıları ve İnka fethi tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Brezilya’nın doğusu",
+    "yillar": [1000, 1300, 1530, 1700],
+    "sinir": [
+      [-60, -12],
+      [-50, -1],
+      [-34, -3],
+      [-34, -10],
+      [-40, -24],
+      [-50, -28],
+      [-55, -22]
+    ],
+    "metin": [
+      "Kıyıda Tupi dilleri konuşan halklar manyok yetiştiriyor, kalabalık köylerde yaşıyor ve sık sık birbiriyle savaşıyordu. İçerideki savanlarda ise çoğu Jê dilleri konuşan topluluklar vardı.",
+      "Portekizliler 1500’de kıyıya ulaştı. Hastalık, kölelik ve şiddet ilk yüz yılda yerli nüfusun yaklaşık %90’ını yok etti. Portekiz’in gücü uzun süre kıyıda kaldı. İç bölgelerde yerli halklar ve kölelikten kaçanların kurduğu özgür topluluklar yaşadı. Bunların en ünlüsü 1690’larda yıkılan Palmares’tir."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Indigenous peoples in Brazil",
+        "not": "Tupi ve Jê halkları, nüfus kaybı",
+        "adres": "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Brazil",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "Palmares tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kuzeybatı Pasifik kıyısı",
+    "yillar": [1530, 1700],
+    "sinir": [
+      [-134, 54],
+      [-124, 39.5],
+      [-119, 39.5],
+      [-119, 55],
+      [-129, 58]
+    ],
+    "metin": [
+      "Balığı ve ormanı bol bu kıyıda insanlar tarım yapmadan kalabalık köyler kurdu. Somon kurutulur, sedir ağacından büyük evler, kanolar ve oyma direkler yapılırdı.",
+      "Soylular, halk ve köleler vardı. Zenginlik, potlaç denen büyük şölenlerde dağıtılarak gösterilirdi. Avrupalılar bu kıyıya ancak 18. yüzyılın sonlarında düzenli olarak geldi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Bölgenin halkları, potlaç ve Avrupalıların gelişi tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Kuzey ovaları ve Kayalık Dağlar",
+    "yillar": [1530, 1700],
+    "sinir": [
+      [-119, 44],
+      [-96, 44],
+      [-96, 56],
+      [-119, 56]
+    ],
+    "metin": [
+      "Karaayaklar, Kutenailer ve daha birçok halk bizon sürülerini izliyor, uçurumların kenarında toplu av yapıyordu. Yükleri köpekler çekerdi.",
+      "At, İspanyol yerleşimlerinden kuzeye doğru yayıldı ve buraya 18. yüzyılda ulaştı. Bildiğimiz atlı ova hayatı bu yüzden oldukça yenidir. Av alanları halklar arasında anlaşma ve savaşla paylaşılırdı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Bölgenin halkları, bizon avı ve atın yayılması tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Alaska ve Mackenzie boyu",
+    "yillar": [1300, 1530, 1700],
+    "sinir": [
+      [-169, 54],
+      [-93, 54],
+      [-93, 71.5],
+      [-169, 71.5]
+    ],
+    "metin": [
+      "Kıyılarda İnuit ve Yupik toplulukları balina, mors ve fok avlıyordu. İç kesimlerdeki tayga ise Atabask dilleri konuşan Dene halklarının yurduydu. Ren geyiği, balık ve kürk hayvanlarıyla geçinirlerdi.",
+      "Kış çok uzun, nüfus seyrekti. Aile grupları av hayvanlarının yolunu bilir ve mevsimle birlikte yer değiştirirdi. Avrupalılar bu bölgenin içlerine 18. yüzyılın sonunda ulaştı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "İnuit, Yupik ve Dene toplulukları tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Güney Meksika ve Maya bölgesinin kenarı",
+    "yillar": [100, 1000, 1300],
+    "sinir": [
+      [-99, 14],
+      [-86.5, 14],
+      [-86.5, 20.5],
+      [-99, 20.5]
+    ],
+    "metin": [
+      "Büyük şehirlerin arasında kalan bu topraklar boş değildi. Mayalar, Zapotekler, Mikseler ve daha birçok halk köylerde ve küçük beyliklerde yaşıyordu.",
+      "Mısır, fasulye ve kakao yetiştirir, obsidyen, tuz ve kuş tüyü ticareti yaparlardı. Komşu şehirlerin gücü artıp azaldıkça bağlılıklar da değişirdi. Harita bu küçük birimleri göstermiyor."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölgenin halkları ve ticareti tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Batı Afrika ve Sahel",
+    "yillar": [100],
+    "sinir": [
+      [-18, 3],
+      [37, 3],
+      [37, 15.3],
+      [-18, 15.3]
+    ],
+    "metin": [
+      "Nijer Irmağı’nın kıyısında, bugünkü Mali’de Cenne-Ceno adlı kasaba büyüyordu. Pirinç ve darı eken, balık tutan ve demir işleyen insanlar burada pazar kurmuştu.",
+      "Bugünkü Nijerya’da Nok kültürünün ustaları pişmiş topraktan etkileyici heykeller yapmıştı. Bölgede kral ya da saray izine az rastlanır. Yazılı kaynak bulunmadığı için sınırlar bilinmiyor."
+    ],
+    "kaynaklar": [{ "ad": "Genel tarih bilgisi", "not": "Cenne-Ceno ve Nok kültürü tek tek karşılaştırılmadı", "karsilastirildi": false }]
+  },
+  {
+    "ad": "Batı Çin’in dağları ve Siçuan",
+    "yillar": [-500],
+    "sinir": [
+      [96, 28],
+      [112, 28],
+      [112, 41],
+      [96, 41]
+    ],
+    "metin": [
+      "Siçuan ovasında Shu, doğusunda Ba devletleri vardı. Tunç işçiliğinde ustaydılar ve Çin’in kuzeyindeki devletlerden farklı bir kültürleri vardı. MÖ 316’da Qin Devleti ikisini de aldı.",
+      "Daha kuzeyde, Çinlilerin Qiang ve Rong dediği çoban ve çiftçi topluluklar yaşıyordu. Harita verisi bu devletleri ve toplulukları göstermiyor."
+    ],
+    "kaynaklar": [{ "ad": "Genel tarih bilgisi", "not": "Shu, Ba, Qiang ve Rong tek tek karşılaştırılmadı", "karsilastirildi": false }]
+  },
+  {
+    "ad": "Himalaya etekleri ve Bengal",
+    "yillar": [-500, 100],
+    "sinir": [
+      [78, 20.5],
+      [93, 20.5],
+      [93, 31],
+      [78, 31]
+    ],
+    "metin": [
+      "Ganj Ovası’nın kuzeyindeki eteklerde Şakyalar gibi küçük meclis yönetimleri vardı. Geleneğe göre Buda, bugünkü Nepal’de bulunan Lumbini’de doğdu. Yaşadığı tarihler tartışmalıdır, çoğunlukla MÖ 6. ve 5. yüzyıllar gösterilir.",
+      "Doğudaki deltada pirinç eken köyler ormanı yavaş yavaş açıyordu. Büyük devletler ovada kuruldu, dağlar ve bataklıklar uzun süre onların dışında kaldı."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Şakyalar, Lumbini ve Bengal köyleri tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Yünnan’ın dağları",
+    "yillar": [100],
+    "sinir": [
+      [97, 21],
+      [106, 21],
+      [106, 29],
+      [97, 29]
+    ],
+    "metin": [
+      "Dian adlı krallık burada tunçtan canlı sahnelerle süslü kaplar yapıyordu. Han Çini MÖ 109’da onu kendine bağladı. Dağlardaki birçok topluluk ise kendi önderleriyle yaşamayı sürdürdü.",
+      "Vadilerde pirinç ekilir, yamaçlarda sığır ve at yetiştirilirdi. Han memurlarının sözü çoğunlukla kasabalarla ana yolların çevresinde geçerdi."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Dian Krallığı ve Han yönetimi tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kökenur Gölü çevresi",
+    "yillar": [1530],
+    "sinir": [
+      [84, 35.5],
+      [100, 35.5],
+      [100, 42],
+      [84, 42]
+    ],
+    "metin": [
+      "Tibet Yaylası’nın bu kuzeydoğu ucunda Tibetli çobanlar yak ve koyun yetiştiriyordu. 16. yüzyılın başında kuzeyden gelen Moğol grupları da göl çevresindeki otlaklara yerleşmeye başladı.",
+      "Ming Çin’i atlarını buradaki halklardan çay karşılığında alırdı. Çinliler, Moğollar ve Tibetliler bölgede etkiliydi, ama hiçbiri onu bütünüyle yönetmiyordu."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Moğolların gelişi ile çay ve at ticareti tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Kolombiya’nın doğu etekleri",
+    "yillar": [1700],
+    "sinir": [
+      [-78, -3],
+      [-71, -3],
+      [-71, 8],
+      [-78, 8]
+    ],
+    "metin": [
+      "İspanyollar Bogota ve Popayán gibi yayla şehirlerini yönetiyordu. Dağların doğu yamaçlarında ve orman kıyısında ise yerli halklar büyük ölçüde kendi başlarına yaşıyordu.",
+      "Misyonerler bazı ırmak boylarına köyler kurdu, ama birçoğu salgınlar ya da ayaklanmalar yüzünden dağıldı. İspanya bütün bölgeyi kendisinin sayardı, gerçekte denetimi sınırlıydı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "İspanyol yönetimi, misyonlar ve ayaklanmalar tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Hudson Körfezi çevresi",
+    "yillar": [1530, 1700],
+    "sinir": [
+      [-96, 50],
+      [-59, 50],
+      [-59, 69],
+      [-96, 69]
+    ],
+    "metin": [
+      "Güneydeki ormanlarda Creeler, kuzeydeki tundrada İnuitler yaşıyordu. Kaz ve ren geyiği göçü yılın takvimini belirlerdi.",
+      "İngiliz Hudson Körfezi Şirketi 1670’te kuruldu ve kıyıdaki istasyonlarda kürk almaya başladı. İç bölgelerde ise yaşam uzun süre yerli halkların kurallarıyla sürdü."
+    ],
+    "kaynaklar": [
+      { "ad": "Genel tarih bilgisi", "not": "Bölge halkları ve kürk şirketi tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  }
+]
