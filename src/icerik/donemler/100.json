@@ -169,7 +169,7 @@
         },
         "b": {
           "ad": "Rakip vaha krallıkları, Kuzey Hiung-nuları ve Kuşanlar",
-          "haritadakiAdlar": ["Kushan Empire"]
+          "haritadakiAdlar": ["Kuşan İmparatorluğu"]
         }
       },
       "sonuc": "Vaha krallıkları Han’a bağlandı",
@@ -364,7 +364,7 @@
       "taraflar": {
         "a": {
           "ad": "Han ordusu ve Güney Hiung-nuları, Dou Xian",
-          "haritadakiAdlar": ["Han İmparatorluğu", "Southern Xiongnu"]
+          "haritadakiAdlar": ["Han İmparatorluğu", "Güney Hunları"]
         },
         "b": {
           "ad": "Kuzey Hiung-nuları",

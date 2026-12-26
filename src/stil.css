@@ -987,7 +987,7 @@ body:has(main.acik) {
   .zaman {
     order: 3;
     grid-column: 1/-1;
-    height: 64px;
+    height: 72px;
     margin: 0 -12px;
   }
   .serit b {
@@ -1002,7 +1002,7 @@ body:has(main.acik) {
     line-height: 16px;
   }
   .cetvel::after {
-    height: 11px;
+    height: 9px;
   }
 
   main {
@@ -1140,6 +1140,9 @@ body:has(main.acik) {
   }
   .serit .orta b {
     transform: scale(1.4);
+  }
+  .cetvel::after {
+    height: 9px;
   }
   .serit span {
     font-size: 14px;
@@ -1360,5 +1363,14 @@ body:has(main.acik) {
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
+  }
+}
+
+/* Ana ekrana eklenen iPhone uygulamasında sistem, durum çubuğunun hemen altını bulanıklaştırır. Başlık o şeridin altından başlar. */
+@supports (-webkit-touch-callout: none) {
+  @media (display-mode: standalone) and (orientation: portrait) {
+    .ust {
+      padding-top: 18px;
+    }
   }
 }
