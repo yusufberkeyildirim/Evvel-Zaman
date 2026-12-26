@@ -56,7 +56,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
   } else if (durum.adsizYer && durum.nokta) {
     const yer = adsizYerBul(durum.yil, durum.nokta);
     baslik = yer?.ad ?? 'Sınırı çizilmemiş topraklar';
-    altBaslik = `${yilAdi(durum.yil)} haritasında burada devlet yok`;
+    altBaslik = `${yilAdi(durum.yil)} haritasında burada devlet gösterilmiyor`;
     govde = adsizYerSayfasi(durum.yil, yer);
   } else govde = donemSayfasi(durum.yil, sekme, harita);
 
@@ -210,7 +210,7 @@ export async function gecmisCiz(nokta: Konum, secilenYil: number): Promise<strin
   const haritalar = await Promise.all(YILLAR.map(haritaAl));
   const satir = haritalar.map((harita) => {
     const secili = harita.yil === secilenYil ? ' aria-current="true"' : '';
-    return `<button type="button" data-yil="${harita.yil}"${secili}><b>${yilAdi(harita.yil)}</b><span>${temiz(ulkeBul(harita, nokta)?.ad ?? 'Haritada devlet yok')}</span></button>`;
+    return `<button type="button" data-yil="${harita.yil}"${secili}><b>${yilAdi(harita.yil)}</b><span>${temiz(ulkeBul(harita, nokta)?.ad ?? 'Haritada gösterilmiyor')}</span></button>`;
   });
   return `<h3>Bu topraklarda kimler vardı?</h3><div class="gecmis">${satir.reverse().join('')}</div>`;
 }
