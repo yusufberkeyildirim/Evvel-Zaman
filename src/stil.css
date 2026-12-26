@@ -556,6 +556,41 @@ body:has(main.acik) {
   break-inside: avoid;
   margin: 0 0 40px;
 }
+/* Sayfanın başındaki resim, altında açıklaması ve sahibi */
+.gorsel {
+  break-inside: avoid;
+  margin: 0 0 32px;
+}
+.gorsel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  background: var(--cizgi);
+}
+.gorsel figcaption {
+  margin-top: 10px;
+  font: 400 17px/1.45 var(--serif);
+}
+.gorsel small {
+  display: block;
+  margin-top: 4px;
+  font: 400 14px/1.4 var(--sans);
+  color: var(--soluk);
+}
+.gorsel a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.gorsel.dik {
+  display: grid;
+  grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+  gap: 22px;
+  align-items: end;
+}
+.gorsel.dik figcaption {
+  margin: 0;
+}
 .govde h3 {
   margin: 0 0 14px;
   font: 600 26px/1.2 var(--serif);
@@ -568,6 +603,8 @@ body:has(main.acik) {
 }
 /* Sayfanın ilk paragrafı konuya giriş yapar, daha iri yazılır */
 .icerik > .metin:first-child:not(:has(h3)) p:first-child,
+.icerik > .gorsel:first-child + .metin:not(:has(h3)) p:first-child,
+.icerik > .gorsel:first-child + .rakam + .metin:not(:has(h3)) p:first-child,
 .icerik > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
   font-size: 23px;
   line-height: 1.48;
@@ -1208,6 +1245,8 @@ body:has(main.acik) {
     font-size: 18px;
   }
   .icerik > .metin:first-child:not(:has(h3)) p:first-child,
+  .icerik > .gorsel:first-child + .metin:not(:has(h3)) p:first-child,
+  .icerik > .gorsel:first-child + .rakam + .metin:not(:has(h3)) p:first-child,
   .icerik > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
     font-size: 20px;
   }

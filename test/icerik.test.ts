@@ -1,8 +1,8 @@
 // İçerik dosyalarındaki yanlışları yakalar: yanlış yazılmış ülke adı, eksik harita, bozuk koordinat...
 // Yeni bir savaş ya da ülke yazısı ekleyince "npm test" çalıştır.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { donemler, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
+import { donemler, gorseller, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
 import type { Konum } from '../src/model/turler';
 import { paragraflaraAyir } from '../src/arayuz/html';
 import { yilAdi } from '../src/model/yil';
@@ -106,4 +106,21 @@ it('olayların yeri haritanın içinde', () => {
 it('uzun yazılar boş satırlardan paragraflara ayrılır', () => {
   expect(paragraflaraAyir('Birinci.\n\nİkinci.')).toEqual(['Birinci.', 'İkinci.']);
   expect(paragraflaraAyir('Tek paragraf.')).toEqual(['Tek paragraf.']);
+});
+
+it('her görselin dosyası, açıklaması, sahibi ve lisansı var', () => {
+  for (const g of gorseller) {
+    expect(existsSync(`public/gorsel/${g.dosya}`), g.dosya).toBe(true);
+    expect(
+      [g.alt, g.aciklama, g.yapan, g.lisans].filter((yazi) => !yazi.trim()),
+      g.dosya
+    ).toEqual([]);
+    expect(g.adres.startsWith('https://commons.wikimedia.org/wiki/File:'), g.dosya).toBe(true);
+    // Creative Commons lisansları, lisans metnine bağlantı verilmesini ister
+    if (g.lisans.startsWith('CC')) expect(g.lisansAdresi, g.dosya).toMatch(/^https:\/\/creativecommons\.org\//);
+    expect(YILLAR, g.dosya).toContain(g.yil);
+    if (g.ulke) expect(haritadakiAdlar.get(g.yil)!.has(g.ulke), g.dosya).toBe(true);
+  }
+  const sayfalar = gorseller.map((g) => `${g.yil} ${g.ulke ?? ''}`);
+  expect(new Set(sayfalar).size).toBe(sayfalar.length);
 });

@@ -86,6 +86,28 @@ export interface Donem {
   savaslar: Savas[];
 }
 
+// ---------- Görseller ----------
+/** Dönemin ya da ülkenin sayfasında en üstte görünen resim. Dosyası public/gorsel klasöründedir. */
+export interface Gorsel {
+  yil: number;
+  /** Ülkenin haritadaki adı. Yazılmazsa resim dönemin sayfasında görünür. */
+  ulke?: string;
+  dosya: string;
+  /** Resmin piksel olarak eni ve boyu. Yer baştan ayrılır, resim gelince yazı kaymaz. */
+  en: number;
+  boy: number;
+  /** Resmi göremeyenler için, resimde ne olduğu. */
+  alt: string;
+  aciklama: string;
+  /** Resmi yapan ya da çeken kişi, kurum. */
+  yapan: string;
+  lisans: string;
+  /** Lisans metninin adresi. Kamu malı resimlerde yazılmaz. */
+  lisansAdresi?: string;
+  /** Resmin sahibinin ve lisansının yazdığı sayfa. */
+  adres: string;
+}
+
 // ---------- Ülke yazıları ----------
 export interface Satir {
   ad: string;
