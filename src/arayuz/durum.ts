@@ -12,11 +12,13 @@ export interface Durum {
   evre: number;
   /** Dönem sayfasında seçilen olayın sırası. */
   olay: number | null;
+  /** "Gazete" sekmesinde okunan gün, "2026-12-26" gibi. null ise en yenisi. */
+  gazeteGunu: string | null;
   genis: boolean;
   /** "Dönem bilgisi" açık mı? */
   donemAcik: boolean;
 }
 
 export function bosSecim(): Omit<Durum, 'yil'> {
-  return { ulke: null, nokta: null, sekme: '', savasId: null, evre: 0, olay: null, genis: false, donemAcik: false };
+  return { ulke: null, nokta: null, sekme: '', savasId: null, evre: 0, olay: null, gazeteGunu: null, genis: false, donemAcik: false };
 }

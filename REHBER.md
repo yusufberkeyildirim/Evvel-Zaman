@@ -32,6 +32,7 @@ src/
   icerik/            YAZILAR. Kod bilmeden de değiştirilebilir
     donemler/1530.json          dönem yazısı, gelişmeler, savaşlar ve evreleri
     ulkeler/2026-turkiye.json   bir ülkenin ayrıntılı sayfası
+    gazete/2026-12-26.json      o günün haberleri, her gün ayrı dosya
     yerler.json                 haritadaki tarihî şehir ve bölge adları
   model/             bilgilerin biçimi (turler.ts) ve onları okuyan fonksiyonlar (depo.ts)
   arayuz/            zaman şeridi, arama, sağdaki sayfa ve hepsini bağlayan uygulama.ts
@@ -62,6 +63,7 @@ Kodu okumaya `src/model/turler.ts` ile başla, sonra `src/arayuz/uygulama.ts` do
 ## Yeni bilgi eklemek
 
 - **Savaş:** `src/icerik/donemler` içinde ilgili yılın `savaslar` listesindeki bir kaydı kopyala, `id` alanına yeni bir ad ver ve doldur. Harita oklara ve yerlere kendiliğinden yakınlaşır.
+- **Günün gazetesi:** `src/icerik/gazete` içindeki son günün dosyasını kopyala, adını yeni günün tarihi yap (`2026-12-27.json`) ve doldur. Her haberin en az iki ayrı yayından kaynağı olmalı.
 - **Ülke yazısı:** `src/icerik/ulkeler` içindeki bir dosyayı kopyala. `ad`, o yılın haritasındaki adla aynı olmalı.
 - Ardından `npm test` çalıştır. Adı yanlış yazdıysan söyler.
 
