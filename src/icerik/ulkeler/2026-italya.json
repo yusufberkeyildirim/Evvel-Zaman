@@ -1,0 +1,413 @@
+{
+  "yil": 2026,
+  "ad": "İtalya",
+  "altBaslik": "Cumhuriyet, 1946’dan bugüne",
+  "konum": [12.5, 41.9],
+  "baskent": {
+    "ad": "Roma",
+    "konum": [12.5, 41.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya, Akdeniz’in ortasına uzanan bir yarımada ile Sicilya ve Sardinya adalarından oluşuyor. Yarımada yüzyıllarca ayrı devletlere bölünmüştü. Bugünkü birliğin temeli 1861’de İtalya Krallığı’nın kurulmasıyla atıldı.",
+          "1922’de iktidara gelen Mussolini faşist bir yönetim kurdu ve ülkeyi İkinci Dünya Savaşı’na Almanya’nın yanında soktu. Savaştan sonra, 2 Haziran 1946’da yapılan halk oylamasında seçmenlerin %54,3’ü cumhuriyeti seçti.",
+          "İtalya, bugünkü Avrupa Birliği’nin kurucu ülkelerinden biri. İçinde iki bağımsız devlet daha var: Vatikan ve San Marino."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1 Ocak 2026",
+            "deger": "58,9 milyon",
+            "not": "Geçici rakam",
+            "kaynak": "Istat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Millî gelir, 2025",
+            "deger": "2.265 milyar €",
+            "not": "Eylül 2026’da güncellenen hesap",
+            "kaynak": "Istat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortalama yaş, 2026",
+            "deger": "47,1",
+            "kaynak": "Istat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Roma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 753",
+            "metin": "Efsaneye göre Roma kuruldu"
+          },
+          {
+            "tarih": "MÖ 509 dolayı",
+            "metin": "Son kral kovuldu, Roma Cumhuriyeti kuruldu"
+          },
+          {
+            "tarih": "MÖ 27",
+            "metin": "Augustus’la imparatorluk dönemi başladı"
+          },
+          {
+            "tarih": "476",
+            "metin": "Batı Roma’nın son imparatoru tahttan indirildi"
+          },
+          {
+            "tarih": "1176",
+            "metin": "Kuzey İtalya şehirlerinin birliği, İmparator Friedrich Barbarossa’yı Legnano’da yendi"
+          },
+          {
+            "tarih": "1348",
+            "metin": "Kara Ölüm nüfusun belki de üçte birini öldürdü"
+          },
+          {
+            "tarih": "14.–16. yüzyıl",
+            "metin": "Rönesans Toskana’da doğup yayıldı"
+          },
+          {
+            "tarih": "1494",
+            "metin": "Fransız işgaliyle İtalya Savaşları başladı, yarımada büyük güçlerin savaş alanı oldu"
+          },
+          {
+            "tarih": "1796–1805",
+            "metin": "Napolyon yarımadanın büyük bölümünü aldı ve bir İtalya krallığı kurdu"
+          },
+          {
+            "tarih": "1815–1861",
+            "metin": "Risorgimento denen birleşme hareketi tek bir devletle sonuçlandı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1861",
+            "metin": "İtalya Krallığı ilan edildi"
+          },
+          {
+            "tarih": "1870",
+            "metin": "Roma krallığa katıldı, ardından başkent oldu"
+          },
+          {
+            "tarih": "1922",
+            "metin": "Roma Yürüyüşü’nün ardından Mussolini başbakan yapıldı"
+          },
+          {
+            "tarih": "1946",
+            "metin": "Halk oylamasıyla cumhuriyete geçildi"
+          },
+          {
+            "tarih": "1949",
+            "metin": "NATO’ya katıldı"
+          },
+          {
+            "tarih": "2002",
+            "metin": "Euro banknot ve madenî paraları kullanılmaya başlandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya parlamenter bir cumhuriyet. Hükûmet göreve başlamak için iki meclisin de güvenini almak zorunda. İki meclisin yetkileri eşit, bu yüzden bir yasanın ikisinden de aynı biçimde geçmesi gerekiyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Başbakan ve bakanlar",
+            "not": "İki meclisin güvenoyuna dayanır"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Temsilciler Meclisi ve Senato",
+            "not": "400 milletvekili, 200 seçilmiş senatör"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Mahkemeler",
+            "not": "Yasaları Anayasa Mahkemesi denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Yedi yıllığına seçilir",
+            "not": "Meclis üyeleri ve bölge temsilcileri birlikte seçer",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İdari yapı",
+            "deger": "20 bölge",
+            "not": "Beşinin özel özerkliği var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Küçülen parlamento",
+            "deger": "945 üyeden 600’e",
+            "not": "2020 halk oylamasında seçmenlerin yaklaşık %70’i onayladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Bölgelere daha çok yetki",
+            "deger": "Birlik mi, yerinden yönetim mi?",
+            "not": "Yasayı savunanlar bölgelerin daha etkin yöneteceğini söyler. Karşı çıkanlar ülkenin birliğinin zarar göreceğini düşünür. Anayasa Mahkemesi 2024’te yasanın bazı önemli maddelerini iptal etti",
+            "kaynak": "Avvenire",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya, Avrupa’nın en büyük sanayi üreticilerinden biri. 2025’te dışarıya sattığı mallar aldıklarından 50,7 milyar euro fazlaydı. Kuzey ile güney arasındaki gelir ve iş farkı ise uzun zamandır sürüyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%0,6",
+            "not": "İlk açıklanan rakam %0,5’ti",
+            "kaynak": "Istat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%6,1",
+            "kaynak": "Istat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ihracatı, 2025",
+            "deger": "643,2 milyar €",
+            "kaynak": "Istat ve ICE",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ithalatı, 2025",
+            "deger": "592,5 milyar €",
+            "kaynak": "Istat ve ICE",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan ülkeler, 2025",
+        "kaynak": "Istat ve ICE, toplam ihracattaki pay",
+        "cubuklar": [
+          {
+            "ad": "Almanya",
+            "deger": 11.2,
+            "yazi": "%11,2"
+          },
+          {
+            "ad": "ABD",
+            "deger": 10.8,
+            "yazi": "%10,8"
+          },
+          {
+            "ad": "Fransa",
+            "deger": 10.1,
+            "yazi": "%10,1"
+          },
+          {
+            "ad": "İspanya",
+            "deger": 5.9,
+            "yazi": "%5,9"
+          },
+          {
+            "ad": "İsviçre",
+            "deger": 5.5,
+            "yazi": "%5,5"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya hızla yaşlanıyor. 2025’te 355 bin bebek doğdu, 652 bin kişi öldü. Kadın başına düşen çocuk sayısı 1,14’e indi. Ülkede yaşayanların %9,4’ü yabancı ülke vatandaşı."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Nüfusun yaşa göre dağılımı, 2026",
+        "kaynak": "Istat",
+        "cubuklar": [
+          {
+            "ad": "0–14 yaş",
+            "deger": 11.6,
+            "yazi": "%11,6"
+          },
+          {
+            "ad": "15–64 yaş",
+            "deger": 63.2,
+            "yazi": "%63,2"
+          },
+          {
+            "ad": "65 ve üzeri",
+            "deger": 25.1,
+            "yazi": "%25,1"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Beklenen ömür, 2025",
+            "deger": "Kadınlarda 85,7, erkeklerde 81,7 yıl",
+            "kaynak": "Istat",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "İtalyanca",
+            "not": "Bazı bölgelerde başka diller de konuşulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "İtalya, 62 alanla UNESCO Dünya Mirası listesinde en çok yeri bulunan ülke. Bugünkü İtalyancanın oluşmasında Dante’nin İlahi Komedya’sının payı büyük. Opera 17. yüzyılın başında burada doğdu. Napoli’deki San Carlo, 1737’den beri açık olan dünyanın en eski opera binası.",
+          "Mutfak bölgeden bölgeye değişir, ortak yanı az malzemeyle sade yemek yapmaktır. Pizza Napoli’yle özdeşleşmiştir. Savaş sonrası yoksulluğu sokakta çeken Yeni Gerçekçilik akımı dünya sinemasını etkiledi, en bilinen örneği Bisiklet Hırsızları’dır. Sanremo Müzik Festivali her yıl milyonları ekrana toplar."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde Alpler, yarımada boyunca Apenin Dağları uzanıyor. En geniş ova, Po Nehri’nin suladığı kuzey ovası. Ülke Afrika ve Avrasya levhalarının arasında olduğu için depremler sık, Etna ve Stromboli gibi yanardağlar da etkin."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "Yaklaşık 301.300 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Mont Blanc",
+            "deger": "4.810 m",
+            "not": "Fransa sınırında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Po",
+            "deger": "652 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En büyük göl, Garda",
+            "deger": "370 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Istat, Demographic Indicators 2025",
+      "not": "Mart 2026 bülteninden okundu, istat.it",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/03/Indicatori_demografici_ENG-1.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Istat, Conti economici nazionali 2010–2025",
+      "not": "22 Eylül 2026’da güncellenen hesaplar",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/09/CONTI-ECONOMICI-NAZIONALI_2010-2025-22settembre2026.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Istat, Il mercato del lavoro, IV trimestre 2025",
+      "not": "Yıllık işsizlik ortalaması için",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/03/Mercato-del-lavoro-IV-trim_2025.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Istat ve ICE, 2026 dış ticaret basın notu",
+      "not": "İhracat, ithalat ve ülke payları için",
+      "adres": "https://www.istat.it/wp-content/uploads/2026/07/NOTA-STAMPA_ISTAT-ICE_2026.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Avvenire, 14 Kasım 2024",
+      "not": "Anayasa Mahkemesi’nin özerklik kararı üzerine haber",
+      "adres": "https://www.avvenire.it/attualita/la-corte-costituzionale-boccia-in-parte-lautonomia-differenziata_82722",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): Italy, Italian Parliament, Geography of Italy, 1946 referendum",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Italy”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Italy”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Italy",
+      "karsilastirildi": true
+    }
+  ]
+}

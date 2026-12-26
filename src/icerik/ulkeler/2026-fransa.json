@@ -1,0 +1,433 @@
+{
+  "yil": 2026,
+  "ad": "Fransa",
+  "altBaslik": "Beşinci Cumhuriyet, 1958’den bugüne",
+  "konum": [2.35, 48.86],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa, Batı Avrupa’da bir cumhuriyet. 1789’daki devrim krallığın mutlak gücünü yıktı. O yıl yayımlanan İnsan ve Yurttaş Hakları Bildirisi başka ülkeleri de etkiledi.",
+          "Ülke 19. ve 20. yüzyıllarda Afrika ve Asya’da büyük bir sömürge imparatorluğu yönetti. Cezayir’in bağımsızlık savaşı Fransa’da siyasi krize yol açtı. 1958’de Charles de Gaulle’ün öncülüğünde bugünkü anayasa kabul edildi, Cezayir 1962’de bağımsız oldu.",
+          "Fransa, bugünkü Avrupa Birliği’nin kurucularından. Karayipler’den Hint Okyanusu’na uzanan denizaşırı toprakları da var."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1 Ocak 2026",
+            "deger": "69,1 milyon",
+            "not": "Geçici rakam, 2,3 milyonu denizaşırı illerde",
+            "kaynak": "Insee",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Millî gelir, 2025",
+            "deger": "2.991 milyar €",
+            "not": "Geçici hesap",
+            "kaynak": "Insee",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "65 yaş ve üzeri, 2026",
+            "deger": "%22,2",
+            "kaynak": "Insee",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 58–51",
+            "metin": "Julius Caesar Galya’yı Roma’ya kattı"
+          },
+          {
+            "tarih": "486",
+            "metin": "Frank kralı Clovis son Roma valisini yendi"
+          },
+          {
+            "tarih": "800",
+            "metin": "Şarlman, Roma’da papa tarafından imparator olarak taçlandırıldı"
+          },
+          {
+            "tarih": "987",
+            "metin": "Hugues Capet kral oldu"
+          },
+          {
+            "tarih": "1337–1453",
+            "metin": "İngiltere’yle Yüz Yıl Savaşı"
+          },
+          {
+            "tarih": "1598",
+            "metin": "Nantes Fermanı Protestanlara haklar tanıdı"
+          },
+          {
+            "tarih": "1643–1715",
+            "metin": "XIV. Louis dönemi. Krallık en güçlü çağını yaşadı"
+          },
+          {
+            "tarih": "1799–1815",
+            "metin": "Napolyon iktidarı aldı, 1804’te imparator oldu, Waterloo’da yenildi"
+          },
+          {
+            "tarih": "1870",
+            "metin": "İkinci İmparatorluk çöktü, Üçüncü Cumhuriyet kuruldu"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1789",
+            "metin": "Fransız Devrimi başladı"
+          },
+          {
+            "tarih": "1905",
+            "metin": "Din ile devleti ayıran yasa çıktı"
+          },
+          {
+            "tarih": "1944",
+            "metin": "Kadınlara oy hakkı tanındı, ilk kez 1945’te oy verdiler"
+          },
+          {
+            "tarih": "1958",
+            "metin": "Beşinci Cumhuriyet kuruldu"
+          },
+          {
+            "tarih": "1962",
+            "metin": "Cezayir bağımsız oldu"
+          },
+          {
+            "tarih": "2002",
+            "metin": "Euro banknot ve madenî paraları kullanılmaya başlandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa’da yürütme ikiye bölünmüş. Cumhurbaşkanını halk seçiyor, hükûmetin başında ise başbakan var. Ulusal Meclis hükûmeti düşürebildiği için, cumhurbaşkanı başbakanı seçerken Meclis’teki dengeyi gözetiyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Cumhurbaşkanı ve başbakan",
+            "not": "Cumhurbaşkanını halk beş yıllığına seçer"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Ulusal Meclis ve Senato",
+            "not": "577 milletvekili, 348 senatör"
+          },
+          {
+            "ad": "Denetim",
+            "deger": "Anayasa Konseyi",
+            "not": "Yasaların anayasaya uygunluğuna bakar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "İdari yapı",
+            "deger": "18 bölge, 101 il",
+            "not": "Beş bölge denizaşırıdır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Senato",
+            "deger": "Dolaylı seçilir",
+            "not": "Seçmenlerin çoğu belediye meclisi üyesidir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Laiklik",
+            "deger": "1905 yasasına dayanır",
+            "not": "Devlet ile dinî kurumları birbirinden ayırır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Oylamasız yasa yetkisi",
+            "deger": "Anayasanın 49.3 maddesi",
+            "not": "Hükûmet 2023’te emeklilik yaşını 62’den 64’e çıkaran yasayı Meclis’te oylatmadan geçirdi. Hükûmet bunu emeklilik bütçesindeki açıkla gerekçelendirdi, karşı çıkanlar grev ve gösteriler düzenledi. Anayasa Konseyi yasanın esasını onayladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa’da çalışan her dört kişiden üçü hizmet alanında. Ülke turizmde ve nükleer enerjide öne çıkıyor. 2025’te mal ithalatı ihracattan 69,2 milyar euro fazlaydı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%0,8",
+            "not": "İlk açıklanan rakam %0,9’du",
+            "kaynak": "Insee",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025 sonu",
+            "deger": "%7,9",
+            "not": "Yılın son üç ayı, Mayotte hariç",
+            "kaynak": "Insee",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ihracatı, 2025",
+            "deger": "614,7 milyar €",
+            "kaynak": "Fransa Hazinesi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ithalatı, 2025",
+            "deger": "683,9 milyar €",
+            "kaynak": "Fransa Hazinesi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "İnsanlar hangi alanda çalışıyor? 2025",
+        "kaynak": "Insee",
+        "cubuklar": [
+          {
+            "ad": "Hizmet",
+            "deger": 76.8,
+            "yazi": "%76,8"
+          },
+          {
+            "ad": "Sanayi",
+            "deger": 13,
+            "yazi": "%13,0"
+          },
+          {
+            "ad": "İnşaat",
+            "deger": 6.7,
+            "yazi": "%6,7"
+          },
+          {
+            "ad": "Tarım",
+            "deger": 2.3,
+            "yazi": "%2,3"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan ülkeler, 2025",
+        "kaynak": "Fransa dış ticaret raporu, askerî malzeme hariç",
+        "cubuklar": [
+          {
+            "ad": "Almanya",
+            "deger": 81.5,
+            "yazi": "81,5 milyar €"
+          },
+          {
+            "ad": "ABD",
+            "deger": 48.3,
+            "yazi": "48,3 milyar €"
+          },
+          {
+            "ad": "İtalya",
+            "deger": 48,
+            "yazi": "48,0 milyar €"
+          },
+          {
+            "ad": "İspanya",
+            "deger": 45.3,
+            "yazi": "45,3 milyar €"
+          },
+          {
+            "ad": "Belçika",
+            "deger": 44.9,
+            "yazi": "44,9 milyar €"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "2025’te Fransa’da ölümler doğumları geçti: 645 bin doğum, 651 bin ölüm. Bu, İkinci Dünya Savaşı’nın bitiminden beri ilk kez oluyor. Nüfus yine de göç sayesinde artıyor."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Nüfusun yaşa göre dağılımı, 2026",
+        "kaynak": "Insee",
+        "cubuklar": [
+          {
+            "ad": "20 yaş altı",
+            "deger": 22.5,
+            "yazi": "%22,5"
+          },
+          {
+            "ad": "20–64 yaş",
+            "deger": 55.3,
+            "yazi": "%55,3"
+          },
+          {
+            "ad": "65 ve üzeri",
+            "deger": 22.2,
+            "yazi": "%22,2"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Beklenen ömür, 2025",
+            "deger": "Kadınlarda 85,9, erkeklerde 80,3 yıl",
+            "kaynak": "Insee",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadın başına çocuk, 2025",
+            "deger": "1,56",
+            "not": "Bir yıl önce 1,61’di",
+            "kaynak": "Insee",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "Fransızca",
+            "not": "Bazı bölgelerde yerel diller de yaşar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Fransızca devletin özenle koruduğu bir konu. 1635’te kurulan Fransız Akademisi dil üzerine görüş bildirir, yasa radyolarda belli oranda Fransızca şarkı çalınmasını ister. Bölge dilleri ise uzun süre okullarda bastırıldı. Eğitim bakanı bunu 2001’de kabul etti.",
+          "Lumière kardeşler 1895’te sinemanın doğuşuna öncülük etti, Cannes Film Festivali bugün de dünyanın en önemlilerinden. Louvre 1793’te eski kraliyet sarayında müze olarak açıldı. Peynir ve şarabın adı, üretildiği yere göre yasayla korunur. Fransa Bisiklet Turu ülkeyi her yaz yollara döker."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Avrupa’daki topraklar Atlas Okyanusu’ndan Akdeniz’e uzanıyor. Batıda ılıman okyanus iklimi, güneyde Akdeniz iklimi görülüyor. Alpler İtalya ve İsviçre ile, Pireneler İspanya ile doğal sınır oluşturuyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü, Avrupa’daki bölüm",
+            "deger": "Yaklaşık 544.000 km²",
+            "not": "Denizaşırı topraklarla yaklaşık 633.000 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Mont Blanc",
+            "deger": "Yaklaşık 4.810 m",
+            "not": "Karla kaplı zirvenin yüksekliği yıldan yıla biraz değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Loire",
+            "deger": "1.012 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Insee, Bilan démographique 2025",
+      "not": "Insee Première 2087, Ocak 2026, insee.fr",
+      "adres": "https://www.insee.fr/fr/statistiques/8719824",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Insee, Les comptes de la Nation en 2025",
+      "not": "Insee Première 2105, Mayıs 2026",
+      "adres": "https://www.insee.fr/fr/statistiques/fichier/8996855/IP2105.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Insee, işsizlik ve sektörlere göre istihdam",
+      "not": "2025’in dördüncü çeyreği ve 2025 yılı",
+      "adres": "https://www.insee.fr/fr/statistiques/8735266",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Fransa Hazinesi, Dış Ticaret Raporu 2026",
+      "not": "İhracat, ithalat ve ülkeler için",
+      "adres": "https://www.vie-publique.fr/files/rapport/pdf/302049.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): France, Parliament of France, Constitutional Council, Geography of France, 2023 pension reform",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of France”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of France”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_France",
+      "karsilastirildi": true
+    }
+  ]
+}
