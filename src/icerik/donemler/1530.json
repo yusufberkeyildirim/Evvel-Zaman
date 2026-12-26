@@ -12,24 +12,118 @@
     {
       "tarih": "1517",
       "metin": "Martin Luther tezlerini yayımladı, Reform hareketi başladı",
-      "yer": { "ad": "Wittenberg", "konum": [12.65, 51.87] }
+      "yer": {
+        "ad": "Wittenberg",
+        "konum": [12.65, 51.87]
+      }
     },
     {
       "tarih": "1522",
       "metin": "Magellan’ın filosundan kalan gemi dünya turunu tamamladı",
-      "yer": { "ad": "Sanlúcar", "konum": [-6.35, 36.78] }
+      "yer": {
+        "ad": "Sanlúcar",
+        "konum": [-6.35, 36.78]
+      }
     },
     {
       "tarih": "1533",
       "metin": "Barbaros Hayreddin Osmanlı donanmasının başına geçti",
-      "yer": { "ad": "İstanbul", "konum": [28.97, 41.01] }
+      "yer": {
+        "ad": "İstanbul",
+        "konum": [28.97, 41.01]
+      }
     },
     {
       "tarih": "1543",
       "metin": "Kopernik, Dünya’nın Güneş çevresinde döndüğünü savunan kitabını yayımladı",
-      "yer": { "ad": "Nürnberg", "konum": [11.08, 49.45] }
+      "yer": {
+        "ad": "Nürnberg",
+        "konum": [11.08, 49.45]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Ne yenirdi?",
+        "metin": "Çoğu insanın sofrasında tek bir tahıl vardı. Avrupa köylüsü kepekli kara ekmek, bezelye ve koyu çorba yerdi, beyaz ekmek zenginlerindi. Çin’in güneyinde pirinç, kuzeyinde buğday ve darı pişerdi. Meksika’da mısırsız öğün olmazdı. En yalın yemek, acı bibere batırılan mısır ekmeğiydi.\n\nAnd Dağları’nda patates, mısır ve kinoa yetişiyordu. Domates, biber, patates ve mısır okyanusu yeni geçiyordu ve eski dünyanın mutfaklarına yerleşmeleri uzun sürdü. İstanbul’da henüz kahvehane yoktu, ilki 1550’lerde açılacaktı."
+      },
+      {
+        "baslik": "Bir gün nasıl geçerdi?",
+        "metin": "İnsanların büyük çoğunluğu toprağı işliyordu ve günü güneş belirliyordu. Avrupa’nın çoğunda da Aztek şehirlerinde de genellikle günde iki öğün yenirdi. Meksika’da kadınlar her gün taş üzerinde mısır öğütürdü. Bu iş bazen saatler alıyordu.\n\nİnka ülkesinde aileler, “ayllu” denen akraba topluluklarında yaşar ve devlete vergiyi çalışarak öderdi. Yol yapmak, madene inmek ya da orduya katılmak bu görevin parçasıydı. Karşılığında devlet yiyecek ve kalacak yer verirdi."
+      },
+      {
+        "baslik": "Ne giyilirdi?",
+        "metin": "Giysi, insanın yerini uzaktan belli ederdi. Avrupa’da sıradan kadın keten bir iç gömleğin üstüne yün elbise giyer, zenginler ipek, kadife ve kürkle gösteriş yapardı. İnkalarda halk kaba dokumalar, soylular ise ince “kumbi” kumaşı giyerdi.\n\nKumaş dokumak çok emek istediği için giysiler yıllarca kullanılır ve onarılırdı. Avrupa’da çocuklar büyüklerin giysilerinin küçüğünü giyerdi."
+      },
+      {
+        "baslik": "Çocuklar ve okul",
+        "metin": "Doğan çocukların çoğu yerde önemli bir bölümü büyüyemeden ölüyordu. Bu yüzden 16.–18. yüzyıl Britanya’sında doğuşta beklenen ömür 33–40 yıldı. Çocukluğu atlatanlar bundan çok daha uzun yaşayabiliyordu.\n\nOkuma yazma azınlığın işiydi. 1500 dolayında Avrupa ülkelerinde yetişkinlerin yalnızca %6 ile %10’unun okuryazar olduğu tahmin edilir. Osmanlı mahallelerinde cami yanındaki sıbyan mektepleri çocuklara Kur’an okumayı ve temel bilgileri öğretirdi. Azteklerde ise fetihten önce halk çocukları için de okullar vardı. Bu okullar 1530’a gelindiğinde İspanyol yönetimi altında ortadan kalkıyordu."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Early modern European cuisine",
+        "not": "Ekmek, öğünler ve Amerika bitkilerinin yayılışı",
+        "adres": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Aztec cuisine",
+        "not": "Mısır, öğünler ve kadınların öğütme işi",
+        "adres": "https://en.wikipedia.org/wiki/Aztec_cuisine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Aztec society",
+        "not": "Çocukların eğitimi",
+        "adres": "https://en.wikipedia.org/wiki/Aztec_society",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Inca society",
+        "not": "Ayllu, çalışma vergisi, giysi ve yemek",
+        "adres": "https://en.wikipedia.org/wiki/Inca_society",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), 1500–1550 in European fashion",
+        "not": "Halkın ve zenginlerin giysileri",
+        "adres": "https://en.wikipedia.org/wiki/1500%E2%80%931550_in_European_fashion",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Ottoman coffeehouse",
+        "not": "İlk kahvehanenin tarihi",
+        "adres": "https://en.wikipedia.org/wiki/Ottoman_coffeehouse",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Education in the Ottoman Empire",
+        "not": "Sıbyan mektepleri",
+        "adres": "https://en.wikipedia.org/wiki/Education_in_the_Ottoman_Empire",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Ming dynasty",
+        "not": "Çin’in kuzeyinde ve güneyinde yetişen tahıllar",
+        "adres": "https://en.wikipedia.org/wiki/Ming_dynasty",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Literacy",
+        "not": "1500 dolayındaki okuryazarlık tahminleri",
+        "adres": "https://en.wikipedia.org/wiki/Literacy",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Life expectancy",
+        "not": "Beklenen ömür",
+        "adres": "https://en.wikipedia.org/wiki/Life_expectancy",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1530-0",
