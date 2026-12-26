@@ -168,6 +168,11 @@ export class EkranKartiRessami implements Ressam {
     return this.kabartma && olcek >= tamOlcek ? guc : 0;
   }
 
+  /** Yaklaşınca görünen kabartma, harita açıldıktan sonra boş anda hazırlanır. Yaklaşırken beklenmez. */
+  yakiniHazirla(): void {
+    void this.kabartmaIste();
+  }
+
   private async kabartmaIste(): Promise<void> {
     const { gl } = this;
     if (this.kabartmaIstendi || gl.getParameter(gl.MAX_TEXTURE_SIZE) < 8192) return;

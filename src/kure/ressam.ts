@@ -33,6 +33,8 @@ export interface Ressam {
   hazirla(yil: number): Promise<void>;
   /** Birazdan istenebilecek yılı, ekrandaki hareketi takmadan elden geldiğince hazırlar. */
   onHazirla(yil: number): Promise<unknown>;
+  /** Yaklaşınca gereken ayrıntıyı boş anda hazırlar. */
+  yakiniHazirla?(): void;
   /** Hazırlanmış yılı gösterir. Yumuşak geçiş yapılacaksa true döner. */
   goster(yil: number): boolean;
   /** Seçili ülkelerin renklerini taşıyan düz harita, null ise seçim kalkar. */

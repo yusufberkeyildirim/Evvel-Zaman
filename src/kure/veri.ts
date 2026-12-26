@@ -170,12 +170,35 @@ export async function ilAl(kod: string): Promise<IlVerisi | null> {
 }
 
 const yakinPlanListesi = birKez((_: 'liste') => jsonAl<Record<string, [string, number, number, number, number]>>('savas.json'));
-/** Savaşın yakın plan haritası. Kenarları küreye karışsın diye saydamlaştırılır. */
-export async function yakinPlanAl(savasId: string): Promise<YakinPlan | null> {
+const yakinPlanDosyasi = birKez(async (yol: string) => (await indir(`savas/${yol}.webp`)).blob());
+
+/** Yakın plan iki boydur: hemen inen küçük "on" ve ayrıntılı "tam". */
+export type PlanBoyu = 'on' | 'tam';
+async function yakinPlaniIndir(savasId: string, boy: PlanBoyu) {
   const kayit = (await yakinPlanListesi('liste'))[savasId];
   if (!kayit) return null;
-  const [dosya, bati, guney, dogu, kuzey] = kayit;
-  const resim = await createImageBitmap(await (await indir(`savas/${dosya}.webp`)).blob());
+  const [dosya, ...kenarlar] = kayit;
+  return { blob: await yakinPlanDosyasi(boy === 'on' ? `on/${dosya}` : dosya), kenarlar };
+}
+
+let planSirasi = 0;
+/** Listede görünen savaşların haritaları tıklanmadan önce sırayla iner: önce hepsinin küçüğü, sonra ayrıntılısı. */
+export async function yakinPlanHazirla(savaslar: string[], boylar: PlanBoyu[]): Promise<void> {
+  const sira = ++planSirasi;
+  for (const boy of boylar) {
+    for (const id of savaslar) {
+      if (sira !== planSirasi) return; // başka bir liste açıldı
+      await yakinPlaniIndir(id, boy).catch(() => {});
+    }
+  }
+}
+
+/** Savaşın yakın plan haritası. Kenarları küreye karışsın diye saydamlaştırılır. */
+export async function yakinPlanAl(savasId: string, boy: PlanBoyu): Promise<YakinPlan | null> {
+  const inen = await yakinPlaniIndir(savasId, boy);
+  if (!inen) return null;
+  const [bati, guney, dogu, kuzey] = inen.kenarlar;
+  const resim = await createImageBitmap(inen.blob);
   const tuval = tuvalAc(resim.width, resim.height);
   const c = tuval.getContext('2d')!;
   c.drawImage(resim, 0, 0);

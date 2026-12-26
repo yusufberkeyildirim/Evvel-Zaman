@@ -75,6 +75,19 @@ export class AltSayfa {
     govde.scrollBy({ top: top - kutu.top - pay, behavior: 'smooth' });
   }
 
+  /** Seçilen evrenin yazısı ekranın dışında kaldıysa sayfayı ona kaydırır. Evre düğmelerinin yeri "scroll-padding" ile ayrılır. */
+  evreyeKay(satir: HTMLElement | null): void {
+    const govde = this.sayfa.querySelector('.govde');
+    if (!govde || !satir) return;
+    const pay = getComputedStyle(govde);
+    const kutu = govde.getBoundingClientRect();
+    const ust = kutu.top + (parseFloat(pay.scrollPaddingTop) || 0);
+    const alt = Math.min(kutu.bottom, window.innerHeight) - (parseFloat(pay.scrollPaddingBottom) || 0);
+    const { top, bottom } = satir.getBoundingClientRect();
+    if (top >= ust && bottom <= alt) return;
+    govde.scrollBy({ top: top < ust ? top - ust : Math.min(top - ust, bottom - alt), behavior: 'smooth' });
+  }
+
   private tut(e: PointerEvent): void {
     if (!this.telefon || !e.isPrimary || e.button !== 0) return;
     // Sayfa tam açıkken yazılar kayar, yalnızca başlıktan tutulunca sayfa iner
