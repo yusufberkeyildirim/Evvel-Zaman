@@ -1,0 +1,297 @@
+{
+  "yil": 1914,
+  "ad": "Osmanlı İmparatorluğu",
+  "altBaslik": "Son yılları, 1908–1922",
+  "konum": [36, 37.5],
+  "baskent": {
+    "ad": "İstanbul",
+    "konum": [28.98, 41.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Osmanlı Devleti 1914’e yorgun girdi. 1908’de anayasa yeniden yürürlüğe girmiş, halk sokaklarda özgürlüğü kutlamıştı. Birkaç yıl içinde Trablusgarp ve Balkan Savaşları geldi, Avrupa’daki toprakların neredeyse tümü elden çıktı.",
+          "Yüz binlerce göçmen Anadolu’ya sığındı. 1913’teki darbeden sonra yönetim İttihat ve Terakki’nin önde gelenlerine geçti. Sultan V. Mehmed Reşad’ın yetkisi sınırlıydı.",
+          "2 Ağustos 1914’te Almanya’yla gizli bir ittifak yapıldı. 29 Ekim’de Osmanlı donanması Rus limanlarını bombaladı ve devlet savaşa girdi. Dört yıl sonra imparatorluk fiilen dağılacaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1906 sayımı",
+            "deger": "Yaklaşık 21 milyon",
+            "not": "Irak ve Suriye’de sayılamayanlar vardı. Balkan Savaşları’ndan sonra nüfus azaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Padişah, 1909–1918",
+            "deger": "V. Mehmed Reşad",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dış borç, 1914",
+            "deger": "139,1 milyon Osmanlı lirası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "İstanbul",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1908",
+            "metin": "Anayasa yeniden yürürlüğe girdi, meclis toplandı"
+          },
+          {
+            "tarih": "1909",
+            "metin": "31 Mart Olayı bastırıldı, II. Abdülhamid tahttan indirildi"
+          },
+          {
+            "tarih": "1912–1913",
+            "metin": "Balkan Savaşları’nda Rumeli’nin çoğu kaybedildi"
+          },
+          {
+            "tarih": "Ocak 1913",
+            "metin": "Bâbıâli Baskını’yla İttihat ve Terakki yönetimi ele geçirdi"
+          },
+          {
+            "tarih": "Ekim 1914",
+            "metin": "Osmanlı Devleti savaşa girdi"
+          },
+          {
+            "tarih": "Aralık 1914 – Ocak 1915",
+            "metin": "Sarıkamış’ta on binlerce asker soğuktan ve savaşta öldü"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Çanakkale’de İtilaf saldırısı durduruldu"
+          },
+          {
+            "tarih": "1915–1916",
+            "metin": "Ermeniler tehcir edildi, yüz binlerce insan öldü ya da öldürüldü"
+          },
+          {
+            "tarih": "Aralık 1917",
+            "metin": "Kudüs kaybedildi"
+          },
+          {
+            "tarih": "30 Ekim 1918",
+            "metin": "Mondros Mütarekesi imzalandı"
+          },
+          {
+            "tarih": "1922",
+            "metin": "Saltanat kaldırıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Anayasaya göre meclis vardı ve padişahın yetkileri azaltılmıştı. Ama 1913’ten sonra muhalefet susturuldu. Kararları Talat, Enver ve Cemal paşaların öne çıktığı küçük bir çevre aldı.",
+          "1908’in özgürlük havasında çok sayıda gazete ve dernek kurulmuştu. Savaş başlayınca sansür geri geldi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Padişah ve halife",
+            "not": "Büyük ölçüde simgesel"
+          },
+          {
+            "ad": "Parti",
+            "deger": "İttihat ve Terakki",
+            "not": "1913’ten sonra devleti yöneten asıl güç"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Mebusan ve Âyan",
+            "not": "Savaş yıllarında etkisi azaldı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1915 olayları",
+            "deger": "Yüz binlerce Ermeni öldü",
+            "not": "Ölü sayısı için 1,5 milyona varan tahminler vardır. Tarihçilerin çoğu ve birçok devlet bunu soykırım olarak niteler, Türkiye bu nitelemeyi reddeder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Savaşa giriş",
+            "deger": "Kaçınılmaz mıydı?",
+            "not": "Bazı tarihçiler Rus tehdidini ve yalnızlık korkusunu, bazıları Enver Paşa’nın kararını öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonomi tarıma dayanıyordu ve toprakların çoğunu küçük aileler işliyordu. Tarım ürününün dörtte birinden azı dışarı satılıyordu. Fabrika azdı, halı ve ipek dokumacılığında çoğunlukla kadınlar ve kız çocukları çalışıyordu.",
+          "Avrupalı alacaklıların kurduğu Düyûn-ı Umûmiye, devlet gelirlerinin yaklaşık dörtte birini topluyordu. Yabancılara tanınan ayrıcalıklar olan kapitülasyonların kaldırıldığı savaş sırasında ilan edildi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tarım ihracatı, 1914",
+            "deger": "Ürünün dörtte birinden azı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Halı ve ipek işinde çalışanlar",
+            "deger": "Yaklaşık 100 bin kişi",
+            "not": "İmalatın en düşük ücretlerinden birini alırlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Demir yolu çalışanı, 1911",
+            "deger": "13 binden çok",
+            "not": "Hatların çoğunu Avrupa sermayesi yaptırmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seferberlik",
+            "deger": "Savaş boyunca yaklaşık 3 milyon asker",
+            "not": "Tarlalarda çalışacak insan kalmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede Türkler, Araplar, Kürtler, Rumlar, Ermeniler, Yahudiler ve başka topluluklar yaşıyordu. Balkanlardan gelen Müslüman göçmenler köylere ve şehirlere yerleştiriliyordu. Uzun savaş yılları bu birlikte yaşamı kökünden sarstı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Eğitim",
+            "deger": "1913’te ilkokul zorunlu ve parasız oldu",
+            "not": "Uygulamada okul ve öğretmen yetersizdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Eğitim ve çalışma hayatında yeni kapılar açıldı",
+            "not": "Savaşta memurluk, hemşirelik ve fabrika işlerine girdiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaş kaybı",
+            "deger": "325 bin asker çarpışmalarda öldü",
+            "not": "Hastalıktan ölenler ayrıca yüz binleri bulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "İstanbul’da vapurlar ve yeni elektrikli tramvaylar işliyordu. Kahvehanelerde gazeteler yüksek sesle okunuyor, Beyoğlu’nda sinema gösteriliyordu. Anadolu köyünde ise gün hâlâ güneşle başlıyordu.",
+          "Savaş uzadıkça ekmek bulmak zorlaştı. Askere giden oğullardan mektup beklendi, birçoğundan hiç haber gelmedi. Yemen ve Çanakkale türküleri bu yılların acısını bugüne taşıdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk 1914’te Doğu Trakya’dan Basra’ya, Karadeniz’den Yemen’e uzanıyordu. Bu kadar uzak cepheleri birbirine bağlayan demir yolu Toros ve Amanos dağlarında henüz tamamlanmamıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kaybedilen topraklar",
+            "deger": "Trablusgarp, Makedonya, Batı Trakya ve Arnavutluk",
+            "not": "1911–1913 arasında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kâğıt üzerinde",
+            "deger": "Mısır",
+            "not": "Osmanlı’ya bağlı sayılıyordu, ama 1882’den beri Britanya işgalindeydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Second Constitutional Era",
+      "not": "1908 devrimi, seçimler ve 1913 darbesi",
+      "adres": "https://en.wikipedia.org/wiki/Second_Constitutional_Era",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Ottoman Empire in World War I",
+      "not": "Savaşa giriş, cepheler ve kayıplar",
+      "adres": "https://en.wikipedia.org/wiki/Ottoman_Empire_in_World_War_I",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of the Ottoman Empire",
+      "not": "Tarım, sanayi, demir yolu ve borç",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of the Ottoman Empire",
+      "not": "1906 sayımı ve sorunları",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Education in the Ottoman Empire",
+      "not": "1913 ilköğretim yasası",
+      "adres": "https://en.wikipedia.org/wiki/Education_in_the_Ottoman_Empire",
+      "karsilastirildi": true
+    }
+  ]
+}

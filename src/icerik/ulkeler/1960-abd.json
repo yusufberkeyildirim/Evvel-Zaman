@@ -1,0 +1,308 @@
+{
+  "yil": 1960,
+  "ad": "Amerika Birleşik Devletleri",
+  "altBaslik": "Savaş sonrası refah ve sivil haklar",
+  "konum": [-98, 39.5],
+  "baskent": {
+    "ad": "Washington",
+    "konum": [-77.04, 38.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960’ta ABD dünyanın en zengin ülkesi ve Batı ittifakının önderi. Savaşta toprakları yıkılmadı, fabrikaları bütün dünyaya mal sattı. Orta sınıf aileler banliyölerde ev, otomobil ve televizyon aldı.",
+          "Bu refah herkese ulaşmadı. Güney eyaletlerinde siyahlar ayrı okullara gidiyor, ayrı kapılardan giriyor, çoğu zaman oy kullanması engelleniyordu. 1 Şubat 1960’ta dört öğrencinin Greensboro’daki bir lokantada başlattığı oturma eylemi bütün Güney’e yayıldı.",
+          "Kasımda John F. Kennedy başkanlığı çok küçük bir farkla kazandı. Sovyetlerle rekabet uzaya, Küba’ya ve Vietnam’a uzanıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1960",
+            "deger": "179,3 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkan, 1953–1961",
+            "deger": "Dwight D. Eisenhower",
+            "not": "Ocak 1961’de John F. Kennedy geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En kalabalık şehir",
+            "deger": "New York, 7,8 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Washington",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1954",
+            "metin": "Yüksek Mahkeme okullarda ırk ayrımını anayasaya aykırı buldu"
+          },
+          {
+            "tarih": "1955–1956",
+            "metin": "Montgomery’de 381 gün süren otobüs boykotu"
+          },
+          {
+            "tarih": "1957",
+            "metin": "Askerler dokuz siyah öğrenciyi Little Rock’ta okula götürdü"
+          },
+          {
+            "tarih": "1 Şubat 1960",
+            "metin": "Greensboro’da oturma eylemi başladı"
+          },
+          {
+            "tarih": "26 Eylül 1960",
+            "metin": "Adaylar ilk kez televizyonda tartıştı"
+          },
+          {
+            "tarih": "Kasım 1960",
+            "metin": "Kennedy seçimi kazandı"
+          },
+          {
+            "tarih": "Ekim 1962",
+            "metin": "Küba Füze Krizi yaşandı"
+          },
+          {
+            "tarih": "1963",
+            "metin": "Washington Yürüyüşü yapıldı, Kennedy öldürüldü"
+          },
+          {
+            "tarih": "1964",
+            "metin": "Sivil Haklar Yasası çıktı"
+          },
+          {
+            "tarih": "1965",
+            "metin": "Oy Hakkı Yasası çıktı, Vietnam’a büyük birlikler gönderildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Başkan, Kongre ve mahkemeler birbirini denetliyordu. Eyaletlerin geniş yetkisi vardı ve Güney’deki yöneticiler ırk ayrımını bu yetkiyle savunuyordu. Federal mahkemeler ve başkanlar zaman zaman araya girdi.",
+          "1950’lerin başında komünist avı birçok insanı işinden etmişti. 1960’ta bu hava hafiflemişti, ama Sovyet korkusu siyasetin merkezindeydi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Başkan",
+            "not": "Dış siyaseti ve orduyu yönetir"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Kongre",
+            "not": "Güneyli üyeler hak yasalarını uzun süre geciktirdi"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Yüksek Mahkeme",
+            "not": "Irk ayrımına karşı önemli kararlar verdi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Seçim, 1960",
+        "satirlar": [
+          {
+            "ad": "Kennedy",
+            "deger": "%49,72 oy, 303 delege",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nixon",
+            "deger": "%49,55 oy, 219 delege",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Oy farkı",
+            "deger": "112.827",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Katılım",
+            "deger": "%63,8",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaş sonrasındaki yirmi beş yılda ekonomi yılda ortalama %3,5 büyüdü. Ucuz ev kredileri ve yeni otoyollar banliyöleri büyüttü. Evler, buzdolapları ve arabalar hem ihtiyaç hem statü göstergesiydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Televizyonu olan aileler",
+            "deger": "%87",
+            "not": "1950’lerin sonu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Otomobili olan aileler",
+            "deger": "%75",
+            "not": "1950’lerin sonu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kendi evinde oturanlar",
+            "deger": "%60",
+            "not": "1950’lerin sonu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yoksulluk oranı, 1960",
+            "deger": "%22",
+            "not": "1970’te %12’ye indi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nüfusun üçte biri banliyölerde yaşıyordu. Reklamlar mutlu, beyaz ve orta sınıf bir aile gösteriyordu. Gerçek ülke bundan çok daha çeşitli ve eşitsizdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Siyahlar",
+            "deger": "Güney’de yasayla ayrılmış hayat",
+            "not": "Kuzeyde de konut ve işte ayrımcılık yaygındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yoksulluk ve ırk",
+            "deger": "1947’de siyah ailelerin %60’ı, beyazların %23’ü yoksuldu",
+            "not": "1968’de oranlar %23 ve %9 oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Doğum kontrol hapı 1960’ta satışa çıktı",
+            "not": "Birçok iş ve meslek kadınlara fiilen kapalıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yerli halklar",
+            "deger": "Topraklarını ve haklarını savunma mücadelesi",
+            "not": "1950’lerdeki federal siyaset birçok kabilenin tanınmasını kaldırmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Akşam yemeği televizyonun karşısına taşındı. İlk başkan adayları tartışmasını yaklaşık 66 milyon kişi izledi. Gençler arabalı sinemalara gidiyor, 45’lik plak alıyor, rock’n’roll dinliyordu.",
+          "Okullarda çocuklar atom bombasına karşı sıraların altına saklanma alıştırması yapıyordu. Bazı aileler bahçesine sığınak kazdırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Alaska ve Hawaii 1959’da eyalet oldu ve sayı elliye çıktı. Güneyin tarlalarından kuzeyin ve batının şehirlerine büyük bir siyah göçü sürüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "En kalabalık eyalet",
+            "deger": "New York, 16,8 milyon",
+            "not": "California 15,7 milyonla onu izliyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En az nüfuslu eyalet",
+            "deger": "Alaska, 226 bin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), History of the United States (1945–1964)",
+      "not": "Ekonomi, banliyöler ve yoksulluk",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_United_States_(1945%E2%80%931964)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 1960 United States census",
+      "not": "Nüfus, şehirler ve eyaletler",
+      "adres": "https://en.wikipedia.org/wiki/1960_United_States_census",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 1960 United States presidential election",
+      "not": "Seçim sonucu ve televizyon tartışmaları",
+      "adres": "https://en.wikipedia.org/wiki/1960_United_States_presidential_election",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Civil rights movement",
+      "not": "1954–1965 arasındaki olaylar",
+      "adres": "https://en.wikipedia.org/wiki/Civil_rights_movement",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Yerli halklar, okul alıştırmaları ve gençlik kültürü tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

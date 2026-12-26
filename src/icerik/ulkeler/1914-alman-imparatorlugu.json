@@ -1,0 +1,273 @@
+{
+  "yil": 1914,
+  "ad": "Alman İmparatorluğu",
+  "altBaslik": "Kayzer Almanyası, 1871–1918",
+  "konum": [11, 51.5],
+  "baskent": {
+    "ad": "Berlin",
+    "konum": [13.4, 52.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Almanya 1871’de Prusya’nın önderliğinde birleşti ve kırk yılda Avrupa’nın en büyük sanayi gücü oldu. Çelikte Britanya’yı geçti, kimya ve elektrikte dünyanın önüne çıktı.",
+          "Siyaset bu hıza ayak uyduramadı. Bütün erkekler meclis için oy kullanabiliyordu, ama başbakanı meclis değil kayzer seçiyordu. 1912 seçiminde Sosyal Demokratlar en büyük parti oldu ve düzeni sorgulayanların sayısı arttı.",
+          "II. Wilhelm’in büyük donanma isteği Britanya’yı rakip yaptı. Ağustos 1914’te Almanya iki cephede savaşa girdi. Kısa süreceği sanılan savaş dört yıl sürdü ve imparatorluğun sonunu getirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1910",
+            "deger": "64,9 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kayzer, 1888–1918",
+            "deger": "II. Wilhelm",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü, 1910",
+            "deger": "540.858 km²",
+            "not": "Sömürgeler hariç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Berlin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1871",
+            "metin": "Alman İmparatorluğu Versailles’da ilan edildi"
+          },
+          {
+            "tarih": "1883–1889",
+            "metin": "Hastalık, kaza ve yaşlılık sigortaları kuruldu"
+          },
+          {
+            "tarih": "1888",
+            "metin": "II. Wilhelm tahta çıktı"
+          },
+          {
+            "tarih": "1904–1907",
+            "metin": "Bugünkü Namibya’da Herero ve Nama halklarına soykırım yapıldı"
+          },
+          {
+            "tarih": "1912",
+            "metin": "Sosyal Demokratlar mecliste en büyük parti oldu"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Almanya Rusya ve Fransa’ya savaş açtı, Belçika’ya girdi"
+          },
+          {
+            "tarih": "1916",
+            "metin": "Verdun ve Somme’da yüz binlerce asker öldü"
+          },
+          {
+            "tarih": "1917",
+            "metin": "Sınırsız denizaltı savaşı ABD’yi savaşa soktu"
+          },
+          {
+            "tarih": "9 Kasım 1918",
+            "metin": "Kayzer tahttan ayrıldı, cumhuriyet ilan edildi"
+          },
+          {
+            "tarih": "11 Kasım 1918",
+            "metin": "Ateşkes imzalandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk, kendi yöneticileri olan eyaletlerin birliğiydi ve en büyüğü Prusya’ydı. Kayzer başbakanı atar, ordunun başında bulunurdu. Yasa çıkarmak için meclisin ve eyalet temsilcilerinin onayı gerekirdi.",
+          "Prusya’nın kendi seçiminde ise oylar ödenen vergiye göre ağırlık kazanıyordu. Zengin birinin oyu, bir işçininkinden kat kat değerliydi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kayzer",
+            "not": "Başbakanı atar, başkomutandır"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Reichstag",
+            "not": "Erkeklerin genel oyuyla seçilir, bütçeyi onaylar"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Genelkurmay",
+            "not": "1916’dan sonra Hindenburg ve Ludendorff ülkeyi büyük ölçüde yönetti"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Savaşın sorumluluğu",
+            "deger": "En çok Almanya mı, herkes mi?",
+            "not": "Bazı tarihçiler Alman yönetiminin savaşı göze aldığını, bazıları sorumluluğun bütün büyük devletlere dağıldığını savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ruhr’un kömürü ve çeliği, Berlin’in elektrik sanayisi, Ren boyunun kimya fabrikaları ülkeyi değiştirdi. 1913’te dünya demir ve çeliğinin yaklaşık dörtte biri Almanya’da üretiliyordu.",
+          "Tarım da güçlüydü, ama ülke yiyeceğinin bir bölümünü dışarıdan alıyordu. Savaşta Britanya’nın deniz ablukası bu yüzden çok ağır sonuç verdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Demir yolu, 1913",
+            "deger": "63 bin kilometre",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Boya sanayisi, 1913",
+            "deger": "Dünya üretiminin yaklaşık %90’ı",
+            "not": "Sekiz Alman firması",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İhracat, 1890–1913",
+            "deger": "Üç katına çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sosyal sigorta",
+            "deger": "Hastalık, kaza ve yaşlılık",
+            "not": "Bismarck döneminde kurulan düzen başka ülkelere örnek oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1871’de Almanların üçte biri şehirde yaşarken 1900’de yarısından çoğu şehirdeydi. Köyden gelen aileler kalabalık kira evlerine yerleşti. İşçilerin kendi gazeteleri, spor kulüpleri ve kitaplıkları vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Şehirde yaşayanlar",
+            "deger": "1900’de %54",
+            "not": "1871’de %36",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Azınlıklar",
+            "deger": "Lehler, Danimarkalılar ve Alsace’lılar",
+            "not": "Almancayı yayma siyaseti tepki çekti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürge halkları",
+            "deger": "Yaklaşık 65 bin Herero ve 10 bin Nama öldürüldü",
+            "not": "Hereroların %80’i, Namaların yarısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Savaşta siviller",
+            "deger": "Yaklaşık 750 bin kişi yetersiz beslenmeden öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Pazar günleri aileler parklara, bira bahçelerine ve göllere giderdi. Büyük mağazalar, elektrikli tramvaylar ve sinema Berlin’e yeni bir hız kattı. Okullar disiplinliydi, üniversiteler dünyanın dört yanından öğrenci çekiyordu.",
+          "Savaşın üçüncü kışında patates tükenince insanlar şalgamla beslendi. O kış “şalgam kışı” diye anıldı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Alplerin eteğinden Baltık kıyısına, Ren’den bugünkü Polonya’nın içlerine uzanıyordu. Ortada olması ona hem ticaret yolları hem iki cepheli savaş korkusu veriyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Alsace-Lorraine",
+            "deger": "1871’de Fransa’dan alındı",
+            "not": "1918’de Fransa’ya döndü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürgeler",
+            "deger": "Afrika ve Büyük Okyanus’ta",
+            "not": "Dünyanın üçüncü büyük sömürge imparatorluğuydu, hepsi savaşta kaybedildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), German Empire",
+      "not": "Anayasa, nüfus, sanayi, sömürgeler ve savaş",
+      "adres": "https://en.wikipedia.org/wiki/German_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of Germany",
+      "not": "Ruhr madenleri, tarım ve ihracat",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_Germany",
+      "karsilastirildi": true
+    }
+  ]
+}
