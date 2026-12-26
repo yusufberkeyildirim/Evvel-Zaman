@@ -6,6 +6,8 @@ import { temiz } from './html';
 
 /** Bir yılın şeritte kapladığı genişlik. stil.css içindeki .serit button genişliğiyle aynı olmalı. */
 const YIL_GENISLIGI = 132;
+/** Çağların adı yazılmaz, cetvel o çağa gelince renginden belli olur (stil.css, --cag). */
+const CAGLAR = [...new Set(donemler.map((d) => d.cag))];
 
 interface Surukleme {
   basX: number;
@@ -34,7 +36,7 @@ export class ZamanSeridi {
     serit.innerHTML = donemler
       .map(
         (d) =>
-          `<button type="button" tabindex="-1" data-serit-yil="${d.yil}"><b>${yilAdi(d.yil)}</b><span>${temiz(d.kisaAd)}</span></button>`
+          `<button type="button" tabindex="-1" data-cag="${CAGLAR.indexOf(d.cag)}" data-serit-yil="${d.yil}"><b>${yilAdi(d.yil)}</b><span>${temiz(d.kisaAd)}</span></button>`
       )
       .join('');
     serit.setAttribute('aria-valuemax', String(YILLAR.length - 1));
@@ -73,6 +75,7 @@ export class ZamanSeridi {
 
   private ortadakiniIsaretle(): void {
     const orta = this.siraBul(this.serit.scrollLeft);
+    this.serit.parentElement!.dataset.cag = String(CAGLAR.indexOf(donemler[orta].cag));
     [...this.serit.children].forEach((dugme, i) => dugme.classList.toggle('orta', i === orta));
   }
 

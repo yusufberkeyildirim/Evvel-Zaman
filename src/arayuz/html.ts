@@ -23,7 +23,17 @@ export function paragraflar(yazilar: string[], baslik?: string): string {
   return bolum(baslik, yazilar.map((y) => `<p>${temiz(y)}</p>`).join(''), 'metin');
 }
 
-export function satirlar(liste: (Satir & { adres?: string })[], baslik?: string): string {
+/** Tek yazının içindeki boş satırlar paragrafları ayırır. */
+export function paragraflaraAyir(yazi: string): string[] {
+  return yazi.split(/\n\s*\n/).filter((p) => p.trim());
+}
+
+/** Yan yana duran büyük rakamlar. */
+export function rakamlar(liste: Satir[], baslik?: string): string {
+  return satirlar(liste, baslik, 'rakamlar');
+}
+
+export function satirlar(liste: (Satir & { adres?: string })[], baslik?: string, sinif = ''): string {
   const satir = (s: (typeof liste)[number]) => {
     const kesinlik = s.kesinlik ?? 'kayitli';
     const kaynak = s.kaynak
@@ -32,9 +42,10 @@ export function satirlar(liste: (Satir & { adres?: string })[], baslik?: string)
     const deger = s.adres?.startsWith('https://')
       ? `<a href="${temiz(s.adres)}" target="_blank" rel="noopener">${temiz(s.deger)}</a>`
       : temiz(s.deger);
-    return `<div><dt>${temiz(s.ad)}</dt><dd><b>${deger}</b>${temiz(s.not)}${kaynak}</dd></div>`;
+    const uzun = s.deger.length > 14 ? ' class="uzun"' : ''; // büyük rakam boyunda satırı taşırmasın
+    return `<div${uzun}><dt>${temiz(s.ad)}</dt><dd><b>${deger}</b>${temiz(s.not)}${kaynak}</dd></div>`;
   };
-  return bolum(baslik, `<dl class="kunye">${liste.map(satir).join('')}</dl>`);
+  return bolum(baslik, `<dl class="kunye ${sinif}">${liste.map(satir).join('')}</dl>`, sinif === 'rakamlar' ? 'rakam' : '');
 }
 
 /** İçerik dosyasındaki bir bloğu türüne göre çizer. Yeni bir blok türü eklersen burada da bir "case" gerekir. */
@@ -43,6 +54,7 @@ export function blokCiz(blok: Blok): string {
     case 'metin':
       return paragraflar(blok.paragraflar, blok.baslik);
     case 'rakam':
+      return rakamlar(blok.satirlar, blok.baslik);
     case 'satir':
       return satirlar(blok.satirlar, blok.baslik);
     case 'guc': {
@@ -58,19 +70,31 @@ export function blokCiz(blok: Blok): string {
       return bolum(blok.baslik, `${cubuklar.join('')}<small>Kaynak: ${temiz(blok.kaynak)}</small>`, 'cubuk');
     }
     case 'olay': {
-      const olaylar = blok.olaylar.map((o) => `<div class="olay"><time>${temiz(o.tarih)}</time><span>${temiz(o.metin)}</span></div>`);
+      const olaylar = blok.olaylar.map((o, i) => {
+        const icerik = `<time>${temiz(o.tarih)}</time><span>${temiz(o.metin)}`;
+        return blok.haritada && o.yer
+          ? `<button type="button" class="olay" data-olay="${i}" aria-pressed="false">${icerik}<small>${temiz(o.yer.ad)}</small></span>${OK_SIMGESI}</button>`
+          : `<div class="olay">${icerik}</span></div>`;
+      });
       return bolum(blok.baslik, `<div class="liste">${olaylar.join('')}</div>`);
     }
   }
 }
 
-export function savasListesiCiz(savaslar: Savas[], bosYazi: string): string {
-  if (!savaslar.length) return paragraflar([bosYazi]);
-  const dugmeler = savaslar.map(
-    (s) =>
-      `<button type="button" data-savas="${temiz(s.id)}"><time>${temiz(s.tarih)}</time><span><b>${temiz(s.ad)}</b>${temiz(s.sonuc)}</span>${OK_SIMGESI}</button>`
-  );
-  return bolum('', `<div class="liste">${dugmeler.join('')}</div>`);
+/** baslik ve enCok, listenin yalnızca başını özet sayfasında göstermek içindir. */
+export function savasListesiCiz(savaslar: Savas[], bosYazi: string, baslik = '', enCok = Infinity): string {
+  if (!savaslar.length) return bosYazi && paragraflar([bosYazi]);
+  const dugmeler = savaslar
+    .slice(0, enCok)
+    .map(
+      (s) =>
+        `<button type="button" data-savas="${temiz(s.id)}"><time>${temiz(s.tarih)}</time><span><b>${temiz(s.ad)}</b>${temiz(s.sonuc)}</span>${OK_SIMGESI}</button>`
+    );
+  const kalan =
+    savaslar.length > enCok
+      ? `<button type="button" class="tumu" data-sekme="Savaşlar">${savaslar.length} savaşın hepsini gör</button>`
+      : '';
+  return bolum(baslik, `<div class="liste">${dugmeler.join('')}</div>${kalan}`);
 }
 
 export function ulkeDugmeleri(baslik: string, adlar: string[]): string {

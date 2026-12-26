@@ -28,6 +28,10 @@ export class IslemciRessami implements Ressam {
     if (this.resimler.size > 3) this.resimler.delete(this.resimler.keys().next().value!);
   }
 
+  onHazirla(yil: number): Promise<unknown> {
+    return resimAl(yil); // resmi açmak burada küreyi takar, yalnızca indirilir
+  }
+
   goster(yil: number): boolean {
     this.simdiki = this.resimler.get(yil) ?? null;
     this.boyali = null;

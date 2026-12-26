@@ -79,10 +79,19 @@ export class YaziDeposu {
     this.resimler.clear();
   }
 
-  /** Yazı hazır değilse ve bu karenin hakkı bittiyse null döner, yazı sonraki kareye kalır. */
+  /**
+   * Yazı hazır değilse ve bu karenin hakkı bittiyse yakın boydaki hazır resim büyütülüp verilir,
+   * o da yoksa null döner ve yazı sonraki kareye kalır.
+   */
   hakVarsaAl(metin: string, boy: number, tur: YaziTuru): YaziResmi | null {
-    if (!this.resimler.has(metin + boy + tur) && this.hak-- <= 0) return null;
-    return this.al(metin, boy, tur);
+    if (this.resimler.has(metin + boy + tur) || this.hak-- > 0) return this.al(metin, boy, tur);
+    for (const fark of [-2, 2, -4, 4, -6, 6]) {
+      const yakin = this.resimler.get(metin + (boy + fark) + tur);
+      if (!yakin) continue;
+      const oran = boy / (boy + fark);
+      return { tuval: yakin.tuval, w: yakin.w * oran, h: yakin.h * oran };
+    }
+    return null;
   }
 
   al(metin: string, boy: number, tur: YaziTuru): YaziResmi {

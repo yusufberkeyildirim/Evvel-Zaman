@@ -11,11 +11,13 @@
   "gelismeler": [
     {
       "tarih": "28 Haziran 1914",
-      "metin": "Arşidük Franz Ferdinand Saraybosna’da öldürüldü"
+      "metin": "Arşidük Franz Ferdinand Saraybosna’da öldürüldü",
+      "yer": { "ad": "Saraybosna", "konum": [18.43, 43.86] }
     },
     {
       "tarih": "Ağustos 1914",
-      "metin": "Panama Kanalı açıldı"
+      "metin": "Panama Kanalı açıldı",
+      "yer": { "ad": "Panama Kanalı", "konum": [-79.68, 9.12] }
     },
     {
       "tarih": "1915",
@@ -23,11 +25,13 @@
     },
     {
       "tarih": "1917",
-      "metin": "Rusya’da iki devrim oldu, Bolşevikler yönetimi aldı"
+      "metin": "Rusya’da iki devrim oldu, Bolşevikler yönetimi aldı",
+      "yer": { "ad": "Petrograd", "konum": [30.31, 59.94] }
     },
     {
       "tarih": "11 Kasım 1918",
-      "metin": "Almanya ateşkes imzaladı, savaş sona erdi"
+      "metin": "Almanya ateşkes imzaladı, savaş sona erdi",
+      "yer": { "ad": "Compiègne", "konum": [2.91, 49.43] }
     }
   ],
   "savaslar": [

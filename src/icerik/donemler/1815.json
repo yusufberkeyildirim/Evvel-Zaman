@@ -11,23 +11,28 @@
   "gelismeler": [
     {
       "tarih": "1804",
-      "metin": "Haiti, köleleştirilmiş insanların ayaklanmasının ardından bağımsız oldu"
+      "metin": "Haiti, köleleştirilmiş insanların ayaklanmasının ardından bağımsız oldu",
+      "yer": { "ad": "Gonaïves", "konum": [-72.69, 19.45] }
     },
     {
       "tarih": "1807",
-      "metin": "Britanya köle ticaretini yasakladı"
+      "metin": "Britanya köle ticaretini yasakladı",
+      "yer": { "ad": "Londra", "konum": [-0.12, 51.5] }
     },
     {
       "tarih": "1815",
-      "metin": "Endonezya’daki Tambora Yanardağı patladı, ertesi yıl birçok yerde yaz gelmedi"
+      "metin": "Endonezya’daki Tambora Yanardağı patladı, ertesi yıl birçok yerde yaz gelmedi",
+      "yer": { "ad": "Tambora", "konum": [118.0, -8.25] }
     },
     {
       "tarih": "1821",
-      "metin": "Yunan ayaklanması başladı, Meksika bağımsızlığını kazandı"
+      "metin": "Yunan ayaklanması başladı, Meksika bağımsızlığını kazandı",
+      "yer": { "ad": "Mora", "konum": [22.2, 37.5] }
     },
     {
       "tarih": "1826",
-      "metin": "II. Mahmud Yeniçeri Ocağı’nı kaldırdı"
+      "metin": "II. Mahmud Yeniçeri Ocağı’nı kaldırdı",
+      "yer": { "ad": "İstanbul", "konum": [28.97, 41.01] }
     }
   ],
   "savaslar": [
