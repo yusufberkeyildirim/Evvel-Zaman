@@ -55,8 +55,16 @@
             "metin": "Mısır Osmanlı yönetimine girdi"
           },
           {
+            "tarih": "1520",
+            "metin": "I. Süleyman tahta çıktı"
+          },
+          {
             "tarih": "1521",
             "metin": "Belgrad alındı"
+          },
+          {
+            "tarih": "1522",
+            "metin": "Beş aylık kuşatmadan sonra Rodos teslim oldu, şövalyelerin ayrılmasına izin verildi"
           },
           {
             "tarih": "1526",
@@ -67,8 +75,32 @@
             "metin": "Viyana kuşatması sonuçsuz kaldı"
           },
           {
+            "tarih": "1532",
+            "metin": "İkinci sefer Kőszeg (Güns) kuşatmasında gecikti, Viyana’ya varılamadı"
+          },
+          {
             "tarih": "1534",
-            "metin": "Bağdat alındı"
+            "metin": "Bağdat alındı. Süleyman, geleneği bozup Hürrem ile evlendi"
+          },
+          {
+            "tarih": "1536",
+            "metin": "Sadrazam İbrahim Paşa idam edildi"
+          },
+          {
+            "tarih": "1538 dolayı",
+            "metin": "Mimar Sinan başmimar oldu"
+          },
+          {
+            "tarih": "1555",
+            "metin": "Safevîlerle Amasya Antlaşması yapıldı"
+          },
+          {
+            "tarih": "1557",
+            "metin": "Süleymaniye Külliyesi tamamlandı"
+          },
+          {
+            "tarih": "1566",
+            "metin": "Süleyman Zigetvar kuşatması sırasında öldü, ölümü 48 gün gizlendi"
           }
         ]
       }
@@ -77,7 +109,9 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "Devletin başında padişah var. Yüksek görevlilerin birçoğu devşirme yoluyla saraya alınıp yetiştirilmiş kişilerden seçiliyor. Bu düzen, gücü eski aileler yerine doğrudan padişaha bağlıyor."
+          "Devletin başında padişah var. Yüksek görevlilerin birçoğu devşirme yoluyla saraya alınıp yetiştirilmiş kişilerden seçiliyor. Bu düzen, gücü eski aileler yerine doğrudan padişaha bağlıyor.",
+          "Halk iki büyük kümeye ayrılıyor. Askerî denen yönetenler vergi vermiyor, reaya denen çiftçi, esnaf ve tüccar ise vergi ödüyor.",
+          "Süleyman döneminde padişahın çıkardığı kanunlar gözden geçirildi ve şeriatla uyumlu hâle getirildi. Şeyhülislam Ebussuud Efendi’nin bu işte payı büyüktü. Kanuni adı buradan geliyor."
         ]
       },
       {
@@ -139,7 +173,8 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "Ekonominin temeli tarımdı. Devlet, köylünün ödediği verginin bir bölümünü asker beslemeleri karşılığında sipahilere bırakıyordu."
+          "Ekonominin temeli tarımdı. Devlet, köylünün ödediği verginin bir bölümünü asker beslemeleri karşılığında sipahilere bırakıyordu.",
+          "Şehirlerde esnaf loncalar hâlinde örgütlenmişti. Loncalar kaliteyi ve üyelerini gözetiyor, devlet de çarşıyı onlar aracılığıyla denetliyordu."
         ]
       },
       {
@@ -174,7 +209,8 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "İmparatorlukta farklı dinlerden ve dillerden topluluklar birlikte yaşıyordu. Vergi defterleri bu toplulukları ayrı ayrı yazıyordu."
+          "İmparatorlukta farklı dinlerden ve dillerden topluluklar birlikte yaşıyordu. Vergi defterleri bu toplulukları ayrı ayrı yazıyordu.",
+          "Gayrimüslimler evlenme, miras ve eğitim gibi işlerini büyük ölçüde kendi din kurumlarıyla yürütüyordu. Buna karşılık cizye denen ek bir vergi ödüyor ve hukuk önünde Müslümanlarla eşit sayılmıyorlardı."
         ]
       },
       {
@@ -196,12 +232,50 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Kimler vardı?",
+        "satirlar": [
+          {
+            "ad": "Devşirmeler",
+            "deger": "Hristiyan ailelerden alınan erkek çocuklar",
+            "not": "Müslüman yapılıp orduda ya da sarayda yetiştirilirdi. Aileler için acı bir kayıp, bazı çocuklar için yükselme yoluydu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Mal sahibi olabilir, mahkemeye gidebilirdi",
+            "not": "Kamu hayatı erkeklerin elindeydi, akrabalar bu haklara sık sık karışırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köleler",
+            "deger": "Yaygındı, durumları çok farklıydı",
+            "not": "Ev işinde çalışan da, orduda ya da sarayda güç kazanan da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Anadolu’da sofranın temeli ekmekti. Pirinç daha çok sarayın ve varlıklı evlerin yemeğiydi. Ayran ve şerbet yaygın içeceklerdi. Yemen’den gelen kahve ise 16. yüzyılın ortasında İstanbul’a yerleşip kahvehaneleri doğuracaktı.",
+          "Meddahlar tek başına bütün kişileri canlandırarak hikâye anlatırdı. Saray şairleri Fars şiirini örnek alır, ressamlar sarayın nakkaşhanesinde minyatür yapardı. İznik çinileri yüzyılın ikinci yarısında en parlak dönemini yaşadı."
+        ]
       }
     ],
     "Coğrafya": [
       {
         "tur": "metin",
-        "paragraflar": ["Topraklar Macaristan sınırından Mısır’a ve Kızıldeniz kıyılarına uzanıyordu."]
+        "paragraflar": [
+          "Topraklar Macaristan sınırından Mısır’a ve Kızıldeniz kıyılarına uzanıyordu.",
+          "İstanbul, Karadeniz ile Akdeniz arasındaki geçidi tutuyordu. Sefer mevsimi baharda başlar, ordunun kıştan önce dönmesi gerekirdi. Viyana’nın alınamamasında uzaklığın, yağmurun ve geç kalmanın payı büyüktü."
+        ]
       },
       {
         "tur": "satir",
@@ -237,6 +311,24 @@
     {
       "ad": "historical-basemaps, 1530 sınırları",
       "not": "Irak sınırında hata bulundu",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Suleiman the Magnificent",
+      "not": "Olayların tarihleri, kanunlar ve Süleymaniye",
+      "adres": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Social class in the Ottoman Empire",
+      "not": "Askerî, reaya, millet düzeni, kadınlar ve kölelik",
+      "adres": "https://en.wikipedia.org/wiki/Social_class_in_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Culture of the Ottoman Empire",
+      "not": "Yemek, sanat ve eğlence",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_the_Ottoman_Empire",
       "karsilastirildi": true
     }
   ]

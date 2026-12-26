@@ -55,20 +55,44 @@
             "metin": "Vezüv patladı, Pompeii gömüldü"
           },
           {
+            "tarih": "96",
+            "metin": "Domitianus öldürüldü, Senato’nun desteklediği Nerva imparator oldu"
+          },
+          {
+            "tarih": "97",
+            "metin": "Nerva, ordunun baskısı altında Traianus’u evlat edinip mirasçısı yaptı"
+          },
+          {
             "tarih": "98",
             "metin": "Traianus imparator oldu"
           },
           {
-            "tarih": "101",
-            "metin": "Dacia savaşları başladı"
+            "tarih": "99",
+            "metin": "Yeni imparator Roma’ya gösterişsizce girdi ve halka para dağıttı"
+          },
+          {
+            "tarih": "101–102",
+            "metin": "Birinci Dacia Savaşı"
           },
           {
             "tarih": "106",
-            "metin": "Dacia eyalet yapıldı"
+            "metin": "Dacia eyalet yapıldı, Nebatî Krallığı da imparatorluğa katıldı"
+          },
+          {
+            "tarih": "112",
+            "metin": "Plinius, Bitinya’dan yazıp Hristiyanlara nasıl davranacağını sordu. Traianus onların aranmamasını, yalnızca açıkça suçlananların yargılanmasını istedi"
+          },
+          {
+            "tarih": "113",
+            "metin": "Dacia savaşlarını anlatan Traianus Sütunu tamamlandı"
+          },
+          {
+            "tarih": "115",
+            "metin": "Antakya’yı büyük bir deprem yıktı, Traianus kurtuldu"
           },
           {
             "tarih": "117",
-            "metin": "Traianus öldü, yerine Hadrianus geçti"
+            "metin": "Traianus Anadolu kıyısındaki Selinus’ta (Gazipaşa) öldü, yerine Hadrianus geçti"
           }
         ]
       }
@@ -77,7 +101,9 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "Kâğıt üzerinde Roma hâlâ bir cumhuriyet. Senato toplanıyor, konsüller seçiliyor. Gerçekte ordu ve hazine imparatorun elinde."
+          "Kâğıt üzerinde Roma hâlâ bir cumhuriyet. Senato toplanıyor, konsüller seçiliyor. Gerçekte ordu ve hazine imparatorun elinde.",
+          "Tahtın kime geçeceğini söyleyen açık bir kural yok. Nerva’nın akrabası olmayan başarılı bir komutanı evlat edinmesi yeni bir dönem açtı. Sonraki imparatorlar da uzun süre bu yolla seçildi.",
+          "İmparator, uzaktaki valilerle mektuplaşarak yönetiyor. Vali Plinius’un Traianus’a yazdığı mektuplar bugüne kaldı ve bir eyaletin günlük işlerini ayrıntısıyla gösteriyor."
         ]
       },
       {
@@ -118,6 +144,27 @@
             "not": "Bir bölümünü Senato, sınırdakileri imparator yönetir",
             "kaynak": "Cassius Dio",
             "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "300 ile 400 bin arası asker",
+            "not": "Yaklaşık 30 lejyon ve en az onlar kadar yardımcı asker",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yardımcı askerler",
+            "deger": "25 yıl sonra vatandaşlık",
+            "not": "Vatandaş olmayanlar uzun hizmetle bu hakkı kazanırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yoksul çocuklara yardım",
+            "deger": "Alimenta",
+            "not": "Traianus döneminde İtalya’da düzenli hâle geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
           }
         ]
       }
@@ -125,7 +172,11 @@
     "Ekonomi": [
       {
         "tur": "metin",
-        "paragraflar": ["Ekonomi tarıma dayanıyordu. Akdeniz’deki deniz yolları tahılı, zeytinyağını ve şarabı şehirlere taşıyordu."]
+        "paragraflar": [
+          "Ekonomi tarıma dayanıyordu. Akdeniz’deki deniz yolları tahılı, zeytinyağını ve şarabı şehirlere taşıyordu.",
+          "Vergiler bugüne göre düşüktü, toplam üretimin yaklaşık yüzde beşi tahmin edilir. Buna karşılık zenginlik çok eşitsiz dağılmıştı. En varlıklı yüzde bir buçuğun gelirin beşte birini aldığı hesaplanıyor.",
+          "Devlet yollar boyunca belirli aralıklarla konaklama ve at değiştirme durakları kurdu. Yine de ağır yükü denizden taşımak karadan taşımaktan çok daha ucuzdu."
+        ]
       },
       {
         "tur": "satir",
@@ -144,11 +195,25 @@
             "not": "Başkentin tahılı büyük ölçüde denizden gelir",
             "kaynak": "Cassius Dio",
             "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köle vergileri",
+            "deger": "Satışta %4, azat edilirken %5",
+            "not": "Bir köle özgür bırakılırken de vergi ödenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
           }
         ]
       }
     ],
     "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Roma toplumu basamak basamaktı. En üstte senatörler ve atlı sınıfı, altlarında özgür vatandaşlar, vatandaş olmayan özgür insanlar, azatlılar ve köleler vardı. Aynı suça bile zenginle yoksul farklı ceza alabiliyordu.",
+          "Yine de basamaklar aşılamaz değildi. Bazı azatlılar büyük servet edindi, askerlik yeni bir hayat kapısı oldu."
+        ]
+      },
       {
         "tur": "rakam",
         "satirlar": [
@@ -181,6 +246,55 @@
       },
       {
         "tur": "satir",
+        "baslik": "Kimler vardı?",
+        "satirlar": [
+          {
+            "ad": "Senatör olmak için",
+            "deger": "1 milyon sesterce servet",
+            "not": "Dört sesterce bir gümüş denarius ediyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Atlı sınıfı için",
+            "deger": "400 bin sesterce ve özgür doğmuş aile",
+            "not": "Yönetimde ve ticarette öne çıkarlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Mülk edinebilir, iş kurabilirdi",
+            "not": "Oy veremez, devlet görevi alamazlardı. Boşanmak ayıplanmazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köleler",
+            "deger": "Hukuken mal sayılırdı",
+            "not": "Tarlada, madende, evde çalışırlardı. Bazıları öğretmen ya da kâtipti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çok çocuklu anneler",
+            "deger": "Üç çocuktan sonra ek haklar",
+            "not": "Devlet doğumları böyle özendirmek istedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Yemeğin temeli tahıl, zeytinyağı ve şaraptı. Balıktan yapılan keskin garum sosu hemen her yemeğe konurdu. Şehirlerde hamamlar temizlik kadar sohbet, amfitiyatro ve yarışlar da eğlence yeriydi.",
+          "Halk çok sayıda tanrıya inanıyor, imparatorlara da saygı töreni yapıyordu. Yahudiler ve sayıları az olan Hristiyanlar bu törenlere katılmadığı için kuşkuyla karşılanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
         "baslik": "Görüş ayrılığı olan konular",
         "satirlar": [
           {
@@ -196,7 +310,10 @@
     "Coğrafya": [
       {
         "tur": "metin",
-        "paragraflar": ["Sınırlar Britanya’dan Mısır’a uzanıyordu. Ren ve Tuna nehirleri kuzey sınırını oluşturuyordu."]
+        "paragraflar": [
+          "Sınırlar Britanya’dan Mısır’a uzanıyordu. Ren ve Tuna nehirleri kuzey sınırını oluşturuyordu.",
+          "İmparatorluk on yedi yıl sonra, Traianus öldüğünde en geniş hâline ulaşacak ve yaklaşık 5 milyon kilometrekareyi kaplayacaktı. Hadrianus doğudaki yeni toprakların çoğunu bıraktı."
+        ]
       },
       {
         "tur": "satir",
@@ -238,6 +355,18 @@
       "ad": "Yazıtlar ve sikkeler",
       "not": "Örnek kataloglar eklenecek",
       "karsilastirildi": false
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Roman Empire",
+      "not": "Toplum, ordu, vergiler ve gündelik hayat",
+      "adres": "https://en.wikipedia.org/wiki/Roman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Trajan",
+      "not": "96–117 arasındaki olaylar",
+      "adres": "https://en.wikipedia.org/wiki/Trajan",
+      "karsilastirildi": true
     }
   ]
 }
