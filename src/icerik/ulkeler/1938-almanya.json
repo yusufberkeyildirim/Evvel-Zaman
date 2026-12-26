@@ -1,0 +1,307 @@
+{
+  "yil": 1938,
+  "ad": "Almanya",
+  "altBaslik": "Nazi diktatörlüğü, 1933–1945",
+  "konum": [11, 51],
+  "baskent": {
+    "ad": "Berlin",
+    "konum": [13.4, 52.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1938’de Almanya, Adolf Hitler’in tek adam yönetiminde bir diktatörlük. Naziler 1933’te ekonomik bunalımın ve siyasi korkunun içinde hükümete geldi, birkaç ay içinde öteki partileri kapattı, sendikaları yok etti ve basını susturdu.",
+          "Bu yıl Avusturya’yı topraklarına kattı. Eylülde Britanya ve Fransa, savaştan kaçınmak için Çekoslovakya’nın bir bölümünü almasına razı oldu. Kasımda Yahudilerin evlerine, dükkânlarına ve sinagoglarına ülke çapında saldırıldı.",
+          "Bir yıl sonra Almanya Polonya’ya girdi ve İkinci Dünya Savaşı başladı. Nazi yönetimi savaş sırasında yaklaşık altı milyon Yahudiyi ve milyonlarca başka insanı planlı biçimde öldürdü. Bu soykırıma Holokost denir."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1939",
+            "deger": "79,4 milyon",
+            "not": "Avusturya ve Südet bölgesiyle birlikte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yönetici, 1933–1945",
+            "deger": "Adolf Hitler",
+            "not": "1934’ten sonra hem başbakan hem devlet başkanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Holokost’ta öldürülen Yahudiler",
+            "deger": "Yaklaşık 6 milyon",
+            "not": "Avrupa Yahudilerinin üçte ikisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Berlin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "30 Ocak 1933",
+            "metin": "Hitler başbakan oldu"
+          },
+          {
+            "tarih": "23 Mart 1933",
+            "metin": "Meclis yetkisini hükümete devretti"
+          },
+          {
+            "tarih": "1933",
+            "metin": "İlk büyük toplama kampı Dachau açıldı"
+          },
+          {
+            "tarih": "1935",
+            "metin": "Nürnberg Yasaları Yahudileri yurttaşlıktan çıkardı"
+          },
+          {
+            "tarih": "1936",
+            "metin": "Berlin Olimpiyatları yapıldı, ordu Ren bölgesine girdi"
+          },
+          {
+            "tarih": "Mart 1938",
+            "metin": "Avusturya ilhak edildi"
+          },
+          {
+            "tarih": "Eylül 1938",
+            "metin": "Münih Anlaşması imzalandı"
+          },
+          {
+            "tarih": "9–10 Kasım 1938",
+            "metin": "Kristal Gece saldırıları"
+          },
+          {
+            "tarih": "1 Eylül 1939",
+            "metin": "Polonya’ya saldırı, savaşın başlaması"
+          },
+          {
+            "tarih": "1941–1945",
+            "metin": "Holokost, kitlesel kurşunlamalar ve ölüm kampları"
+          },
+          {
+            "tarih": "8 Mayıs 1945",
+            "metin": "Almanya teslim oldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bütün güç Hitler’de ve Nazi Partisi’nde toplandı. Mahkemeler, okullar, gazeteler ve gençlik örgütleri partinin denetimine girdi. Muhalifler kamplara gönderildi.",
+          "Yönetim yalnızca korkuya dayanmadı. İş, düzen ve ulusal gurur vaadiyle birçok kişiden destek de gördü. Karşı çıkanlar azdı ve çok ağır bedel ödedi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yönetici",
+            "deger": "Hitler",
+            "not": "Sözü yasa sayılır, denetleyen kurum kalmamıştır"
+          },
+          {
+            "ad": "Parti",
+            "deger": "Nazi Partisi",
+            "not": "Hayatın her alanında örgütlüdür"
+          },
+          {
+            "ad": "Baskı",
+            "deger": "SS ve Gestapo",
+            "not": "Gizli polisi ve kampları yönetir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Baskının adımları",
+        "satirlar": [
+          {
+            "ad": "Nürnberg Yasaları, 1935",
+            "deger": "Yahudiler yurttaşlık hakkını yitirdi",
+            "not": "Yahudi olmayanlarla evlenmeleri yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kristal Gece, 1938",
+            "deger": "7 binden çok iş yeri, 1.400’den çok sinagog",
+            "not": "30 binden çok Yahudi erkek kamplara gönderildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hedef alınan başka gruplar",
+            "deger": "Romanlar, engelliler, eşcinseller, solcular ve Yehova Şahitleri",
+            "not": "Birçoğu öldürüldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1933’te altı milyon kişi işsizdi. 1938’de işsizlik neredeyse kalmamıştı. Bunun başlıca nedeni kamu işleri ve hızlı silahlanmaydı. Yahudilerin işten atılması ve kadınların bir süre iş dışına itilmesi de sayıyı düşürdü.",
+          "Büyüme borca dayanıyordu. Sendika ve grev yasaktı, saatlik ücretler düşük kaldı. Yahudilerin malları yok pahasına ellerinden alındı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "İşsizlik",
+            "deger": "1933’te 6 milyon, Ocak 1939’da yaklaşık 302 bin",
+            "not": "Sayımın dışında bırakılanlar vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Haftalık çalışma",
+            "deger": "1933’te 43, 1939’da 47 saat",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Askerî harcama, 1936",
+            "deger": "Millî gelirin yaklaşık %10’u",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Devlet borcu, 1939",
+            "deger": "38 milyar mark",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetim, “halk topluluğu” dediği bir birlik vaat etti ve kimin bunun dışında kalacağına kendisi karar verdi. Komşular, öğretmenler ve meslektaşlar bu dışlamaya tanık oldu, bir bölümü de katıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yahudiler, 1933",
+            "deger": "Yaklaşık 500 bin kişi",
+            "not": "Nüfusun %1’inden azı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göç, 1933–1939",
+            "deger": "Yaklaşık 250 bin Yahudi ülkeden ayrıldı",
+            "not": "Birçok ülke sığınma isteyenleri geri çevirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Gençler",
+            "deger": "Hitler Gençliği’ne katılım zorunlu oldu",
+            "not": "Okul ve boş zaman ideolojiyle doldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Annelik özendirildi",
+            "not": "İşçi açığı başlayınca yeniden işe çağrıldılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Ucuz radyolar çok sayıda eve girmişti ve Hitler’in konuşmaları birlikte dinletiliyordu. Sinema, kır gezileri ve ucuz tatil programları gündelik hayatın parçasıydı.",
+          "Aynı sokakta bir aile tatile giderken başka bir aile gece kapının çalınmasından korkuyordu. Yahudi çocuklar kasım 1938’den sonra devlet okullarına alınmadı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["1938’de Avusturya ve Südet bölgesi eklendi. Doğu Prusya, Polonya koridoruyla ülkenin geri kalanından ayrıydı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Avusturya",
+            "deger": "Mart 1938’de ilhak edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Südet bölgesi",
+            "deger": "Ekim 1938’de Çekoslovakya’dan alındı",
+            "not": "Münih’te Çekoslovakya masaya çağrılmamıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Nazi Germany",
+      "not": "Yönetim, yasalar, nüfus ve işsizlik",
+      "adres": "https://en.wikipedia.org/wiki/Nazi_Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Kristallnacht",
+      "not": "Saldırılar, tutuklamalar ve göç",
+      "adres": "https://en.wikipedia.org/wiki/Kristallnacht",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), The Holocaust",
+      "not": "Öldürülenlerin sayısı ve göç",
+      "adres": "https://en.wikipedia.org/wiki/The_Holocaust",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economy of Nazi Germany",
+      "not": "Silahlanma, borç ve çalışma düzeni",
+      "adres": "https://en.wikipedia.org/wiki/Economy_of_Nazi_Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Gençlik örgütü, radyo ve boş zaman programları tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

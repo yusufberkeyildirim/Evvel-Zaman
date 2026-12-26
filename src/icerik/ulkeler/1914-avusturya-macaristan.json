@@ -1,0 +1,265 @@
+{
+  "yil": 1914,
+  "ad": "Avusturya-Macaristan",
+  "altBaslik": "İkili monarşi, 1867–1918",
+  "konum": [17.5, 47.5],
+  "baskent": {
+    "ad": "Viyana",
+    "konum": [16.37, 48.21]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Avusturya-Macaristan tek hükümdarı ve iki hükümeti olan bir devletti. 1867’de Avusturya ile Macaristan anlaşmış, ordu ve dış siyaseti ortak tutmuştu. On bir büyük dil konuşuluyordu ve hiçbir halk çoğunlukta değildi.",
+          "İmparator Franz Joseph 1848’den beri tahttaydı ve çoğu insan ondan başka hükümdar tanımamıştı. Viyana, Freud’un, Klimt’in ve Mahler’in şehriydi. Budapeşte Avrupa’nın en hızlı büyüyen başkentlerindendi.",
+          "28 Haziran 1914’te veliaht Franz Ferdinand ve eşi Saraybosna’da bir Bosnalı Sırp genç tarafından öldürüldü. Bir ay sonra Sırbistan’a açılan savaş bütün Avrupa’yı içine çekti. İmparatorluk bu savaştan çıkamadı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1910",
+            "deger": "Yaklaşık 51,4 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İmparator, 1848–1916",
+            "deger": "Franz Joseph",
+            "not": "Yerine I. Karl geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü, 1905",
+            "deger": "621.538 km²",
+            "not": "Bosna-Hersek hariç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkentler",
+            "deger": "Viyana ve Budapeşte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1867",
+            "metin": "Avusturya ile Macaristan uzlaştı, ikili monarşi kuruldu"
+          },
+          {
+            "tarih": "1878",
+            "metin": "Bosna-Hersek işgal edildi"
+          },
+          {
+            "tarih": "1907",
+            "metin": "Avusturya yarısında erkeklere genel oy hakkı verildi"
+          },
+          {
+            "tarih": "1908",
+            "metin": "Bosna-Hersek ilhak edildi, büyük bir kriz çıktı"
+          },
+          {
+            "tarih": "28 Haziran 1914",
+            "metin": "Franz Ferdinand Saraybosna’da öldürüldü"
+          },
+          {
+            "tarih": "28 Temmuz 1914",
+            "metin": "Sırbistan’a savaş açıldı"
+          },
+          {
+            "tarih": "1915",
+            "metin": "İtalya karşı tarafta savaşa girdi"
+          },
+          {
+            "tarih": "1916",
+            "metin": "Franz Joseph öldü"
+          },
+          {
+            "tarih": "Ekim 1918",
+            "metin": "Çekler, Slovaklar ve Güney Slavlar ayrıldı, devlet dağıldı"
+          },
+          {
+            "tarih": "1919–1920",
+            "metin": "Saint-Germain ve Trianon antlaşmaları yeni sınırları çizdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İki yarının ayrı meclisi, başbakanı ve yasaları vardı. Dışişleri, savaş ve ortak maliye bakanlıkları birlikte yürütülürdü. Kimin ne kadar ödeyeceği on yılda bir yeniden pazarlık edilirdi.",
+          "Avusturya meclisinde partiler dil kavgaları yüzünden sık sık çalışamaz hâle geliyordu. Macaristan’da ise oy hakkı dardı ve yönetim Macarca’yı yaymaya çalışıyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator ve kral",
+            "not": "Orduyu ve dış siyaseti yönetir"
+          },
+          {
+            "ad": "İki hükümet",
+            "deger": "Viyana ve Budapeşte",
+            "not": "İç işlerinde birbirinden bağımsızdır"
+          },
+          {
+            "ad": "Ortak bakanlıklar",
+            "deger": "Dışişleri, savaş, maliye",
+            "not": "İki yarıyı birbirine bağlar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yıkılmaya mahkûm muydu?",
+            "deger": "“Halklar hapishanesi” mi, işleyen bir birlik mi?",
+            "not": "Eski görüş milliyetçiliğin devleti kaçınılmaz biçimde yıktığını söyler. Yeni araştırmalar birçok insanın imparatorluğa bağlı olduğunu ve asıl darbeyi savaşın vurduğunu vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk büyük bir ortak pazardı. Bohemya’nın fabrikaları makine ve cam, Macaristan’ın ovaları buğday, Galiçya petrol üretiyordu. Budapeşte’nin değirmenleri dünyanın en büyükleri arasındaydı.",
+          "Zenginlik eşit dağılmamıştı. Galiçya ve Dalmaçya’dan yüz binlerce insan Amerika’ya göç etti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ortak giderler, 1867",
+            "deger": "%70 Avusturya, %30 Macaristan",
+            "not": "Macaristan’ın payı 1907’de %36,4’e çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seferberlik",
+            "deger": "Savaş boyunca yaklaşık 7,8 milyon asker",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bir kasabada Almanca, Çekçe ve Yidiş, bir başkasında Rumence ve Macarca duyulabilirdi. Birçok insan iki üç dil konuşuyor, kendini tek bir millete ait saymıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Diller, 1910",
+            "deger": "Almanca %23, Macarca %20, Çekçe %13, Sırpça-Hırvatça %11, Lehçe %10",
+            "not": "İki yarıda sorular farklıydı, sayılar tam karşılaştırılamaz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Dinler, 1910",
+            "deger": "Katolik %76,6, Protestan %8,9, Ortodoks %8,7",
+            "not": "Yahudiler %4,4, Müslümanlar %1,3",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okuryazarlık, 1910",
+            "deger": "Almanca konuşanlarda %71, Rutenlerde %22",
+            "not": "Bölgeler arasında büyük fark vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Viyana kahvehanelerinde tek bir kahveyle saatlerce oturulur, dünyanın gazeteleri okunurdu. Yazarlar, doktorlar ve devrimciler aynı masaları kullandı. Pazar günü Prater’deki dönme dolaba binmek büyük eğlenceydi.",
+          "Savaşta bu şehirler aç kaldı. Viyana’da ekmek karneye bağlandı, insanlar yiyecek bulmak için köylere yürüdü."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Topraklar Alplerden Karpatlara, Bohemya’dan Adriyatik kıyısına uzanıyordu. Tuna Nehri iki başkenti birbirine bağlıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Avusturya yarısı",
+            "deger": "Bohemya, Moravya, Galiçya, Slovenya, Dalmaçya ve ötekiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Macaristan yarısı",
+            "deger": "Slovakya, Transilvanya, Voyvodina ve Hırvatistan",
+            "not": "Hırvatistan’ın sınırlı özerkliği vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bugün",
+            "deger": "On bir dolayında ülkenin toprağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Austria-Hungary",
+      "not": "Uzlaşma, nüfus, meclisler ve dağılma",
+      "adres": "https://en.wikipedia.org/wiki/Austria-Hungary",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Ethnic and religious composition of Austria-Hungary",
+      "not": "1910 dil oranları",
+      "adres": "https://en.wikipedia.org/wiki/Ethnic_and_religious_composition_of_Austria-Hungary",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kahvehane hayatı, göç, sanayi bölgeleri ve savaşta açlık tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

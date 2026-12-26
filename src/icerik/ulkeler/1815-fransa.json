@@ -1,0 +1,264 @@
+{
+  "yil": 1815,
+  "ad": "Fransa",
+  "altBaslik": "Napolyon’dan krallığa dönüş, 1814–1830",
+  "konum": [2.5, 46.8],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa 1815’te bir yıl içinde üç kez yönetim değiştirdi. Mart ayında sürgünden kaçan Napolyon Paris’e girdi, kral kaçtı. Haziranda Waterloo’da yenilen Napolyon ikinci kez tahtı bıraktı ve XVIII. Louis yabancı orduların ardından geri döndü.",
+          "Ülke yirmi beş yılda devrim, terör, cumhuriyet, imparatorluk ve büyük savaşlar yaşadı. Yüz binlerce genç geri gelmedi. Artık Avrupa’nın hâkimi değil, işgal altındaki yenik bir devlet.",
+          "Ama eski düzene tam dönüş de olmadı. Yasa önünde eşitlik, devrimde satılan toprakların yeni sahipleri ve Napolyon’un yasaları yerinde kaldı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1815 sonrası",
+            "deger": "Yaklaşık 32 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral, 1814–1824",
+            "deger": "XVIII. Louis",
+            "not": "Mart–temmuz 1815’te ülke dışındaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaş tazminatı",
+            "deger": "700 milyon frank",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "not": "1817’de 714 bin kişi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1799",
+            "metin": "Napolyon Bonapart darbeyle yönetime geldi"
+          },
+          {
+            "tarih": "1804",
+            "metin": "Medeni Kanun çıktı, Napolyon imparator oldu"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Rusya seferi felaketle bitti"
+          },
+          {
+            "tarih": "Nisan 1814",
+            "metin": "Napolyon tahtı bıraktı, Elba’ya gönderildi"
+          },
+          {
+            "tarih": "20 Mart 1815",
+            "metin": "Napolyon Paris’e döndü, Yüz Gün başladı"
+          },
+          {
+            "tarih": "18 Haziran 1815",
+            "metin": "Waterloo’da yenildi"
+          },
+          {
+            "tarih": "Kasım 1815",
+            "metin": "İkinci Paris Antlaşması sınırları küçülttü"
+          },
+          {
+            "tarih": "1818",
+            "metin": "Yabancı askerler ülkeden çekildi"
+          },
+          {
+            "tarih": "1821",
+            "metin": "Napolyon, Saint Helena Adası’nda öldü"
+          },
+          {
+            "tarih": "Temmuz 1830",
+            "metin": "Üç günlük devrim X. Charles’ı tahttan indirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral 1814’te “Şart” denen bir anayasa vermişti. İki meclis kuruldu, basın ve inanç özgürlüğü tanındı. Ama oy hakkı yalnızca yılda en az 300 frank vergi ödeyenlerindi, bu da halkın yaklaşık %1’iydi.",
+          "Dönüşün ardından Napolyon yanlılarına karşı “Beyaz Terör” yaşandı. Yaklaşık 200–300 kişi öldürüldü, on binlerce memur işinden çıkarıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kral",
+            "not": "Bakanları seçer, yasa önerir"
+          },
+          {
+            "ad": "Meclisler",
+            "deger": "Pairler ve Mebuslar",
+            "not": "İlkini kral atar, ikincisini zengin azınlık seçer"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Valiler",
+            "not": "Napolyon’un kurduğu merkezî düzen sürer"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Napolyon",
+            "deger": "Reformcu mu, diktatör mü?",
+            "not": "Yasaları birleştirdi, okullar kurdu, Yahudilere eşitlik tanıdı. Öte yandan köleliği geri getirdi, basını susturdu ve kadınların haklarını kısıtladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Barış gelince tarım ve ticaret toparlandı. 1815–1825 arasında bütçe her yıl fazla verdi. Yine de tazminatın ve işgal ordusunun masrafı ağırdı.",
+          "Sanayi Britanya’dan yavaş ilerliyordu. Halkın çoğu köydeydi. Devrim sırasında toprak alan küçük çiftçiler bu toprağı yitirmekten korkuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "İşgal",
+            "deger": "Yaklaşık 1,2 milyon yabancı asker",
+            "not": "1815’te ülkeye girenler. Kalan kuvvet daha küçüktü ve 1818’de çekildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Bütçe, 1815–1825",
+            "deger": "Her yıl fazla verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kötü hasat",
+            "deger": "1816–1817 ve 1827–1830",
+            "not": "Ekmek fiyatı ayaklanmalara yol açtı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devrim soyluların yasal ayrıcalığını kaldırmıştı. Şimdi önemli olan servetti. Sürgünden dönen soylular, zenginleşen iş adamları ve eski subaylar aynı şehirde birbirine kuşkuyla bakıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Katoliklik yeniden devletin diniydi",
+            "not": "Yaklaşık 680 bin Protestan ve 60 bin Yahudi vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Medeni Kanun kocaya boyun eğmeyi istiyordu",
+            "not": "Boşanma 1816’da yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Sömürgelerde sürüyordu",
+            "not": "1794’te kaldırılmış, 1802’de geri getirilmişti. Kesin olarak 1848’de kalktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Paris’te lokanta ve kahvelerin sayısı artıyordu. Devrimden sonra işsiz kalan saray aşçıları bu lokantaların gelişmesinde rol oynadı. Köylü ise ekmek, çorba ve patatesle doyuyordu.",
+          "Yarım maaşla evine gönderilen eski askerler kahvelerde Napolyon’u anlatıyor, bu sohbetleri polis dinliyordu. Yenilgi yıllar içinde bir efsaneye dönüştü."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Sınırlar yaklaşık 1790’daki hâline çekildi. Fransa, Napolyon’un aldığı Belçika, Ren boyu ve İtalya’yı yitirdi."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey ve doğu",
+            "deger": "1818’e kadar yabancı işgali altında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Denizaşırı topraklar",
+            "deger": "Martinik, Guadeloupe, Réunion ve Senegal kıyıları",
+            "not": "Haiti 1804’te bağımsız olmuştu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Bourbon Restoration in France",
+      "not": "Anayasa, seçmenler, işgal, tazminat ve ekonomi",
+      "adres": "https://en.wikipedia.org/wiki/Bourbon_Restoration_in_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Napoleon",
+      "not": "Reformlar, kölelik ve Yüz Gün",
+      "adres": "https://en.wikipedia.org/wiki/Napoleon",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Lokantalar, 1816 boşanma yasası ve eski askerlerin hayatı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
