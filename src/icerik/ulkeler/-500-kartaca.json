@@ -1,0 +1,250 @@
+{
+  "yil": -500,
+  "ad": "Kartaca",
+  "altBaslik": "Batı Akdeniz’in deniz gücü, MÖ 814–146",
+  "konum": [9.5, 35.8],
+  "baskent": {
+    "ad": "Kartaca",
+    "konum": [10.32, 36.85]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kartaca, bugünkü Tunus kıyısında Fenikeli denizcilerin kurduğu bir şehirdi. Adı “yeni şehir” anlamına gelir. MÖ 500’e gelindiğinde Batı Akdeniz’in en güçlü ticaret merkezi olmuştu.",
+          "Gemileri Sardinya, Sicilya, İspanya ve Kuzey Afrika kıyıları arasında işliyordu. Kartaca, geleneğe göre MÖ 509’da henüz küçük bir şehir olan Roma ile ticaret bölgelerini paylaşan bir antlaşma yaptı.",
+          "Kartacalıların kendi yazdıklarından çok azı kaldı. Onları çoğunlukla düşmanları olan Yunan ve Romalı yazarlardan tanıyoruz. Bu yüzden anlatılanlara dikkatle bakmak gerekir."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kuruluş",
+            "deger": "MÖ 814 dolayı",
+            "not": "Kesin tarihi bilinmiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Şehrin nüfusu, MÖ 3. yüzyıl",
+            "deger": "Yaklaşık 250 bin",
+            "not": "MÖ 500’de çok daha küçüktü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Roma ile ilk antlaşma",
+            "deger": "MÖ 509",
+            "not": "Bazı araştırmacılar daha geç bir tarih önerir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yıkılışı",
+            "deger": "MÖ 146",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 814 dolayı",
+            "metin": "Surlu göçmenler şehri kurdu"
+          },
+          {
+            "tarih": "MÖ 6. yüzyıl",
+            "metin": "Krallıktan zenginlerin yönettiği bir cumhuriyete geçildi"
+          },
+          {
+            "tarih": "MÖ 509",
+            "metin": "Roma ile ilk antlaşma"
+          },
+          {
+            "tarih": "MÖ 480",
+            "metin": "Himera’da Sicilyalı Yunanlara yenildi"
+          },
+          {
+            "tarih": "MÖ 264–241",
+            "metin": "Roma ile Birinci Pön Savaşı"
+          },
+          {
+            "tarih": "MÖ 218",
+            "metin": "Hannibal Alpleri aştı"
+          },
+          {
+            "tarih": "MÖ 202",
+            "metin": "Zama yenilgisi"
+          },
+          {
+            "tarih": "MÖ 146",
+            "metin": "Roma şehri yıktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehri her yıl seçilen iki sufet yönetiyordu. Asıl ağırlık zengin ailelerin kurulundaydı. Komutanlar ayrı seçilir, yenilirlerse mahkemede hesap verirdi. Aristoteles bu düzeni övdüğü birkaç yönetim arasında sayar.",
+          "Orduda çoğunlukla paralı askerler ve bağlı halklar savaşırdı. Donanma ise şehrin gururuydu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yöneticiler",
+            "deger": "İki sufet",
+            "not": "Her yıl seçilir, yargı ve yürütmeye bakar"
+          },
+          {
+            "ad": "Kurul",
+            "deger": "Zengin aileler",
+            "not": "Siyasetin çoğuna karar verir"
+          },
+          {
+            "ad": "Denetim",
+            "deger": "104 kişilik mahkeme",
+            "not": "Komutanları ve görevlileri yargılar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Çocuk kurbanı",
+            "deger": "Gerçek mi, düşman propagandası mı?",
+            "not": "Yunan ve Romalı yazarlar anlatır. Tofet denen mezarlıklardaki yanmış çocuk kemiklerini bazıları kurban, bazıları doğal ölen bebekler olarak yorumlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kartaca uzak yerler arasında aracılık yaparak zenginleşti. İspanya’nın gümüşü, Britanya yönünden gelen kalay ve Afrika’nın fildişi onun limanından geçiyordu.",
+          "Çevredeki verimli toprakta zeytin, üzüm ve tahıl yetişirdi. Mago adlı bir Kartacalının tarım kitabı öyle değerliydi ki Roma şehri yıktığında bu kitabı saklayıp çevirtti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Mallar",
+            "deger": "Takı, fildişi, çömlek, şarap ve yiyecek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Limanlar",
+            "deger": "Ticaret ve savaş gemileri için ayrı havuzlar",
+            "not": "Ünlü yuvarlak liman daha sonraki yüzyıllarda yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirde Fenike kökenli aileler, Libyalılar, Yunanlar ve köleler birlikte yaşardı. Evlilik ve ticaret bu grupları karıştırdı, ortaya Pön denen kendine özgü bir kültür çıktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Fenikece’nin bir kolu olan Pönce",
+            "not": "Sesli harf yazmayan bir alfabe",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Baal Hammon ve Tanit",
+            "not": "Sonradan Demeter gibi Yunan tanrıçaları da benimsendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köleler",
+            "deger": "Evlerde, tarlalarda ve atölyelerde çalıştırılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler avluluydu ve suyu sarnıçlarda biriktirilirdi. Sofrada ekmek, balık, zeytin, nar ve şarap bulunurdu. Roma’da nara “Pön elması” denirdi.",
+          "Limanda birkaç dil birden duyulurdu. Denizciler yolculuktan önce tanrılara adak sunar, dönünce taşa kısa bir teşekkür yazdırırdı. Bu taşlardan binlercesi günümüze ulaştı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Haritadaki alan bir kıyı ağıdır. İç bölgelerin çoğu yerli Afrika halklarının elindeydi."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey Afrika kıyısı",
+            "deger": "Bugünkü Tunus ve çevresi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Adalar",
+            "deger": "Batı Sicilya, Sardinya ve Balearlar",
+            "not": "Denetimin derecesi yere göre değişirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İspanya kıyısı",
+            "deger": "Fenike kökenli limanlar",
+            "not": "Geniş topraklar ancak MÖ 3. yüzyılda alındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ancient Carthage",
+      "not": "Kuruluş, yönetim, ticaret, Himera, nüfus ve yıkılış",
+      "adres": "https://en.wikipedia.org/wiki/Ancient_Carthage",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Çocuk kurbanı tartışması, din, evler, sofra ve adak taşları tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

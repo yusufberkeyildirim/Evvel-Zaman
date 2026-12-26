@@ -1,0 +1,277 @@
+{
+  "yil": 1300,
+  "ad": "Anadolu Selçuklu Devleti",
+  "altBaslik": "Moğol gölgesindeki son yıllar, 1243–1308",
+  "konum": [34, 38.8],
+  "baskent": {
+    "ad": "Konya",
+    "konum": [32.49, 37.87]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Anadolu Selçuklu Devleti 1300’de artık yalnızca adıyla güçlüydü. 1243’te Kösedağ’da Moğollara yenildiğinden beri İran’daki İlhanlılara bağlıydı. Sultanları onlar tahta çıkarıyor ya da indiriyordu.",
+          "Oysa yarım yüzyıl önce Konya, Anadolu’nun parlak bir başkentiydi. Kervansarayları, medreseleri ve limanları olan bu devlet Türklerin, Rumların, Ermenilerin ve Farsça yazan şairlerin birlikte yaşadığı bir ülkeydi.",
+          "Merkez zayıfladıkça sınır boylarında beylikler doğdu. Bunlardan biri Söğüt çevresinde Osman Bey’in yönettiği küçük bir beylikti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Süre",
+            "deger": "1077–1308",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sultan, 1298–1302",
+            "deger": "III. Alâeddin Keykubad",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kösedağ yenilgisi",
+            "deger": "1243",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Konya",
+            "not": "Son sultan daha çok Kayseri’de oturdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1071",
+            "metin": "Malazgirt Savaşı"
+          },
+          {
+            "tarih": "1077",
+            "metin": "Süleyman Şah Anadolu’da devleti kurdu"
+          },
+          {
+            "tarih": "1097",
+            "metin": "Haçlılar İznik’i aldı, merkez Konya’ya taşındı"
+          },
+          {
+            "tarih": "1176",
+            "metin": "Miryokefalon’da Bizans yenildi"
+          },
+          {
+            "tarih": "1229",
+            "metin": "Konya–Aksaray yolundaki Sultan Hanı yapıldı"
+          },
+          {
+            "tarih": "1240",
+            "metin": "Babaîler ayaklandı"
+          },
+          {
+            "tarih": "1243",
+            "metin": "Kösedağ’da Moğollara yenilgi"
+          },
+          {
+            "tarih": "1273",
+            "metin": "Mevlânâ Konya’da öldü"
+          },
+          {
+            "tarih": "1277",
+            "metin": "Karamanoğlu Mehmed Bey Konya’ya girdi"
+          },
+          {
+            "tarih": "1300 dolayı",
+            "metin": "Osman Bey ve öteki beyler bağımsız davranmaya başladı"
+          },
+          {
+            "tarih": "1308",
+            "metin": "Son sultan II. Mesud öldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kâğıt üzerinde sultan, divan ve valiler vardı. Gerçekte vergi ve taht konusunda son söz Moğol yöneticilerindeydi. Bir ara iki, hatta üç kardeş sultan ülkeyi birlikte yönetti.",
+          "Uçlardaki Türkmen beyleri ise ordularıyla kendi topraklarını genişletti. Karamanoğulları, Germiyanoğulları ve Osmanoğulları bu boşlukta yükseldi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Üst güç",
+            "deger": "İlhanlılar",
+            "not": "Sultanı atar, ağır vergi alır"
+          },
+          {
+            "ad": "Hükümdar",
+            "deger": "Selçuklu sultanı",
+            "not": "Yetkisi giderek törensel olur"
+          },
+          {
+            "ad": "Uçlar",
+            "deger": "Türkmen beyleri",
+            "not": "Askerleri ve toprağı kendilerine bağlıdır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yıkılış nedeni",
+            "deger": "Moğollar mı, iç sorunlar mı?",
+            "not": "Babaîler ayaklanması ve taht kavgaları Kösedağ’dan önce de devleti yormuştu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Osmanlı’nın doğuşu",
+            "deger": "1299 tarihi geleneksel bir kabuldür",
+            "not": "Osman Bey’in ilk yıllarına ait çağdaş belge çok az",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Anadolu, İran ile Karadeniz ve Akdeniz limanları arasında bir köprüydü. Kervanlar yaklaşık bir günlük aralıklarla kurulan hanlarda konaklardı. Alanya ve Sinop limanları dış ticarete açılıyordu.",
+          "Moğol döneminde ticaret bütünüyle durmadı. Ama ağır vergiler ve artan güvensizlik köylüyü ve hazineyi zorladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kervansaraylar",
+            "deger": "Yaklaşık yüz tane yapıldı",
+            "not": "Yolcu birkaç gün parasız kalabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ticaret ortakları",
+            "deger": "Cenevizliler ve Venedikliler",
+            "not": "Kürk, kumaş, şap ve köle ticareti yapılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ahiler",
+            "deger": "Esnaf ve gençlerin dayanışma birlikleri",
+            "not": "Şehirlerde konuk ağırlar, düzeni korumaya yardım ederlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kaynaklara göre halk arasında Ortodoks Hristiyanlar çok kalabalıktı. Türkleşme ve Müslümanlaşma yüzyıllar sürdü. Sarayda Farsça, medresede Arapça, orduda Türkçe, birçok köy ve şehirde Rumca ya da Ermenice konuşuluyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Tasavvuf",
+            "deger": "Mevlânâ, Hacı Bektaş ve Yunus Emre",
+            "not": "Yunus Emre’nin Türkçe şiirleri bu çağın sonunda yazıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göçebeler",
+            "deger": "Yazın yaylada, kışın ovada",
+            "not": "Halı, kilim, peynir ve at yetiştiriciliği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Gevher Nesibe gibi hanedan kadınları hayır eserleri yaptırdı",
+            "not": "Kayseri’deki şifahane 1206 tarihlidir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde tandır ekmeği, bulgur, yoğurt ve kuru meyve yenirdi. Hanın avlusunda develer dinlenir, tüccarlar haber ve mal değiştirirdi. Kışın kar yolları kapatınca yolcu haftalarca beklerdi.",
+          "Şehirde hamam, cami ve çarşı yan yanaydı. Akşamları tekkelerde ney ve şiir dinlenir, Nasreddin Hoca’ya bağlanan fıkraların ilk örnekleri bu dünyada anlatılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bozkır, dağ ve kıyı aynı ülkede buluşuyordu. Haritadaki sınır 1300 için yaklaşıktır, çünkü beylikler çoktan kendi başına davranıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Orta Anadolu",
+            "deger": "Konya, Kayseri, Sivas ve Aksaray",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Limanlar",
+            "deger": "Alanya, Antalya ve Sinop",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı ucu",
+            "deger": "Söğüt, Kütahya ve çevresi",
+            "not": "Bizans sınırındaki beylikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Sultanate of Rum",
+      "not": "Kuruluş, sultanlar, diller, kervansaraylar ve son",
+      "adres": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Babaîler, Ahiler, Yunus Emre, Karamanoğlu Mehmed Bey, Gevher Nesibe, beylikler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

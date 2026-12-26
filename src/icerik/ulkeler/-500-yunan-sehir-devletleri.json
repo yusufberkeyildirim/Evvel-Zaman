@@ -1,0 +1,288 @@
+{
+  "yil": -500,
+  "ad": "Yunan şehir devletleri",
+  "altBaslik": "Pers savaşlarının eşiğinde, MÖ 750–479",
+  "konum": [22.8, 38.5],
+  "baskent": {
+    "ad": "Atina",
+    "konum": [23.73, 37.98]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MÖ 500’de Yunanistan adlı tek bir devlet yoktu. Ege’nin iki yakasında, adalarda, Sicilya’da ve Karadeniz kıyısında yüzlerce bağımsız şehir vardı. Yunanlar ortak dil, tanrı ve destanlarla birbirini tanır, sık sık da savaşırdı.",
+          "Bu şehirler farklı yönetim biçimleri denedi. Atina’da Kleisthenes’in MÖ 508’de başlattığı düzenlemeler yurttaşların yönetime katıldığı bir demokrasinin temelini attı. Sparta ise iki kralı olan, savaş için örgütlenmiş bir azınlık yönetimiydi.",
+          "Doğuda dev Pers İmparatorluğu Batı Anadolu’daki Yunan şehirlerini yönetiyordu. Bu şehirlerin MÖ 499’daki ayaklanması iki dünyayı yirmi yıllık bir savaşa sürükledi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şehir sayısı",
+            "deger": "Yüzlerce bağımsız şehir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yunan dünyasının nüfusu, MÖ 400",
+            "deger": "7,5–10 milyona kadar",
+            "not": "Sicilya, Anadolu ve Karadeniz kıyıları dahil, çok yaklaşık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Atina’da yurttaş erkekler, MÖ 5. yüzyıl",
+            "deger": "Yaklaşık 30 bin",
+            "not": "Toplam nüfus yaklaşık 250 bin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ortak başkent",
+            "deger": "Yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 750–500",
+            "metin": "Göçlerle Akdeniz ve Karadeniz’de yeni şehirler kuruldu"
+          },
+          {
+            "tarih": "MÖ 550 dolayı",
+            "metin": "Sparta çevresinde Peloponez Birliği oluştu"
+          },
+          {
+            "tarih": "MÖ 508",
+            "metin": "Kleisthenes Atina’nın düzenini değiştirdi"
+          },
+          {
+            "tarih": "MÖ 499",
+            "metin": "İyonya şehirleri Perslere karşı ayaklandı"
+          },
+          {
+            "tarih": "MÖ 494",
+            "metin": "Ayaklanma bastırıldı, Milet yıkıldı"
+          },
+          {
+            "tarih": "MÖ 490",
+            "metin": "Atina ve Plataia Maraton’da Persleri yendi"
+          },
+          {
+            "tarih": "MÖ 480",
+            "metin": "Thermopylai ve Salamis, Atina yakıldı"
+          },
+          {
+            "tarih": "MÖ 479",
+            "metin": "Plataia’da Pers ordusu yenildi"
+          },
+          {
+            "tarih": "MÖ 478",
+            "metin": "Atina önderliğinde Delos Birliği kuruldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Atina’da halk on yeni kabileye ayrıldı. Her kabileden kurayla seçilen elli kişi günlük işlere bakan kurulu oluşturdu. Yasalara ise bütün yurttaşların katılabildiği mecliste karar verildi.",
+          "Bu demokrasi kadınları, köleleri ve yabancıları dışarıda bırakıyordu. Yine de sıradan erkeklerin doğrudan karar vermesi o çağ için çok alışılmadık bir düzendi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Atina",
+            "deger": "Meclis ve kurayla seçilen kurul",
+            "not": "Komutanlar ise oyla seçilir"
+          },
+          {
+            "ad": "Sparta",
+            "deger": "İki kral, 28 yaşlı ve beş ephor",
+            "not": "Birbirlerini dengelerler"
+          },
+          {
+            "ad": "Öteki şehirler",
+            "deger": "Soylu aileler ya da tiranlar",
+            "not": "Her şehrin düzeni kendine özgüdür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Atina demokrasisi",
+            "deger": "Halk yönetimi mi, dar bir ayrıcalık mı?",
+            "not": "Katılım yurttaş erkekler için genişti. Nüfusun büyük bölümünün ise söz hakkı yoktu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Atina’daki kölelerin oranı",
+            "deger": "Tahminler çok farklı",
+            "not": "Bazı kaynaklar %40’tan %80’e uzanan oranlar verir, araştırmacılar anlaşmış değil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dağlık toprak az tahıl veriyor, zeytin ve üzüm ise iyi yetişiyordu. Şehirler zeytinyağı, şarap ve boyalı çömlek satıyor, karşılığında tahıl, kereste ve maden alıyordu.",
+          "Gümüş para ticareti kolaylaştırdı. Atina’nın Laurion madenlerinde köleler çok ağır koşullarda çalışıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kölelik",
+            "deger": "MÖ 600’e doğru yaygınlaştı",
+            "not": "Tarlada, evde, atölyede ve madende",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sparta’nın toprağı",
+            "deger": "Helotlar işlerdi",
+            "not": "Ürünün yaklaşık yarısını verirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Deniz ticareti",
+            "deger": "Karadeniz’den Marsilya’ya",
+            "not": "Yeni kurulan şehirler ana şehirden bağımsızdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kişinin hayatı doğduğu şehre, cinsiyetine ve özgür olup olmamasına bağlıydı. Yabancı bir tüccar Atina’da zengin olabilir, ama yurttaş olması çok zordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Çocuklar",
+            "deger": "Erkekler yedi yaşında derslere başlardı",
+            "not": "Okuma, yazma, müzik ve spor. Çoğu yerde eğitim özeldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sparta’da eğitim",
+            "deger": "Yedi yaşından sonra devletin elinde",
+            "not": "Ortak yemek, beden eğitimi ve silah",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Atina’da siyasi hakları yoktu",
+            "not": "Sparta’da mülk edinebilir ve spor yapabilirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Helotlar",
+            "deger": "Sparta’da yurttaşlardan çok kalabalık",
+            "not": "Oy hakları yoktu, sık sık ayaklandılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Günün yemeği arpa ekmeği, zeytin, peynir, incir ve sulandırılmış şaraptı. Balık sık yenir, et daha çok kurban törenlerinden sonra paylaşılırdı.",
+          "Agorada alışveriş yapılır, dava ve siyaset konuşulurdu. Dört yılda bir Olimpiya’da yarışmalar düzenlenirdi. Şairlerin dizeleri ezbere okunur, tiyatro ise Atina’da yeni yeni biçimleniyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Dağlar vadileri, deniz adaları birbirinden ayırıyordu. Bu, küçük ve bağımsız şehirlerin yaşamasını kolaylaştırdı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Yunanistan anakarası",
+            "deger": "Atina, Sparta, Korint, Tebai",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İyonya",
+            "deger": "Milet, Efes ve ötekiler",
+            "not": "MÖ 500’de Pers yönetimi altında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı",
+            "deger": "Syrakusai, Tarentum, Massalia",
+            "not": "Sicilya, Güney İtalya ve Fransa kıyısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ancient Greece",
+      "not": "Şehirler, nüfus, eğitim, kölelik ve Pers savaşları",
+      "adres": "https://en.wikipedia.org/wiki/Ancient_Greece",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Classical Athens",
+      "not": "Kleisthenes, kurul ve yurttaşlar",
+      "adres": "https://en.wikipedia.org/wiki/Classical_Athens",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Sparta",
+      "not": "Krallar, helotlar, kadınlar ve eğitim",
+      "adres": "https://en.wikipedia.org/wiki/Sparta",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ticaret malları, Laurion, sofra, Olimpiya ve Milet’in yıkılışı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

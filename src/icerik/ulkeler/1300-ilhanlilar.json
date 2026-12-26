@@ -1,0 +1,273 @@
+{
+  "yil": 1300,
+  "ad": "İlhanlılar",
+  "altBaslik": "İran’ın Moğol hükümdarları, 1256–1335",
+  "konum": [53, 33.5],
+  "baskent": {
+    "ad": "Tebriz",
+    "konum": [46.29, 38.08]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İlhanlılar, Cengiz Han’ın torunu Hülâgû’nun İran’da kurduğu Moğol devletiydi. Hülâgû 1258’de Bağdat’ı aldı ve beş yüz yıllık Abbâsî halifeliğini oradan sildi. Şehirde büyük bir katliam yaşandı.",
+          "1300’de tahtta onun soyundan Gazan Han vardı. 1295’te Müslüman oldu ve Moğol yönetimini yerli halkın düzenine yaklaştırdı. O yılın kışında ordusu Şam’a girdi, ama şehirde kalamadı.",
+          "Yıkımla başlayan bu yönetim zamanla büyük bir kültür merkezine dönüştü. Tebriz’de Çinli, İranlı, Yahudi ve Avrupalı uzmanlar birlikte çalıştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Süre",
+            "deger": "1256–1335",
+            "not": "Bazı kaynaklar başlangıcı 1258 sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Han, 1295–1304",
+            "deger": "Gazan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bağdat’ın düşüşü",
+            "deger": "1258",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tebriz",
+            "not": "Önce Merâga, 1306’dan sonra Sultâniye",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1258",
+            "metin": "Hülâgû Bağdat’ı aldı"
+          },
+          {
+            "tarih": "1260",
+            "metin": "Aynicâlût’ta Memlûklere yenilgi"
+          },
+          {
+            "tarih": "1294",
+            "metin": "Kâğıt para denemesi başarısız oldu"
+          },
+          {
+            "tarih": "1295",
+            "metin": "Gazan Müslüman oldu ve tahta çıktı"
+          },
+          {
+            "tarih": "Aralık 1299",
+            "metin": "Memlûkler Humus yakınında yenildi"
+          },
+          {
+            "tarih": "Ocak 1300",
+            "metin": "Moğollar Şam’a girdi"
+          },
+          {
+            "tarih": "1303",
+            "metin": "Merc-i Suffer’de Memlûkler kazandı"
+          },
+          {
+            "tarih": "1307",
+            "metin": "Reşîdüddin’in dünya tarihi sunuldu"
+          },
+          {
+            "tarih": "1335",
+            "metin": "Ebû Said öldü, devlet parçalandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Moğol komutanlar orduya, İranlı vezirler maliye ve yazışmaya bakıyordu. Saray mevsime göre çadırlarla yer değiştiriyordu. Cengiz yasası ile İslam hukuku bir süre yan yana yürüdü.",
+          "Gazan vergi, ölçü ve parayı düzene soktu, posta yolunu yeniledi. Reformların ne kadarının taşrada uygulandığı ise kesin değil."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İlhan",
+            "not": "Başlangıçta Çin’deki büyük hana saygı gösterir"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Moğol ve Türk komutanlar",
+            "not": "Otlak ve gelirlerle geçinir"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "İranlı vezirler",
+            "not": "Reşîdüddin en ünlüsüdür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Moğolların etkisi",
+            "deger": "Yıkım mı, yeni bağlar mı?",
+            "not": "Şehirler ve sulama ağır zarar gördü, sayısız insan öldürüldü. Sonraki kuşaklarda ise ticaret, bilim ve sanat kıtalar arasında daha kolay dolaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Gazan’ın Müslüman olması",
+            "deger": "İnanç mı, siyaset mi?",
+            "not": "Taht için desteğe ihtiyacı vardı. İkisini birlikte düşünenler çoğunlukta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İlk yıllarda köylüden tekrar tekrar vergi alınıyor, birçok köy boşalıyordu. Gazan vergi miktarını yazılı hâle getirerek bunu durdurmaya çalıştı.",
+          "Tebriz, Çin ile Akdeniz arasındaki en işlek pazarlardandı. Venedikli ve Cenevizli tüccarlar burada oturuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ortak para",
+            "deger": "Gazan ülke çapında tek düzen altın ve gümüş para bastırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ölçü ve tartı",
+            "deger": "Ülke çapında birleştirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kâğıt para, 1294",
+            "deger": "Çin örneğiyle denendi",
+            "not": "Tüccarlar kabul etmedi ve kısa sürede bırakıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Moğol, Türk, İranlı, Arap, Ermeni ve Gürcü topluluklar aynı devlette yaşadı. İlk ilhanlar Budizme ya da Hristiyanlığa yakındı. Gazan’dan sonra devletin dini İslam oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Gazan ve dinler",
+            "deger": "Kilise ve sinagoglara saldıranları cezalandırdı",
+            "not": "Tahta çıktığı ilk aylarda ise Buda tapınakları yıkılmış, kiliseler saldırıya uğramıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Merâga gözlemevi",
+            "not": "Nasîrüddin Tûsî’nin gökbilim çalışmaları burada yürüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Moğol hatunlarının kendi gelirleri ve çadırları vardı",
+            "not": "Siyasette söz sahibi olabilirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Göçebe soylular at eti ve kımızı bırakmadı, ama İran pilavı ve şerbetini de sofralarına aldı. Şehirde pazar, hamam ve bahçe gündelik hayatın merkeziydi.",
+          "Tebriz’in atölyelerinde Çin bulutları ve ejderhaları İran resmine karıştı. Reşîdüddin’in kurduğu mahallede kitap yazdıran, kâğıt yapan ve hasta bakan yüzlerce kişi çalışıyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet Anadolu’dan bugünkü Afganistan’a uzanıyordu. Kuzeyde Altın Orda, batıda Memlûkler, doğuda Çağatay Hanlığı ile çekişiyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Azerbaycan",
+            "deger": "Yazlık otlaklar ve Tebriz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İran ve Irak",
+            "deger": "Tarım ve büyük şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Anadolu ve Gürcistan",
+            "deger": "Bağlı krallıklar ve sultanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ilkhanate",
+      "not": "Hülâgû, başkentler, vezirler, kâğıt para ve son",
+      "adres": "https://en.wikipedia.org/wiki/Ilkhanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Ghazan",
+      "not": "Din, reformlar, para ve Suriye seferleri",
+      "adres": "https://en.wikipedia.org/wiki/Ghazan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Bağdat katliamı, Merâga, 1295’te tapınakların yıkılması, hatunlar, sofra ve resim tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

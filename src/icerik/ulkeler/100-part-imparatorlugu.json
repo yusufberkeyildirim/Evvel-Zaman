@@ -1,0 +1,253 @@
+{
+  "yil": 100,
+  "ad": "Part İmparatorluğu",
+  "altBaslik": "Roma ile Çin arasındaki büyük güç, MÖ 247–MS 224",
+  "konum": [52, 33.5],
+  "baskent": {
+    "ad": "Ktesiphon",
+    "konum": [44.58, 33.09]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MS 100’de Fırat’ın doğusunda Roma’nın yenemediği bir güç vardı. Partlar bugünkü İran ve Irak’ı yönetiyor, Çin’den gelen ipeğin yolu üzerinde duruyordu.",
+          "Orduları atlı okçularıyla ünlüydü. MÖ 53’te Karrhai’de, bugünkü Harran yakınında, Romalı komutan Crassus’un ordusunu yok ettiler.",
+          "Bu yıllarda tahtta II. Pakoros vardı. Ama kralın gücü sınırlıydı, büyük aileler ve bağlı krallar kendi bölgelerinde rahatça davranıyordu. On beş yıl sonra Roma imparatoru Traianus bu bölünmeden yararlanıp başkente girecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Süre",
+            "deger": "MÖ 247–MS 224",
+            "not": "Yaklaşık 470 yıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kral, 100 dolayı",
+            "deger": "II. Pakoros",
+            "not": "Bu yıllarda tahtta hak iddia edenler de vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kaydedilen en büyük ordu",
+            "deger": "Yaklaşık 50 bin kişi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yönetim merkezi",
+            "deger": "Ktesiphon",
+            "not": "Bugünkü Bağdat’ın güneyinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 247",
+            "metin": "Arsakes hanedanı kuruldu"
+          },
+          {
+            "tarih": "MÖ 53",
+            "metin": "Karrhai’de Roma ordusu yenildi"
+          },
+          {
+            "tarih": "87",
+            "metin": "Pakoros, Çin sarayına aslan ve ceylan gönderdi"
+          },
+          {
+            "tarih": "97",
+            "metin": "Çinli elçi Gan Ying Basra Körfezi’ne ulaştı"
+          },
+          {
+            "tarih": "114",
+            "metin": "Traianus Ermenistan’ı aldı"
+          },
+          {
+            "tarih": "115–116",
+            "metin": "Romalılar Ktesiphon’a ve Susa’ya girdi"
+          },
+          {
+            "tarih": "117",
+            "metin": "Roma çekildi"
+          },
+          {
+            "tarih": "224",
+            "metin": "I. Ardeşir son Part kralını yendi, Sâsânî devri başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hükümdar “kralların kralı” unvanını taşıyordu. Bu unvan gerçeği de anlatıyordu, çünkü altında yarı bağımsız birçok kral vardı. Büyük aileler tahta kimin geçeceğini etkiler, istemedikleri kralı indirebilirdi.",
+          "Bu gevşek düzen iç savaş doğuruyordu. Öte yandan bir başkent düştüğünde devletin tamamının yıkılmasını da önlüyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kralların kralı",
+            "not": "Arsakes soyundan gelir"
+          },
+          {
+            "ad": "Büyük aileler",
+            "deger": "Suren, Karen ve ötekiler",
+            "not": "Atlı askerin çoğunu sağlar"
+          },
+          {
+            "ad": "Bağlı krallar",
+            "deger": "Yarı bağımsız yönetimler",
+            "not": "Vergi ve asker verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Zayıf bir devlet miydi?",
+            "deger": "Dağınık mı, esnek mi?",
+            "not": "Kaynakların çoğu Romalıdır ve Partları küçümser. Yeni araştırmalar gevşek yapının uzun ömrün nedenlerinden olabileceğini söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Partlar, Çin ile Roma arasındaki ipek ticaretinden vergi alıyordu. Kervanları çoğunlukla Soğdlu ve başka yerli tüccarlar taşıyordu. İpeğin yanında baharat, demir ve deri de el değiştirirdi.",
+          "Zenginliğin asıl temeli ise Mezopotamya’nın sulanan tarlalarıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Gümüş drahmi",
+            "not": "Üzerinde uzun süre Yunanca yazı kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gan Ying’in yolculuğu, 97",
+            "deger": "Körfez’den geri döndü",
+            "not": "Yerliler ona Roma’ya deniz yolunun çok uzun olduğunu söyledi. Ticaretteki aracılıklarını korumak istemiş olabilirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede Persler, Partlar, Babilliler, Yunanlar, Yahudiler ve Araplar yaşıyordu. Seleukeia’da Yunanca, köylerde Aramice, saraylarda Partça duyulurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Birçok inanç yan yana",
+            "not": "İran ve Yunan tanrıları bazen birbirine karıştırıldı. Yahudi ve küçük Hristiyan toplulukları da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Atlı savaş ve av",
+            "not": "Ağır zırhlı süvariler onlardan çıkardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Toprağı işler, savaşta yaya hizmet ederdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Erkekler bol pantolon ve kemerli gömlek giyer, saçlarını uzatırdı. Bu kıyafet at üstünde rahattı. Romalılar pantolonu yabancı, hatta tuhaf bulurdu.",
+          "Büyük evlerde konuklar üç yanı kapalı, önü açık kemerli eyvanda ağırlanırdı. Gezgin ozanlar kahramanlık öyküleri söylerdi. Eyvan, sonraki yüzyıllarda İran ve Orta Asya mimarisinin simgelerinden oldu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Fırat’tan bugünkü Türkmenistan’a uzanıyordu. Batıda sınır, Roma ile Ermenistan çevresinde sık sık el değiştirirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Mezopotamya",
+            "deger": "Ktesiphon ve Seleukeia",
+            "not": "En kalabalık ve varlıklı bölge",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İran yaylası",
+            "deger": "Medya, Persis ve Parthia",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ermenistan",
+            "deger": "Roma ile çekişmenin merkezi",
+            "not": "Tahtına çoğu kez Part soylu bir kral geçerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Parthian Empire",
+      "not": "Krallar, ordu, ticaret, Roma savaşları ve yıkılış",
+      "adres": "https://en.wikipedia.org/wiki/Parthian_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Diller, giyim, eyvan, ozanlar ve sulama tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
