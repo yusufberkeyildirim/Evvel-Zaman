@@ -1,0 +1,265 @@
+{
+  "yil": 1700,
+  "ad": "Çing İmparatorluğu",
+  "altBaslik": "Mançu hanedanı, 1644–1912",
+  "konum": [108, 35],
+  "baskent": {
+    "ad": "Pekin",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çing hanedanını Çin’in kuzeydoğusundan gelen Mançular kurdu. 1644’te bir isyanla yıkılan Ming’in başkenti Pekin’e girdiler. Bütün ülkeyi denetim altına almaları kırk yıla yakın sürdü.",
+          "1700’de tahtta Kangxi var. Yedi yaşında imparator oldu, on beşinde kendisini gölgede bırakan naibi tutuklatıp yönetimi eline aldı. Güneydeki büyük isyanı bastırdı, Tayvan’ı aldı, Rusya’yla sınırı çizdi ve Moğolistan’a ordusuyla kendisi gitti.",
+          "Nüfusu yaklaşık 150 milyon olan imparatorluk savaş yıllarını geride bıraktı. Hazine dolu, tarlalar yeniden ekili. Küçük bir Mançu azınlığın bu kadar büyük bir ülkeyi nasıl yöneteceği ise dönemin en önemli sorusu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1700",
+            "deger": "Yaklaşık 150 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1661–1722",
+            "deger": "Kangxi",
+            "not": "61 yıl tahtta kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü, 1700",
+            "deger": "Yaklaşık 8,8 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pekin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1644",
+            "metin": "Mançular Pekin’e girdi"
+          },
+          {
+            "tarih": "1645",
+            "metin": "Han erkeklerine Mançu saçı zorunlu kılındı"
+          },
+          {
+            "tarih": "1661",
+            "metin": "Kangxi tahta çıktı"
+          },
+          {
+            "tarih": "1673–1681",
+            "metin": "Güneydeki üç derebeyi ayaklandı, isyan sekiz yılda bastırıldı"
+          },
+          {
+            "tarih": "1683",
+            "metin": "Tayvan alındı, deniz yasağı gevşetildi"
+          },
+          {
+            "tarih": "1689",
+            "metin": "Rusya ile Nerçinsk Antlaşması yapıldı"
+          },
+          {
+            "tarih": "1692",
+            "metin": "Katolikliğe izin veren ferman çıktı"
+          },
+          {
+            "tarih": "1696",
+            "metin": "Kangxi, Cungar hanı Galdan’ı yenmek için Gobi’yi geçti"
+          },
+          {
+            "tarih": "1715",
+            "metin": "Papa atalara saygı törenlerini yasakladı, Kangxi de sonradan misyonerliği yasakladı"
+          },
+          {
+            "tarih": "1720",
+            "metin": "Çing ordusu Lhasa’ya girdi"
+          },
+          {
+            "tarih": "1722",
+            "metin": "Kangxi öldü, yerine Yongzheng geçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çingler Ming’in düzenini yıkmadı, üzerine kendi denetimlerini kurdu. Merkezdeki önemli görevlere biri Mançu, biri Han olmak üzere iki kişi atanıyordu. Memurluk sınavları da sürdü.",
+          "Kangxi güvendiği memurlardan doğrudan kendisine gelen gizli raporlar istedi. Böylece taşrada olup biteni, resmî yazışmalar süzülmeden öğrenebiliyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Raporları kendisi okur, sefere çıktığı da olur"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Altı bakanlık",
+            "not": "Yüksek görevler Mançu ve Han memurlar arasında paylaşılır"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Sekiz Sancak ve Yeşil Sancak",
+            "not": "İlki Mançu, Moğol ve Han ailelerinden, ikincisi Han askerlerinden oluşur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kangxi’nin mirasçısı",
+            "deger": "Yongzheng gerçekten seçilmiş miydi?",
+            "not": "Veliaht iki kez görevden alınmıştı. Son vasiyetin değiştirildiği söylentisi bugün de tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Barış gelince terk edilmiş tarlalar yeniden işlendi. Çay, ipek ve porselen ülke içinde de dışında da alıcı buluyordu. Avrupalılar bu malların karşılığını gümüşle ödüyordu.",
+          "Kangxi 1712’de toprak vergisini ve angaryayı dondurdu. Köylüyü rahatlatan bu karar, sonraki yüzyılda devletin gelirini nüfusun gerisinde bırakacaktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Hazine, 1668",
+            "deger": "14,9 milyon tael gümüş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hazine, 1702–1709",
+            "deger": "Yaklaşık 50 milyon tael gümüş",
+            "not": "Savaşlar ve yolsuzluk yüzünden 1721’de 32,6 milyona düştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Deniz ticareti",
+            "deger": "1683’ten sonra yeniden açıldı",
+            "not": "Tek limana, Kanton’a bağlanması 1750’lerdedir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mançular nüfusun çok küçük bir bölümüydü. Kendi dillerini, sancak düzenlerini ve atlı savaş geleneklerini korumaya çalıştılar. Bir yandan da Konfüçyüsçü ahlakı savunarak Han seçkinlerinin desteğini aradılar."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Saç buyruğu",
+            "deger": "Ön taraf tıraşlı, arkada uzun örgü",
+            "not": "Karşı çıkanlar ağır biçimde cezalandırıldı, birçok şehirde kan döküldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Ayak bağlama yaygındı",
+            "not": "Mançu kadınlara yasaktı. Kangxi Han kadınlarını vazgeçirmeye çalıştı, başaramadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İnançlar",
+            "deger": "Konfüçyüsçülük, Budizm ve Taoizm",
+            "not": "Küçük bir Katolik topluluk da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Memurluk sınavları üç yılda bir yapılıyordu. Yoksul bir aile için bile bir oğlun sınavı kazanması bütün soyun kaderini değiştirebilirdi.",
+          "Saray büyük sözlükler ve ansiklopediler hazırlatıyordu. Kangxi, sarayındaki Cizvitlerden matematik ve gök bilimi öğreniyordu. Cizvitler Rusya’yla yapılan antlaşmada çevirmenlik de yaptı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Mançurya’dan güney kıyılarına, Tayvan’dan Moğol bozkırına uzanıyordu. 1696’daki zaferden sonra bugünkü Moğolistan’ın büyük bölümü de Çing’e bağlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey sınırı",
+            "deger": "Nerçinsk Antlaşması, 1689",
+            "not": "Amur havzası Çing’de kaldı, Baykal’ın doğusu Ruslara açıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı",
+            "deger": "Cungar Hanlığı",
+            "not": "Tibet ve Sincan’a uzanan mücadele 18. yüzyıl ortasına kadar sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Qing dynasty",
+      "not": "Kuruluş, nüfus, yönetim ve toplum",
+      "adres": "https://en.wikipedia.org/wiki/Qing_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Kangxi Emperor",
+      "not": "1661–1722 arasındaki olaylar, hazine sayıları ve kültür",
+      "adres": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+      "karsilastirildi": true
+    }
+  ]
+}

@@ -677,6 +677,119 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1700-jaomodo",
+      "ad": "Jao Modo Savaşı",
+      "tarih": "1696",
+      "yerAdi": "Bugünkü Ulan Batur’un doğusu, Moğolistan",
+      "konum": [108, 47.95],
+      "taraflar": {
+        "a": {
+          "ad": "Çing ordusu, Kangxi İmparatoru",
+          "haritadakiAdlar": ["Çing İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Cungarlar, Galdan Han",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Çing zaferi, Galdan kaçtı",
+      "neOldu": "Batı Moğollarından Cungarların hanı Galdan, doğudaki Halha Moğollarının topraklarını ele geçirmişti. Halhalar Çing’den yardım istedi. Kangxi, bozkırda güçlü bir rakip istemediği için sefere kendisi çıktı.\n\nİmparatorun ordusu Pekin’den çıkıp seksen günlük bir yürüyüşle Gobi’yi aştı. Galdan karşısında bu kadar büyük bir ordu görünce batıya çekildi. Orada general Fiyanggu’nun ikinci ordusuyla karşılaştı. 12 Haziran’da dar bir vadide toplar ve süvariler Cungar ordusunu dağıttı.",
+      "nedenOnemli": "Galdan az sayıda adamıyla kurtuldu ve ertesi yıl öldü. Eşi Anu savaşta öldürüldü. Halha Moğolları Çing’e bağlandı ve bugünkü Moğolistan yaklaşık iki yüzyıl Çing yönetiminde kaldı.\n\nCungarların gücü bitmedi. Batıdaki mücadele 1750’lere kadar sürdü ve bu halk için büyük bir yıkımla sonuçlandı.",
+      "devletler": ["Çing İmparatorluğu"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Kaynaklar savaş yerini Ulan Batur’un doğusunda ya da güneyinde gösterir. Asker sayıları da birbirini tutmaz. İşaret ve oklar yaklaşıktır.",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Jao Modo",
+          "not": "Sefer yolu, orduların buluşması ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Jao_Modo",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Kangxi Emperor",
+          "not": "Galdan’a karşı seferlerin sırası",
+          "adres": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Mart – Haziran 1696",
+          "ad": "Gobi’yi geçmek",
+          "metin": "Kangxi’nin ordusu develerle kuzeybatıya yürüdü. Fiyanggu ise batıdan dolaşıp Galdan’ın yolunu kesti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [116.3, 40.1],
+              "son": [110.5, 47.3],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [110.5, 40.9],
+              "son": [107.4, 47.3],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pekin",
+              "konum": [116.4, 39.9]
+            },
+            {
+              "ad": "Gobi Çölü",
+              "konum": [108.8, 43.5]
+            }
+          ]
+        },
+        {
+          "tarih": "7–12 Haziran 1696",
+          "ad": "Vadide kuşatma",
+          "metin": "Kherlen’den batıya çekilen Galdan, Fiyanggu’nun ordusuna rastladı. Tepeleri tutan Çing topçusu ve arkadan dolaşan süvariler savaşı kazandı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [110.2, 47.5],
+              "son": [108.3, 47.95],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [106.3, 47.5],
+              "son": [107.75, 47.9],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Jao Modo",
+              "konum": [108, 47.95]
+            }
+          ]
+        },
+        {
+          "tarih": "1696–1697",
+          "ad": "Galdan’ın sonu",
+          "metin": "Han Altay Dağları’na doğru kaçtı ve Nisan 1697’de Kobdo yakınında öldü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [107.5, 48],
+              "son": [92.3, 48],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kobdo",
+              "konum": [91.64, 48]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

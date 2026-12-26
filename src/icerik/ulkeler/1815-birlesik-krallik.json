@@ -1,0 +1,311 @@
+{
+  "yil": 1815,
+  "ad": "Birleşik Krallık",
+  "altBaslik": "Büyük Britanya ve İrlanda, 1801–1922",
+  "konum": [-2, 53.5],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.12, 51.5]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Birleşik Krallık 1801’de Büyük Britanya ile İrlanda’nın birleşmesiyle kuruldu. Haziran 1815’te Waterloo’da Napolyon’un yenilmesiyle yirmi yılı aşan savaş dönemi kapandı. Artık denizlerde ona rakip olabilecek bir donanma yok.",
+          "Ülke aynı zamanda sanayinin doğduğu yer. Buhar makineleri kumaş dokuyor, demir ocakları gece gündüz yanıyor, kanallar kömür taşıyor.",
+          "Zaferin sevinci kısa sürdü. Askerler işsiz döndü, ekmek pahalandı. Halkın büyük çoğunluğunun oy hakkı yok. Önündeki yıllar bu yüzden gösteriler ve sert önlemlerle geçecek."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Büyük Britanya nüfusu, 1801",
+            "deger": "10,5 milyon",
+            "not": "İlk nüfus sayımı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İrlanda nüfusu, 1801",
+            "deger": "4,5–5,5 milyon",
+            "not": "Sayım yapılmamıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral, 1760–1820",
+            "deger": "III. George",
+            "not": "Hastalığı yüzünden 1811’den beri oğlu naip olarak yönetiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1801",
+            "metin": "İrlanda ile birleşme yürürlüğe girdi"
+          },
+          {
+            "tarih": "1805",
+            "metin": "Nelson, Trafalgar’da kazandı ve öldü"
+          },
+          {
+            "tarih": "1807",
+            "metin": "Köle ticareti yasaklandı"
+          },
+          {
+            "tarih": "1811",
+            "metin": "Naiplik dönemi ve makine kıran Luddite’lerin eylemleri başladı"
+          },
+          {
+            "tarih": "1812–1815",
+            "metin": "ABD ile savaş, sınırlar değişmeden bitti"
+          },
+          {
+            "tarih": "Mart 1815",
+            "metin": "Tahıl Yasası çıktı, Londra’da ayaklanma oldu"
+          },
+          {
+            "tarih": "18 Haziran 1815",
+            "metin": "Wellington ve Blücher, Waterloo’da Napolyon’u yendi"
+          },
+          {
+            "tarih": "1816",
+            "metin": "Soğuk yaz hasadı bozdu, kıtlık baş gösterdi"
+          },
+          {
+            "tarih": "1819",
+            "metin": "Manchester’daki Peterloo gösterisinde en az 11 kişi öldürüldü"
+          },
+          {
+            "tarih": "1829",
+            "metin": "Katoliklerin parlamentoya girmesinin önü açıldı"
+          },
+          {
+            "tarih": "1833",
+            "metin": "İmparatorluğun büyük bölümünde kölelik kaldırıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kralın yetkisi parlamentoyla sınırlıydı. Bakanlar Avam Kamarası’nda çoğunluk bulmak zorundaydı. Ama seçmen sayısı çok azdı ve bazı seçim bölgelerini birkaç aile yönetiyordu. Büyüyen Manchester’ın ise kendi milletvekili yoktu.",
+          "1815’te hükümetin başında Lord Liverpool vardı. Fransız Devrimi’nin yaşattığı korkuyla hükümet, reform isteyenlere kuşkuyla baktı. 1819’da toplantıları ve basını sınırlayan altı yasa çıkarıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kral, onun yerine naip",
+            "not": "Başbakanı atar, parlamentoya dayanmak zorundadır"
+          },
+          {
+            "ad": "Parlamento",
+            "deger": "Lordlar ve Avam Kamarası",
+            "not": "Büyük toprak sahipleri ağır basar"
+          },
+          {
+            "ad": "Halk",
+            "deger": "Sınırlı oy hakkı",
+            "not": "1832’den önce İngiltere ve Galler’de yaklaşık 435 bin seçmen vardı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Dış siyaset",
+        "satirlar": [
+          {
+            "ad": "Viyana Kongresi",
+            "deger": "Avrupa’da güç dengesi",
+            "not": "Fransa’nın bütünüyle ezilmesine karşı çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Donanma",
+            "deger": "Köle gemilerini yakalayan filo",
+            "not": "1808–1860 arasında yaklaşık 1.600 gemi durdurdu, 150 bin kişiyi kurtardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Pamuk, demir ve kömür ekonomiyi değiştiriyordu. Fabrikalarda çalışan işçi sayısı artarken el dokumacıları işini yitiriyordu. Pamuğun büyük bölümü Amerika’da köle emeğiyle üretiliyordu.",
+          "1815’teki Tahıl Yasası ucuz yabancı buğdayı ülkeye sokmadı. Toprak sahipleri kazandı, şehirlerde yaşayanlar ekmeği daha pahalıya aldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Buhar gücü",
+            "deger": "1800’de 10 bin, 1815’te 210 bin beygir gücü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ham pamuk, 1800",
+            "deger": "Yaklaşık 52 milyon libre",
+            "not": "Yaklaşık 24 bin ton",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pamuklu kumaş, 1800",
+            "deger": "Üçte ikisi dışarı satılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Demir, 1806",
+            "deger": "250 bin ton",
+            "not": "Kok kömürüyle üretilen dökme demir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zenginle yoksul arasındaki uçurum çok derindi. Kır evlerinde balolar verilirken fabrika işçileri haftanın altı günü çalışıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Fabrikada iş günü",
+            "deger": "12–14 saat",
+            "not": "Yalnızca pazar günü tatildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çocuk işçiler",
+            "deger": "Sekiz yaşında çalışanlar vardı",
+            "not": "Fabrika denetimi yıllar sonra geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yaşam düzeyi",
+            "deger": "İşçiler sanayiden kazandı mı?",
+            "not": "Bazı hesaplara göre ücretler 1780’lerden 1850’lere yalnızca %15 arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Oy hakları yoktu",
+            "not": "Evli kadının malı yasada kocasının sayılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Londra’nın bazı sokakları 1814’te havagazıyla aydınlatılmaya başladı. Aynı yıl The Times buharlı baskı makinesine geçti. Saatte 200 yerine 1.100 sayfa basabiliyordu.",
+          "Jane Austen romanlarını bu yıllarda, kapağa adını yazmadan yayımladı. Mary Shelley, Frankenstein’ı 1816’nın soğuk yazında yazmaya başladı. Halk ise kriket ve yasak olan çıplak yumruk boksu izlemeye koşuyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kömür yatakları ve limanlara yakınlık, sanayinin neden burada büyüdüğünü açıklayan nedenler arasındadır. 1820’lere gelindiğinde kanallar bütün ülkeyi birbirine bağlamıştı. İlk yolcu trenlerine daha on yıl vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "İrlanda",
+            "deger": "Birliğin parçası",
+            "not": "Halkın çoğu Katolikti ve toprakların çoğu Protestan soyluların elindeydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Denizaşırı topraklar",
+            "deger": "Kanada, Hindistan’ın bir bölümü, Karayipler, Kap ve Avustralya kıyısı",
+            "not": "Hindistan’ı Doğu Hindistan Şirketi yönetiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), United Kingdom of Great Britain and Ireland",
+      "not": "Birleşme, siyaset, Peterloo ve seçmen sayısı",
+      "adres": "https://en.wikipedia.org/wiki/United_Kingdom_of_Great_Britain_and_Ireland",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Regency era",
+      "not": "Günlük hayat, basın ve edebiyat",
+      "adres": "https://en.wikipedia.org/wiki/Regency_era",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Industrial Revolution",
+      "not": "Pamuk, buhar, demir ve çalışma koşulları",
+      "adres": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Slave Trade Act 1807",
+      "not": "Köle ticaretinin yasaklanması",
+      "adres": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Corn Laws",
+      "not": "1815 yasası ve tepkiler",
+      "adres": "https://en.wikipedia.org/wiki/Corn_Laws",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demography of the United Kingdom",
+      "not": "1801 nüfusu",
+      "adres": "https://en.wikipedia.org/wiki/Demography_of_the_United_Kingdom",
+      "karsilastirildi": true
+    }
+  ]
+}
