@@ -337,6 +337,92 @@ body:has(main.acik) {
   border-top: 2px dashed var(--acik-soluk);
   vertical-align: middle;
 }
+.karsilastir {
+  position: absolute;
+  right: calc(82px + var(--en));
+  bottom: 20px;
+  height: 46px;
+  padding: 0 16px;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 6px;
+  background: var(--cekmece);
+  color: var(--acik);
+  font-weight: 600;
+  transition: right 0.28s ease-out;
+}
+.karsilastir:hover {
+  background: #46342a;
+}
+/* İki yıl yan yana: ikinci küre birincinin üstünde durur, perdenin solunda kalan yeri kesilir */
+.karsilastirma,
+.sagKure {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.sagKure {
+  clip-path: inset(0 0 0 var(--perde));
+}
+.perde {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--perde);
+  width: 44px;
+  margin-left: -22px;
+  cursor: ew-resize;
+  pointer-events: auto;
+  touch-action: none;
+}
+.perde::before {
+  content: '';
+  position: absolute;
+  inset: 0 20.5px;
+  background: var(--acik);
+}
+.perde i {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border-radius: 50%;
+  background: var(--acik);
+  color: var(--yazi);
+}
+.solYil,
+.sagYil {
+  position: absolute;
+  top: 16px;
+  font: 600 22px/44px var(--serif);
+  font-variant-numeric: lining-nums;
+  color: var(--acik);
+  white-space: nowrap;
+}
+.solYil {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 6px;
+  background: var(--cekmece);
+  right: calc(100% - var(--perde) + 20px);
+}
+.sagYil {
+  left: calc(var(--perde) + 20px);
+}
+.sagYil select {
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 6px;
+  background: var(--cekmece);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+}
 .zum {
   position: absolute;
   right: calc(24px + var(--en));
@@ -874,11 +960,16 @@ body:has(main.acik) {
     --en: 0px;
   }
   .acik .zum,
+  .acik .karsilastir,
   .acik .aciklama {
     display: none;
   }
   .zum {
     right: 12px;
+    bottom: 12px;
+  }
+  .karsilastir {
+    right: 70px;
     bottom: 12px;
   }
   .aciklama {
@@ -1007,6 +1098,10 @@ body:has(main.acik) {
   }
   .zum {
     right: calc(10px + var(--en));
+    bottom: 10px;
+  }
+  .karsilastir {
+    right: calc(68px + var(--en));
     bottom: 10px;
   }
   .aciklama {

@@ -60,6 +60,8 @@ export class Kure {
   readonly iz = new Izdusum();
   harita: YilHaritasi | null = null;
   tutuluyor = false;
+  /** Karşılaştırma açıkken perdenin sağında aynı bakışla çizilen ikinci küre. sol: perdenin yeri (piksel). */
+  yandaki: { kure: Kure; sol: number } | null = null;
 
   private ressam: Ressam;
   private sinirC: CanvasRenderingContext2D;
@@ -113,13 +115,15 @@ export class Kure {
   private yavasSure = 0;
   private oncekiKalite = 1;
   private kaliteSabit = false;
+  /** Bu küre yandaki küreyle birlikte mi dönüyor? */
+  private birlikteDonuyor = false;
 
   constructor(
     private haritaT: HTMLCanvasElement,
     private sinirT: HTMLCanvasElement,
     private yaziT: HTMLCanvasElement,
-    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum) => void,
-    olayTiklandi: (sira: number) => void
+    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum, yandaki: boolean) => void = () => {},
+    olayTiklandi: (sira: number) => void = () => {}
   ) {
     this.sinirC = sinirT.getContext('2d')!;
     this.yaziC = yaziT.getContext('2d')!;
@@ -133,8 +137,9 @@ export class Kure {
     dokunmayiDinle(yaziT, this, (nokta) => {
       const olay = this.olayBul(nokta);
       if (olay) return olayTiklandi(olay.sira);
-      const ulke = this.bul(nokta);
-      if (ulke) ulkeTiklandi(ulke, nokta);
+      const yandaki = !!this.yandaki && this.iz.ekran(...nokta)[0] > this.yandaki.sol;
+      const ulke = (yandaki ? this.yandaki!.kure : this).bul(nokta);
+      if (ulke) ulkeTiklandi(ulke, nokta, yandaki);
     });
     // İl sınırları önceden iner, böylece ilk ülke açılınca sonradan belirmez
     setTimeout(() => void ilAl('').catch(() => {}), 2500);
@@ -276,6 +281,17 @@ export class Kure {
     this.iste();
   }
 
+  /** Öteki kürenin baktığı yere aynı karede geçer, böylece perdenin iki yanı hiç kaymaz. */
+  esle(oteki: Kure, donuyor: boolean): void {
+    const { bakis, cx, cy, r } = oteki.iz;
+    this.hedefYer = null;
+    Object.assign(this.iz, { bakis: { ...bakis }, cx, cy, r });
+    this.kalite = oteki.kalite;
+    this.birlikteDonuyor = donuyor;
+    cancelAnimationFrame(this.kare);
+    this.dongu(performance.now());
+  }
+
   yaziTipiGeldi(): void {
     this.depo.temizle();
     this.iste();
@@ -300,6 +316,12 @@ export class Kure {
     this.iste();
   }
   fareUstunde(p: [number, number] | null): void {
+    if (this.yandaki) {
+      const { kure, sol } = this.yandaki;
+      const sagda = !!p && p[0] > sol;
+      kure.fareUstunde(sagda ? p : null);
+      if (sagda) p = null;
+    }
     const nokta = p && this.iz.konum(...p);
     this.fare = p;
     this.ustunde = nokta && this.bul(nokta);
@@ -390,7 +412,8 @@ export class Kure {
     const dt = Math.min(50, gecen);
     this.sonKare = t;
 
-    const suruyor = this.hareketEttir(dt);
+    const suruyor = this.hareketEttir(dt) || this.birlikteDonuyor;
+    this.birlikteDonuyor = false;
     const { bakis, cx, cy, r } = this.iz;
     const konum = [bakis.lon, bakis.lat, bakis.k, this.en, this.boy, cx, cy, r].join();
     const degisti = konum !== this.sonKonum;
@@ -413,6 +436,7 @@ export class Kure {
     this.yenidenBoya = false;
 
     const yaziSuruyor = this.yazilariCiz(dt, suruyor);
+    this.yandaki?.kure.esle(this, suruyor);
     if ((suruyor || yaziSuruyor) && !this.kare) this.kare = requestAnimationFrame((s) => this.dongu(s));
   }
 
