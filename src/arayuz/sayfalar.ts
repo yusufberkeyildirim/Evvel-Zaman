@@ -1,11 +1,22 @@
 // Sağdaki sayfanın içeriği. Her fonksiyon bir sayfayı HTML yazısı olarak verir.
 import { donemBul, savasBul, savasListesi, ulkeYazilari, ulkeYazisiBul, YILLAR, BUGUN } from '../model/depo';
 import { DonemOzeti } from '../model/donemOzeti';
-import type { Evre, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
+import type { Evre, Kaynak, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
 import { yilAdi } from '../model/yil';
 import { haritaAl, ulkeBul, type YilHaritasi } from '../kure/veri';
 import type { Durum } from './durum';
-import { blokCiz, bolum, KESINLIK_ADI, paragraflar, satirlar, savasListesiCiz, temiz, ulkeDugmeleri } from './html';
+import {
+  blokCiz,
+  bolum,
+  KESINLIK_ADI,
+  paragraflar,
+  paragraflaraAyir,
+  rakamlar,
+  satirlar,
+  savasListesiCiz,
+  temiz,
+  ulkeDugmeleri
+} from './html';
 
 const KESINLIK_NOTU: Record<Kesinlik, string> = {
   kayitli: '',
@@ -48,22 +59,23 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
 
 function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefined): string[] {
   if (savasAcik) return [];
-  if (!durum.ulke) return ['Dönem', 'Savaşlar', 'Gelişmeler'];
+  if (!durum.ulke) return ['Dönem', 'Savaşlar'];
   return yazi ? ['Özet', 'Savaşlar', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya'] : ['Özet', 'Savaşlar', 'Coğrafya'];
 }
 
 /** "Dünya / Bugün" yolu, "Geniş oku" ve kapatma düğmesi. */
 function ustYol(durum: Durum, savasAcik: boolean): string {
   const son = savasAcik ? `<button type="button" data-git="geri">${temiz(durum.ulke ?? 'Savaşlar')}</button>` : yilAdi(durum.yil);
-  const genis =
-    durum.ulke && !savasAcik
-      ? `<button type="button" class="genisDugme" data-git="genis">${durum.genis ? 'Daralt' : 'Geniş oku'}</button>`
-      : '';
+  const genis = !savasAcik
+    ? `<button type="button" class="genisDugme" data-git="genis">${durum.genis ? 'Daralt' : 'Geniş oku'}</button>`
+    : '';
   return `<span><button type="button" data-git="dunya">Dünya</button><i>/</i>${son}</span>
     <span class="sag">${genis}<button type="button" class="kapat" data-git="dunya" aria-label="Kapat ve dünyaya dön"><svg viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15"/></svg></button></span>`;
 }
 
 // ---------- Dönem ----------
+const gelismeBasligi = (yil: number) => (yil === BUGUN ? 'Son yıllarda dünyada' : 'O yıllarda dünyada');
+
 function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
   const donem = donemBul(yil);
   if (sekme === 'Savaşlar') {
@@ -71,13 +83,18 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
       savasListesiCiz(savasListesi(yil, null), '') + (donem.savasNotu ? `<section class="dip">${temiz(donem.savasNotu)}</section>` : '')
     );
   }
-  if (sekme === 'Gelişmeler') return blokCiz({ tur: 'olay', olaylar: donem.gelismeler });
   const onerilen = new Set(ulkeYazilari.filter((u) => u.yil === yil).map((u) => u.ad));
   for (const u of harita.buyuktenKucuge) {
-    if (onerilen.size >= 6) break;
+    if (onerilen.size >= 14) break;
     if (!u.topluluk && !TOPLULUK.test(u.ad)) onerilen.add(u.ad);
   }
-  return paragraflar(donem.metin) + donemOzeti(yil) + ulkeDugmeleri('Haritada bir yer seç', [...onerilen]);
+  return (
+    paragraflar(donem.metin) +
+    donemOzeti(yil) +
+    blokCiz({ tur: 'olay', baslik: gelismeBasligi(yil), olaylar: donem.gelismeler }) +
+    savasListesiCiz(savasListesi(yil, null), '', 'Dönemin savaşları', 4) +
+    ulkeDugmeleri('Haritada bir yer seç', [...onerilen])
+  );
 }
 
 /** src/model/donemOzeti.ts yazılınca kendiliğinden görünür. */
@@ -89,7 +106,7 @@ function donemOzeti(yil: number): string {
       { ad: 'Önemli savaş', deger: String(ozet.savasSayisi()) },
       { ad: 'En çok savaşan', deger: ozet.enCokSavasan() }
     ];
-    return satirlar(liste, 'Kısaca bu dönem');
+    return rakamlar(liste);
   } catch {
     return '';
   }
@@ -97,7 +114,8 @@ function donemOzeti(yil: number): string {
 
 // ---------- Ülke ----------
 function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, harita: YilHaritasi): string {
-  if (sekme === 'Savaşlar') return savasListesiCiz(savasListesi(durum.yil, durum.ulke), 'Bu dönemde bu ülke için henüz savaş eklenmedi.');
+  const savaslar = savasListesi(durum.yil, durum.ulke);
+  if (sekme === 'Savaşlar') return savasListesiCiz(savaslar, 'Bu dönemde bu ülke için henüz savaş eklenmedi.');
   if (sekme === 'Kaynaklar' && yazi) return kaynaklar(yazi);
 
   let html = '';
@@ -106,13 +124,17 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
     html = bloklar.map(blokCiz).join('');
   } else if (sekme === 'Özet') {
     html = paragraflar(['Bu ülkenin ayrıntılı yazısı henüz eklenmedi. Geçmişini, savaşlarını ve komşularını şimdiden görebilirsin.']);
+    const komsular = komsuAdlari(durum.ulke!, harita);
+    if (komsular.length) html += ulkeDugmeleri('Kara komşuları', komsular);
   }
   if (sekme === 'Coğrafya') {
     const komsular = komsuAdlari(durum.ulke!, harita);
     html += komsular.length ? ulkeDugmeleri('Kara komşuları', komsular) : paragraflar(['Haritada kara komşusu görünmüyor.']);
   }
   if (sekme === 'Özet') {
+    html += savasListesiCiz(savaslar, '', yazi ? 'Savaşları' : 'Bu dönemdeki savaşları', 3);
     html += '<section id="gecmis"></section>'; // gecmisCiz doldurur
+    if (!yazi) html += blokCiz({ tur: 'olay', baslik: gelismeBasligi(durum.yil), olaylar: donemBul(durum.yil).gelismeler });
     if (yazi) html += '<section class="dip"><button type="button" data-sekme="Kaynaklar">Kaynakları gör</button></section>';
   }
   return html;
@@ -124,19 +146,23 @@ function komsuAdlari(ulke: string, harita: YilHaritasi): string[] {
   return [...new Set(adlar)].sort((a, b) => a.localeCompare(b, 'tr'));
 }
 
-function kaynaklar(yazi: UlkeYazisi): string {
-  const liste = yazi.kaynaklar.map((k) => ({
+function kaynakListesi(kaynaklar: Kaynak[], baslik: string): string {
+  const liste = kaynaklar.map((k) => ({
     ad: k.karsilastirildi ? 'Karşılaştırıldı' : 'Kontrol edilecek',
     deger: k.ad,
     not: k.not,
     adres: k.adres
   }));
+  return satirlar(liste, baslik);
+}
+
+function kaynaklar(yazi: UlkeYazisi): string {
   const aciklama: Satir[] = [
     { ad: 'Kayıtlı', deger: 'Belgesi var', not: 'Yazılı kayıt ya da resmî veri var.' },
     { ad: 'Tahmin', deger: 'Hesaplanmış', not: 'Araştırmacıların hesabı, aralık değişebilir.' },
     { ad: 'Tartışmalı', deger: 'Görüş ayrılığı var', not: 'Kaynaklar ya da taraflar aynı fikirde değil.' }
   ];
-  return satirlar(liste, 'Kullanılan kaynaklar') + satirlar(aciklama, 'Bilgilerin yanındaki sözler');
+  return kaynakListesi(yazi.kaynaklar, 'Kullanılan kaynaklar') + satirlar(aciklama, 'Bilgilerin yanındaki sözler');
 }
 
 /** Seçilen noktada her yıl hangi devlet vardı? Bütün yılların haritası gerektiği için sonradan yüklenir. */
@@ -153,11 +179,12 @@ export async function gecmisCiz(nokta: Konum, secilenYil: number): Promise<strin
 function savasSayfasi(savas: Savas): string {
   const evreVar = savas.evreler.length > 0;
   const { a, b } = savas.taraflar;
+  const kaynakVar = !!savas.kaynaklar?.length;
   const notlar = [
     savas.not,
     evreVar &&
       'Oklar yönü anlatan sadeleştirilmiş çizimlerdir, birliklerin kesin yolunu göstermez. Yakın plan harita bugünkü kıyılara ve kabartmaya dayanır (Mapzen Terrain Tiles).',
-    `${KESINLIK_ADI[savas.kesinlik]}. ${KESINLIK_NOTU[savas.kesinlik]}${savas.kesinlik === 'guncel' ? '' : 'Kaynak kitap ve sayfa bilgisi eklenecek.'}`
+    `${KESINLIK_ADI[savas.kesinlik]}. ${KESINLIK_NOTU[savas.kesinlik]}${savas.kesinlik === 'guncel' || kaynakVar ? '' : 'Kaynak kitap ve sayfa bilgisi eklenecek.'}`
   ].filter((n): n is string => !!n);
   return (
     bolum('', `<div class="taraf"><b>${temiz(a.ad)}</b><b>${temiz(b.ad)}</b></div>`) +
@@ -167,8 +194,9 @@ function savasSayfasi(savas: Savas): string {
       { ad: 'Yer', deger: savas.yerAdi },
       { ad: 'Tarih', deger: savas.tarih }
     ]) +
-    paragraflar([savas.neOldu], 'Ne oldu?') +
-    paragraflar([savas.nedenOnemli], 'Neden önemli?') +
+    paragraflar(paragraflaraAyir(savas.neOldu), 'Ne oldu?') +
+    paragraflar(paragraflaraAyir(savas.nedenOnemli), 'Neden önemli?') +
+    (kaynakVar ? kaynakListesi(savas.kaynaklar!, 'Kaynaklar') : '') +
     bolum('', notlar.map((n) => `<p>${temiz(n)}</p>`).join(''), 'dip')
   );
 }
@@ -177,7 +205,13 @@ export function evreleriCiz(evreler: Evre[], secilen: number, oynuyor: boolean):
   const satir = evreler.map((e, i) => {
     const sinif = i === secilen ? 'simdi' : i < secilen ? 'gecti' : '';
     return `<li class="${sinif}"><button type="button" data-evre="${i}"${i === secilen ? ' aria-current="step"' : ''}>
-      <i>${i + 1}</i><span><time>${temiz(e.tarih)}</time><b>${temiz(e.ad)}</b></span></button>${i === secilen ? `<p>${temiz(e.metin)}</p>` : ''}</li>`;
+      <i>${i + 1}</i><span><time>${temiz(e.tarih)}</time><b>${temiz(e.ad)}</b></span></button>${
+        i === secilen
+          ? paragraflaraAyir(e.metin)
+              .map((p) => `<p>${temiz(p)}</p>`)
+              .join('')
+          : ''
+      }</li>`;
   });
   return `<h3>Savaşın evreleri</h3><ol>${satir.join('')}</ol><div class="adim">
     <button type="button" data-evre="${secilen - 1}"${secilen > 0 ? '' : ' disabled'}>Önceki evre</button>

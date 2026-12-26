@@ -7,9 +7,3 @@ export function yilAdi(yil: number): string {
   if (yil < 1000) return `MS ${yil}`;
   return String(yil);
 }
-
-/** Yazıyla verilen tarihin yılı: "28 Haziran 1914" için 1914, "MÖ 499–493" için -499. Bulunamazsa null. */
-export function tarihinYili(tarih: string): number | null {
-  const sayi = tarih.match(/\d{3,4}/) ?? tarih.match(/\d+/);
-  return sayi && Number(sayi[0]) * (tarih.includes('MÖ') ? -1 : 1);
-}

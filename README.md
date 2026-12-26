@@ -121,7 +121,7 @@ Bir yanlış görürsen GitHub'da **Issues** bölümünden kaynağıyla birlikte
 
 - **Tarihsel sınırlar:** [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0)
 - **Bugünkü sınırlar, kıyılar, nehirler ve şehirler:** [Natural Earth](https://www.naturalearthdata.com/) (kamu malı)
-- **Savaş haritalarındaki kabartma:** [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)
+- **Yaklaşınca görünen kabartma:** [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)
 
 ---
 

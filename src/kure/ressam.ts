@@ -31,6 +31,8 @@ export interface Ressam {
   readonly tur: 'ekranKarti' | 'islemci';
   /** Yılın resmini hazırlar, ekrandaki haritayı henüz değiştirmez. */
   hazirla(yil: number): Promise<void>;
+  /** Birazdan istenebilecek yılı, ekrandaki hareketi takmadan elden geldiğince hazırlar. */
+  onHazirla(yil: number): Promise<unknown>;
   /** Hazırlanmış yılı gösterir. Yumuşak geçiş yapılacaksa true döner. */
   goster(yil: number): boolean;
   /** Seçili ülkelerin renklerini taşıyan düz harita, null ise seçim kalkar. */

@@ -1,7 +1,7 @@
 import type { CizgiSahnesi } from './cizgiler';
 import { EkranKartiCizgileri } from './ekranKartiCizgileri';
 import { programKur } from './glsl';
-import { resimAl } from './veri';
+import { HARITA_EN, kabartmaAl, KABARTMA_DILIMI, resimAl } from './veri';
 import { DOKUNMATIK, tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
 // Aşağıdaki iki metin ekran kartında çalışan GLSL programlarıdır.
@@ -14,10 +14,11 @@ void main() {
   isik = .60 + .52 * max(0., dot(v, vec3(-.42, .45, .788)));
   gl_Position = vec4(C + v.xy * R, 1. - v.z, 1.); // arka yüz kendiliğinden kırpılır
 }`;
-const RENK = `uniform sampler2D A, B, S; uniform float gecis, sec; varying vec2 u; varying float isik;
+const RENK = `uniform sampler2D A, B, S, K; uniform float gecis, sec, kabartma; varying vec2 u; varying float isik;
 void main() {
   vec3 c = texture2D(A, u).rgb;
   if (gecis < 1.) c = mix(texture2D(B, u).rgb, c, gecis);
+  if (kabartma > 0.) c *= 1. + kabartma * (texture2D(K, u).r - .502); // yaklaşınca dağların ince ayrıntısı
   if (sec > 0.) {
     vec4 s = texture2D(S, u);
     s = vec4(s.rgb / max(s.a, .01), 1.) * smoothstep(.38, .62, s.a);
@@ -26,7 +27,9 @@ void main() {
   }
   gl_FragColor = vec4(c * isik, 1.);
 }`;
-const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'gecis', 'sec'] as const;
+/** Harita resmi ekran kartına bu yükseklikte dilimlerle gönderilir. */
+const DILIM = 256;
+const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'K', 'gecis', 'sec', 'kabartma'] as const;
 
 /** Küreyi ekran kartıyla (WebGL) çizer. */
 export class EkranKartiRessami implements Ressam {
@@ -37,12 +40,16 @@ export class EkranKartiRessami implements Ressam {
   private ucgenDeposu: WebGLBuffer | null = null;
   private cizgiler!: EkranKartiCizgileri;
   private ucgenSayisi = 0;
-  /** Son üç yılın (telefonda iki) resimleri ekran kartında tutulur. */
+  /** Son dört yılın (telefonda iki) resimleri ekran kartında tutulur. */
   private dokular = new Map<number, WebGLTexture>();
+  private hazirlanan = new Map<number, Promise<void>>();
   private simdiki: number | null = null;
   private onceki: number | null = null;
   private maskeDokusu: WebGLTexture | null = null;
   private maske: ImageData | null = null;
+  /** Bütün yıllarda ortak olan ince dağ dokusu. İlk yaklaşmada iner, telefonda kullanılmaz. */
+  private kabartma: WebGLTexture | null = null;
+  private kabartmaIstendi = DOKUNMATIK;
   private kayip = false;
 
   /** Ekran kartı kullanılamıyorsa null döner. */
@@ -61,7 +68,7 @@ export class EkranKartiRessami implements Ressam {
   private constructor(
     private tuval: HTMLCanvasElement,
     private gl: WebGLRenderingContext,
-    geriGeldi: () => void
+    private geriGeldi: () => void
   ) {
     this.kur();
     tuval.addEventListener('webglcontextlost', (olay) => {
@@ -70,7 +77,8 @@ export class EkranKartiRessami implements Ressam {
     });
     tuval.addEventListener('webglcontextrestored', async () => {
       this.dokular.clear();
-      this.maskeDokusu = this.onceki = null;
+      this.maskeDokusu = this.kabartma = this.onceki = null;
+      this.kabartmaIstendi = DOKUNMATIK;
       this.kur();
       if (this.simdiki !== null) await this.hazirla(this.simdiki);
       this.kayip = false;
@@ -109,35 +117,103 @@ export class EkranKartiRessami implements Ressam {
     gl.uniform1i(this.yer.A, 0);
     gl.uniform1i(this.yer.B, 1);
     gl.uniform1i(this.yer.S, 2);
+    gl.uniform1i(this.yer.K, 5);
     gl.clearColor(ZEMIN[0] / 255, ZEMIN[1] / 255, ZEMIN[2] / 255, 1);
   }
 
   async hazirla(yil: number): Promise<void> {
-    const gl = this.gl;
     const elde = this.dokular.get(yil);
     if (elde) {
       this.dokular.delete(yil); // sona alınır ki en son silinsin
       this.dokular.set(yil, elde);
       return;
     }
+    // Arka planda zaten hazırlanıyorsa ikinci kez başlatılmaz, bitmesi beklenir
+    let is = this.hazirlanan.get(yil);
+    if (!is) {
+      is = this.dokuKur(yil).finally(() => this.hazirlanan.delete(yil));
+      this.hazirlanan.set(yil, is);
+    }
+    return is;
+  }
+
+  onHazirla(yil: number): Promise<unknown> {
+    return DOKUNMATIK ? resimAl(yil) : this.hazirla(yil); // telefonun belleği az, orada yalnızca indirilir
+  }
+
+  private async dokuKur(yil: number): Promise<void> {
+    const gl = this.gl;
     const kucuk = gl.getParameter(gl.MAX_TEXTURE_SIZE) < 4096;
     const resim = await createImageBitmap(await resimAl(yil), kucuk ? { resizeWidth: 2048, resizeHeight: 1024 } : undefined);
-    const doku = gl.createTexture()!;
-    gl.activeTexture(gl.TEXTURE3);
-    gl.bindTexture(gl.TEXTURE_2D, doku);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, resim);
-    gl.generateMipmap(gl.TEXTURE_2D);
-    this.dokuAyari(gl.LINEAR_MIPMAP_LINEAR);
-    const keskin = gl.getExtension('EXT_texture_filter_anisotropic');
-    if (keskin) gl.texParameterf(gl.TEXTURE_2D, keskin.TEXTURE_MAX_ANISOTROPY_EXT, DOKUNMATIK ? 2 : 4);
+    this.dokular.set(
+      yil,
+      await this.dokuyaYukle(resim.width, resim.height, gl.RGB, DILIM, (y) => createImageBitmap(resim, 0, y, resim.width, DILIM))
+    );
     resim.close();
-    this.dokular.set(yil, doku);
     for (const [eskiYil, eskiDoku] of this.dokular) {
-      if (this.dokular.size <= (DOKUNMATIK ? 2 : 3)) break;
+      if (this.dokular.size <= (DOKUNMATIK ? 2 : 4)) break;
       if (eskiYil === this.simdiki || eskiYil === this.onceki || eskiYil === yil) continue;
       this.dokular.delete(eskiYil);
       gl.deleteTexture(eskiDoku);
     }
+  }
+
+  /** Kabartma ekrandaki haritaya göre ne kadar belirgin olsun? Harita resmi keskin göründüğü sürece gerekmez. */
+  private kabartmaGucu(yaricap: number, olcek: number): number {
+    const tamOlcek = Math.min(2, window.devicePixelRatio || 1);
+    const buyutme = (Math.PI * yaricap * tamOlcek) / HARITA_EN; // harita resminin bir noktası ekranda kaç nokta
+    const guc = Math.min(1, Math.max(0, buyutme - 1));
+    if (guc > 0) void this.kabartmaIste();
+    // Çözünürlük düşürülmüşse bilgisayar zor yetişiyordur, kabartma küre durunca çizilir
+    return this.kabartma && olcek >= tamOlcek ? guc : 0;
+  }
+
+  private async kabartmaIste(): Promise<void> {
+    const { gl } = this;
+    if (this.kabartmaIstendi || gl.getParameter(gl.MAX_TEXTURE_SIZE) < 8192) return;
+    this.kabartmaIstendi = true;
+    try {
+      const dilimAl = async (y: number) => createImageBitmap(await kabartmaAl(y / KABARTMA_DILIMI));
+      this.kabartma = await this.dokuyaYukle(8192, 4096, gl.LUMINANCE, KABARTMA_DILIMI, dilimAl);
+      this.geriGeldi();
+    } catch {
+      // inmezse harita bugüne kadarki gibi, kabartmasız görünür
+    }
+  }
+
+  /** Resim tek seferde yüklenirse o an kare atlanır, bu yüzden dilim dilim gönderilir. */
+  private async dokuyaYukle(
+    en: number,
+    boy: number,
+    bicim: number,
+    dilimBoyu: number,
+    dilimAl: (y: number) => Promise<ImageBitmap>
+  ): Promise<WebGLTexture> {
+    const gl = this.gl;
+    const doku = gl.createTexture()!;
+    const bagla = () => {
+      gl.activeTexture(gl.TEXTURE3);
+      gl.bindTexture(gl.TEXTURE_2D, doku);
+    };
+    bagla();
+    gl.texImage2D(gl.TEXTURE_2D, 0, bicim, en, boy, 0, bicim, gl.UNSIGNED_BYTE, null);
+    for (let y = 0; y < boy; y += dilimBoyu) {
+      const dilim = await dilimAl(y);
+      bagla();
+      gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, y, bicim, gl.UNSIGNED_BYTE, dilim);
+      dilim.close();
+      await new Promise((bitti) => setTimeout(bitti, 12));
+    }
+    bagla();
+    if (bicim === gl.LUMINANCE) {
+      this.dokuAyari(gl.LINEAR); // kabartma hep büyütülerek gösterilir, küçük kopyaları gerekmez
+      return doku;
+    }
+    gl.generateMipmap(gl.TEXTURE_2D);
+    this.dokuAyari(gl.LINEAR_MIPMAP_LINEAR);
+    const keskin = gl.getExtension('EXT_texture_filter_anisotropic');
+    if (keskin) gl.texParameterf(gl.TEXTURE_2D, keskin.TEXTURE_MAX_ANISOTROPY_EXT, DOKUNMATIK ? 2 : 4);
+    return doku;
   }
 
   goster(yil: number): boolean {
@@ -185,12 +261,15 @@ export class EkranKartiRessami implements Ressam {
     gl.uniform2f(yer.R, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
     gl.uniform1f(yer.gecis, g.gecis);
     gl.uniform1f(yer.sec, g.secim);
+    gl.uniform1f(yer.kabartma, this.kabartmaGucu(g.yaricap, olcek));
     const simdi = this.dokular.get(this.simdiki)!;
     const once = this.onceki === null ? simdi : (this.dokular.get(this.onceki) ?? simdi);
     [simdi, once, this.maskeDokusu ?? simdi].forEach((doku, i) => {
       gl.activeTexture(gl.TEXTURE0 + i);
       gl.bindTexture(gl.TEXTURE_2D, doku);
     });
+    gl.activeTexture(gl.TEXTURE5);
+    gl.bindTexture(gl.TEXTURE_2D, this.kabartma ?? simdi);
     gl.drawElements(gl.TRIANGLES, this.ucgenSayisi, gl.UNSIGNED_SHORT, 0);
     if (!cizgiler) return;
     gl.enable(gl.BLEND);

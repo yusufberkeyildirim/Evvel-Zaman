@@ -34,10 +34,12 @@ src/
     ulkeler/2026-turkiye.json   bir ülkenin ayrıntılı sayfası
     yerler.json                 haritadaki tarihî şehir ve bölge adları
   model/             bilgilerin biçimi (turler.ts) ve onları okuyan fonksiyonlar (depo.ts)
-  arayuz/            zaman şeridi, arama, sağdaki sayfa ve hepsini bağlayan uygulama.ts
+  arayuz/            zaman cetveli, arama, sağdaki sayfa ve hepsini bağlayan uygulama.ts
                      (telefonda alttan açılan sayfa: altSayfa.ts)
   kure/              dönen küre, sınırlar, adlar, savaş okları
 public/veri/         hazır harita resimleri ve sınırlar
+  kucuk/             zaman cetvelinde görünen küçük haritalar (yeni dönem ekleyince buraya da bir tane koy)
+  kabartma/          yaklaşınca haritaya eklenen ince dağ dokusu (Mapzen Terrain Tiles)
 test/                denemeler
 ```
 

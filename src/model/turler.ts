@@ -53,6 +53,8 @@ export interface Savas {
   yalnizUlkede?: boolean;
   kesinlik: Kesinlik;
   not?: string;
+  /** Bu savaşın bilgileri hangi kaynaklardan alındı? */
+  kaynaklar?: Kaynak[];
   /** Evresi olmayan savaşta haritanın göstereceği alan. */
   cerceve?: Konum[];
   evreler: Evre[];

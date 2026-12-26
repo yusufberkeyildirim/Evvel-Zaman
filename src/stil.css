@@ -68,9 +68,9 @@ svg {
 
 .ust {
   flex: none;
-  height: 104px;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 24px;
   padding: 0 24px;
@@ -84,199 +84,235 @@ svg {
   font: 600 24px/1 var(--serif);
   white-space: nowrap;
 }
-.zaman {
+/* Zaman cetveli: haritanın altında yüzer, bilgi sayfası açılınca daralır */
+.cetvel {
+  position: absolute;
+  left: 24px;
+  right: calc(24px + var(--en));
+  bottom: 20px;
+  z-index: 2;
   display: flex;
-  align-items: stretch;
-  height: 100%;
+  align-items: center;
+  height: 88px;
+  padding: 0 28px 0 0;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 12px;
+  background: var(--ust);
+  color: var(--acik);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  transition: right 0.28s ease-out;
+  user-select: none;
+  container-type: inline-size;
 }
-.zaman > button {
+.simdikiYil {
   flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 196px;
+  height: 100%;
+  padding: 0 14px 0 22px;
+  border-radius: 11px 0 0 11px;
+}
+.simdikiYil:hover {
+  background: var(--cekmece);
+}
+.simdikiYil b {
+  display: block;
+  color: var(--sari);
+  font: 600 32px/36px var(--serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+}
+.simdikiYil small {
+  display: block;
+  color: var(--acik-soluk);
+  font-size: 16px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.simdikiYil svg {
+  color: var(--acik-soluk);
+}
+.gezme {
+  flex: none;
+  display: flex;
+  align-items: center;
+  margin: 0 22px 0 6px;
+}
+.gezme button {
   display: grid;
   place-items: center;
   width: 44px;
-  color: var(--acik);
+  height: 44px;
+  border-radius: 50%;
 }
-.zaman > button:hover:not(:disabled) {
+.gezme button:hover:not(:disabled) {
   color: var(--sari);
 }
-.zaman > button:disabled {
+.gezme button:disabled {
   color: #6a5344;
   cursor: default;
 }
-.cetvel {
+#donemOynat {
+  background: #46342a;
+}
+#donemOynat:hover {
+  background: #57422f;
+}
+.baslat {
+  fill: currentColor;
+  stroke-linejoin: round;
+}
+.durdur,
+.oynuyor .baslat {
+  display: none;
+}
+.oynuyor .durdur {
+  display: inline;
+}
+.ray {
   flex: 1;
-  position: relative;
-}
-/* İki katlı zaman cetveli */
-.ikiKat {
-  display: flex;
-  flex-direction: column;
   height: 100%;
-  user-select: none;
-}
-.ikiKat:focus-visible {
-  outline-offset: -3px;
-}
-.tumTarih {
-  flex: none;
-  position: relative;
-  height: 27px;
-  margin-top: 7px;
-  border-bottom: 1px solid var(--cizgi-koyu);
   cursor: pointer;
   touch-action: none;
+  border-radius: 6px;
 }
-.tumTarih > * {
-  position: absolute;
-  bottom: 0;
+.ray:focus-visible {
+  outline-offset: 2px;
 }
-.tumTarih .pencere {
-  top: 0;
-  border-radius: 3px 3px 0 0;
-  background: #46342a;
-}
-.tumTarih i {
-  background: #80644f;
-}
-.tumTarih span {
-  top: 0;
-  padding-left: 7px;
-  border-left: 1px solid var(--cizgi-koyu);
-  color: var(--acik-soluk);
-  font-size: 14px;
-  line-height: 24px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-shadow:
-    0 0 3px var(--ust),
-    0 0 3px var(--ust);
-}
-.tumTarih .secili {
-  color: var(--acik);
-  font-weight: 600;
-}
-.tumTarih em {
-  top: 0;
-  width: 3px;
-  margin-left: -1.5px;
-  background: var(--sari);
-  transition: left 0.3s ease-out;
-}
-.yakinTarih {
-  flex: 1;
+.cizgiler {
   position: relative;
-  overflow: hidden;
+  height: 100%;
+  --birim: calc(100% / var(--toplam));
 }
-.yakinTarih > button {
+.cizgiler > * {
   position: absolute;
-  left: 0;
 }
-.yakinTarih .yil {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  top: 0;
-  bottom: 0;
-  padding: 1px 4px 0;
+.cag {
+  top: 14px;
+  left: calc(var(--bas) * var(--birim));
+  width: calc(var(--adet) * var(--birim) - 4px);
   color: var(--acik-soluk);
+  font-size: 15px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.cag i {
+  display: block;
+  height: 6px;
+  margin-top: 7px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #57422f;
+  transition:
+    height 0.12s,
+    margin 0.12s;
+}
+.cag i::after {
+  content: '';
+  display: block;
+  height: 100%;
+  width: clamp(0%, calc((var(--yer) + 0.5 - var(--bas)) / var(--adet) * 100%), 100%);
+  background: var(--sari);
+  transition: width 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.ray:hover .cag i,
+.suruklenen .cag i {
+  height: 10px;
+  margin-top: 5px;
+}
+.topuz {
+  top: 35px;
+  left: calc((var(--yer) + 0.5) * var(--birim));
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  border: 3px solid var(--ust);
+  border-radius: 50%;
+  background: var(--sari);
+  box-shadow: 0 0 0 2px var(--sari);
+  transition: left 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.suruklenen .topuz,
+.suruklenen .cag i::after {
+  transition: none;
+}
+.durak {
+  top: 56px;
+  left: calc(var(--sira) * var(--birim));
+  width: var(--birim);
+  color: var(--acik-soluk);
+  font-size: 16px;
+  line-height: 20px;
+  font-variant-numeric: lining-nums;
   text-align: center;
   white-space: nowrap;
+  display: flex;
+  justify-content: center;
 }
-.yakinTarih .yil::after {
-  content: '';
-  position: absolute;
-  left: var(--ucu);
-  bottom: 0;
-  width: 1px;
-  height: 9px;
-  background: #a98c76;
+.durak.secili {
+  color: var(--acik);
+  font-weight: 600;
 }
-.yakinTarih b {
+.durak.yazisiz {
+  visibility: hidden;
+}
+/* Gezinilen yılın küçük haritası */
+.onizleme {
+  bottom: 74px;
+  left: clamp(116px, calc((var(--sira) + 0.5) * var(--birim)), calc(100% - 100px));
+  width: 232px;
+  margin-left: -116px;
+  padding: 6px 6px 10px;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 10px;
+  background: var(--ust);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  pointer-events: none;
+}
+.onizleme img {
   display: block;
-  font: 600 19px/24px var(--serif);
+  width: 100%;
+  height: auto;
+  margin-bottom: 6px;
+  border-radius: 6px;
+}
+.onizleme b {
+  display: block;
+  font: 600 21px/24px var(--serif);
   font-variant-numeric: lining-nums;
 }
-.yakinTarih span {
-  display: block;
-  font-size: 14px;
-  line-height: 14px;
+.onizleme span {
+  color: var(--acik-soluk);
+  font-size: 16px;
+  line-height: 20px;
 }
-.yakinTarih .yil:hover {
-  color: var(--acik);
+@container (max-width: 760px) {
+  .simdikiYil {
+    width: 164px;
+    padding: 0 8px 0 18px;
+  }
+  .simdikiYil b {
+    font-size: 27px;
+  }
+  .gezme {
+    margin: 0 12px 0 0;
+  }
+  .gezme button {
+    width: 40px;
+  }
 }
-.yakinTarih .orta {
-  color: var(--acik);
-}
-.yakinTarih .orta b {
-  color: var(--sari);
-  font-size: 26px;
-  line-height: 27px;
-}
-.yakinTarih .orta::after {
-  width: 3px;
-  height: 12px;
-  margin-left: -1px;
-  background: var(--sari);
-}
-.yilCizgileri i {
-  position: absolute;
-  bottom: 0;
-  width: 1px;
-  height: 4px;
-  background: #7a6150;
-}
-.yilCizgileri .uzun {
-  height: 8px;
-}
-.olayNokta {
-  bottom: 11px;
-  width: 7px;
-  height: 7px;
-  margin-left: -3px;
-  z-index: 1;
-  cursor: default;
-}
-.olayNokta::before {
-  content: '';
-  position: absolute;
-  inset: 1px;
-  border-radius: 50%;
-  background: #7fb0ad;
-}
-.olayNokta.savas {
-  cursor: pointer;
-}
-.olayNokta.savas::before {
-  background: #d9694c;
-}
-.olayNokta:hover::before {
-  inset: -1px;
-  outline: 1px solid var(--ust);
-}
-.sagUst {
-  justify-self: end;
-  display: flex;
-  gap: 12px;
-  width: 100%;
-  justify-content: flex-end;
-}
-.okuDugme {
-  flex: none;
-  height: 44px;
-  padding: 0 16px;
-  border: 1px solid var(--cizgi-koyu);
-  border-radius: 6px;
-  background: var(--cekmece);
-  font-weight: 600;
-  white-space: nowrap;
-}
-.okuDugme:hover {
-  background: #46342a;
+@container (max-width: 640px) {
+  .cag span {
+    visibility: hidden; /* çağ adları yan yana sığmaz */
+  }
 }
 .arama {
   position: relative;
-  width: min(270px, 100%);
+  width: min(340px, 100%);
 }
 .arama > svg {
   position: absolute;
@@ -334,13 +370,17 @@ main {
   min-height: 0;
   position: relative;
   overflow: hidden;
+}
+/* Bilgi sayfasının eni. Cetvel ve düğmeler buna göre kayar. */
+body {
+  --sayfaEni: clamp(480px, 46vw, 760px);
   --en: 0px;
 }
-main.acik {
-  --en: clamp(430px, 36vw, 540px);
+body:has(main.genis) {
+  --sayfaEni: min(1240px, 78vw);
 }
-main.genis {
-  --en: min(1040px, 68vw);
+body:has(main.acik) {
+  --en: var(--sayfaEni);
 }
 .sahne {
   position: absolute;
@@ -376,8 +416,11 @@ main.genis {
 .aciklama {
   position: absolute;
   left: 24px;
-  bottom: 18px;
-  margin: 0;
+  bottom: 122px;
+  padding: 3px 12px;
+  margin: 0 0 0 -12px;
+  border-radius: 6px;
+  background: rgba(43, 31, 24, 0.82);
   color: var(--acik-soluk);
   font-size: 16px;
   pointer-events: none;
@@ -393,7 +436,7 @@ main.genis {
   position: absolute;
   right: calc(24px + var(--en));
   transition: right 0.28s ease-out;
-  bottom: 20px;
+  bottom: 124px;
   border: 1px solid var(--cizgi-koyu);
   border-radius: 6px;
   overflow: hidden;
@@ -418,7 +461,7 @@ main.genis {
   right: 0;
   top: 0;
   bottom: 0;
-  width: clamp(430px, 36vw, 540px);
+  width: var(--sayfaEni);
   display: flex;
   flex-direction: column;
   background: var(--sayfa);
@@ -433,12 +476,9 @@ main.genis {
   visibility: visible;
   transition: transform 0.28s ease-out;
 }
-.genis .sayfa {
-  width: min(1040px, 68vw);
-}
 .bas {
   flex: none;
-  padding: 18px 36px 0;
+  padding: 20px 44px 0;
   border-bottom: 1px solid var(--cizgi);
 }
 .yol {
@@ -478,18 +518,20 @@ main.genis {
 }
 .bas h2 {
   margin: 0;
-  font: 600 38px/1.08 var(--serif);
+  font: 600 46px/1.06 var(--serif);
   letter-spacing: -0.01em;
   text-wrap: balance;
 }
 .bas p {
-  margin: 6px 0 0;
+  margin: 8px 0 0;
   color: var(--soluk);
+  font-size: 19px;
 }
 .sekme {
   display: flex;
-  gap: 22px;
-  margin-top: 16px;
+  gap: 28px;
+  margin-top: 18px;
+  font-size: 18px;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -511,7 +553,7 @@ main.genis {
   flex: 1;
   min-height: 0;
   overflow-y: auto;
-  padding: 26px 36px 40px;
+  padding: 32px 44px 56px;
   scrollbar-width: thin;
   scrollbar-color: #bba998 transparent;
 }
@@ -521,17 +563,23 @@ main.genis {
 }
 .govde > section {
   break-inside: avoid;
-  margin: 0 0 32px;
+  margin: 0 0 40px;
 }
 .govde h3 {
-  margin: 0 0 12px;
-  font: 600 22px/1.2 var(--serif);
+  margin: 0 0 14px;
+  font: 600 26px/1.2 var(--serif);
 }
 .metin p {
   margin: 0 0 0.8em;
-  font: 400 18px/1.6 var(--serif);
+  font: 400 19px/1.62 var(--serif);
   max-width: 66ch;
   hanging-punctuation: first;
+}
+/* Sayfanın ilk paragrafı konuya giriş yapar, daha iri yazılır */
+.govde > .metin:first-child:not(:has(h3)) p:first-child,
+.govde > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
+  font-size: 23px;
+  line-height: 1.48;
 }
 .metin p:last-child {
   margin: 0;
@@ -541,8 +589,8 @@ main.genis {
 }
 .kunye div {
   display: grid;
-  grid-template-columns: 124px minmax(0, 1fr);
-  gap: 16px;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 20px;
   padding: 12px 0;
   border-bottom: 1px solid var(--cizgi);
 }
@@ -561,6 +609,32 @@ main.genis {
   display: block;
   font: 600 21px/1.25 var(--serif);
   font-variant-numeric: lining-nums;
+}
+/* Yan yana büyük rakamlar */
+.rakamlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0 32px;
+}
+.kunye.rakamlar div {
+  display: block;
+  padding: 0 0 16px;
+  margin-bottom: 16px;
+}
+.rakamlar:has(> :nth-child(3):last-child) {
+  grid-template-columns: 1fr 1fr 1.4fr;
+}
+.rakamlar dt {
+  font-size: 16px;
+}
+.kunye.rakamlar dd b {
+  margin: 2px 0 4px;
+  font-size: 32px;
+  line-height: 1.15;
+}
+.kunye.rakamlar .uzun dd b {
+  font-size: 23px;
+  line-height: 1.3;
 }
 .kunye a {
   color: var(--vurgu);
@@ -590,7 +664,7 @@ main.genis {
 }
 .cubuk div {
   display: grid;
-  grid-template-columns: 128px minmax(0, 1fr) auto;
+  grid-template-columns: 160px minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
   padding: 5px 0;
@@ -630,11 +704,11 @@ main.genis {
 }
 .liste > * {
   display: grid;
-  grid-template-columns: 118px minmax(0, 1fr) 18px;
-  gap: 14px;
+  grid-template-columns: 132px minmax(0, 1fr) 18px;
+  gap: 20px;
   width: calc(100% + 24px);
   margin: 0 -12px;
-  padding: 13px 12px;
+  padding: 16px 12px;
   border-bottom: 1px solid var(--cizgi);
   align-items: baseline;
 }
@@ -647,14 +721,28 @@ main.genis {
 }
 .liste b {
   display: block;
-  font: 600 19px/1.25 var(--serif);
+  margin-bottom: 2px;
+  font: 600 21px/1.25 var(--serif);
 }
 .liste svg {
   align-self: center;
   color: var(--soluk);
 }
 .liste .olay {
-  grid-template-columns: 118px minmax(0, 1fr);
+  grid-template-columns: 132px minmax(0, 1fr);
+}
+.liste .olay span {
+  font: 400 19px/1.5 var(--serif);
+}
+.tumu {
+  min-height: 44px;
+  margin-top: 8px;
+  color: var(--vurgu);
+  font-weight: 600;
+}
+.tumu:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .taraf {
   display: grid;
@@ -664,7 +752,7 @@ main.genis {
 .taraf b {
   padding-top: 12px;
   border-top: 6px solid #2f8488;
-  font: 600 20px/1.25 var(--serif);
+  font: 600 23px/1.25 var(--serif);
 }
 .taraf b:last-child {
   border-color: #c4543a;
@@ -720,7 +808,7 @@ main.genis {
   line-height: 1.3;
 }
 #evre li b {
-  font: 600 19px/1.3 var(--serif);
+  font: 600 21px/1.3 var(--serif);
 }
 #evre li button:hover b {
   text-decoration: underline;
@@ -729,7 +817,8 @@ main.genis {
 }
 #evre li p {
   margin: 0 0 12px 48px;
-  font: 400 18px/1.55 var(--serif);
+  max-width: 62ch;
+  font: 400 19px/1.58 var(--serif);
 }
 .adim {
   display: flex;
@@ -806,14 +895,6 @@ main.genis {
   font-weight: 600;
 }
 
-@media (max-width: 1340px) {
-  .ust {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-  }
-  .arama {
-    width: 210px;
-  }
-}
 @media (max-width: 1180px) {
   .bas,
   .govde {
@@ -832,26 +913,80 @@ main.genis {
 /* Telefon: bilgi sayfası alttan açılır. Koşul altSayfa.ts içindekiyle aynı olmalı. */
 @media (max-width: 820px) and (orientation: portrait), (max-width: 820px) and (min-height: 501px) {
   .ust {
-    height: auto;
-    grid-template-columns: 1fr auto;
-    gap: 0 8px;
-    padding: 6px 12px 0;
+    height: 56px;
+    padding: 0 12px;
   }
   .ust h1 {
     font-size: 22px;
   }
-  .zaman {
-    order: 3;
-    grid-column: 1/-1;
-    height: 100px;
-    margin: 0 -12px;
+  /* Cetvel başparmağın yetiştiği yerde, ekranın en altında durur. Bilgi sayfası onun üstünde açılır. */
+  .cetvel {
+    position: relative;
+    inset: auto;
+    flex: none;
+    flex-wrap: wrap;
+    height: auto;
+    padding: 0 12px max(6px, env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: none;
+  }
+  .simdikiYil {
+    flex: 1;
+    justify-content: flex-start;
+    height: 50px;
+    padding: 0 0 0 4px;
+  }
+  .simdikiYil > span {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .simdikiYil b {
+    font-size: 27px;
+  }
+  .gezme {
+    margin: 0;
+  }
+  .gezme button {
+    width: 44px;
+  }
+  .ray {
+    flex: 0 0 100%;
+    height: 56px;
+  }
+  .cag {
+    top: 0;
+    font-size: 14px;
+    line-height: 16px;
+  }
+  .cag span {
+    visibility: visible;
+  }
+  .cag i {
+    margin-top: 5px;
+  }
+  .ray:hover .cag i,
+  .suruklenen .cag i {
+    margin-top: 3px;
+  }
+  .topuz {
+    top: 15px;
+  }
+  .durak {
+    top: 34px;
+    font-size: 15px;
+    line-height: 18px;
+  }
+  .onizleme {
+    bottom: 64px;
   }
 
   main {
     --yarim: 48%;
   }
-  main.acik,
-  main.genis {
+  body:has(main.acik) {
     --en: 0px;
   }
   .acik .zum,
@@ -868,8 +1003,7 @@ main.genis {
   }
 
   /* Sayfa hep tam boydadır, yarım açıkken aşağı itilir. Böylece açılırken yazılar yeniden dizilmez. */
-  .sayfa,
-  .genis .sayfa {
+  .sayfa {
     width: 100%;
     border-radius: 14px 14px 0 0;
     transform: translateY(100%);
@@ -958,26 +1092,64 @@ main.genis {
 
 /* Yan tutulan telefon: her şey tek satırda, bilgi sayfası yanda */
 @media (max-height: 500px) and (max-width: 1000px) and (orientation: landscape) {
-  .tumTarih,
-  .olayNokta {
-    display: none;
-  }
   .ust {
     height: 58px;
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    gap: 10px;
     padding: 0 12px;
   }
   .ust h1 {
     font-size: 19px;
   }
-  main.acik,
-  main.genis {
-    --en: 50vw;
+  /* Cetvel başlıkla aramanın arasına yerleşir */
+  .cetvel {
+    inset: 0 64px auto 130px;
+    z-index: 4;
+    height: 58px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: none;
   }
-  .sayfa,
-  .genis .sayfa {
-    width: 50vw;
+  .simdikiYil {
+    width: 116px;
+    padding: 0 4px 0 8px;
+  }
+  .simdikiYil b {
+    font-size: 23px;
+    line-height: 26px;
+  }
+  .simdikiYil small {
+    font-size: 14px;
+    line-height: 16px;
+    max-width: 88px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .gezme {
+    margin: 0 8px 0 0;
+  }
+  .gezme button {
+    width: 40px;
+  }
+  .cag {
+    top: 8px;
+  }
+  .cag span {
+    display: none;
+  }
+  .topuz {
+    top: 9px;
+  }
+  .durak {
+    top: 31px;
+    font-size: 15px;
+  }
+  .onizleme {
+    top: 58px;
+    bottom: auto;
+  }
+  body {
+    --sayfaEni: 50vw;
   }
   .zum {
     right: calc(10px + var(--en));
@@ -1027,29 +1199,6 @@ main.genis {
     touch-action: manipulation; /* çift dokunuş sayfayı büyütmesin */
     -webkit-tap-highlight-color: transparent;
   }
-  .zaman > button {
-    width: 36px;
-  }
-  .olayNokta {
-    pointer-events: none; /* parmak için çok küçük, savaşlar sayfadan açılır */
-  }
-  .yakinTarih .yil:not(.orta) span {
-    display: none;
-  }
-  .yakinTarih b {
-    font-size: 16px;
-  }
-  .yakinTarih .orta b {
-    font-size: 25px;
-  }
-  .sagUst {
-    gap: 8px;
-    width: auto;
-  }
-  .okuDugme {
-    padding: 0 12px;
-    font-size: 16px;
-  }
   /* Arama bir simgeye küçülür, dokununca bütün satıra yayılır */
   .arama {
     flex: none;
@@ -1086,6 +1235,39 @@ main.genis {
   .bas p {
     margin-top: 2px;
     font-size: 16px;
+  }
+  .govde > section {
+    margin-bottom: 32px;
+  }
+  .govde h3 {
+    font-size: 23px;
+  }
+  .metin p,
+  #evre li p,
+  .liste .olay span {
+    font-size: 18px;
+  }
+  .govde > .metin:first-child:not(:has(h3)) p:first-child,
+  .govde > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
+    font-size: 20px;
+  }
+  .rakamlar,
+  .rakamlar:has(> :nth-child(3):last-child) {
+    grid-template-columns: 1fr 1fr;
+    gap: 0 18px;
+  }
+  .kunye.rakamlar dd b {
+    font-size: 24px;
+  }
+  .kunye.rakamlar .uzun dd b {
+    font-size: 20px;
+  }
+  .simdikiYil:hover {
+    background: none; /* dokunduktan sonra parlak kalmasın */
+  }
+  .kunye div {
+    grid-template-columns: 116px minmax(0, 1fr);
+    gap: 14px;
   }
   .yol {
     min-height: 30px;

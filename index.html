@@ -16,28 +16,14 @@
   <body>
     <header class="ust">
       <h1>Evvel Zaman</h1>
-      <div class="zaman">
-        <button type="button" id="onceki" aria-label="Önceki dönem">
-          <svg viewBox="0 0 18 18"><path d="M11 3L5 9l6 6" /></svg>
-        </button>
-        <div class="cetvel">
-          <div class="ikiKat" id="serit" role="slider" tabindex="0" aria-label="Yıl seç" aria-valuemin="0" aria-valuemax="9"></div>
-        </div>
-        <button type="button" id="sonraki" aria-label="Sonraki dönem">
-          <svg viewBox="0 0 18 18"><path d="M7 3l6 6-6 6" /></svg>
-        </button>
-      </div>
-      <div class="sagUst">
-        <button type="button" class="okuDugme" data-git="donem">Dönem bilgisi</button>
-        <form class="arama" id="arama" role="search">
-          <svg viewBox="0 0 18 18" aria-hidden="true">
-            <circle cx="8" cy="8" r="5" />
-            <path d="M12 12l4 4" />
-          </svg>
-          <input id="sorgu" autocomplete="off" aria-label="Ülke, devlet, savaş ya da kıta ara" placeholder="Ülke, devlet, savaş ara" />
-          <div id="oneri" hidden></div>
-        </form>
-      </div>
+      <form class="arama" id="arama" role="search">
+        <svg viewBox="0 0 18 18" aria-hidden="true">
+          <circle cx="8" cy="8" r="5" />
+          <path d="M12 12l4 4" />
+        </svg>
+        <input id="sorgu" autocomplete="off" aria-label="Ülke, devlet, savaş ya da kıta ara" placeholder="Ülke, devlet, savaş ara" />
+        <div id="oneri" hidden></div>
+      </form>
     </header>
 
     <main>
@@ -56,6 +42,28 @@
       </section>
       <article class="sayfa" id="sayfa" aria-label="Bilgi" inert></article>
     </main>
+
+    <nav class="cetvel" id="cetvel" aria-label="Zaman cetveli">
+      <button type="button" class="simdikiYil" data-git="donem" title="Dönem bilgisini aç">
+        <span><b></b><small></small></span>
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 4l5 5-5 5" /></svg>
+      </button>
+      <div class="gezme">
+        <button type="button" id="onceki" aria-label="Önceki dönem">
+          <svg viewBox="0 0 18 18"><path d="M11 3L5 9l6 6" /></svg>
+        </button>
+        <button type="button" id="donemOynat" aria-label="Dönemleri sırayla oynat">
+          <svg viewBox="0 0 18 18">
+            <path class="baslat" d="M6 3.5l8 5.5-8 5.5z" />
+            <path class="durdur" d="M6 4v10M12 4v10" />
+          </svg>
+        </button>
+        <button type="button" id="sonraki" aria-label="Sonraki dönem">
+          <svg viewBox="0 0 18 18"><path d="M7 3l6 6-6 6" /></svg>
+        </button>
+      </div>
+      <div class="ray" id="serit" role="slider" tabindex="0" aria-label="Yıl seç" aria-valuemin="0"></div>
+    </nav>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

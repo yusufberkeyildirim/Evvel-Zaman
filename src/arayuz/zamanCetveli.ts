@@ -1,272 +1,168 @@
-// İki katlı zaman cetveli. Üst kat bütün tarihi ve hangi yıllarda ne kadar olay olduğunu gösterir,
-// alt kat seçilen çağı yakından açar. Alttaki noktalar olaylardır, savaş noktasına basınca savaş açılır.
+// Haritanın altındaki zaman cetveli. Bir filmin ilerleme çubuğu gibi çalışır: çağlar filmin bölümleridir,
+// üzerinde gezinince o yılın haritası küçük bir resim olarak görünür, bırakınca büyük harita o yıla geçer.
 import { donemler, YILLAR } from '../model/depo';
-import type { Savas } from '../model/turler';
-import { tarihinYili, yilAdi } from '../model/yil';
+import { yilAdi } from '../model/yil';
 import { sinirla } from '../kure/geometri';
 import { temiz } from './html';
 
-interface Cag {
-  ad: string;
-  bas: number;
-  son: number;
-}
-const CAGLAR: Cag[] = [
-  { ad: 'İlk Çağ', bas: YILLAR[0], son: 476 },
-  { ad: 'Orta Çağ', bas: 476, son: 1453 },
-  { ad: 'Yeni Çağ', bas: 1453, son: 1789 },
-  { ad: 'Yakın Çağ', bas: 1789, son: YILLAR[YILLAR.length - 1] }
-];
-/** Üst kattaki olay sütunlarının sayısı. */
-const SUTUN = 72;
-/** Alt katta ilk ve son yılın kenardan uzaklığı (piksel). */
-const KENAR = 46;
-const YAZI_ARASI = 10;
-const NOKTA = 7;
-const GECIS_SURESI = 420;
-
-interface Olay {
-  yil: number;
-  tarih: string;
-  ad: string;
-  savas?: { yil: number; kayit: Savas };
-}
-const OLAYLAR: Olay[] = donemler
-  .flatMap((d) => [
-    ...d.savaslar.map((s) => ({ yil: tarihinYili(s.tarih), tarih: s.tarih, ad: s.ad, savas: { yil: d.yil, kayit: s } })),
-    ...d.gelismeler.map((g) => ({ yil: tarihinYili(g.tarih), tarih: g.tarih, ad: g.metin }))
-  ])
-  .filter((o): o is Olay => o.yil !== null)
-  .sort((a, b) => a.yil - b.yil);
-
-/** Yılın üst kattaki yeri (yüzde). Her çağ eşit yer kaplar, yoksa olayların en sık olduğu son yüzyıllar okunmaz. */
-function ustYeri(yil: number): number {
-  const i = cagBul(yil);
-  const { bas, son } = CAGLAR[i];
-  return ((i + sinirla((yil - bas) / (son - bas), 0, 1)) / CAGLAR.length) * 100;
-}
-const cagBul = (yil: number) => CAGLAR.findIndex((c, i) => yil < c.son || i === CAGLAR.length - 1);
+/** Yazılan iki yıl arasında en az bu kadar yer olmalı (piksel), sığmayan yıllar atlanarak yazılır. */
+const YIL_ARASI = 54;
+/** Büyük yıl yazısı eski yıldan yeni yıla bu sürede akar (ms). */
+const AKMA_SURESI = 450;
+const SON = YILLAR.length - 1;
 
 export interface CetvelOlaylari {
   yilSecildi: (yil: number) => void;
-  ayniYilaBasildi: () => void;
-  savasSecildi: (yil: number, savas: Savas) => void;
+  oynatDurdur: () => void;
 }
 
 export class ZamanCetveli {
-  /** En son istenen yıl. Harita yüklenirken art arda basılırsa sayım buradan sürer. */
-  private hedef = YILLAR[YILLAR.length - 1];
-  private ust: HTMLElement;
-  private pencere: HTMLElement;
-  private alt: HTMLElement;
-  private cizgiler: HTMLElement;
-  private yillar: HTMLElement[];
-  private noktalar: HTMLElement[];
-  /** Alt katta görünen yıllar. Çağ değişince yumuşakça kayar. */
-  private aralik: [number, number] | null = null;
-  private kare = 0;
+  /** En son istenen dönemin sırası. Harita yüklenirken art arda basılırsa sayım buradan sürer. */
+  private sira = SON;
+  private ray: HTMLElement;
+  private onceki: HTMLButtonElement;
+  private sonraki: HTMLButtonElement;
+  private oynat: HTMLButtonElement;
+  private yilYazisi: HTMLElement;
+  private adYazisi: HTMLElement;
+  private onizleme: HTMLElement;
+  private yazilanYil = YILLAR[SON];
+  private akma = 0;
   private suruklenen = false;
   private sonTeker = 0;
 
   constructor(
-    private kok: HTMLElement,
-    private onceki: HTMLButtonElement,
-    private sonraki: HTMLButtonElement,
+    kok: HTMLElement,
     private olaylar: CetvelOlaylari
   ) {
-    kok.innerHTML = `<div class="tumTarih">${this.ustKat()}</div><div class="yakinTarih"><div class="yilCizgileri"></div>${OLAYLAR.map(
-      (o, i) =>
-        `<button type="button" tabindex="-1" class="olayNokta ${o.savas ? 'savas' : ''}" data-olay="${i}" title="${temiz(`${o.tarih}: ${o.ad}`)}"></button>`
-    ).join('')}${donemler
-      .map(
-        (d) =>
-          `<button type="button" tabindex="-1" class="yil" data-cetvel-yil="${d.yil}"><b>${yilAdi(d.yil)}</b><span>${temiz(d.kisaAd)}</span></button>`
-      )
-      .join('')}</div>`;
-    const bul = (secici: string) => kok.querySelector<HTMLElement>(secici)!;
-    this.ust = bul('.tumTarih');
-    this.pencere = bul('.pencere');
-    this.alt = bul('.yakinTarih');
-    this.cizgiler = bul('.yilCizgileri');
-    this.yillar = [...kok.querySelectorAll<HTMLElement>('.yil')];
-    this.noktalar = [...kok.querySelectorAll<HTMLElement>('.olayNokta')];
-    kok.setAttribute('aria-valuemax', String(YILLAR.length - 1));
+    const bul = <T extends HTMLElement>(secici: string) => kok.querySelector<T>(secici)!;
+    this.ray = bul('.ray');
+    this.onceki = bul('#onceki');
+    this.sonraki = bul('#sonraki');
+    this.oynat = bul('#donemOynat');
+    this.yilYazisi = bul('.simdikiYil b');
+    this.adYazisi = bul('.simdikiYil small');
+    this.ray.innerHTML = rayCiz();
+    this.onizleme = bul('.onizleme');
+    this.ray.setAttribute('aria-valuemax', String(SON));
 
-    onceki.addEventListener('click', () => this.adimla(-1));
-    sonraki.addEventListener('click', () => this.adimla(1));
-    this.alt.addEventListener('click', (e) => this.altaBasildi(e));
+    this.onceki.addEventListener('click', () => this.adimla(-1));
+    this.sonraki.addEventListener('click', () => this.adimla(1));
+    this.oynat.addEventListener('click', () => olaylar.oynatDurdur());
     kok.addEventListener('wheel', (e) => this.tekerDondu(e), { passive: false });
-    kok.addEventListener('keydown', (e) => this.tusaBasildi(e));
-    this.usteBasmayiDinle();
-    new ResizeObserver(() => this.yerlestir()).observe(this.alt);
-    document.fonts.addEventListener('loadingdone', () => this.yerlestir());
+    this.ray.addEventListener('keydown', (e) => this.tusaBasildi(e));
+    this.rayiDinle();
+    new ResizeObserver(() => this.yillariSeyrelt()).observe(this.ray);
   }
 
   /** Cetveli verilen yıla getirir, yıl seçildi olayı göndermez. */
   goster(yil: number): void {
-    this.hedef = yil;
-    const i = YILLAR.indexOf(yil);
-    this.onceki.disabled = i === 0;
-    this.sonraki.disabled = i === YILLAR.length - 1;
-    this.kok.setAttribute('aria-valuenow', String(i));
-    this.kok.setAttribute('aria-valuetext', `${yilAdi(yil)}, ${donemler[i].kisaAd}`);
-    this.isaretle(yil);
-    const { bas, son } = CAGLAR[cagBul(yil)];
-    this.araligaGec([bas, son]);
+    const { kisaAd } = donemler[(this.sira = YILLAR.indexOf(yil))];
+    this.onceki.disabled = this.sira === 0;
+    this.sonraki.disabled = this.sira === SON;
+    this.ray.setAttribute('aria-valuenow', String(this.sira));
+    this.ray.setAttribute('aria-valuetext', `${yilAdi(yil)}, ${kisaAd}`);
+    this.adYazisi.textContent = kisaAd;
+    this.yiliAkit(yil);
+    this.isaretle(this.sira);
+    this.yillariSeyrelt();
   }
 
-  // ---------- Üst kat ----------
+  oynuyorGoster(oynuyor: boolean): void {
+    this.oynat.classList.toggle('oynuyor', oynuyor);
+    this.oynat.setAttribute('aria-label', oynuyor ? 'Durdur' : 'Dönemleri sırayla oynat');
+  }
 
-  private ustKat(): string {
-    const sayac = new Map<number, number>();
-    for (const o of OLAYLAR) {
-      const sutun = Math.min(SUTUN - 1, Math.floor((ustYeri(o.yil) / 100) * SUTUN));
-      sayac.set(sutun, (sayac.get(sutun) ?? 0) + 1);
+  /** Sarı çubuğu verilen sıraya getirir. Sürüklerken iki dönemin arasında da olabilir. */
+  private isaretle(yer: number): void {
+    this.ray.style.setProperty('--yer', String(yer));
+    const secili = Math.round(yer);
+    this.ray.querySelectorAll('.durak').forEach((d, i) => d.classList.toggle('secili', i === secili));
+  }
+
+  private yiliAkit(yil: number): void {
+    cancelAnimationFrame(this.akma);
+    const bas = this.yazilanYil;
+    if (bas === yil || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      this.yazilanYil = yil;
+      this.yilYazisi.textContent = yilAdi(yil);
+      return;
     }
-    const enCok = Math.max(...sayac.values());
-    const sutunlar = [...sayac].map(
-      ([s, n]) =>
-        `<i style="left:${((s / SUTUN) * 100).toFixed(2)}%;width:${(100 / SUTUN).toFixed(2)}%;height:${Math.round(15 + (75 * n) / enCok)}%"></i>`
-    );
-    const caglar = CAGLAR.map(
-      (c, i) => `<span data-cag="${i}" style="left:${(i * 100) / CAGLAR.length}%;width:${100 / CAGLAR.length}%">${c.ad}</span>`
-    );
-    return `<div class="pencere"></div>${sutunlar.join('')}${caglar.join('')}<em></em>`;
-  }
-
-  private isaretle(yil: number): void {
-    this.ust.querySelector<HTMLElement>('em')!.style.left = `${ustYeri(yil)}%`;
-    this.ust.querySelectorAll<HTMLElement>('[data-cag]').forEach((s, i) => s.classList.toggle('secili', i === cagBul(yil)));
-    this.yillar.forEach((d) => d.classList.toggle('orta', Number(d.dataset.cetvelYil) === yil));
-  }
-
-  /** Parmak ya da fare üst katta gezerken en yakın dönem işaretlenir, bırakınca açılır. */
-  private usteBasmayiDinle(): void {
-    const yilBul = (e: PointerEvent) => {
-      const kutu = this.ust.getBoundingClientRect();
-      const yer = ((e.clientX - kutu.left) / kutu.width) * 100;
-      return YILLAR.reduce((iyi, y) => (Math.abs(ustYeri(y) - yer) < Math.abs(ustYeri(iyi) - yer) ? y : iyi));
+    const basla = performance.now();
+    const adim = (an: number) => {
+      const x = sinirla((an - basla) / AKMA_SURESI, 0, 1);
+      this.yazilanYil = Math.round(yil + (bas - yil) * (1 - x) ** 3);
+      this.yilYazisi.textContent = yilAdi(this.yazilanYil);
+      if (x < 1) this.akma = requestAnimationFrame(adim);
     };
-    this.ust.addEventListener('pointerdown', (e) => {
+    this.akma = requestAnimationFrame(adim);
+  }
+
+  /** Yer dar ise yılların bir bölümü yazılmaz. Seçili yıl hep yazılır, ona değecek komşusu gizlenir. */
+  private yillariSeyrelt(): void {
+    const aralik = this.ray.clientWidth / YILLAR.length;
+    if (!aralik) return;
+    const atla = Math.ceil(YIL_ARASI / aralik);
+    this.ray.querySelectorAll('.durak').forEach((durak, i) => {
+      const uzak = Math.abs(i - this.sira);
+      durak.classList.toggle('yazisiz', uzak !== 0 && ((SON - i) % atla !== 0 || uzak < atla));
+    });
+  }
+
+  // ---------- Fare ve parmak ----------
+
+  /** Ekrandaki noktanın cetvelde kaçıncı döneme denk geldiği, küsuratıyla. */
+  private yeri(e: PointerEvent): number {
+    const kutu = this.ray.getBoundingClientRect();
+    return sinirla(((e.clientX - kutu.left) / kutu.width) * YILLAR.length - 0.5, 0, SON);
+  }
+
+  private rayiDinle(): void {
+    const { ray } = this;
+    ray.addEventListener('pointerdown', (e) => {
       if (!e.isPrimary || e.button !== 0) return;
-      this.ust.setPointerCapture(e.pointerId);
+      ray.setPointerCapture(e.pointerId);
       this.suruklenen = true;
-      this.isaretle(yilBul(e));
+      ray.classList.add('suruklenen');
+      this.gezin(this.yeri(e));
     });
-    this.ust.addEventListener('pointermove', (e) => {
-      if (this.suruklenen) this.isaretle(yilBul(e));
+    ray.addEventListener('pointermove', (e) => {
+      if (this.suruklenen || e.pointerType === 'mouse') this.gezin(this.yeri(e));
     });
-    this.ust.addEventListener('pointerup', (e) => {
+    ray.addEventListener('pointerup', (e) => {
       if (!this.suruklenen) return;
-      this.suruklenen = false;
-      const yil = yilBul(e);
-      if (yil !== this.hedef) this.olaylar.yilSecildi(yil);
+      const sira = Math.round(this.yeri(e));
+      this.birak(e.pointerType !== 'mouse');
+      if (sira !== this.sira) this.olaylar.yilSecildi(YILLAR[sira]);
     });
-    this.ust.addEventListener('pointercancel', () => {
-      this.suruklenen = false;
-      this.isaretle(this.hedef);
-    });
-  }
-
-  // ---------- Alt kat ----------
-
-  private araligaGec(son: [number, number]): void {
-    cancelAnimationFrame(this.kare);
-    const bas = this.aralik;
-    if (!bas || matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      this.aralik = son;
-      this.yerlestir();
-      return;
-    }
-    if (bas[0] === son[0] && bas[1] === son[1]) {
-      this.yerlestir();
-      return;
-    }
-    const t0 = performance.now();
-    const adim = (t: number) => {
-      const x = sinirla((t - t0) / GECIS_SURESI, 0, 1);
-      const e = 1 - (1 - x) ** 3;
-      this.aralik = [bas[0] + (son[0] - bas[0]) * e, bas[1] + (son[1] - bas[1]) * e];
-      this.yerlestir();
-      if (x < 1) this.kare = requestAnimationFrame(adim);
-    };
-    this.kare = requestAnimationFrame(adim);
-  }
-
-  private yerlestir(): void {
-    if (!this.aralik) return;
-    const en = this.alt.clientWidth;
-    const [bas, son] = this.aralik;
-    const yer = (yil: number) => KENAR + ((yil - bas) / (son - bas)) * (en - 2 * KENAR);
-    const icinde = (yil: number) => yil >= bas - 1 && yil <= son + 1;
-
-    this.pencere.style.left = `${ustYeri(bas)}%`;
-    this.pencere.style.width = `${ustYeri(son - 0.5) - ustYeri(bas)}%`;
-
-    // Çizgiler: araları en az 9 piksel olacak yuvarlak yıllar
-    const siklik = [1, 2, 5, 10, 25, 50, 100, 250].find((s) => (s / (son - bas)) * (en - 2 * KENAR) >= 9) ?? 500;
-    let html = '';
-    for (let y = Math.ceil(bas / siklik) * siklik; y <= son; y += siklik)
-      html += `<i class="${y % (siklik * 5) === 0 ? 'uzun' : ''}" style="left:${yer(y).toFixed(1)}px"></i>`;
-    this.cizgiler.innerHTML = html;
-
-    // Olaylar iki sıraya dizilir, yeri dolu olan en yakın boş yere geçer
-    const dolu = new Set<string>();
-    this.noktalar.forEach((nokta, i) => {
-      const { yil } = OLAYLAR[i];
-      nokta.hidden = !icinde(yil);
-      if (nokta.hidden) return;
-      const orta = Math.round(yer(yil) / NOKTA);
-      for (let uzak = 0; uzak < 12; uzak++) {
-        const bos = [orta + uzak, orta - uzak].flatMap((x) => [`${x} 0`, `${x} 1`]).find((k) => !dolu.has(k));
-        if (!bos) continue;
-        dolu.add(bos);
-        const [sutun, sira] = bos.split(' ').map(Number);
-        nokta.style.transform = `translate(${sutun * NOKTA}px, ${-sira * NOKTA}px)`;
-        break;
-      }
-    });
-
-    // Yıllar: birbirine değecek olanlar yana itilir, yerlerini alttaki çizgi gösterir
-    const gorunen = this.yillar.filter((d) => {
-      d.hidden = !icinde(Number(d.dataset.cetvelYil));
-      return !d.hidden;
-    });
-    const genislik = gorunen.map((d) => d.offsetWidth);
-    const orta = gorunen.map((d) => yer(Number(d.dataset.cetvelYil)));
-    for (let tur = 0; tur < 30; tur++) {
-      for (let i = 1; i < orta.length; i++) {
-        const eksik = (genislik[i - 1] + genislik[i]) / 2 + YAZI_ARASI - (orta[i] - orta[i - 1]);
-        if (eksik <= 0) continue;
-        orta[i - 1] -= eksik / 2;
-        orta[i] += eksik / 2;
-      }
-      orta.forEach((x, i) => (orta[i] = sinirla(x, genislik[i] / 2, en - genislik[i] / 2)));
-    }
-    gorunen.forEach((d, i) => {
-      const sol = orta[i] - genislik[i] / 2;
-      d.style.transform = `translateX(${sol.toFixed(1)}px)`;
-      d.style.setProperty('--ucu', `${(yer(Number(d.dataset.cetvelYil)) - sol).toFixed(1)}px`);
+    ray.addEventListener('pointercancel', () => this.birak(true));
+    ray.addEventListener('pointerleave', () => {
+      if (!this.suruklenen) this.onizleme.hidden = true;
     });
   }
 
-  private altaBasildi(e: MouseEvent): void {
-    const dugme = (e.target as Element).closest<HTMLElement>('button');
-    if (!dugme) return;
-    const olay = dugme.dataset.olay && OLAYLAR[Number(dugme.dataset.olay)];
-    if (olay) {
-      if (olay.savas) this.olaylar.savasSecildi(olay.savas.yil, olay.savas.kayit);
-      return;
-    }
-    const yil = Number(dugme.dataset.cetvelYil);
-    if (yil === this.hedef) this.olaylar.ayniYilaBasildi();
-    else this.olaylar.yilSecildi(yil);
+  private gezin(yer: number): void {
+    const sira = Math.round(yer);
+    const { yil, kisaAd } = donemler[sira];
+    if (this.suruklenen) this.isaretle(yer);
+    this.onizleme.hidden = false;
+    this.onizleme.style.setProperty('--sira', String(sira));
+    if (this.onizleme.dataset.sira === String(sira)) return;
+    this.onizleme.dataset.sira = String(sira);
+    this.onizleme.innerHTML = `<img src="${import.meta.env.BASE_URL}veri/kucuk/${yil}.webp" alt="" width="400" height="161" /><b>${yilAdi(yil)}</b><span>${temiz(kisaAd)}</span>`;
+  }
+
+  private birak(gizle: boolean): void {
+    this.suruklenen = false;
+    this.ray.classList.remove('suruklenen');
+    if (gizle) this.onizleme.hidden = true;
+    this.isaretle(this.sira);
   }
 
   // ---------- Adım adım gezme ----------
 
   private adimla(adim: number): void {
-    const yil = YILLAR[YILLAR.indexOf(this.hedef) + adim];
+    const yil = YILLAR[this.sira + adim];
     if (yil !== undefined) this.olaylar.yilSecildi(yil);
   }
 
@@ -282,8 +178,23 @@ export class ZamanCetveli {
     const adim = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1 }[e.key];
     if (adim) this.adimla(adim);
     else if (e.key === 'Home') this.olaylar.yilSecildi(YILLAR[0]);
-    else if (e.key === 'End') this.olaylar.yilSecildi(YILLAR[YILLAR.length - 1]);
+    else if (e.key === 'End') this.olaylar.yilSecildi(YILLAR[SON]);
     else return;
     e.preventDefault();
   }
+}
+
+/** Art arda aynı çağda olan dönemler tek bölümde toplanır. Yeni dönem dosyası eklenince cetvel kendiliğinden uzar. */
+function rayCiz(): string {
+  const bolumler: { cag: string; bas: number; adet: number }[] = [];
+  donemler.forEach(({ cag }, i) => {
+    const son = bolumler.at(-1);
+    if (son?.cag === cag) son.adet++;
+    else bolumler.push({ cag, bas: i, adet: 1 });
+  });
+  const cizgiler = bolumler.map(
+    (b) => `<div class="cag" style="--bas:${b.bas};--adet:${b.adet}"><span>${temiz(b.cag)}</span><i></i></div>`
+  );
+  const duraklar = YILLAR.map((yil, i) => `<div class="durak" style="--sira:${i}">${yilAdi(yil)}</div>`);
+  return `<div class="cizgiler" style="--toplam:${YILLAR.length}">${cizgiler.join('')}${duraklar.join('')}<div class="topuz"></div><div class="onizleme" hidden></div></div>`;
 }

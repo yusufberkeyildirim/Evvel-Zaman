@@ -1,5 +1,5 @@
 // Parçaları birbirine bağlar: tıklamalar durumu değiştirir, "ciz" ekranı duruma göre yeniler.
-import { BUGUN, savasBul, ulkeYazisiBul } from '../model/depo';
+import { BUGUN, savasBul, ulkeYazisiBul, YILLAR } from '../model/depo';
 import type { Evre, Konum, Savas } from '../model/turler';
 import { sigdir, sinirla } from '../kure/geometri';
 import { Kure } from '../kure/kure';
@@ -12,6 +12,10 @@ import { ZamanCetveli } from './zamanCetveli';
 
 /** "Sırayla göster" her evrede bu kadar bekler (ms). */
 const EVRE_SURESI = 5000;
+/** Dönemler oynatılırken her haritada bu kadar durulur (ms). */
+const DONEM_SURESI = 3200;
+/** Zaman cetvelinin kürenin altında kapladığı yer (telefonda cetvel haritanın dışındadır). */
+const CETVEL_PAYI = 84;
 
 function bul<T extends Element = HTMLElement>(secici: string): T {
   const oge = document.querySelector<T>(secici);
@@ -27,7 +31,9 @@ export class Uygulama {
   private yilIstegi = 0;
   private oynatmaSayaci = 0;
   readonly kure: Kure;
-  private serit: ZamanCetveli;
+  private cetvel: ZamanCetveli;
+  private donemSayaci = 0;
+  private donemOynuyor = false;
   private altSayfa = new AltSayfa(this.ana, this.sayfa, () => this.dunyayaDon());
   private arama: Arama;
 
@@ -38,10 +44,12 @@ export class Uygulama {
       bul<HTMLCanvasElement>('#yazi'),
       (ulke, nokta) => this.ulkeAc(ulke, nokta)
     );
-    this.serit = new ZamanCetveli(bul('#serit'), bul<HTMLButtonElement>('#onceki'), bul<HTMLButtonElement>('#sonraki'), {
-      yilSecildi: (yil) => void this.yilSec(yil),
-      ayniYilaBasildi: () => this.donemAcKapat(),
-      savasSecildi: (yil, savas) => void this.aramadanSavasAc(yil, savas)
+    this.cetvel = new ZamanCetveli(bul('#cetvel'), {
+      yilSecildi: (yil) => {
+        this.donemleriDurdur();
+        void this.yilSec(yil);
+      },
+      oynatDurdur: () => (this.donemOynuyor ? this.donemleriDurdur() : this.donemleriOynat())
     });
     this.arama = new Arama(bul<HTMLFormElement>('#arama'), bul<HTMLInputElement>('#sorgu'), bul('#oneri'), () => this.kure.harita, {
       ulke: (ulke) => this.ulkeAc(ulke),
@@ -60,6 +68,8 @@ export class Uygulama {
       else if (this.sayfaAcik) this.dunyayaDon();
     });
     window.addEventListener('resize', () => this.kureyiKaydir());
+    bul('#yazi').addEventListener('pointerdown', () => this.donemleriDurdur());
+    this.kureyiKaydir();
     this.yaziTipleriniBekle();
     void this.yilSec(BUGUN);
   }
@@ -72,7 +82,7 @@ export class Uygulama {
 
   private async yilSec(yil: number): Promise<void> {
     const istek = ++this.yilIstegi;
-    this.serit.goster(yil);
+    this.cetvel.goster(yil);
     const bekleme = window.setTimeout(() => this.bildir('Harita açılıyor'), 350);
     try {
       const harita = await this.kure.yilAyarla(yil);
@@ -87,13 +97,44 @@ export class Uygulama {
       if (ulke) this.ulkeAc(ulke, nokta);
       else if (uzaklas) this.dunyayaDon();
       else this.ciz();
+      this.komsulariHazirla(yil);
     } catch {
       if (istek !== this.yilIstegi) return;
-      this.serit.goster(this.durum.yil);
+      this.donemleriDurdur();
+      this.cetvel.goster(this.durum.yil);
       this.bildir('Harita açılamadı.', () => void this.yilSec(yil));
     } finally {
       clearTimeout(bekleme);
     }
+  }
+
+  /** Cetvelde bir adım ötedeki haritalar önceden iner, böylece geçiş beklemeden başlar. */
+  private komsulariHazirla(yil: number): void {
+    const i = YILLAR.indexOf(yil);
+    this.kure.onHazirla([YILLAR[i + 1], YILLAR[i - 1]].filter((y) => y !== undefined));
+  }
+
+  // ---------- Dönemleri oynatma ----------
+
+  private donemleriOynat(): void {
+    this.dunyayaDon();
+    this.donemOynuyor = true;
+    this.cetvel.oynuyorGoster(true);
+    const ilerle = async () => {
+      const i = YILLAR.indexOf(this.durum.yil);
+      await this.yilSec(YILLAR[(i + 1) % YILLAR.length]);
+      if (!this.donemOynuyor) return;
+      if (this.durum.yil === BUGUN) this.donemleriDurdur();
+      else this.donemSayaci = window.setTimeout(ilerle, DONEM_SURESI);
+    };
+    void ilerle();
+  }
+
+  private donemleriDurdur(): void {
+    if (!this.donemOynuyor) return;
+    clearTimeout(this.donemSayaci);
+    this.donemOynuyor = false;
+    this.cetvel.oynuyorGoster(false);
   }
 
   private ulkeAc(ulke: HaritaUlkesi, nokta?: Konum): void {
@@ -219,7 +260,7 @@ export class Uygulama {
     if (!harita) return;
     const savas = savasBul(this.durum.yil, this.durum.savasId);
     this.ana.classList.toggle('acik', this.sayfaAcik);
-    this.ana.classList.toggle('genis', this.durum.genis && !!this.durum.ulke && !savas);
+    this.ana.classList.toggle('genis', this.durum.genis && !savas);
     this.sayfa.inert = !this.sayfaAcik;
     this.kureyiKaydir();
     if (this.sayfaAcik) this.sayfa.innerHTML = sayfaCiz(this.durum, harita);
@@ -245,9 +286,10 @@ export class Uygulama {
 
   /** Küre, sayfanın kapatmadığı yerin ortasına kayar. */
   private kureyiKaydir(): void {
-    if (!this.sayfaAcik) this.kure.kapaliYerAyarla(0, 0);
-    else if (this.altSayfa.telefon) this.kure.kapaliYerAyarla(0, this.altSayfa.kapattigi);
-    else this.kure.kapaliYerAyarla(this.sayfa.offsetWidth, 0);
+    const cetvel = this.altSayfa.telefon || window.innerHeight <= 500 ? 0 : CETVEL_PAYI;
+    if (!this.sayfaAcik) this.kure.kapaliYerAyarla(0, 0, cetvel);
+    else if (this.altSayfa.telefon) this.kure.kapaliYerAyarla(0, this.altSayfa.kapattigi, cetvel);
+    else this.kure.kapaliYerAyarla(this.sayfa.offsetWidth, 0, cetvel);
   }
 
   private bildir(yazi: string | null, yenidenDene?: () => void): void {
@@ -265,6 +307,7 @@ export class Uygulama {
     const dugme = (e.target as Element).closest<HTMLElement>('button');
     if (!dugme) return;
     const { sekme, ulke, savas, evre, yil, git } = dugme.dataset;
+    if (sekme || ulke || savas || yil || git) this.donemleriDurdur();
     if (sekme) {
       this.durum.sekme = sekme;
       this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
