@@ -1,12 +1,14 @@
 // Parçaları birbirine bağlar: tıklamalar durumu değiştirir, "ciz" ekranı duruma göre yeniler.
 import { BUGUN, donemBul, savasBul, savasinYili, ulkeYazisiBul, YILLAR } from '../model/depo';
-import type { Evre, Konum, Savas } from '../model/turler';
+import { GAZETE_GUNLERI, gazeteAl, type Gazete } from '../model/gazete';
+import type { Evre, Konum, Olay, Savas } from '../model/turler';
 import { sigdir, sinirla } from '../kure/geometri';
 import { Kure } from '../kure/kure';
 import type { HaritaUlkesi } from '../kure/veri';
 import { AltSayfa } from './altSayfa';
 import { Arama } from './arama';
 import { bosSecim, type Durum } from './durum';
+import { gazeteCiz } from './gazete';
 import { Karsilastirma } from './karsilastirma';
 import { evreleriCiz, gecmisCiz, sayfaCiz } from './sayfalar';
 import { ZamanSeridi } from './zamanSeridi';
@@ -25,6 +27,8 @@ export class Uygulama {
   private ana = bul('main');
   private sayfa = bul('#sayfa');
   private bildirim = bul('#durum');
+  /** Ekrandaki gazete. */
+  private gazete: Gazete | null = null;
   private yilIstegi = 0;
   private oynatmaSayaci = 0;
   readonly kure: Kure;
@@ -92,6 +96,7 @@ export class Uygulama {
       this.karsilastirma.solDegisti(yil);
       this.durum.savasId = null;
       bul('#kesik').hidden = yil === BUGUN;
+      bul('#gazeteDugme').hidden = yil !== BUGUN;
       const ulke = nokta && this.kure.bul(nokta);
       if (ulke) this.ulkeAc(ulke, nokta);
       else if (uzaklas) this.dunyayaDon();
@@ -147,6 +152,41 @@ export class Uygulama {
     }
   }
 
+  // ---------- Gazete ----------
+
+  private get gazeteAcik(): boolean {
+    const { yil, donemAcik, ulke, savasId, sekme } = this.durum;
+    return yil === BUGUN && donemAcik && !ulke && !savasId && sekme === 'Gazete';
+  }
+
+  private gazeteyiAc(): void {
+    this.durum = { ...bosSecim(), yil: this.durum.yil, donemAcik: true, sekme: 'Gazete' };
+    this.altSayfa.ayarla(false);
+    this.ciz();
+  }
+
+  private gunSec(gun: string): void {
+    this.durum.gazeteGunu = gun;
+    this.durum.olay = null;
+    this.altSayfa.goster(document.getElementById('gazete'));
+    void this.gazeteyiYaz();
+  }
+
+  private async gazeteyiYaz(): Promise<void> {
+    const alan = document.getElementById('gazete');
+    const gun = this.durum.gazeteGunu ?? GAZETE_GUNLERI[GAZETE_GUNLERI.length - 1];
+    if (!alan || !gun) return;
+    try {
+      const gazete = await gazeteAl(gun);
+      if (!alan.isConnected || (this.durum.gazeteGunu ?? gun) !== gun) return; // bu arada başka bir sayfa ya da gün açıldı
+      this.gazete = gazete;
+      alan.innerHTML = gazeteCiz(gazete);
+      this.olaylariGoster();
+    } catch {
+      alan.innerHTML = '<p>Gazete açılamadı. Bağlantını kontrol edip sekmeye yeniden dokun.</p>';
+    }
+  }
+
   // ---------- Karşılaştırma ----------
 
   private karsilastirmaAcKapat(): void {
@@ -175,12 +215,18 @@ export class Uygulama {
 
   // ---------- Olaylar ----------
 
-  /** Dönem sayfası açıkken olaylar geçtikleri yerde işaretlenir. */
+  /** Haritada işaretlenen olaylar: dönemin gelişmeleri ya da gazete açıksa o günün haberleri. */
+  private get olaylar(): Pick<Olay, 'tarih' | 'yer'>[] {
+    if (!this.gazeteAcik) return donemBul(this.durum.yil).gelismeler;
+    return this.gazete?.haberler.map(({ yer }) => ({ yer, tarih: '' })) ?? []; // gün zaten gazetenin başında yazıyor
+  }
+
+  /** Dönem sayfası ya da gazete açıkken olaylar geçtikleri yerde işaretlenir. */
   private olaylariGoster(): void {
-    const { yil, donemAcik, ulke, savasId, sekme, olay } = this.durum;
-    const acik = donemAcik && !ulke && !savasId && (sekme === '' || sekme === 'Dönem');
+    const { donemAcik, ulke, savasId, sekme, olay } = this.durum;
+    const acik = this.gazeteAcik || (donemAcik && !ulke && !savasId && (sekme === '' || sekme === 'Dönem'));
     this.kure.olaylariGoster(
-      donemBul(yil).gelismeler.flatMap(({ yer, tarih }, sira) => (acik && yer ? [{ ...yer, tarih, sira, secili: sira === olay }] : []))
+      this.olaylar.flatMap(({ yer, tarih }, sira) => (acik && yer ? [{ ...yer, tarih, sira, secili: sira === olay }] : []))
     );
     this.sayfa.querySelectorAll<HTMLElement>('[data-olay]').forEach((d) => {
       d.setAttribute('aria-pressed', String(Number(d.dataset.olay) === olay));
@@ -188,7 +234,7 @@ export class Uygulama {
   }
 
   private olaySec(sira: number): void {
-    const yer = donemBul(this.durum.yil).gelismeler[sira]?.yer;
+    const yer = this.olaylar[sira]?.yer;
     if (!yer) return;
     this.durum.olay = sira;
     this.durum.genis = false; // geniş okurken harita görünmez
@@ -307,6 +353,7 @@ export class Uygulama {
     } else this.kure.sec(this.durum.ulke);
     this.olaylariGoster();
     void this.gecmisiYaz();
+    void this.gazeteyiYaz();
   }
 
   private async gecmisiYaz(): Promise<void> {
@@ -343,20 +390,23 @@ export class Uygulama {
   private tiklandi(e: MouseEvent): void {
     const dugme = (e.target as Element).closest<HTMLElement>('button');
     if (!dugme) return;
-    const { sekme, ulke, savas, evre, olay, yil, git } = dugme.dataset;
+    const { sekme, ulke, savas, evre, olay, gun, yil, git } = dugme.dataset;
     if (sekme) {
       this.durum.sekme = sekme;
+      this.durum.olay = null; // seçim öteki sekmenin olayıydı
       this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
       this.ciz();
     } else if (ulke) this.adiylaAc(ulke);
     else if (savas) void this.savasiBulVeAc(savas);
     else if (olay) this.olaySec(Number(olay));
+    else if (gun) this.gunSec(gun);
     else if (evre) {
       this.oynatmayiBitir();
       this.evreSec(Number(evre));
     } else if (yil) void this.yilSec(Number(yil));
     else if (git === 'dunya') this.dunyayaDon();
     else if (git === 'karsilastir') this.karsilastirmaAcKapat();
+    else if (git === 'gazete') this.gazeteyiAc();
     else if (git === 'donem') this.donemAcKapat();
     else if (git === 'oynat') this.oynatDurdur();
     else if (git === 'geri') this.savastanGeri();

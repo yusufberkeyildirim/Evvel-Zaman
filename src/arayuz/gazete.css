@@ -1,0 +1,110 @@
+/* Günün gazetesi: haritadaki düğme ve "Gazete" sekmesi */
+.gazeteDugme {
+  position: absolute;
+  left: 24px;
+  bottom: 20px;
+  height: 46px;
+  padding: 0 16px;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 6px;
+  background: var(--cekmece);
+  color: var(--acik);
+  font-weight: 600;
+}
+.gazeteDugme:hover {
+  background: #46342a;
+}
+/* Sayfa açıkken sekmeden geçilir, dar haritada öteki düğmelere yer kalsın */
+.acik .gazeteDugme {
+  display: none;
+}
+.gazete {
+  break-inside: auto !important; /* geniş okurken haberler iki sütuna dağılsın */
+}
+.gazete header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 20px;
+  margin-bottom: 12px;
+}
+.gazete header h3 {
+  margin: 0;
+}
+.gazete nav {
+  display: flex;
+  gap: 8px;
+}
+.gazete nav button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid #bba998;
+  border-radius: 6px;
+}
+.gazete nav button:hover:not(:disabled) {
+  background: var(--hucre);
+}
+.gazete nav button:disabled {
+  color: #93806f;
+  border-color: var(--cizgi);
+  cursor: default;
+}
+.gazete article {
+  break-inside: avoid;
+  padding: 18px 0 20px;
+  border-top: 1px solid var(--cizgi);
+}
+.gazete h4 {
+  margin: 0 0 8px;
+}
+.gazete h4 b {
+  display: block;
+  font: 600 24px/1.22 var(--serif);
+  text-wrap: balance;
+}
+.gazete h4 button {
+  width: 100%;
+}
+.gazete h4 small {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--vurgu);
+  font: 600 16px/1.3 var(--sans);
+}
+.gazete h4 button:hover small {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gazete [aria-pressed='true'] b {
+  background: #f3dfb0;
+  box-shadow: 0 0 0 5px #f3dfb0;
+}
+.gazete article p {
+  margin: 0 0 0.7em;
+  max-width: 66ch;
+  font: 400 19px/1.58 var(--serif);
+}
+.gazete article .haberNotu,
+.gazete article .haberKaynagi {
+  margin: 0 0 4px;
+  color: var(--soluk);
+  font: 400 16px/1.45 var(--sans);
+}
+.gazete a {
+  color: var(--vurgu);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 820px) {
+  .gazeteDugme {
+    left: 12px;
+    bottom: 12px;
+  }
+  .gazete h4 b {
+    font-size: 21px;
+  }
+  .gazete article p {
+    font-size: 18px;
+  }
+}
