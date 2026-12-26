@@ -3,7 +3,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { donemler, gorseller, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
-import { donemler, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
 import { GAZETE_GUNLERI, gazeteAl, gunAdi } from '../src/model/gazete';
 import type { Konum } from '../src/model/turler';
 import { paragraflaraAyir } from '../src/arayuz/html';
