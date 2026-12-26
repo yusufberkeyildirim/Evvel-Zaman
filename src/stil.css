@@ -107,6 +107,19 @@ svg {
   flex: 1;
   position: relative;
 }
+/* Çağların renkleri: tunç, yosun, deniz, altın */
+[data-cag='0'] {
+  --cag: #e39a62;
+}
+[data-cag='1'] {
+  --cag: #b3c078;
+}
+[data-cag='2'] {
+  --cag: #7cc4bb;
+}
+[data-cag='3'] {
+  --cag: var(--sari);
+}
 .cetvel::after {
   content: '';
   position: absolute;
@@ -115,7 +128,8 @@ svg {
   width: 3px;
   height: 14px;
   margin-left: -1.5px;
-  background: var(--sari);
+  background: var(--cag);
+  transition: background 0.25s;
   pointer-events: none;
 }
 .serit {
@@ -150,9 +164,11 @@ svg {
   color: var(--acik-soluk);
   cursor: inherit;
   background:
-    repeating-linear-gradient(90deg, #7a6150 0 1px, transparent 1px 13.2px) 65.5px 100%/100% 7px no-repeat,
-    repeating-linear-gradient(270deg, #7a6150 0 1px, transparent 1px 13.2px) -65.5px 100%/100% 7px no-repeat,
-    linear-gradient(#a98c76, #a98c76) 50% 100%/1px 13px no-repeat;
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--cag) 45%, #4a382d) 0 1px, transparent 1px 13.2px) 65.5px 100%/100% 7px
+      no-repeat,
+    repeating-linear-gradient(270deg, color-mix(in srgb, var(--cag) 45%, #4a382d) 0 1px, transparent 1px 13.2px) -65.5px 100%/100% 7px
+      no-repeat,
+    linear-gradient(var(--cag), var(--cag)) 50% 100%/1px 13px no-repeat;
 }
 .serit b {
   display: block;
@@ -177,7 +193,7 @@ svg {
 }
 .serit .orta b {
   transform: scale(1.62);
-  color: var(--sari);
+  color: var(--cag);
 }
 .sagUst {
   justify-self: end;
@@ -259,13 +275,17 @@ main {
   min-height: 0;
   position: relative;
   overflow: hidden;
+}
+/* Bilgi sayfasının eni. Cetvel ve düğmeler buna göre kayar. */
+body {
+  --sayfaEni: clamp(480px, 46vw, 760px);
   --en: 0px;
 }
-main.acik {
-  --en: clamp(430px, 36vw, 540px);
+body:has(main.genis) {
+  --sayfaEni: min(1240px, 78vw);
 }
-main.genis {
-  --en: min(1040px, 68vw);
+body:has(main.acik) {
+  --en: var(--sayfaEni);
 }
 .sahne {
   position: absolute;
@@ -302,7 +322,10 @@ main.genis {
   position: absolute;
   left: 24px;
   bottom: 18px;
-  margin: 0;
+  padding: 3px 12px;
+  margin: 0 0 0 -12px;
+  border-radius: 6px;
+  background: rgba(43, 31, 24, 0.82);
   color: var(--acik-soluk);
   font-size: 16px;
   pointer-events: none;
@@ -313,6 +336,92 @@ main.genis {
   margin-right: 10px;
   border-top: 2px dashed var(--acik-soluk);
   vertical-align: middle;
+}
+.karsilastir {
+  position: absolute;
+  right: calc(82px + var(--en));
+  bottom: 20px;
+  height: 46px;
+  padding: 0 16px;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 6px;
+  background: var(--cekmece);
+  color: var(--acik);
+  font-weight: 600;
+  transition: right 0.28s ease-out;
+}
+.karsilastir:hover {
+  background: #46342a;
+}
+/* İki yıl yan yana: ikinci küre birincinin üstünde durur, perdenin solunda kalan yeri kesilir */
+.karsilastirma,
+.sagKure {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.sagKure {
+  clip-path: inset(0 0 0 var(--perde));
+}
+.perde {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--perde);
+  width: 44px;
+  margin-left: -22px;
+  cursor: ew-resize;
+  pointer-events: auto;
+  touch-action: none;
+}
+.perde::before {
+  content: '';
+  position: absolute;
+  inset: 0 20.5px;
+  background: var(--acik);
+}
+.perde i {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border-radius: 50%;
+  background: var(--acik);
+  color: var(--yazi);
+}
+.solYil,
+.sagYil {
+  position: absolute;
+  top: 16px;
+  font: 600 22px/44px var(--serif);
+  font-variant-numeric: lining-nums;
+  color: var(--acik);
+  white-space: nowrap;
+}
+.solYil {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 6px;
+  background: var(--cekmece);
+  right: calc(100% - var(--perde) + 20px);
+}
+.sagYil {
+  left: calc(var(--perde) + 20px);
+}
+.sagYil select {
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--cizgi-koyu);
+  border-radius: 6px;
+  background: var(--cekmece);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  pointer-events: auto;
 }
 .zum {
   position: absolute;
@@ -343,7 +452,7 @@ main.genis {
   right: 0;
   top: 0;
   bottom: 0;
-  width: clamp(430px, 36vw, 540px);
+  width: var(--sayfaEni);
   display: flex;
   flex-direction: column;
   background: var(--sayfa);
@@ -358,12 +467,9 @@ main.genis {
   visibility: visible;
   transition: transform 0.28s ease-out;
 }
-.genis .sayfa {
-  width: min(1040px, 68vw);
-}
 .bas {
   flex: none;
-  padding: 18px 36px 0;
+  padding: 20px 44px 0;
   border-bottom: 1px solid var(--cizgi);
 }
 .yol {
@@ -403,18 +509,20 @@ main.genis {
 }
 .bas h2 {
   margin: 0;
-  font: 600 38px/1.08 var(--serif);
+  font: 600 46px/1.06 var(--serif);
   letter-spacing: -0.01em;
   text-wrap: balance;
 }
 .bas p {
-  margin: 6px 0 0;
+  margin: 8px 0 0;
   color: var(--soluk);
+  font-size: 19px;
 }
 .sekme {
   display: flex;
-  gap: 22px;
-  margin-top: 16px;
+  gap: 28px;
+  margin-top: 18px;
+  font-size: 18px;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -436,27 +544,33 @@ main.genis {
   flex: 1;
   min-height: 0;
   overflow-y: auto;
-  padding: 26px 36px 40px;
+  padding: 32px 44px 56px;
   scrollbar-width: thin;
   scrollbar-color: #bba998 transparent;
 }
-.genis .govde {
+.genis .icerik {
   columns: 2;
   column-gap: 52px;
 }
-.govde > section {
+.icerik > section {
   break-inside: avoid;
-  margin: 0 0 32px;
+  margin: 0 0 40px;
 }
 .govde h3 {
-  margin: 0 0 12px;
-  font: 600 22px/1.2 var(--serif);
+  margin: 0 0 14px;
+  font: 600 26px/1.2 var(--serif);
 }
 .metin p {
   margin: 0 0 0.8em;
-  font: 400 18px/1.6 var(--serif);
+  font: 400 19px/1.62 var(--serif);
   max-width: 66ch;
   hanging-punctuation: first;
+}
+/* Sayfanın ilk paragrafı konuya giriş yapar, daha iri yazılır */
+.icerik > .metin:first-child:not(:has(h3)) p:first-child,
+.icerik > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
+  font-size: 23px;
+  line-height: 1.48;
 }
 .metin p:last-child {
   margin: 0;
@@ -466,8 +580,8 @@ main.genis {
 }
 .kunye div {
   display: grid;
-  grid-template-columns: 124px minmax(0, 1fr);
-  gap: 16px;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 20px;
   padding: 12px 0;
   border-bottom: 1px solid var(--cizgi);
 }
@@ -486,6 +600,32 @@ main.genis {
   display: block;
   font: 600 21px/1.25 var(--serif);
   font-variant-numeric: lining-nums;
+}
+/* Yan yana büyük rakamlar */
+.rakamlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0 32px;
+}
+.kunye.rakamlar div {
+  display: block;
+  padding: 0 0 16px;
+  margin-bottom: 16px;
+}
+.rakamlar:has(> :nth-child(3):last-child) {
+  grid-template-columns: 1fr 1fr 1.4fr;
+}
+.rakamlar dt {
+  font-size: 16px;
+}
+.kunye.rakamlar dd b {
+  margin: 2px 0 4px;
+  font-size: 32px;
+  line-height: 1.15;
+}
+.kunye.rakamlar .uzun dd b {
+  font-size: 23px;
+  line-height: 1.3;
 }
 .kunye a {
   color: var(--vurgu);
@@ -515,7 +655,7 @@ main.genis {
 }
 .cubuk div {
   display: grid;
-  grid-template-columns: 128px minmax(0, 1fr) auto;
+  grid-template-columns: 160px minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
   padding: 5px 0;
@@ -555,11 +695,11 @@ main.genis {
 }
 .liste > * {
   display: grid;
-  grid-template-columns: 118px minmax(0, 1fr) 18px;
-  gap: 14px;
+  grid-template-columns: 132px minmax(0, 1fr) 18px;
+  gap: 20px;
   width: calc(100% + 24px);
   margin: 0 -12px;
-  padding: 13px 12px;
+  padding: 16px 12px;
   border-bottom: 1px solid var(--cizgi);
   align-items: baseline;
 }
@@ -572,14 +712,40 @@ main.genis {
 }
 .liste b {
   display: block;
-  font: 600 19px/1.25 var(--serif);
+  margin-bottom: 2px;
+  font: 600 21px/1.25 var(--serif);
 }
 .liste svg {
   align-self: center;
   color: var(--soluk);
 }
 .liste .olay {
-  grid-template-columns: 118px minmax(0, 1fr);
+  grid-template-columns: 132px minmax(0, 1fr);
+}
+.liste .olay span {
+  font: 400 19px/1.5 var(--serif);
+}
+.liste button.olay {
+  grid-template-columns: 132px minmax(0, 1fr) 18px;
+}
+.liste .olay small {
+  display: block;
+  margin-top: 4px;
+  color: var(--vurgu);
+  font: 600 16px/1.3 var(--sans);
+}
+.liste .olay[aria-pressed='true'] {
+  background: #f3dfb0;
+}
+.tumu {
+  min-height: 44px;
+  margin-top: 8px;
+  color: var(--vurgu);
+  font-weight: 600;
+}
+.tumu:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .taraf {
   display: grid;
@@ -589,7 +755,7 @@ main.genis {
 .taraf b {
   padding-top: 12px;
   border-top: 6px solid #2f8488;
-  font: 600 20px/1.25 var(--serif);
+  font: 600 23px/1.25 var(--serif);
 }
 .taraf b:last-child {
   border-color: #c4543a;
@@ -645,7 +811,7 @@ main.genis {
   line-height: 1.3;
 }
 #evre li b {
-  font: 600 19px/1.3 var(--serif);
+  font: 600 21px/1.3 var(--serif);
 }
 #evre li button:hover b {
   text-decoration: underline;
@@ -654,7 +820,8 @@ main.genis {
 }
 #evre li p {
   margin: 0 0 12px 48px;
-  font: 400 18px/1.55 var(--serif);
+  max-width: 62ch;
+  font: 400 19px/1.58 var(--serif);
 }
 .adim {
   display: flex;
@@ -789,16 +956,20 @@ main.genis {
   main {
     --yarim: 48%;
   }
-  main.acik,
-  main.genis {
+  body:has(main.acik) {
     --en: 0px;
   }
   .acik .zum,
+  .acik .karsilastir,
   .acik .aciklama {
     display: none;
   }
   .zum {
     right: 12px;
+    bottom: 12px;
+  }
+  .karsilastir {
+    right: 70px;
     bottom: 12px;
   }
   .aciklama {
@@ -807,8 +978,7 @@ main.genis {
   }
 
   /* Sayfa hep tam boydadır, yarım açıkken aşağı itilir. Böylece açılırken yazılar yeniden dizilmez. */
-  .sayfa,
-  .genis .sayfa {
+  .sayfa {
     width: 100%;
     border-radius: 14px 14px 0 0;
     transform: translateY(100%);
@@ -875,6 +1045,9 @@ main.genis {
   .liste .olay {
     grid-template-columns: 92px minmax(0, 1fr);
   }
+  .liste button.olay {
+    grid-template-columns: 92px minmax(0, 1fr) 18px;
+  }
   /* Yarım açıkken yalnızca seçilen evre: hem harita hem anlatımı bir arada görünür */
   main:not(.tam) #evre li:not(.simdi) {
     display: none;
@@ -920,16 +1093,15 @@ main.genis {
     font-size: 14px;
     line-height: 15px;
   }
-  main.acik,
-  main.genis {
-    --en: 50vw;
-  }
-  .sayfa,
-  .genis .sayfa {
-    width: 50vw;
+  body {
+    --sayfaEni: 50vw;
   }
   .zum {
     right: calc(10px + var(--en));
+    bottom: 10px;
+  }
+  .karsilastir {
+    right: calc(68px + var(--en));
     bottom: 10px;
   }
   .aciklama {
@@ -964,6 +1136,9 @@ main.genis {
   }
   .liste .olay {
     grid-template-columns: 80px minmax(0, 1fr);
+  }
+  .liste button.olay {
+    grid-template-columns: 80px minmax(0, 1fr) 18px;
   }
 }
 
@@ -1021,6 +1196,36 @@ main.genis {
     margin-top: 2px;
     font-size: 16px;
   }
+  .icerik > section {
+    margin-bottom: 32px;
+  }
+  .govde h3 {
+    font-size: 23px;
+  }
+  .metin p,
+  #evre li p,
+  .liste .olay span {
+    font-size: 18px;
+  }
+  .icerik > .metin:first-child:not(:has(h3)) p:first-child,
+  .icerik > .rakam:first-child + .metin:not(:has(h3)) p:first-child {
+    font-size: 20px;
+  }
+  .rakamlar,
+  .rakamlar:has(> :nth-child(3):last-child) {
+    grid-template-columns: 1fr 1fr;
+    gap: 0 18px;
+  }
+  .kunye.rakamlar dd b {
+    font-size: 24px;
+  }
+  .kunye.rakamlar .uzun dd b {
+    font-size: 20px;
+  }
+  .kunye div {
+    grid-template-columns: 116px minmax(0, 1fr);
+    gap: 14px;
+  }
   .yol {
     min-height: 30px;
     margin: 0;
@@ -1041,7 +1246,7 @@ main.genis {
   .genisDugme {
     display: none;
   }
-  .genis .govde {
+  .genis .icerik {
     columns: 1;
   }
   /* Altı sekme ekrana sığsın */
@@ -1062,7 +1267,7 @@ main.genis {
   .govde:has(#evre) {
     padding-top: 12px;
   }
-  .govde:has(#evre) > section:first-child {
+  .govde:has(#evre) .icerik > section:first-child {
     margin-bottom: 10px;
   }
   /* Evre düğmeleri anlatımın üstünde durur, evre değişince yerinden oynamaz */

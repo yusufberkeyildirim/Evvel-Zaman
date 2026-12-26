@@ -64,6 +64,17 @@ export class AltSayfa {
     if (govde) govde.scrollTop = 0; // yarım açıkken yazı kaymaz, başı görünsün
   }
 
+  /** Sayfadaki bir satırı görünür yere getirir. Yarım açık telefonda sayfanın altı ekran dışında olduğu için satır en üste alınır. */
+  goster(satir: HTMLElement | null): void {
+    const govde = this.sayfa.querySelector('.govde');
+    if (!govde || !satir) return;
+    const kutu = govde.getBoundingClientRect();
+    const { top, bottom } = satir.getBoundingClientRect();
+    if (!this.telefon && top >= kutu.top && bottom <= kutu.bottom) return;
+    const pay = this.telefon ? 0 : (kutu.height - (bottom - top)) / 2;
+    govde.scrollBy({ top: top - kutu.top - pay, behavior: 'smooth' });
+  }
+
   private tut(e: PointerEvent): void {
     if (!this.telefon || !e.isPrimary || e.button !== 0) return;
     // Sayfa tam açıkken yazılar kayar, yalnızca başlıktan tutulunca sayfa iner

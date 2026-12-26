@@ -12,6 +12,7 @@ import { sinirla, type Bakis } from './geometri';
 import { IslemciRessami } from './islemciRessami';
 import { Izdusum } from './izdusum';
 import { DOKUNMATIK, type Renk, type Ressam } from './ressam';
+import { olaylariCiz, type OlayYeri } from './olayYerleri';
 import { savasCiz } from './savasOklari';
 import {
   dogaAl,
@@ -59,6 +60,8 @@ export class Kure {
   readonly iz = new Izdusum();
   harita: YilHaritasi | null = null;
   tutuluyor = false;
+  /** Karşılaştırma açıkken perdenin sağında aynı bakışla çizilen ikinci küre. sol: perdenin yeri (piksel). */
+  yandaki: { kure: Kure; sol: number } | null = null;
 
   private ressam: Ressam;
   private sinirC: CanvasRenderingContext2D;
@@ -75,6 +78,7 @@ export class Kure {
   private boya: Boya | null = null;
   private disSinir: Cizgi[] = [];
   private savas: AcikSavas | null = null;
+  private olaylar: OlayYeri[] = [];
   private fare: [number, number] | null = null;
   private ustunde: HaritaUlkesi | null = null;
 
@@ -102,6 +106,7 @@ export class Kure {
   private sinirGizli = false;
   private yenidenBoya = false;
   private yilIstegi = 0;
+  private hazirlikSayaci = 0;
   /** Küre dönerken kullanılan çözünürlük. Cihaz yavaş kalırsa düşer, küre durunca hep tam çözünürlükle çizilir. */
   private kalite = DOKUNMATIK ? 0.75 : 1;
   private ortalamaSure = 16;
@@ -110,16 +115,19 @@ export class Kure {
   private yavasSure = 0;
   private oncekiKalite = 1;
   private kaliteSabit = false;
+  /** Bu küre yandaki küreyle birlikte mi dönüyor? */
+  private birlikteDonuyor = false;
 
   constructor(
     private haritaT: HTMLCanvasElement,
     private sinirT: HTMLCanvasElement,
     private yaziT: HTMLCanvasElement,
-    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum) => void
+    ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum, yandaki: boolean) => void = () => {},
+    olayTiklandi: (sira: number) => void = () => {}
   ) {
     this.sinirC = sinirT.getContext('2d')!;
     this.yaziC = yaziT.getContext('2d')!;
-    this.ressam = EkranKartiRessami.dene(haritaT, () => this.iste()) ?? new IslemciRessami(haritaT);
+    this.ressam = EkranKartiRessami.dene(haritaT, () => this.yuzeyiYenile()) ?? new IslemciRessami(haritaT);
     dogaAl()
       .then((doga) => {
         this.doga = doga;
@@ -127,8 +135,11 @@ export class Kure {
       })
       .catch(() => {}); // nehirler gelmezse harita onlarsız çalışır
     dokunmayiDinle(yaziT, this, (nokta) => {
-      const ulke = this.bul(nokta);
-      if (ulke) ulkeTiklandi(ulke, nokta);
+      const olay = this.olayBul(nokta);
+      if (olay) return olayTiklandi(olay.sira);
+      const yandaki = !!this.yandaki && this.iz.ekran(...nokta)[0] > this.yandaki.sol;
+      const ulke = (yandaki ? this.yandaki!.kure : this).bul(nokta);
+      if (ulke) ulkeTiklandi(ulke, nokta, yandaki);
     });
     // İl sınırları önceden iner, böylece ilk ülke açılınca sonradan belirmez
     setTimeout(() => void ilAl('').catch(() => {}), 2500);
@@ -155,6 +166,20 @@ export class Kure {
     this.boyaAyarla(null);
     this.adlar.temizle();
     return harita;
+  }
+
+  /** Verilen yılların haritalarını sırayla ve arka planda hazırlar. */
+  onHazirla(yillar: number[]): void {
+    const istek = this.yilIstegi;
+    const veriTasarrufu = (navigator as { connection?: { saveData?: boolean } }).connection?.saveData;
+    if (veriTasarrufu) return;
+    clearTimeout(this.hazirlikSayaci);
+    this.hazirlikSayaci = window.setTimeout(async () => {
+      for (const yil of yillar) {
+        if (istek !== this.yilIstegi) return; // başka bir yıla geçildi, sıra yenisinin komşularında
+        await Promise.all([haritaAl(yil), kimlikAl(yil), this.ressam.onHazirla(yil)]).catch(() => {});
+      }
+    }, 700);
   }
 
   /** Bir ülkeyi seçer, ad null ise seçimi kaldırır. */
@@ -194,6 +219,24 @@ export class Kure {
         this.iste();
       })
       .catch(() => {});
+  }
+
+  /** Dönemin olaylarını geçtikleri yerde işaretler. Boş liste işaretleri kaldırır. */
+  olaylariGoster(olaylar: OlayYeri[]): void {
+    if (!olaylar.length && !this.olaylar.length) return;
+    this.olaylar = olaylar;
+    this.iste();
+  }
+
+  /** Noktaya en yakın olay işareti, parmakla da tutulabilsin diye payı geniştir. */
+  private olayBul(nokta: Konum): OlayYeri | null {
+    const [x, y] = this.iz.ekran(...nokta);
+    const uzaklik = (o: OlayYeri) => {
+      const [ox, oy, z] = this.iz.ekran(...o.konum);
+      return z < 0.2 ? Infinity : Math.hypot(ox - x, oy - y);
+    };
+    const enYakin = this.olaylar.reduce<OlayYeri | null>((iyi, o) => (!iyi || uzaklik(o) < uzaklik(iyi) ? o : iyi), null);
+    return enYakin && uzaklik(enYakin) <= (DOKUNMATIK ? 22 : 12) ? enYakin : null;
   }
 
   /** Telefonda küre küçük kalır. Aynı ayrıntının görünmesi için yakınlık sınırları bununla çarpılır. */
@@ -238,6 +281,17 @@ export class Kure {
     this.iste();
   }
 
+  /** Öteki kürenin baktığı yere aynı karede geçer, böylece perdenin iki yanı hiç kaymaz. */
+  esle(oteki: Kure, donuyor: boolean): void {
+    const { bakis, cx, cy, r } = oteki.iz;
+    this.hedefYer = null;
+    Object.assign(this.iz, { bakis: { ...bakis }, cx, cy, r });
+    this.kalite = oteki.kalite;
+    this.birlikteDonuyor = donuyor;
+    cancelAnimationFrame(this.kare);
+    this.dongu(performance.now());
+  }
+
   yaziTipiGeldi(): void {
     this.depo.temizle();
     this.iste();
@@ -262,10 +316,16 @@ export class Kure {
     this.iste();
   }
   fareUstunde(p: [number, number] | null): void {
+    if (this.yandaki) {
+      const { kure, sol } = this.yandaki;
+      const sagda = !!p && p[0] > sol;
+      kure.fareUstunde(sagda ? p : null);
+      if (sagda) p = null;
+    }
     const nokta = p && this.iz.konum(...p);
     this.fare = p;
     this.ustunde = nokta && this.bul(nokta);
-    this.yaziT.style.cursor = this.ustunde ? 'pointer' : '';
+    this.yaziT.style.cursor = this.ustunde || (nokta && this.olayBul(nokta)) ? 'pointer' : '';
     this.iste();
   }
 
@@ -339,6 +399,12 @@ export class Kure {
     if (!this.sinirGizli) this.sinirlariCiz();
   }
 
+  /** Ekran kartına yeni bir resim geldi: küre duruyorsa bile yeniden çizilir. */
+  private yuzeyiYenile(): void {
+    this.sonKonum = '';
+    this.iste();
+  }
+
   private dongu(t: number): void {
     this.kare = 0;
     if (!this.harita) return;
@@ -346,7 +412,8 @@ export class Kure {
     const dt = Math.min(50, gecen);
     this.sonKare = t;
 
-    const suruyor = this.hareketEttir(dt);
+    const suruyor = this.hareketEttir(dt) || this.birlikteDonuyor;
+    this.birlikteDonuyor = false;
     const { bakis, cx, cy, r } = this.iz;
     const konum = [bakis.lon, bakis.lat, bakis.k, this.en, this.boy, cx, cy, r].join();
     const degisti = konum !== this.sonKonum;
@@ -369,6 +436,7 @@ export class Kure {
     this.yenidenBoya = false;
 
     const yaziSuruyor = this.yazilariCiz(dt, suruyor);
+    this.yandaki?.kure.esle(this, suruyor);
     if ((suruyor || yaziSuruyor) && !this.kare) this.kare = requestAnimationFrame((s) => this.dongu(s));
   }
 
@@ -414,7 +482,7 @@ export class Kure {
       suruyor = true;
     }
     if (this.gecis < 1) {
-      this.gecis = Math.min(1, this.gecis + dt / 260);
+      this.gecis = Math.min(1, this.gecis + dt / 420);
       suruyor = true;
     }
     if (this.boya ? this.secim < 1 : this.secim > 0) {
@@ -504,13 +572,14 @@ export class Kure {
     c.stroke();
 
     let suruyor = false;
-    this.depo.hak = DOKUNMATIK && hareketVar ? 3 : Infinity;
+    this.depo.hak = hareketVar ? 3 : Infinity;
     const s = this.savas;
     if (s?.savas.evreler.length) {
       if (!this.ucus && !this.hedefYer) s.ilerleme = Math.min(1, s.ilerleme + dt / 1000);
       savasCiz(c, this.iz, s.savas.evreler, s.evre, s.ilerleme, this.depo, yer);
       suruyor = s.ilerleme < 1;
     }
+    if (this.olaylar.length) olaylariCiz(c, this.iz, this.olaylar, this.depo, yer);
     const sahne = {
       harita: this.harita!,
       doga: this.doga,

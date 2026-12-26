@@ -11,19 +11,23 @@
   "gelismeler": [
     {
       "tarih": "MÖ 509",
-      "metin": "Roma’da krallık sona erdi ve cumhuriyet kuruldu. Tarih, Roma geleneğine dayanır"
+      "metin": "Roma’da krallık sona erdi ve cumhuriyet kuruldu. Tarih, Roma geleneğine dayanır",
+      "yer": { "ad": "Roma", "konum": [12.48, 41.89] }
     },
     {
       "tarih": "MÖ 508",
-      "metin": "Atina’da Kleisthenes’in reformları yurttaş meclisini güçlendirdi"
+      "metin": "Atina’da Kleisthenes’in reformları yurttaş meclisini güçlendirdi",
+      "yer": { "ad": "Atina", "konum": [23.73, 37.97] }
     },
     {
       "tarih": "MÖ 500 dolayı",
-      "metin": "Kral Yolu, Sardes ile Susa’yı birbirine bağlıyordu"
+      "metin": "Kral Yolu, Sardes ile Susa’yı birbirine bağlıyordu",
+      "yer": { "ad": "Sardes", "konum": [28.04, 38.49] }
     },
     {
       "tarih": "MÖ 479",
-      "metin": "Konfüçyüs öldü, öğrencileri düşüncelerini yaydı"
+      "metin": "Konfüçyüs öldü, öğrencileri düşüncelerini yaydı",
+      "yer": { "ad": "Qufu", "konum": [116.99, 35.6] }
     }
   ],
   "savaslar": [

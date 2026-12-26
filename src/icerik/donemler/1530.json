@@ -11,19 +11,23 @@
   "gelismeler": [
     {
       "tarih": "1517",
-      "metin": "Martin Luther tezlerini yayımladı, Reform hareketi başladı"
+      "metin": "Martin Luther tezlerini yayımladı, Reform hareketi başladı",
+      "yer": { "ad": "Wittenberg", "konum": [12.65, 51.87] }
     },
     {
       "tarih": "1522",
-      "metin": "Magellan’ın filosundan kalan gemi dünya turunu tamamladı"
+      "metin": "Magellan’ın filosundan kalan gemi dünya turunu tamamladı",
+      "yer": { "ad": "Sanlúcar", "konum": [-6.35, 36.78] }
     },
     {
       "tarih": "1533",
-      "metin": "Barbaros Hayreddin Osmanlı donanmasının başına geçti"
+      "metin": "Barbaros Hayreddin Osmanlı donanmasının başına geçti",
+      "yer": { "ad": "İstanbul", "konum": [28.97, 41.01] }
     },
     {
       "tarih": "1543",
-      "metin": "Kopernik, Dünya’nın Güneş çevresinde döndüğünü savunan kitabını yayımladı"
+      "metin": "Kopernik, Dünya’nın Güneş çevresinde döndüğünü savunan kitabını yayımladı",
+      "yer": { "ad": "Nürnberg", "konum": [11.08, 49.45] }
     }
   ],
   "savaslar": [
