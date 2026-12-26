@@ -178,7 +178,7 @@ export class Uygulama {
   /** Dönem sayfası açıkken olaylar geçtikleri yerde işaretlenir. */
   private olaylariGoster(): void {
     const { yil, donemAcik, ulke, savasId, sekme, olay } = this.durum;
-    const acik = donemAcik && !ulke && !savasId && sekme !== 'Savaşlar';
+    const acik = donemAcik && !ulke && !savasId && (sekme === '' || sekme === 'Dönem');
     this.kure.olaylariGoster(
       donemBul(yil).gelismeler.flatMap(({ yer, tarih }, sira) => (acik && yer ? [{ ...yer, tarih, sira, secili: sira === olay }] : []))
     );

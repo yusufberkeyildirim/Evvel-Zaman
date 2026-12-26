@@ -76,6 +76,8 @@ export interface Donem {
   cag: string;
   metin: string[];
   gelismeler: Olay[];
+  /** İnsanlar o yıllarda nasıl yaşıyordu? Yazılınca dönem sayfasında "Gündelik hayat" sekmesi açılır. */
+  gundelikHayat?: { bolumler: { baslik: string; metin: string }[]; kaynaklar: Kaynak[] };
   savasNotu?: string;
   savaslar: Savas[];
 }

@@ -82,6 +82,15 @@ it('yıl adları', () => {
   expect([-500, 100, 1530, 2026].map(yilAdi)).toEqual(['MÖ 500', 'MS 100', '1530', 'Bugün']);
 });
 
+it('gündelik hayat yazılarının kaynağı var', () => {
+  for (const { yil, gundelikHayat: g } of donemler) {
+    if (!g) continue;
+    expect(g.bolumler.length, String(yil)).toBeGreaterThan(0);
+    expect(g.kaynaklar.length, String(yil)).toBeGreaterThan(0);
+    expect(g.kaynaklar.filter((k) => k.adres && !k.adres.startsWith('https://'))).toEqual([]);
+  }
+});
+
 it('olayların yeri haritanın içinde', () => {
   for (const d of donemler)
     for (const { yer, metin } of d.gelismeler)
