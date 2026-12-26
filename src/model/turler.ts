@@ -64,6 +64,8 @@ export interface Savas {
 export interface Olay {
   tarih: string;
   metin: string;
+  /** Olayın geçtiği yer. Yeri belli değilse ya da tek bir yer değilse yazılmaz. */
+  yer?: AdliYer;
 }
 
 export interface Donem {
@@ -92,7 +94,7 @@ export type Blok =
   | { tur: 'metin'; baslik?: string; paragraflar: string[] }
   | { tur: 'rakam' | 'satir' | 'guc'; baslik?: string; satirlar: Satir[] }
   | { tur: 'cubuk'; baslik?: string; kaynak: string; cubuklar: { ad: string; deger: number; yazi: string }[] }
-  | { tur: 'olay'; baslik?: string; olaylar: Olay[] };
+  | { tur: 'olay'; baslik?: string; olaylar: Olay[]; /** Yeri olan olaylar düğme olur, basınca harita oraya gider. */ haritada?: boolean };
 
 export interface Kaynak {
   ad: string;

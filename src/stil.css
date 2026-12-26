@@ -639,6 +639,18 @@ body:has(main.acik) {
 .liste .olay span {
   font: 400 19px/1.5 var(--serif);
 }
+.liste button.olay {
+  grid-template-columns: 132px minmax(0, 1fr) 18px;
+}
+.liste .olay small {
+  display: block;
+  margin-top: 4px;
+  color: var(--vurgu);
+  font: 600 16px/1.3 var(--sans);
+}
+.liste .olay[aria-pressed='true'] {
+  background: #f3dfb0;
+}
 .tumu {
   min-height: 44px;
   margin-top: 8px;
@@ -942,6 +954,9 @@ body:has(main.acik) {
   .liste .olay {
     grid-template-columns: 92px minmax(0, 1fr);
   }
+  .liste button.olay {
+    grid-template-columns: 92px minmax(0, 1fr) 18px;
+  }
   /* Yarım açıkken yalnızca seçilen evre: hem harita hem anlatımı bir arada görünür */
   main:not(.tam) #evre li:not(.simdi) {
     display: none;
@@ -1026,6 +1041,9 @@ body:has(main.acik) {
   }
   .liste .olay {
     grid-template-columns: 80px minmax(0, 1fr);
+  }
+  .liste button.olay {
+    grid-template-columns: 80px minmax(0, 1fr) 18px;
   }
 }
 
