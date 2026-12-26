@@ -1,5 +1,5 @@
 // Parçaları birbirine bağlar: tıklamalar durumu değiştirir, "ciz" ekranı duruma göre yeniler.
-import { BUGUN, donemBul, savasBul, ulkeYazisiBul, YILLAR } from '../model/depo';
+import { BUGUN, donemBul, savasBul, savasinYili, ulkeYazisiBul, YILLAR } from '../model/depo';
 import type { Evre, Konum, Savas } from '../model/turler';
 import { sigdir, sinirla } from '../kure/geometri';
 import { Kure } from '../kure/kure';
@@ -211,6 +211,13 @@ export class Uygulama {
     this.evreyeUc();
   }
 
+  /** Bugünkü ülkenin sayfasından eski bir dönemin savaşı seçildiyse önce o yıla geçilir. */
+  private async savasiBulVeAc(id: string): Promise<void> {
+    const yil = savasBul(this.durum.yil, id) ? this.durum.yil : savasinYili(id);
+    const savas = yil !== undefined && savasBul(yil, id);
+    if (savas) await this.aramadanSavasAc(yil, savas);
+  }
+
   private async aramadanSavasAc(yil: number, savas: Savas): Promise<void> {
     if (yil !== this.durum.yil) {
       this.durum = { ...bosSecim(), yil: this.durum.yil };
@@ -342,7 +349,7 @@ export class Uygulama {
       this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
       this.ciz();
     } else if (ulke) this.adiylaAc(ulke);
-    else if (savas) this.savasAc(savas);
+    else if (savas) void this.savasiBulVeAc(savas);
     else if (olay) this.olaySec(Number(olay));
     else if (evre) {
       this.oynatmayiBitir();

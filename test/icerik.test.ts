@@ -11,6 +11,12 @@ const veri = (dosya: string) => JSON.parse(readFileSync(`public/veri/${dosya}`, 
 const haritadakiAdlar = new Map(YILLAR.map((yil) => [yil, new Set<string>(veri(`${yil}.json`).ulke.map((u: { ad: string }) => u.ad))]));
 const dogruMu = ([lon, lat]: Konum) => Math.abs(lon) <= 180 && Math.abs(lat) <= 90;
 
+it('bugünkü ülke sayfalarında listelenen eski savaşların ülke adı bugünkü haritada var', () => {
+  const adlar = haritadakiAdlar.get(YILLAR[YILLAR.length - 1])!;
+  const yazilan = donemler.flatMap((d) => d.savaslar).flatMap((s) => s.bugunkuDevletler ?? []);
+  expect(yazilan.filter((ad) => !adlar.has(ad))).toEqual([]);
+});
+
 describe.each(donemler)('$yil dönemi', (donem) => {
   const adlar = haritadakiAdlar.get(donem.yil)!;
 

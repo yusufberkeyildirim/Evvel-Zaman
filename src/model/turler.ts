@@ -49,6 +49,8 @@ export interface Savas {
   nedenOnemli: string;
   /** Savaşın hangi ülkelerin sayfasında listeleneceği. */
   devletler: string[];
+  /** Eski bir dönemin savaşı bugünkü hangi ülkelerin sayfasında da listelensin? */
+  bugunkuDevletler?: string[];
   /** true ise dönemin genel listesinde değil, yalnızca ülkenin sayfasında görünür. */
   yalnizUlkede?: boolean;
   kesinlik: Kesinlik;
@@ -78,6 +80,8 @@ export interface Donem {
   gelismeler: Olay[];
   /** İnsanlar o yıllarda nasıl yaşıyordu? Yazılınca dönem sayfasında "Gündelik hayat" sekmesi açılır. */
   gundelikHayat?: { bolumler: { baslik: string; metin: string }[]; kaynaklar: Kaynak[] };
+  /** Dönem yazısının kaynakları, sayfanın sonunda listelenir. */
+  kaynaklar?: Kaynak[];
   savasNotu?: string;
   savaslar: Savas[];
 }
