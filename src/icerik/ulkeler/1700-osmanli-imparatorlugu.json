@@ -1,0 +1,295 @@
+{
+  "yil": 1700,
+  "ad": "Osmanlı İmparatorluğu",
+  "altBaslik": "Karlofça’dan sonra, 1699–1718",
+  "konum": [32.85, 39.93],
+  "baskent": {
+    "ad": "İstanbul",
+    "konum": [28.98, 41.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Osmanlılar 1700’de on altı yıl süren büyük bir savaştan yeni çıktı. 1683’te Viyana önünde başlayan yenilgiler 1699’daki Karlofça Antlaşması ile bitti. Macaristan Habsburglara, Mora Venedik’e, Podolya Lehistan’a bırakıldı.",
+          "Avrupa’da ilk kez bu kadar geniş toprak yitiriliyordu. Yine de devlet yıkılmanın eşiğinde değildi. Balkanlardan Irak’a, Mısır’dan Cezayir’e uzanan topraklar elde kaldı.",
+          "Maliye bu yıllarda toparlandı. Ama halk vergiden, askerler geciken maaştan şikâyetçiydi. 1703’te bu öfke padişahı tahtından edecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1683",
+            "deger": "Yaklaşık 30 milyon",
+            "not": "Savaştan önceki sınırlar için kaba bir tahmin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Padişah, 1695–1703",
+            "deger": "II. Mustafa",
+            "not": "Yerine kardeşi III. Ahmed geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaşı bitiren antlaşma",
+            "deger": "Karlofça, 26 Ocak 1699",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "İstanbul",
+            "not": "17. yüzyıl ortasında 250 binden fazla kişi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1656",
+            "metin": "Köprülü Mehmed Paşa sadrazam oldu"
+          },
+          {
+            "tarih": "1669",
+            "metin": "Girit’in fethi tamamlandı"
+          },
+          {
+            "tarih": "1683",
+            "metin": "İkinci Viyana Kuşatması başarısız oldu"
+          },
+          {
+            "tarih": "1695",
+            "metin": "Ömür boyu vergi toplama hakkı olan malikâne başladı"
+          },
+          {
+            "tarih": "1697",
+            "metin": "Zenta’da ağır yenilgi"
+          },
+          {
+            "tarih": "26 Ocak 1699",
+            "metin": "Karlofça Antlaşması"
+          },
+          {
+            "tarih": "1700",
+            "metin": "Rusya ile İstanbul Antlaşması, Azak Rusya’da kaldı"
+          },
+          {
+            "tarih": "1703",
+            "metin": "Edirne Olayı, II. Mustafa tahttan indirildi"
+          },
+          {
+            "tarih": "1711",
+            "metin": "Prut’ta Rus ordusu kuşatıldı, Azak geri alındı"
+          },
+          {
+            "tarih": "1718",
+            "metin": "Pasarofça Antlaşması, Belgrad yitirildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "17. yüzyılda padişahın tek başına yönettiği düzen değişti. Köprülü ailesinden sadrazamlar, saray çevresi, ulema ve yeniçeriler kararlarda söz sahibiydi. Yeniçeriler hoşnut olmadıkları padişahı indirebiliyordu.",
+          "II. Mustafa sarayını çoğunlukla Edirne’de tutuyordu. Bu, İstanbul esnafını ve askerini kızdırdı. 1703’te Gürcistan seferine gidecek askerler ayaklandı, halktan ve ulemadan destek buldu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Padişah",
+            "not": "Son söz onundur, ama tahtı ittifaklara dayanır"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Sadrazam ve kalemler",
+            "not": "Yazışma, maliye ve diplomasi burada yürür"
+          },
+          {
+            "ad": "Baskı grupları",
+            "deger": "Yeniçeriler ve ulema",
+            "not": "Birleştiklerinde padişah değiştirebilirler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Gerileme miydi?",
+            "deger": "Eski görüş “duraklama ve gerileme” der",
+            "not": "1980’lerden beri tarihçilerin çoğu 17. yüzyılı bir kriz ve uyum dönemi olarak anlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Uzun savaş yeni gelir yollarını zorunlu kıldı. Devlet 1691’de cizyeyi hane yerine kişi başına toplamaya, 1695’te vergi toplama hakkını ömür boyu satmaya başladı. Hazine 1700’lerin başında fazla verebildi.",
+          "Bu düzen peşin para getirdi, ama taşrada zengin ve güçlü aileler doğurdu. 18. yüzyılın ayanları bu ortamda yükselecekti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Devlet geliri",
+            "deger": "1560’ta 183 milyon, 1660’ta 581 milyon akçe",
+            "not": "Fiyatlar gelirden daha hızlı arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Avarız vergisi",
+            "deger": "Yıllık gelirin yaklaşık %20’si",
+            "not": "Savaş için alınırken 17. yüzyılda sürekli oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Tımar",
+            "deger": "Önemini yitiriyordu",
+            "not": "Tüfekli ve maaşlı asker öne çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeniçerilik artık yalnız askerlik değildi. Birçok yeniçeri dükkân işletiyor, birçok esnaf da deftere adını yazdırıyordu. Kışla ile çarşı iç içe geçti.",
+          "Kaybedilen topraklardan gelen Müslümanlar Balkanlara ve İstanbul’a yerleşti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yeniçeri sayısı",
+            "deger": "1527’de 7.886, 1609’da 39.282",
+            "not": "Bir bölümü yalnız kâğıt üzerinde askerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyük şehirler",
+            "deger": "Kahire yaklaşık 400 bin, İzmir yaklaşık 90 bin",
+            "not": "17. yüzyıl tahminleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Gayrimüslimler",
+            "deger": "Kendi din adamları ve mahkemeleri vardı",
+            "not": "Buna karşılık cizye öder ve bazı kısıtlamalara uyarlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kahvehane mahallenin haber merkeziydi. Meddah hikâye anlatır, satranç ve tavla oynanır, siyaset fısıldanırdı. Bu yüzden yöneticiler kahvehaneleri zaman zaman kapattı.",
+          "Kadınlar pazarda alışveriş yapar, hamamda buluşur, malı ve mirası için kadıya başvururdu. İzmir limanında Rum, Ermeni, Yahudi, Türk ve Avrupalı tüccarlar yan yana çalışırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Karlofça’dan sonra kuzeybatı sınırı Tuna ve Sava çevresine çekildi. İlk kez Habsburg sınırı komisyonlarla ölçüldü ve işaret taşlarıyla çizildi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Yitirilenler, 1699",
+            "deger": "Macaristan, Erdel, Mora, Podolya",
+            "not": "Temeşvar çevresi elde kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Balkanlar ve Anadolu",
+            "deger": "Devletin nüfus ve gelir merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Arap eyaletleri",
+            "deger": "Suriye, Irak, Mısır ve Hicaz",
+            "not": "Yerel ailelerin ağırlığı artıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Afrika",
+            "deger": "Trablus, Tunus ve Cezayir",
+            "not": "Bağlılık sürer, ama kendi işlerini büyük ölçüde kendileri görürlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Transformation of the Ottoman Empire",
+      "not": "Maliye, yeniçeriler, şehirler ve gerileme tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Transformation_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Treaty of Karlowitz",
+      "not": "Taraflar ve sınırlar",
+      "adres": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Mustafa II",
+      "not": "Zenta, Edirne Olayı ve tahttan indirilme",
+      "adres": "https://en.wikipedia.org/wiki/Mustafa_II",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of the Ottoman Empire",
+      "not": "1683 nüfus tahmini",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kahvehane, kadınların mahkemeye başvurması, İzmir, 1700 İstanbul ve 1718 Pasarofça antlaşmaları tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

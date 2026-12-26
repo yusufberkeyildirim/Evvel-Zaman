@@ -1,0 +1,291 @@
+{
+  "yil": 1815,
+  "ad": "Rus İmparatorluğu",
+  "altBaslik": "I. Aleksandr dönemi, 1801–1825",
+  "konum": [90, 60],
+  "baskent": {
+    "ad": "Sankt-Peterburg",
+    "konum": [30.31, 59.94]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya 1815’te gücünün doruklarından birinde. Üç yıl önce Napolyon’un ordusu Moskova’ya girmiş, sonra geri çekilirken erimişti. Rus askerleri 1814’te Paris’e kadar yürüdü.",
+          "Çar I. Aleksandr, Viyana Kongresi’nde Avrupa’nın yeni sınırlarını çizenlerdendi. Polonya kralı da oldu ve Avusturya ile Prusya’yla Kutsal İttifak’ı kurdu.",
+          "Ama zaferi kazanan askerlerin çoğu, sahibinin satabildiği serflerdi. Avrupa’yı gören genç subaylar ülkelerindeki bu düzeni sorgulamaya başladı. On yıl sonra ayaklanacaklardı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1812",
+            "deger": "Yaklaşık 43 milyon",
+            "not": "Finlandiya ile birlikte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Çar, 1801–1825",
+            "deger": "I. Aleksandr",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Napolyon’un seferi",
+            "deger": "Haziran–Aralık 1812",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Sankt-Peterburg",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "23 Mart 1801",
+            "metin": "I. Pavel öldürüldü, oğlu Aleksandr tahta geçti"
+          },
+          {
+            "tarih": "1803",
+            "metin": "Toprak sahiplerine serflerini azat etme yolu açıldı"
+          },
+          {
+            "tarih": "1809",
+            "metin": "Finlandiya İsveç’ten alındı"
+          },
+          {
+            "tarih": "1810",
+            "metin": "Devlet Konseyi kuruldu"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Bükreş Antlaşması, Besarabya alındı"
+          },
+          {
+            "tarih": "7 Eylül 1812",
+            "metin": "Borodino Savaşı"
+          },
+          {
+            "tarih": "Eylül 1812",
+            "metin": "Napolyon Moskova’ya girdi, şehir yandı"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Gülistan Antlaşması, İran Kafkasya’da toprak bıraktı"
+          },
+          {
+            "tarih": "1814",
+            "metin": "Rus askerleri Paris’e girdi"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Viyana Kongresi ve Kutsal İttifak"
+          },
+          {
+            "tarih": "Aralık 1825",
+            "metin": "Aleksandr öldü, Dekabrist ayaklanması bastırıldı"
+          },
+          {
+            "tarih": "1861",
+            "metin": "Serflik kaldırıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Aleksandr gençliğinde anayasa ve özgürlükten söz ediyordu. Danışmanı Speranski bir reform planı hazırladı. Bakanlıklar ve Devlet Konseyi kuruldu, ama seçilmiş meclis ve anayasa gerçekleşmedi.",
+          "Savaştan sonra çar daha tutucu oldu. Asker ailelerini kışla düzeninde çiftçilik yapmaya zorlayan askerî yerleşimler büyük nefret topladı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Çar",
+            "not": "Yetkisini sınırlayan bir meclis yoktur"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Bakanlıklar ve Devlet Konseyi",
+            "not": "Öğüt verir ve uygular"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Toprak ve serf sahipleri",
+            "not": "Ordunun ve memurluğun üst kademesini doldurur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1812’yi ne kazandırdı?",
+            "deger": "Kış mı, Rus ordusu mu?",
+            "not": "Ordunun geri çekilme siyaseti, açlık, hastalık ve soğuk birlikte etkili oldu. Napolyon’un kayıpları kıştan önce başlamıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Aleksandr",
+            "deger": "Özgürlükçü mü, tutucu mu?",
+            "not": "Polonya’ya anayasa verdi, Rusya’ya vermedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonomi tahıla, keresteye, kenevire ve serf emeğine dayanıyordu. Verimli kara toprakta köylüler beyin tarlasında çalışır, kuzeyde ise çoğunlukla para ya da ürün öderdi.",
+          "Sanayi Batı Avrupa’nın gerisinde kalıyordu. Birçok toprak sahibi de borçluydu ve serflerini bankaya rehin gösteriyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Beye çalışma",
+            "deger": "Haftada üç gün olağan sayılırdı",
+            "not": "1797 fermanı bunu ölçü gösterdi, uygulama değişirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Rehin gösterilen serfler, 1820",
+            "deger": "Yaklaşık %20",
+            "not": "1859’da üçte ikiye çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Serf, toprağıyla birlikte ya da bazen ayrı satılabiliyor, evlenmek için beyin iznini istiyordu. Aleksandr serf satış ilanlarını yasakladı, ama satışı ve düzeni kaldırmadı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Özel kişilerin serfleri, 1857",
+            "deger": "23,1 milyon",
+            "not": "62,5 milyonluk nüfusun yaklaşık %37’si",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Küçük beyler, 1834",
+            "deger": "Serf sahiplerinin %84’ünün 100’den az serfi vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Çoğu Fransızca konuşurdu",
+            "not": "Köylüyle aralarında dil ve hayat farkı vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylü çavdar ekmeği, lahana çorbası ve kara buğday lapası yerdi. Cumartesi buhar banyosuna girilir, uzun kış gecelerinde yün eğrilir ve masal anlatılırdı.",
+          "Petersburg’da balolar, düellolar ve edebiyat salonları vardı. Genç Puşkin ilk şiirlerini bu yıllarda okudu. Yanan Moskova ise yeni caddeler ve taş yapılarla yeniden kuruluyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["İmparatorluk Polonya’dan Sibirya’ya, oradan Büyük Okyanus’u aşarak Alaska’ya uzanıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Polonya Krallığı",
+            "deger": "1815’te Rusya’ya bağlandı",
+            "not": "Kendi anayasası ve meclisi vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Finlandiya",
+            "deger": "Özerk büyük dukalık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kafkasya",
+            "deger": "Doğu Gürcistan, Dağıstan ve bugünkü Azerbaycan’ın çoğu",
+            "not": "İran 1813’te bu bölgeleri bıraktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Alaska",
+            "deger": "Rus-Amerikan Şirketi yönetiyordu",
+            "not": "1867’de ABD’ye satıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Alexander I of Russia",
+      "not": "Reformlar, 1812, Viyana ve Polonya",
+      "adres": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Russian Empire",
+      "not": "Nüfus, Kafkasya, Finlandiya ve Alaska",
+      "adres": "https://en.wikipedia.org/wiki/Russian_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Serfdom in Russia",
+      "not": "Serf sayısı, çalışma ve satış",
+      "adres": "https://en.wikipedia.org/wiki/Serfdom_in_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Moskova yangını, Paris’e giriş, köylü sofrası ve Petersburg hayatı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

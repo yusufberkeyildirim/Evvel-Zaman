@@ -1,0 +1,295 @@
+{
+  "yil": 1530,
+  "ad": "Kutsal Roma İmparatorluğu",
+  "altBaslik": "Orta Avrupa’nın prenslikler birliği, 962–1806",
+  "konum": [10.5, 50],
+  "baskent": {
+    "ad": "Sabit başkenti yok (Augsburg)",
+    "konum": [10.9, 48.37]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kutsal Roma İmparatorluğu bugünkü anlamda bir devlet değildi. Prenslikler, piskoposluklar, özgür şehirler ve küçük beylikler tek bir imparatoru tanıyor, ama topraklarını kendileri yönetiyordu.",
+          "İmparator V. Karl aynı zamanda İspanya kralı. Şubat 1530’da Bologna’da papanın elinden taç giydi. Papanın taç giydirdiği son imparator o oldu.",
+          "Aynı yıl Augsburg’da toplanan mecliste Luther yanlıları inançlarını yazılı olarak sundu. Karl bunu reddetti. Dinde birlik artık kurulamayacaktı ve Orta Avrupa’nın sonraki yüz yılını bu bölünme biçimlendirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1600 dolayı",
+            "deger": "Yaklaşık 15–17 milyon",
+            "not": "1530 için güvenilir bir sayı bulunamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1519–1556",
+            "deger": "V. Karl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İmparatoru seçenler",
+            "deger": "7 prens",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Meclisin toplandığı yer, 1530",
+            "deger": "Augsburg",
+            "not": "İmparatorluğun sabit başkenti yoktu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1495",
+            "metin": "Worms’ta büyük reform, imparatorluk mahkemesi kuruldu"
+          },
+          {
+            "tarih": "1517",
+            "metin": "Martin Luther kiliseyi eleştiren tezlerini yazdı"
+          },
+          {
+            "tarih": "28 Haziran 1519",
+            "metin": "V. Karl imparator seçildi"
+          },
+          {
+            "tarih": "1521",
+            "metin": "Luther, Worms’ta geri adım atmadı ve yasa dışı ilan edildi"
+          },
+          {
+            "tarih": "1524–1525",
+            "metin": "Köylü Savaşı"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Osmanlılar Viyana’yı kuşattı"
+          },
+          {
+            "tarih": "24 Şubat 1530",
+            "metin": "V. Karl Bologna’da taç giydi"
+          },
+          {
+            "tarih": "1530",
+            "metin": "Augsburg İnanç Bildirgesi sunuldu"
+          },
+          {
+            "tarih": "1531",
+            "metin": "Protestan prensler Schmalkalden Birliği’ni kurdu"
+          },
+          {
+            "tarih": "1547",
+            "metin": "Karl, Mühlberg’de Protestan prensleri yendi"
+          },
+          {
+            "tarih": "1555",
+            "metin": "Augsburg Barışı prenslere mezhep seçme hakkı tanıdı"
+          },
+          {
+            "tarih": "6 Ağustos 1806",
+            "metin": "İmparatorluk dağıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeni imparatoru yedi seçici prens belirlerdi. Oy çokluğu yeterdi. Aday, seçilmeden önce yetkilerini sınırlayan şartları kabul ederdi.",
+          "Önemli kararlar meclisten geçerdi. İmparator vergi ve asker için prenslerle pazarlık etmek zorundaydı. Osmanlı tehdidi büyüdükçe Protestanların desteğine ihtiyacı arttı, bu da onların elini güçlendirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Saygınlığı büyüktür, ama gücü daha çok kendi topraklarından gelir"
+          },
+          {
+            "ad": "Seçiciler",
+            "deger": "Üç başpiskopos ve dört prens",
+            "not": "Mainz, Trier, Köln, Bohemya, Pfalz, Saksonya, Brandenburg"
+          },
+          {
+            "ad": "Meclis ve mahkeme",
+            "deger": "Prensler, din adamları, şehirler",
+            "not": "Ortak yasa ve barış burada aranır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1519 seçimi",
+            "deger": "Rüşvet mi, siyaset mi belirledi?",
+            "not": "Karl çok para dağıttı. Bazı tarihçiler ise Saksonya prensinin adaylıktan çekilip onu desteklemesini daha önemli bulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "İmparatorluk zayıf mıydı?",
+            "deger": "Dağınık bir kalıntı mı, uyum sağlayan bir düzen mi?",
+            "not": "Yeni araştırmalar kurumların küçük devletleri koruduğunu daha çok vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Augsburg ve Nürnberg, Avrupa’nın en zengin ticaret ve zanaat şehirlerindendi. Fugger ve Welser aileleri krallara borç veriyor, maden işletiyordu.",
+          "Köylü ise beyin toprağında çalışıyor, ürününden pay veriyor ve ortak orman ile otlakların kapatılmasından yakınıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "V. Karl’ın aldığı borçlar",
+            "deger": "Hükümdarlığı boyunca yaklaşık 28 milyon düka",
+            "not": "Bunun 5,5 milyonu Fuggerlerden, 4,2 milyonu Welserlerden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ortak vergi",
+            "deger": "1495’te kararlaştırıldı",
+            "not": "Hiçbir zaman tam toplanamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1524’te güneybatıda başlayan köylü ayaklanması hızla yayıldı. Köylüler Mart 1525’te On İki Madde’yi yazdı. Toprağa bağlılığın kalkmasını, ormanların açılmasını ve papazlarını kendilerinin seçmesini istiyorlardı.",
+          "Ayaklanma kanla bastırıldı. Luther önce iki tarafı da eleştirmiş, sonra prenslerin yanında yer almıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Köylü Savaşı’nda ölenler",
+            "deger": "100 bine kadar",
+            "not": "Yaklaşık 300 bin köylünün katıldığı düşünülür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Din, 1530",
+            "deger": "Katolikler ve Luther yanlıları",
+            "not": "Strazburg ve Nürnberg gibi şehirler yeni inancı benimsedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Augsburg Barışı, 1555",
+            "deger": "Mezhebi prens seçerdi",
+            "not": "Yalnız Katoliklik ve Luthercilik tanındı, Kalvinciler dışarıda kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Matbaa haberi ve tartışmayı sokağa indirdi. Resimli tek yapraklı baskılar pazarda satılıyor, okuma bilen biri kalabalığa yüksek sesle okuyordu. Luther’in Almanca Yeni Ahit’i 1522’de çıktı.",
+          "Şehirde zanaatkârlar loncalarda örgütlüydü. Ekmek, lahana, bakliyat ve bira günlük sofranın temeliydi. Et ise gelire ve mevsime göre değişirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Kuzey Denizi ve Baltık’tan Alplere uzanıyordu. Haritadaki sınır tek bir devletin değil, yüzlerce yönetimin ortak dış çizgisidir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Habsburg toprakları",
+            "deger": "Avusturya çevresi",
+            "not": "Bohemya tacını da 1526’da Karl’ın kardeşi Ferdinand aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seçici prenslikler",
+            "deger": "Saksonya, Brandenburg, Pfalz ve Ren boyundaki başpiskoposluklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Özgür şehirler",
+            "deger": "Augsburg, Nürnberg, Frankfurt, Strazburg",
+            "not": "Doğrudan imparatora bağlıydılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Holy Roman Empire",
+      "not": "Kurumlar, nüfus, mezhepler ve dağılma",
+      "adres": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Charles V, Holy Roman Emperor",
+      "not": "Seçim, taç giyme, Augsburg ve borçlar",
+      "adres": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Prince-elector",
+      "not": "Seçiciler ve seçim düzeni",
+      "adres": "https://en.wikipedia.org/wiki/Prince-elector",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), German Peasants' War",
+      "not": "İstekler, ölenler ve Luther’in tutumu",
+      "adres": "https://en.wikipedia.org/wiki/German_Peasants%27_War",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Matbaa, sofra, lonca hayatı ve 1526’da Bohemya tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

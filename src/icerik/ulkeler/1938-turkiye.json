@@ -1,0 +1,321 @@
+{
+  "yil": 1938,
+  "ad": "Türkiye",
+  "altBaslik": "Cumhuriyetin on beşinci yılı, 1923–1945",
+  "konum": [35, 39],
+  "baskent": {
+    "ad": "Ankara",
+    "konum": [32.85, 39.93]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Türkiye 1938’de on beş yaşında bir cumhuriyet. On yılı aşan savaşlardan çıkan ülkede saltanat ve halifelik kaldırıldı, yasalar, yazı, takvim ve kıyafet değişti.",
+          "10 Kasım 1938’de cumhuriyetin kurucusu Mustafa Kemal Atatürk İstanbul’da öldü. Ertesi gün meclis İsmet İnönü’yü cumhurbaşkanı seçti.",
+          "Aynı yıl Hatay’da Türkiye’ye katılmaya giden süreç hızlandı. Dersim’de ise ordunun harekâtı binlerce sivilin ölümüyle sonuçlandı. Bu olay uzun yıllar açıkça konuşulmadı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1935 sayımı",
+            "deger": "16.157.450",
+            "not": "1940’ta 17.820.950",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Atatürk, 11 Kasım’dan sonra İsmet İnönü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 1935–1939",
+            "deger": "Yılda yaklaşık %6",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Ankara",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "29 Ekim 1923",
+            "metin": "Cumhuriyet ilan edildi"
+          },
+          {
+            "tarih": "3 Mart 1924",
+            "metin": "Halifelik kaldırıldı"
+          },
+          {
+            "tarih": "1925",
+            "metin": "Şapka Kanunu çıktı"
+          },
+          {
+            "tarih": "4 Ekim 1926",
+            "metin": "Medeni Kanun yürürlüğe girdi"
+          },
+          {
+            "tarih": "1 Kasım 1928",
+            "metin": "Yeni Türk harfleri kabul edildi"
+          },
+          {
+            "tarih": "21 Haziran 1934",
+            "metin": "Soyadı Kanunu"
+          },
+          {
+            "tarih": "5 Aralık 1934",
+            "metin": "Kadınlar milletvekili seçme ve seçilme hakkı aldı"
+          },
+          {
+            "tarih": "20 Temmuz 1936",
+            "metin": "Montrö Sözleşmesi imzalandı"
+          },
+          {
+            "tarih": "1937–1938",
+            "metin": "Dersim harekâtları"
+          },
+          {
+            "tarih": "2 Eylül 1938",
+            "metin": "Hatay Devleti kuruldu"
+          },
+          {
+            "tarih": "10 Kasım 1938",
+            "metin": "Atatürk öldü"
+          },
+          {
+            "tarih": "1939",
+            "metin": "Hatay Türkiye’ye katıldı"
+          },
+          {
+            "tarih": "1945",
+            "metin": "Çok partili hayata geçiş başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkeyi Cumhuriyet Halk Partisi tek başına yönetiyordu. 1924 ve 1930’daki muhalefet partileri kısa ömürlü oldu. Basın denetim altındaydı.",
+          "Dışarıda ise dengeli bir siyaset izlendi. Montrö Sözleşmesi Boğazların denetimini Türkiye’ye geri verdi. Türkiye, İkinci Dünya Savaşı’nın neredeyse tamamında tarafsız kaldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Atatürk, sonra İnönü",
+            "not": "Partinin de başındadır"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Türkiye Büyük Millet Meclisi",
+            "not": "Üyelerinin neredeyse hepsi tek partidendir"
+          },
+          {
+            "ad": "Taşra",
+            "deger": "Valiler ve genel müfettişler",
+            "not": "Doğuda çok geniş yetkileri vardır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Dersim, 1937–1938",
+            "deger": "Resmî rapor 13.160 sivil ölü, 11.818 sürgün yazar",
+            "not": "Araştırmacıların tahminleri 10 bin dolayından 70 bine kadar değişir. Devlet harekâtı ayaklanmaya karşı düzen sağlama olarak anlattı. Bazı araştırmacılar soykırım der, bazıları bu nitelemeye katılmaz. 2011’de başbakan devlet adına özür diledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Tek parti dönemi",
+            "deger": "Çağdaşlaşma atılımı mı, baskıcı yönetim mi?",
+            "not": "Eğitim ve kadın haklarındaki değişim ile muhalefete ve farklı kimliklere uygulanan baskı birlikte yaşandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1929 bunalımından sonra devlet sanayiye doğrudan girdi. 1934’te başlayan ilk beş yıllık planla dokuma, şeker, kâğıt ve cam fabrikaları kuruldu. Yabancı şirketlerin elindeki demir yolları satın alındı.",
+          "Yine de ülke bir tarım ülkesiydi. Köylünün çoğu sabanla çalışıyor, buğday fiyatı düşünce zorlanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Merkez Bankası",
+            "deger": "1930’da yasası çıktı",
+            "not": "Para basma hakkı ülkeye döndü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarım üretimi, 1923–1926",
+            "deger": "%87 arttı",
+            "not": "Savaş öncesi düzeye dönüş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Beş yıllık sanayi planı",
+            "deger": "1934–1938",
+            "not": "Dışa bağımlılığı azaltmayı amaçladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Medeni Kanun çok eşliliği yasakladı, kadına boşanma ve mirasta eşitlik getirdi. Yasa yine de erkeği evin reisi saydı. Yeniliklerin köye ulaşması şehirden çok daha yavaş oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuryazarlık",
+            "deger": "Yaklaşık on yılda %9’dan %33’e",
+            "not": "Kaynağın verdiği oran, ölçümler farklılaşır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadın milletvekilleri, 1935",
+            "deger": "18",
+            "not": "Yerel seçimlerde hak 1930’da verilmişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Soyadı",
+            "deger": "1934’te herkese zorunlu oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Azınlıklar",
+            "deger": "Yasa önünde eşitti",
+            "not": "Uygulamada dil ve yerleşim baskıları görüldü. 1934 Trakya olaylarında birçok Yahudi evini bıraktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Yetişkinler akşamları Millet Mekteplerinde yeni harfleri öğrendi. Halkevlerinde tiyatro oynandı, kitap okundu, konser verildi. Şehirde radyo ve sinema yaygınlaşırken çoğu köyde elektrik yoktu.",
+          "Ankara küçük bir kasabadan geniş caddeli bir başkente dönüşüyordu. Trenler Anadolu’nun içine gazete, şeker ve memur taşıyordu. Cumhuriyet Bayramı büyük törenlerle kutlanırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Sınırların çoğu 1923’teki Lozan Antlaşması ile çizildi. 1926’da Musul Irak’a bırakıldı, 1939’da Hatay katıldı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Hatay",
+            "deger": "2 Eylül 1938’de ayrı devlet oldu",
+            "not": "1939’da Türkiye’ye katıldı. Suriye bu katılmaya uzun süre karşı çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Boğazlar",
+            "deger": "Montrö ile denetim Türkiye’de",
+            "not": "Savaş gemilerine sayı, ağırlık ve süre sınırı var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tunceli",
+            "deger": "Dersim’in adı 1936 başında değişti",
+            "not": "Bölge özel yasayla yönetildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Atatürk's reforms",
+      "not": "Reformların tarihleri, okuryazarlık ve kadın hakları",
+      "adres": "https://en.wikipedia.org/wiki/Atat%C3%BCrk%27s_reforms",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), One-party period of the Republic of Turkey",
+      "not": "Siyaset, Hatay ve İnönü",
+      "adres": "https://en.wikipedia.org/wiki/One-party_period_of_the_Republic_of_Turkey",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Dersim massacre",
+      "not": "Harekât, sayılar ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/Dersim_massacre",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of Turkey",
+      "not": "Devletçilik ve büyüme",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_Turkey",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of Turkey",
+      "not": "1935 ve 1940 sayımları",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_Turkey",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Montreux Convention Regarding the Regime of the Straits",
+      "not": "Boğazlar düzeni",
+      "adres": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Halkevleri, Millet Mektepleri, 1934 Trakya olayları, fabrikalar, Lozan ve Musul tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
