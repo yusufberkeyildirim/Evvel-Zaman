@@ -174,10 +174,18 @@
         }
       },
       "sonuc": "Barış antlaşması",
-      "neOldu": "Liao ordusu Sarı Irmak’a kadar indi. İki taraf kesin üstünlük sağlayamayınca Chanyuan Antlaşması yapıldı.",
-      "nedenOnemli": "Song her yıl ipek ve gümüş göndermeyi kabul etti. Karşılığında yüzyıldan uzun süren bir barış kazanıldı.",
+      "neOldu": "Song ile Liao, bugünkü Pekin çevresindeki On Altı İl yüzünden yıllardır çekişiyordu. Song buraları geri almak için iki büyük sefer yapmış, ikisinde de yenilmişti. 1004’te bu kez Liao saldırdı.\n\nLiao ordusu Kaifeng’in yaklaşık 160 kilometre kuzeyine kadar indi. Saraydan bazıları güneye kaçmayı önerirken danışman Kou Zhun, İmparator Zhenzong’u cepheye gitmeye razı etti. Bir Song tatar yayı Liao’nun başkomutanı Xiao Talin’i öldürdü. İki taraf da kesin üstünlük kuramayınca görüşmeler başladı.",
+      "nedenOnemli": "Song her yıl 200 bin top ipek ve 100 bin tael gümüş vermeyi, On Altı İl’den vazgeçmeyi kabul etti. İki imparator birbirine kardeş diye seslendi. Çin’in bir komşusunu kendine eşit sayması alışılmış bir şey değildi.\n\nBu ödeme, savaşın masrafından çok daha azdı ve yaklaşık yüz yıllık bir barış getirdi. Barış, 12. yüzyıl başında Song’un Curçenlerle anlaşıp Liao’ya saldırmasıyla bozuldu.",
       "devletler": ["Song İmparatorluğu", "Liao"],
       "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Chanyuan Treaty",
+          "not": "Seferin akışı, antlaşmanın koşulları ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Chanyuan_Treaty",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "1004 sonbaharı",

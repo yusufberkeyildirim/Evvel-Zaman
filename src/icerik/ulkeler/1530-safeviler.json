@@ -1,0 +1,247 @@
+{
+  "yil": 1530,
+  "ad": "Safevîler",
+  "altBaslik": "İran’da Şii hanedan, 1501–1736",
+  "konum": [53, 33],
+  "baskent": {
+    "ad": "Tebriz",
+    "konum": [46.29, 38.08]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Safevîler, Erdebil’deki bir tarikattan doğdu. Genç önderleri İsmail 1501’de Tebriz’de kendini şah ilan etti. Kızılbaş denen Türkmen savaşçılar onu yalnızca hükümdar değil, kutsal bir önder olarak da görüyordu.",
+          "İsmail, çoğu Sünni olan ülkede On İki İmam Şiiliğini resmî mezhep yaptı. 1514’te Çaldıran’da Osmanlılara yenildi, ama devlet ayakta kaldı.",
+          "1530’da tahtta 16 yaşındaki I. Tahmasb var. On yaşında şah olduğundan beri Kızılbaş boyları onun adına yönetmek için birbiriyle savaşıyor. Tahmasb gücü iki yıl sonra kendi eline alacak."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kuruluş",
+            "deger": "1501",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hükümdar, 1524–1576",
+            "deger": "I. Tahmasb",
+            "not": "Safevîler içinde en uzun süre tahtta kalan şah",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1650",
+            "deger": "8–10 milyon",
+            "not": "1530 için güvenilir bir sayı bulunamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tebriz",
+            "not": "1555’te Kazvin’e taşındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1501",
+            "metin": "I. İsmail Tebriz’de şah oldu, Şiilik resmî mezhep ilan edildi"
+          },
+          {
+            "tarih": "1514",
+            "metin": "Çaldıran’da Osmanlılara yenildi"
+          },
+          {
+            "tarih": "1524",
+            "metin": "İsmail öldü, on yaşındaki Tahmasb şah oldu"
+          },
+          {
+            "tarih": "1526",
+            "metin": "Kızılbaş boyları arasında iç savaş başladı"
+          },
+          {
+            "tarih": "1528",
+            "metin": "Tahmasb’ın ordusu Cam Savaşı’nda Özbekleri yendi"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Osmanlılarla yirmi yılı aşan savaş başladı"
+          },
+          {
+            "tarih": "1534–1535",
+            "metin": "Osmanlılar Tebriz ve Bağdat’a girdi, Tebriz geri alındı"
+          },
+          {
+            "tarih": "1544",
+            "metin": "Tahtını yitiren Babür hükümdarı Hümayun, Tahmasb’a sığındı"
+          },
+          {
+            "tarih": "1555",
+            "metin": "Amasya Antlaşması yapıldı, Irak Osmanlılarda kaldı"
+          },
+          {
+            "tarih": "1576",
+            "metin": "Tahmasb öldü, taht kavgası yeniden başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet iki kesime dayanıyordu: “kılıç ehli” Kızılbaş Türkmenler ve “kalem ehli” İranlı memurlar. Şah bu ikisini dengelemek zorundaydı.",
+          "Tahmasb ilerleyen yıllarda Kafkasya’dan getirilen Gürcü, Çerkes ve Ermeni esirleri saraya ve orduya aldı. Bu yeni kesim Kızılbaşların gücünü zamanla kırdı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Şah",
+            "not": "Peygamber soyundan geldiğini söyler, dinî saygınlığı da vardır"
+          },
+          {
+            "ad": "Ordu ve eyaletler",
+            "deger": "Kızılbaş emirleri",
+            "not": "Eyaletleri yönetir, asker çıkarır"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Vezir ve İranlı memurlar",
+            "not": "Vergi ve yazışmaları yürütür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Şiiliğe geçiş",
+            "deger": "Ne kadarı zorla oldu?",
+            "not": "Sünni din adamlarının öldürüldüğü ya da sürüldüğü anlatılır. Değişimin halk arasında ne kadar sürede yayıldığı tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonomi tarıma ve hayvancılığa dayanıyordu. Kuzey İran’dan geçen kervan yolu bu yüzyılda yeniden canlandı. İpek en değerli maldı, ama Osmanlılarla savaş ticareti sık sık kesiyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Başlıca gelir",
+            "deger": "Tarım vergisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Halıcılık",
+            "deger": "Merkezi Tebriz",
+            "not": "16. yüzyıl halıları bugün dünya müzelerinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halk Farsça, Türkçe, Kürtçe, Arapça ve başka diller konuşuyordu. Çiftçilerin, şehirlilerin ve göçebe boyların hayatı birbirinden çok farklıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Diller",
+            "deger": "Yazışmada Farsça, sarayda ve orduda Türkçe",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Resmî mezhep",
+            "deger": "On İki İmam Şiiliği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Hanedan kadınları siyasette etkiliydi",
+            "not": "Tahmasb’ın annesi Taclu Hanım oğlunun tahta çıkmasını destekledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Genç Tahmasb resim yapmayı seviyordu ve sarayında ünlü nakkaşları topladı. Onun için hazırlanan Şehnâme, kitap sanatının en görkemli eserlerinden sayılır.",
+          "Yaşı ilerledikçe dindarlığı arttı. 1556’da yayımladığı buyrukla müziği, dansı, şarabı ve resmi yasakladı. İşsiz kalan sanatçıların bir bölümü Hindistan’a, Babür sarayına gitti."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İran yaylası yüksek dağlarla çevrili, ortası çöldür. Şehirler dağ eteklerinde, suyun yer altı kanallarıyla taşındığı yerlerde büyüdü.",
+          "Batıda Osmanlılar, doğuda Özbekler vardı. Şah iki cepheden birini tutarken öbürü açık kalıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Başkentin yeri",
+            "deger": "Sınıra yakın Tebriz",
+            "not": "Osmanlı ordusu birkaç kez girdiği için merkez Kazvin’e alındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Safavid Iran",
+      "not": "Kuruluş, yönetim, dil ve sanat",
+      "adres": "https://en.wikipedia.org/wiki/Safavid_Iran",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Tahmasp I",
+      "not": "1524–1576 arasındaki olaylar",
+      "adres": "https://en.wikipedia.org/wiki/Tahmasp_I",
+      "karsilastirildi": true
+    }
+  ]
+}
