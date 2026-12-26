@@ -1,0 +1,405 @@
+{
+  "yil": 2026,
+  "ad": "Birleşik Krallık",
+  "altBaslik": "Parlamenter monarşi, 1707’den bugüne",
+  "konum": [-0.13, 51.51],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.13, 51.51]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Birleşik Krallık dört ülkeden oluşuyor: İngiltere, İskoçya, Galler ve Kuzey İrlanda. İngiltere ile İskoçya 1707’de tek krallıkta birleşti, 1801’de İrlanda da katıldı. İrlanda’nın büyük bölümü 1922’de ayrıldı.",
+          "Sanayi Devrimi 18. yüzyılda burada başladı. Britanya İmparatorluğu 1920’lerde dünya topraklarının ve nüfusunun yaklaşık dörtte birini yönetiyordu. Sömürgelerin çoğu İkinci Dünya Savaşı’ndan sonra bağımsız oldu.",
+          "Ülke 1973’te bugünkü Avrupa Birliği’ne katıldı. 2016’daki halk oylamasında seçmenlerin %51,9’u ayrılmayı seçti, ayrılık 2020’de gerçekleşti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 2025 ortası",
+            "deger": "69,5 milyon",
+            "kaynak": "ONS",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%1,3",
+            "not": "İlk hesaplama",
+            "kaynak": "ONS",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortanca yaş, 2025",
+            "deger": "40,9",
+            "kaynak": "ONS",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "1707",
+            "metin": "Birleşme yasaları Büyük Britanya Krallığı’nı kurdu"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Wellington ve Blücher, Napolyon’u Waterloo’da yendi"
+          },
+          {
+            "tarih": "1832",
+            "metin": "Reform Yasası oy hakkını biraz genişletti, sanayi şehirlerine temsil verdi"
+          },
+          {
+            "tarih": "1833",
+            "metin": "Kölelik imparatorluğun büyük bölümünde kaldırıldı. Tazminat kölelere değil, köle sahiplerine ödendi"
+          },
+          {
+            "tarih": "1846 ve sonrası",
+            "metin": "Patates hastalığı İrlanda’da büyük kıtlığa yol açtı, yüz binlerce kişi öldü"
+          },
+          {
+            "tarih": "1916–1921",
+            "metin": "Paskalya Ayaklanması, İrlanda bağımsızlık savaşı ve adanın bölünmesi"
+          },
+          {
+            "tarih": "1945–1950",
+            "metin": "İşçi Partisi hükûmeti sosyal devleti ve Ulusal Sağlık Hizmeti’ni kurdu"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Hindistan bağımsız oldu, imparatorluk çözülmeye başladı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1707",
+            "metin": "İngiltere ile İskoçya birleşti"
+          },
+          {
+            "tarih": "1922",
+            "metin": "İrlanda’nın büyük bölümü ayrıldı"
+          },
+          {
+            "tarih": "1928",
+            "metin": "Kadınlar erkeklerle eşit oy hakkı kazandı"
+          },
+          {
+            "tarih": "1973",
+            "metin": "Avrupa Topluluklarına katıldı"
+          },
+          {
+            "tarih": "1998",
+            "metin": "Kuzey İrlanda’da Hayırlı Cuma Anlaşması imzalandı"
+          },
+          {
+            "tarih": "2020",
+            "metin": "Avrupa Birliği’nden ayrıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin tek bir belgede toplanmış anayasası yok. Kurallar yasalardan, mahkeme kararlarından ve geleneklerden oluşuyor. Devletin başında kral var, ama ülkeyi Avam Kamarası’nın desteğine dayanan hükûmet yönetiyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Devlet başkanı",
+            "deger": "Kral",
+            "not": "Görevi büyük ölçüde temsilîdir"
+          },
+          {
+            "ad": "Yürütme",
+            "deger": "Başbakan ve hükûmet",
+            "not": "Avam Kamarası’ndaki çoğunluğa dayanır"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Parlamento",
+            "not": "Avam Kamarası’nın 650 üyesi seçilir, Lordlar Kamarası’nınkiler seçilmez"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Seçim sistemi",
+            "deger": "Dar bölge",
+            "not": "Her bölgede en çok oyu alan aday kazanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yerinden yönetim",
+            "deger": "İskoçya, Galler ve Kuzey İrlanda",
+            "not": "Kendi meclisleri ve hükûmetleri var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "İskoçya’nın bağımsızlığı",
+            "deger": "Birlik mi, ayrılık mı?",
+            "not": "2014 halk oylamasında %55,3 birlikte kalmayı, %44,7 bağımsızlığı seçti. Bağımsızlık yanlıları, AB’den ayrılmanın koşulları değiştirdiğini savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonominin yaklaşık beşte dördünü hizmetler oluşturuyor. Londra, dünyanın en büyük finans merkezlerinden biri. AB’den ayrılmasına rağmen ülkenin en büyük ticaret ortağı hâlâ Avrupa Birliği."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Mal ve hizmet ihracatı, 2025",
+            "deger": "931,7 milyar £",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, Kasım 2025 – Ocak 2026",
+            "deger": "%5,2",
+            "kaynak": "ONS",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Millî gelir nereden geliyor? 2024",
+        "kaynak": "Vikipedi",
+        "cubuklar": [
+          {
+            "ad": "Hizmetler",
+            "deger": 80,
+            "yazi": "%80,0"
+          },
+          {
+            "ad": "İmalat",
+            "deger": 9.1,
+            "yazi": "%9,1"
+          },
+          {
+            "ad": "İnşaat",
+            "deger": 6.2,
+            "yazi": "%6,2"
+          },
+          {
+            "ad": "Enerji ve su",
+            "deger": 2.6,
+            "yazi": "%2,6"
+          },
+          {
+            "ad": "Madencilik",
+            "deger": 1.3,
+            "yazi": "%1,3"
+          },
+          {
+            "ad": "Tarım",
+            "deger": 0.6,
+            "yazi": "%0,6"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan yerler, 2025",
+        "kaynak": "Vikipedi, toplam ihracattaki pay",
+        "cubuklar": [
+          {
+            "ad": "Avrupa Birliği",
+            "deger": 41.4,
+            "yazi": "%41,4"
+          },
+          {
+            "ad": "ABD",
+            "deger": 21.8,
+            "yazi": "%21,8"
+          },
+          {
+            "ad": "Çin",
+            "deger": 3.4,
+            "yazi": "%3,4"
+          },
+          {
+            "ad": "İsviçre",
+            "deger": 2.9,
+            "yazi": "%2,9"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "2025 ortasında biten yılda 652 bin bebek doğdu, bu en az 43 yılın en düşük sayısı. Nüfus artışının neredeyse tamamı göçten geliyor. Net göç bir yılda 652 binden 223 bine indi."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Dört ülkenin nüfusu, 2025",
+        "kaynak": "ONS",
+        "cubuklar": [
+          {
+            "ad": "İngiltere",
+            "deger": 58.8,
+            "yazi": "58,8 milyon"
+          },
+          {
+            "ad": "İskoçya",
+            "deger": 5.5,
+            "yazi": "5,5 milyon"
+          },
+          {
+            "ad": "Galler",
+            "deger": 3.2,
+            "yazi": "3,2 milyon"
+          },
+          {
+            "ad": "Kuzey İrlanda",
+            "deger": 1.9,
+            "yazi": "1,9 milyon"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din, 2021",
+            "deger": "%46,6 Hristiyan, %37,6 dinsiz",
+            "not": "Müslümanların oranı %6",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Diller",
+            "deger": "İngilizce",
+            "not": "Galce, İskoçça, İskoç Galcesi ve İrlandaca da konuşulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Shakespeare’in oyunları doğduğu Stratford’da bugün de sahneleniyor. Defoe, Jane Austen ve Dickens’tan Tolkien ve Rowling’e uzanan roman geleneği dünyanın her yerinde okunuyor. 1960’larda Beatles ve Rolling Stones pop müziği değiştirdi.",
+          "Futbol, ragbi, kriket ve tenis bugünkü kurallarına büyük ölçüde burada kavuştu. 1947’den beri yapılan Edinburgh Fringe dünyanın en büyük sanat festivali sayılır. Karayip göçmenlerinin başlattığı Notting Hill Karnavalı her yaz yaklaşık bir milyon kişiyi Londra sokaklarında buluşturur."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke, Büyük Britanya adası ile İrlanda adasının kuzeydoğusunu kaplıyor. Tek kara sınırı İrlanda ile. İklim ılıman ve yağışlı, batı doğudan daha çok yağış alıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "244.376 km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Ben Nevis",
+            "deger": "1.345 m",
+            "not": "İskoçya’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Severn",
+            "deger": "Yaklaşık 354 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En büyük göl, Lough Neagh",
+            "deger": "Yaklaşık 390 km²",
+            "not": "Kuzey İrlanda’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "ONS, 2025 ortası nüfus tahminleri",
+      "not": "Bültenden okundu, ons.gov.uk",
+      "adres": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2025",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "ONS, 2025 büyüme ve ekonomi bültenleri",
+      "not": "Şubat ve Mart 2026",
+      "adres": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/octobertodecember2025",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): United Kingdom, Economy of the UK, Geography of the UK",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/United_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of the United Kingdom”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_United_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of the United Kingdom”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom",
+      "karsilastirildi": true
+    }
+  ]
+}
