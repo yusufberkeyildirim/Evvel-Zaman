@@ -85,8 +85,6 @@ export class Kure {
   /** Bilgi sayfasının sağdan ve alttan kapattığı yer. */
   private sagPay = 0;
   private altPay = 0;
-  /** Haritanın üstünde yüzen zaman cetvelinin payı. Arkasında harita görünmeyi sürdürür. */
-  private cetvelPay = 0;
   private hedefYer: { cx: number; cy: number; r: number } | null = null;
 
   // Hareketler
@@ -246,11 +244,10 @@ export class Kure {
   }
 
   /** Bilgi sayfası haritanın sağını ya da altını kapatınca küre boş kalan yerin ortasına kayar. */
-  kapaliYerAyarla(sag: number, alt: number, cetvel: number): void {
-    if (sag === this.sagPay && alt === this.altPay && cetvel === this.cetvelPay) return;
+  kapaliYerAyarla(sag: number, alt: number): void {
+    if (sag === this.sagPay && alt === this.altPay) return;
     this.sagPay = sag;
     this.altPay = alt;
-    this.cetvelPay = cetvel;
     this.hedefYer = this.ortaYer();
     if (this.azHareket || !this.harita) this.hedefeOtur();
     this.iste();
@@ -317,7 +314,7 @@ export class Kure {
 
   private ortaYer() {
     const en = this.en - this.sagPay;
-    const boy = this.boy - Math.max(this.altPay, this.cetvelPay);
+    const boy = this.boy - this.altPay;
     const sigan = Math.min(en, boy) / 2 - Math.min(36, en * 0.05);
     // Dik tutulan telefonda küre yanlardan biraz taşar, yoksa altı ve üstü boş kalır
     const r = this.telefon && boy > en * 1.25 ? Math.min(en * 0.6, boy * 0.45) : sigan;
@@ -518,7 +515,7 @@ export class Kure {
 
   private yazilariCiz(dt: number, hareketVar: boolean): boolean {
     const c = this.yaziC;
-    const yer = new YerTutucu(this.en - this.sagPay, this.boy - Math.max(this.altPay, this.cetvelPay && this.cetvelPay + 28));
+    const yer = new YerTutucu(this.en - this.sagPay, this.boy - this.altPay);
     c.setTransform(this.olcek, 0, 0, this.olcek, 0, 0);
     c.clearRect(0, 0, this.en, this.boy);
     c.strokeStyle = '#5B4637'; // kürenin kenarı

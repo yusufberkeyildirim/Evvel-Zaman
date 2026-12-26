@@ -2,9 +2,14 @@
 
 > Dünyayı çevir, bir ülkeye tıkla, zamanı geri sar.
 
+<a href="https://yusufberkeyildirim.github.io/Evvel-Zaman/"><img src="https://img.shields.io/badge/💻_Bilgisayarda_Aç-17595C?style=for-the-badge" alt="Bilgisayarda Aç"></a>
+<a href="https://yusufberkeyildirim.github.io/Evvel-Zaman/"><img src="https://img.shields.io/badge/📱_Telefonda_Aç-B9812B?style=for-the-badge" alt="Telefonda Aç"></a>
+
+**Telefona uygulama olarak yükle:** Android'de Chrome menüsünden **Ana ekrana ekle**, iPhone'da Safari'nin paylaş düğmesinden **Ana Ekrana Ekle** de. Bilgisayarda Chrome ve Edge, adres çubuğunda yükleme simgesi gösterir.
+
 ![Evvel Zaman açılış ekranı](ekran-goruntuleri/dunya.jpg)
 
-> 🚧 Proje geliştirme aşamasında.
+> 🚧 Proje geliştirme aşamasında. Yazılar kaynaklarla karşılaştırılmaya devam ediyor.
 
 ## 🎯 Projenin Amacı
 
@@ -119,7 +124,7 @@ Bir yanlış görürsen GitHub'da **Issues** bölümünden kaynağıyla birlikte
 
 ## 📚 Veri Kaynakları
 
-- **Tarihsel sınırlar:** [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0)
+- **Tarihsel sınırlar:** [historical-basemaps](https://github.com/aourednik/historical-basemaps). Bu veri [GPL-3.0](public/veri/LISANS-GPL-3.0.txt) lisanslıdır, `public/veri` içindeki tarihî haritalar ondan sadeleştirilip yer yer düzeltilerek üretildi ve aynı lisansla paylaşılır.
 - **Bugünkü sınırlar, kıyılar, nehirler ve şehirler:** [Natural Earth](https://www.naturalearthdata.com/) (kamu malı)
 - **Yaklaşınca görünen kabartma:** [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)
 
