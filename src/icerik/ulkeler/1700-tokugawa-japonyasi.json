@@ -1,0 +1,269 @@
+{
+  "yil": 1700,
+  "ad": "Tokugawa Japonyası",
+  "altBaslik": "Uzun barış çağı, 1603–1868",
+  "konum": [138, 36.5],
+  "baskent": {
+    "ad": "Edo",
+    "konum": [139.75, 35.68]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1700’de Japonya altmış yılı aşkın süredir büyük bir savaş görmemişti. Ülkeyi Kyoto’daki imparator adına, Edo’daki Tokugawa şogunları yönetiyordu. Edo bugünkü Tokyo’dur.",
+          "Barış şehirleri büyüttü. Samuraylar savaşçıdan memura dönüştü, tüccarlar zenginleşti, tiyatro ve kitap halka ulaştı. Genroku denen bu yıllar Japon şehir kültürünün parlak çağı sayılır.",
+          "Dış dünyayla ilişki ise sıkı denetim altındaydı. Avrupalılardan yalnız Hollandalılar, o da Nagasaki’deki küçük Dejima Adası’nda ticaret yapabiliyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1721 dolayı",
+            "deger": "Yaklaşık 30 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Şogun, 1680–1709",
+            "deger": "Tokugawa Tsunayoşi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Samurayların payı",
+            "deger": "Yaklaşık %6",
+            "not": "Aileleriyle birlikte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yönetim merkezi",
+            "deger": "Edo",
+            "not": "İmparator Kyoto’da otururdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1600",
+            "metin": "Sekigahara Savaşı’nı Tokugawa kazandı"
+          },
+          {
+            "tarih": "1603",
+            "metin": "İeyasu şogun oldu"
+          },
+          {
+            "tarih": "1635",
+            "metin": "Beylerin Edo’da nöbetleşe oturması zorunlu oldu"
+          },
+          {
+            "tarih": "1637–1638",
+            "metin": "Şimabara Ayaklanması kanla bastırıldı"
+          },
+          {
+            "tarih": "1641",
+            "metin": "Hollandalılar Dejima’ya yerleştirildi"
+          },
+          {
+            "tarih": "1703",
+            "metin": "47 roninin öyküsü sona erdi"
+          },
+          {
+            "tarih": "1707",
+            "metin": "Fuji Dağı patladı"
+          },
+          {
+            "tarih": "1853",
+            "metin": "Amerikan gemileri limana geldi"
+          },
+          {
+            "tarih": "1868",
+            "metin": "Şogunluk yıkıldı, Meici dönemi başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yaklaşık 260 bey kendi topraklarını yönetiyordu. Ama iki yılda bir Edo’ya gelmek, eş ve vârislerini orada bırakmak zorundaydılar. Bu düzen hem ayaklanmayı önledi hem beylerin parasını tüketti.",
+          "İmparator kutsal sayılıyor, ama siyasi karar vermiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yönetim",
+            "deger": "Şogun",
+            "not": "En geniş topraklar ve ordu onundur"
+          },
+          {
+            "ad": "Beyler",
+            "deger": "Yaklaşık 260 daimyo",
+            "not": "Kendi yasalarını ve vergilerini yönetir"
+          },
+          {
+            "ad": "İmparator",
+            "deger": "Kyoto sarayı",
+            "not": "Şoguna unvanını verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Japonya “kapalı ülke” miydi?",
+            "deger": "Tam kapalı değildi",
+            "not": "Çin, Kore, Ryukyu ve Hollanda ile ilişki sürdü. “Kapalı ülke” sözü 1801’de ortaya çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Tsunayoşi",
+            "deger": "“Köpek şogun” alayı mı, erken bir hayvan koruma mı?",
+            "not": "Köpekleri öldürmeyi ağır cezalara bağladı. Halk masraftan yakındı. Son araştırmalar yasalarının terk edilen çocukları da koruduğunu hatırlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Vergi pirinçle hesaplanırdı. Köylü ürününün yaklaşık yarısını verebiliyordu. Osaka, ülkenin pirinç pazarıydı ve burada kâğıt üzerinde alım satım yapılıyordu.",
+          "Beylerin yolculukları handan ayakkabıcıya kadar binlerce kişiye iş yarattı. Tüccar resmî itibarı düşük olsa da birçok samuraydan zengindi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Köylünün vergisi",
+            "deger": "Ürünün yaklaşık %40–50’si",
+            "not": "Yere ve yıla göre değişirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Edo’nun nüfusu",
+            "deger": "18. yüzyıl ortasında bir milyonu aştı",
+            "not": "O dönemde dünyanın en kalabalık şehri olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylüler nüfusun yaklaşık %80’iydi. Ayrımcılığa uğrayan “eta” ve “hinin” toplulukları ise ayrı yerlerde yaşamaya zorlanıyordu.",
+          "Hristiyanlık yasaktı. Bazı aileler inançlarını iki yüzyıldan uzun süre gizlice sürdürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuma yazma",
+            "deger": "Tahminler çok farklı",
+            "not": "Dönem sonunda erkeklerde %40, kadınlarda %10 veya daha yüksek oranlar verilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Şimabara’da ölenler",
+            "deger": "Yaklaşık 37 bin",
+            "not": "Vergi ve dinî baskıya karşı ayaklanma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Hakları ailenin reisine bağlıydı",
+            "not": "Dükkânda, tarlada ve ipek işinde çalışırlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Şehirde kabuki ve kukla tiyatrosu dolup taşıyordu. Chikamatsu’nun oyunları sıradan insanların aşk ve borç öykülerini anlatıyordu. Başo’nun kısa şiirleri elden ele geziyordu.",
+          "Evler ahşap ve kâğıttandı, bu yüzden yangın en büyük korkuydu. Pirinç, balık, soya ve turşu yenirdi. Köylünün tabağında ise pirinç yerine çoğu kez darı ya da arpa bulunurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Dağlar ülkeyi vadilere bölüyordu. Beş büyük yol Edo’dan ayrılıyor, Tokaido yolu Kyoto’ya ulaşıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kanto",
+            "deger": "Edo ve şogunun toprakları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kansai",
+            "deger": "Kyoto’nun sarayı, Osaka’nın pazarı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dejima",
+            "deger": "Nagasaki’de yapay ada",
+            "not": "Avrupa’yla tek ticaret kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey",
+            "deger": "Aynuların yurdu",
+            "not": "Matsumae beyliği onlarla ticaret yapıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Edo period",
+      "not": "Yönetim, nüfus, vergi, dış ticaret, okuma yazma",
+      "adres": "https://en.wikipedia.org/wiki/Edo_period",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tsunayoşi’nin yasaları, 47 ronin, 1707 patlaması, Osaka pazarı, tiyatro ve sofra tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "yil": 1938,
+  "ad": "Birleşik Krallık",
+  "altBaslik": "Münih’ten savaşa, 1929–1945",
+  "konum": [-2, 54],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.13, 51.51]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "30 Eylül 1938’de başbakan Chamberlain Münih’ten döndü ve “çağımız için barış” getirdiğini söyledi. Almanya’nın Çekoslovakya’dan toprak almasına razı olmuştu. Kalabalık onu sevinçle karşıladı.",
+          "Birinci Dünya Savaşı’nın acısı çok tazeydi ve çoğu insan yeni bir savaş istemiyordu. Hükümet bir yandan uzlaşma aradı, bir yandan uçak ve radar yaptırdı.",
+          "Altı ay sonra Hitler Çekoslovakya’nın kalanını da alınca umut söndü. 3 Eylül 1939’da Britanya savaşa girdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başbakan, 1937–1940",
+            "deger": "Neville Chamberlain",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kral, 1936–1952",
+            "deger": "VI. George",
+            "not": "Kardeşi VIII. Edward tahtı bırakınca başa geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kendi evinde oturanlar, 1938",
+            "deger": "%32",
+            "not": "1914 öncesinde %15’ti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1928",
+            "metin": "Kadınlar erkeklerle eşit oy hakkı aldı"
+          },
+          {
+            "tarih": "1931",
+            "metin": "Bunalım içinde ulusal hükümet kuruldu"
+          },
+          {
+            "tarih": "1932",
+            "metin": "Kayıtlı işsizlik 3,5 milyona ulaştı"
+          },
+          {
+            "tarih": "1936",
+            "metin": "Jarrow işçileri Londra’ya yürüdü"
+          },
+          {
+            "tarih": "Aralık 1936",
+            "metin": "VIII. Edward tahtı bıraktı"
+          },
+          {
+            "tarih": "30 Eylül 1938",
+            "metin": "Münih Anlaşması"
+          },
+          {
+            "tarih": "Mart 1939",
+            "metin": "Almanya Prag’a girdi"
+          },
+          {
+            "tarih": "3 Eylül 1939",
+            "metin": "Almanya’ya savaş ilan edildi"
+          },
+          {
+            "tarih": "Mayıs 1940",
+            "metin": "Churchill başbakan oldu"
+          },
+          {
+            "tarih": "1940–1941",
+            "metin": "Alman bombardımanı, Blitz"
+          },
+          {
+            "tarih": "8 Mayıs 1945",
+            "metin": "Avrupa’da savaş bitti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Muhafazakârların ağır bastığı bir ulusal hükümet iş başındaydı. İşçi Partisi başlıca muhalefetti ve Münih’e karşı çıktı. Churchill de kendi partisini uyaran az sayıdaki kişiden biriydi.",
+          "Hükümet gazeteleri ve BBC’yi eleştirileri yumuşatmaya yöneltti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan Chamberlain",
+            "not": "Dış siyaseti kendisi yönetir"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Avam Kamarası",
+            "not": "Muhafazakâr çoğunluk"
+          },
+          {
+            "ad": "Kral",
+            "deger": "VI. George",
+            "not": "Simgesel, ama saygın bir rol"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yatıştırma siyaseti",
+            "deger": "Korkaklık mı, zaman kazanmak mı?",
+            "not": "Eleştirenler Hitler’i cesaretlendirdiğini söyler. Savunanlar ülkenin savaşa hazır olmadığını ve halkın barış istediğini hatırlatır. Bazıları ise doğru siyasetin kötü uygulandığını düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bunalım ülkeyi ikiye bölmüştü. Kuzeyin kömür, gemi ve dokuma şehirlerinde işsizlik uzun sürdü. Güneyde ve Orta İngiltere’de ise otomobil, elektrikli alet ve konut yapımı büyüyordu.",
+          "1937’den sonra silahlanma da iş yarattı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "İşsizlik",
+            "deger": "1932 yazında 3,5 milyon",
+            "not": "Bazı maden kasabalarında %70’e yaklaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İşsizlik yardımı",
+            "deger": "Ailenin geliri tek tek soruşturulurdu",
+            "not": "Birçok kişi bunu aşağılayıcı buldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Konut sayısı, İngiltere ve Galler",
+            "deger": "1921’de 8, 1939’da 11,3 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeni banliyölerde bahçeli evler, elektrik ve banyo yaygınlaştı. Birkaç yüz kilometre ötede aileler tek odada yaşıyordu. Sınıf farkı konuşma biçiminden bile anlaşılıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Beslenme",
+            "deger": "Ortalama kişi eskisinden iyi yiyordu",
+            "not": "En yoksul üçte birde kötü beslenme sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Meslekler yasayla açıldı",
+            "not": "Ücretleri düşüktü, çoğu evlenince işten ayrılmak zorunda kalırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mülteciler",
+            "deger": "Kasım 1938’den sonra yaklaşık 10 bin çocuk alındı",
+            "not": "Çoğu Yahudiydi ve anne babalarını bir daha göremedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Haftada bir sinemaya gitmek milyonların alışkanlığıydı. Radyo haber, dans müziği ve futbol maçı getiriyordu. Cuma günü balık ve patates kızartması, pazar günü rosto yenirdi.",
+          "Eylül 1938’de parklara siper kazıldı ve halka gaz maskesi dağıtıldı. Bir yıl sonra çocuklar boyunlarında isim kartlarıyla trenlere bindirilip köylere gönderildi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İrlanda’nın büyük bölümü 1922’de ayrılmıştı. İmparatorluk hâlâ dünyanın en genişiydi, ama Hindistan’da bağımsızlık hareketi büyüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey, Galler ve İskoçya",
+            "deger": "Eski sanayi ve işsizlik",
+            "not": "1934’te özel yardım bölgeleri ilan edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve Orta İngiltere",
+            "deger": "Yeni fabrikalar ve banliyöler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey İrlanda",
+            "deger": "Kendi parlamentosu vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Interwar Britain",
+      "not": "İşsizlik, konut, siyaset, kadınlar ve beslenme",
+      "adres": "https://en.wikipedia.org/wiki/Interwar_Britain",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Appeasement",
+      "not": "Münih, kamuoyu, silahlanma ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/Appeasement",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Mülteci çocuklar, sinema, sofra, gaz maskeleri, çocukların köylere gönderilmesi ve İmparatorluk tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

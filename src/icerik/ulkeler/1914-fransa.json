@@ -1,0 +1,276 @@
+{
+  "yil": 1914,
+  "ad": "Fransa",
+  "altBaslik": "Üçüncü Cumhuriyet ve Büyük Savaş, 1900–1919",
+  "konum": [2.5, 46.8],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914 yazında Fransa, büyük devletler arasında az sayıdaki cumhuriyetten biriydi. Paris ressamları, sineması ve modasıyla dünyanın gözdesiydi. Ülkenin geri kalanında ise hayat hâlâ köyün ve tarlanın ritmiyle akıyordu.",
+          "Ülke yeni bölünmelerden geçmişti. Yahudi subay Dreyfus’un haksız mahkûmiyeti toplumu yıllarca ikiye ayırmış, 1905’te kilise ile devlet ayrılmıştı.",
+          "Ağustosta Alman orduları Belçika üzerinden geldi. Savaşın Batı Cephesi’ndeki en ağır bölümü Fransız topraklarında yaşandı. Dört yıl sonra ülke kazandı, ama neredeyse her köyde ölenlerin adını taşıyan bir anıt dikildi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Silah altına alınanlar, 1914–1918",
+            "deger": "Yaklaşık 8,8 milyon",
+            "not": "Yaklaşık 900 bini sömürgelerden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ölen askerler",
+            "deger": "Yaklaşık 1,4 milyon",
+            "not": "Bazı hesaplar 1,5 milyona yaklaşır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Cumhurbaşkanı, 1913–1920",
+            "deger": "Raymond Poincaré",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1894–1906",
+            "metin": "Dreyfus Davası"
+          },
+          {
+            "tarih": "1905",
+            "metin": "Kilise ile devlet ayrıldı"
+          },
+          {
+            "tarih": "31 Temmuz 1914",
+            "metin": "Sosyalist önder Jaurès öldürüldü"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Almanya savaş ilan etti"
+          },
+          {
+            "tarih": "Eylül 1914",
+            "metin": "Marne’da Alman ilerleyişi durdu"
+          },
+          {
+            "tarih": "1916",
+            "metin": "Verdun Savaşı"
+          },
+          {
+            "tarih": "Nisan–Haziran 1917",
+            "metin": "Askerlerin itaatsizliği yayıldı"
+          },
+          {
+            "tarih": "Kasım 1917",
+            "metin": "Clemenceau başbakan oldu"
+          },
+          {
+            "tarih": "11 Kasım 1918",
+            "metin": "Ateşkes"
+          },
+          {
+            "tarih": "28 Haziran 1919",
+            "metin": "Versay Antlaşması, Alsas-Loren geri alındı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Cumhurbaşkanından çok meclis güçlüydü ve hükümetler sık değişirdi. Savaşın başında sağcı da solcu da “Kutsal Birlik” adı altında aynı hükümeti destekledi.",
+          "1917’de yorgun birlikler sonuçsuz saldırılara çıkmayı reddetti. Pétain bir yandan ceza verdi, bir yandan izin ve yemek koşullarını iyileştirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Meclis",
+            "deger": "Mebuslar ve Senato",
+            "not": "Hükümeti kurar ve düşürür"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan",
+            "not": "1917’den sonra Clemenceau"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Joffre, sonra Pétain ve Foch",
+            "not": "Savaşın ilk yıllarında çok geniş yetkilidir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1917 itaatsizliği",
+            "deger": "Devrim isteği mi, bıkkınlık mı?",
+            "not": "35 binden çok asker katıldı, 49 idam belgelendi. Tarihçilerin çoğu askerlerin savunmayı değil, umutsuz saldırıları reddettiğini söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Versay",
+            "deger": "Haklı güvence mi, yeni savaşın tohumu mu?",
+            "not": "Fransa yıkımın bedelini ve güvenliğini istedi. Koşulların etkisi hâlâ tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaş öncesinde otomobil, uçak ve sinema sanayisinde Fransa öndeydi. Yine de küçük çiftlikler ve atölyeler çoğunluktaydı.",
+          "Alman işgali kuzeydeki kömür ve çelik bölgelerini aldı. Kadınlar, sömürgelerden gelen işçiler ve cepheden geri çağrılan ustalar mermi üretti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Devlet borcu",
+            "deger": "1913’te millî gelirin %66’sı, 1919’da %170’i",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Savaş zararı",
+            "deger": "1913 millî gelirinin yaklaşık %113’ü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Frank",
+            "deger": "Sterline karşı değerinin yarısından çoğunu yitirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zorunlu ve laik okullar farklı şiveler konuşan köylüleri ortak bir Fransız kimliğinde birleştiriyordu. Savaşta siperler de aynı işi gördü, çok daha acı bir biçimde."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Fabrikada ve tarlada erkeklerin yerini aldılar",
+            "not": "Oy hakkı için 1944’ü beklediler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Laiklik",
+            "deger": "1905 yasası",
+            "not": "Kilise mallarının yönetimi devlete ve yerel kurumlara geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürge askerleri",
+            "deger": "Senegal, Cezayir, Fas ve Çinhindi’nden",
+            "not": "Döndüklerinde eşit hak bulamadılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kahve, gazete ve bisiklet şehir hayatının parçasıydı. Fransa Bisiklet Turu 1903’te başlamıştı. Köyde ise pazar ayini, bağ bozumu ve panayır yılın düzenini kuruyordu.",
+          "Siperdeki askere “poilu”, yani kıllı deniyordu. Mektup, ucuz şarap ve kısa izinler onu ayakta tutuyordu. Eve dönenlerin birçoğu yaralı yüzünü ya da korkusunu ömür boyu taşıdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Cephe hattı kuzey ve doğudan geçiyordu. Bu şeritteki köylerin bir bölümü bir daha kurulmadı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Alsas-Loren",
+            "deger": "1871’den 1918’e kadar Almanya’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşgal altındaki kuzey",
+            "deger": "Lille ve çevresi",
+            "not": "Halk açlık ve zorunlu çalışma yaşadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Denizaşırı topraklar",
+            "deger": "Kuzey ve Batı Afrika, Çinhindi, Madagaskar",
+            "not": "Asker, işçi ve ham madde sağladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), French Third Republic",
+      "not": "Dreyfus, laiklik, siyaset ve savaş maliyeti",
+      "adres": "https://en.wikipedia.org/wiki/French_Third_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), French Army in World War I",
+      "not": "Asker, ölü ve 1917 sayıları",
+      "adres": "https://en.wikipedia.org/wiki/French_Army_in_World_War_I",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Bisiklet turu, sofra, siper hayatı, sömürge askerlerinin hakları ve işgal altındaki kuzey tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

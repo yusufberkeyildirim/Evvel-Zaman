@@ -1,0 +1,273 @@
+{
+  "yil": 1300,
+  "ad": "Delhi Sultanlığı",
+  "altBaslik": "Alâeddin Halacî dönemi, 1296–1316",
+  "konum": [77, 26],
+  "baskent": {
+    "ad": "Delhi",
+    "konum": [77.21, 28.61]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1300’de Kuzey Hindistan’ın büyük gücü, Türk ve Afgan kökenli hanedanların yönettiği Delhi Sultanlığı’ydı. Tahtta, amcasını öldürterek başa geçen Alâeddin Halacî vardı.",
+          "Alâeddin, Moğol akınlarını birkaç kez durdurdu. Bunun için çok büyük bir ordu kurdu. Ordunun masrafını karşılamak için köylüden ağır vergi aldı ve pazardaki fiyatları devlet eliyle sabitledi.",
+          "Orduları Hindistan’ın güney ucuna kadar indi. Bu seferler saraya hazine getirdi, birçok şehir ve tapınağa ise yıkım."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Sultan, 1296–1316",
+            "deger": "Alâeddin Halacî",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Atlı asker",
+            "deger": "300–475 bin",
+            "not": "Kaynaklar abartmış olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Toprak vergisi",
+            "deger": "Ürünün %50’sine kadar",
+            "not": "Kuzey Hindistan’ın geniş bir bölümünde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Delhi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1206",
+            "metin": "Sultanlık kuruldu"
+          },
+          {
+            "tarih": "1236–1240",
+            "metin": "Raziye Sultan hüküm sürdü"
+          },
+          {
+            "tarih": "1296",
+            "metin": "Alâeddin tahtı ele geçirdi"
+          },
+          {
+            "tarih": "1299",
+            "metin": "Kili’de Moğollarla savaş"
+          },
+          {
+            "tarih": "1303",
+            "metin": "Çittor alındı, Moğollar Delhi’yi kuşattı"
+          },
+          {
+            "tarih": "1306",
+            "metin": "Moğollara karşı kesin zafer"
+          },
+          {
+            "tarih": "1308–1311",
+            "metin": "Melik Kâfur’un güney seferleri"
+          },
+          {
+            "tarih": "1316",
+            "metin": "Alâeddin öldü"
+          },
+          {
+            "tarih": "1398",
+            "metin": "Timur Delhi’yi yağmaladı"
+          },
+          {
+            "tarih": "1526",
+            "metin": "Babür, Panipat’ta sultanlığa son verdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sultan soylulara güvenmiyordu. Casuslardan bir ağ kurdu, soyluların kendi aralarında evlenmesini ve toplanmasını bile denetledi.",
+          "Yönetimin üstünde Orta Asya ve İran kökenli Müslümanlar vardı. Köylerde vergiyi toplayan ve düzeni sürdürenler ise çoğunlukla Hindu ileri gelenlerdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Sultan",
+            "not": "Kararlarını din adamlarından bağımsız alır"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Atlılar ve filler",
+            "not": "Maaşını hazineden alır"
+          },
+          {
+            "ad": "Köy",
+            "deger": "Hindu ileri gelenler",
+            "not": "Vergi düzeninin temelidir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tapınakların yıkılması",
+            "deger": "Din mi, siyaset mi?",
+            "not": "Yıkımlar yaşandı. Bazı tarihçiler bunların çoğunun yenilen kralın simgesini hedef aldığını, bazıları dinî nedenin ağır bastığını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Padmini öyküsü",
+            "deger": "Büyük olasılıkla efsane",
+            "not": "Çittor’un bir kraliçe yüzünden kuşatıldığı anlatısı yüzyıllar sonra yazıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Delhi’de tahıl, kumaş ve at için ayrı pazarlar kuruldu. Fiyatları görevliler belirliyor, istifçiler ve eksik tartanlar ağır cezalandırılıyordu. Dönemin yazarları fiyatların kuraklıkta bile değişmediğini söyler.",
+          "Düzenin yükünü en çok köylü taşıdı. Alâeddin ölünce fiyat denetimi de birkaç ay içinde kaldırıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Vergi artışı",
+            "deger": "%20’den %50’ye",
+            "not": "Ürün olarak ödenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Devlet ambarları",
+            "deger": "Vergi tahılıyla doldurulurdu",
+            "not": "Kıtlıkta ordu ve şehir için",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nüfusun çoğu Hinduydu. Müslümanların çoğu da zamanla yerli halktan İslam’a geçenlerdi. Saray dili Farsçaydı, çarşıda ise bugünkü Hintçe ile Urducanın atası sayılan diller konuşuluyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Hint alt kıtasının nüfusu, 1200",
+            "deger": "Yaklaşık 85 milyon",
+            "not": "Sultanlığın değil, bütün bölgenin tahmini",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Müslüman olmayanlar",
+            "deger": "Cizye öderdi",
+            "not": "Kendi dinlerini sürdürebilirlerdi, haklar dönemden döneme değişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Raziye Sultan",
+            "deger": "İslam tarihindeki az sayıdaki kadın hükümdardan biri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Şair Emîr Hüsrev bu yıllarda Delhi’de yaşıyordu. Farsça şiirleri sarayda, yerel dildeki sözleri halk arasında dolaştı. Sufi Nizâmeddin Evliyâ’nın dergâhında her inançtan yoksula yemek verilirdi.",
+          "Köyde hayat yağmura bağlıydı. Pirinç, buğday, mercimek ve süt ürünleri yenir, pamuklu kumaş dokunurdu. Kutub Minar şehrin uzaktan görülen simgesiydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sultanlığın kalbi Ganj ve Yamuna arasındaki verimli ovaydı. Güneydeki krallıkların çoğu doğrudan yönetilmedi, haraca bağlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey ovası",
+            "deger": "Delhi ve çevresi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gucerat",
+            "deger": "Liman ve kumaş ticareti",
+            "not": "1304’te bağlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Devagiri, Varangal ve ötekiler",
+            "not": "1308–1311 seferlerinde haraca bağlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Delhi Sultanate",
+      "not": "Hanedanlar, toplum, nüfus, tapınaklar ve son",
+      "adres": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Alauddin Khalji",
+      "not": "Vergi, pazar, ordu, Moğollar ve fetihler",
+      "adres": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Emîr Hüsrev, Nizâmeddin Evliyâ, köy hayatı ve Timur’un 1398 yağması tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

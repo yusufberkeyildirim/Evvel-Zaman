@@ -1,0 +1,264 @@
+{
+  "yil": 1300,
+  "ad": "Altın Orda",
+  "altBaslik": "Volga boyunun Moğol–Kıpçak devleti, 1240’lar–1502",
+  "konum": [52, 49.5],
+  "baskent": {
+    "ad": "Saray",
+    "konum": [47.4, 47.2]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Altın Orda, Cengiz Han’ın torunu Batu’nun Volga boyunda kurduğu devletti. Yöneticileri Moğol, halkının büyük bölümü ise Türkçe konuşan Kıpçaktı. Rus prensleri ona vergi veriyor, tahtlarını onun izniyle koruyordu.",
+          "1300’e gelirken Tokta Han, ülkenin batısını kendi başına yöneten güçlü komutan Nogay’ı yendi. Böylece devlet yeniden tek elde toplandı.",
+          "Bozkır göçebelerinin yanında zengin şehirler de vardı. Kırım limanlarında Cenevizliler, Volga kıyısındaki Saray’da ise Moğol, Kıpçak, Rus, Çerkes ve Bizanslı topluluklar yaşıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Han, 1291–1312",
+            "deger": "Tokta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nogay’ın yenilgisi",
+            "deger": "1299",
+            "not": "Bazı kaynaklar 1300 der",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İslam’ın devlet dini olması",
+            "deger": "1313",
+            "not": "Özbek Han döneminde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Saray",
+            "not": "Aşağı Volga’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1237–1240",
+            "metin": "Batu’nun orduları Rus şehirlerini yıktı"
+          },
+          {
+            "tarih": "1242 dolayı",
+            "metin": "Batu Volga boyunda yerleşti"
+          },
+          {
+            "tarih": "1299",
+            "metin": "Tokta, Nogay’ı yendi"
+          },
+          {
+            "tarih": "1307–1308",
+            "metin": "Tokta Kefe’yi Cenevizlilerden aldı"
+          },
+          {
+            "tarih": "1313",
+            "metin": "Özbek Han başa geçti ve İslam’ı devlet dini yaptı"
+          },
+          {
+            "tarih": "1327",
+            "metin": "Tver ayaklandı, Moskova güçlendi"
+          },
+          {
+            "tarih": "1333",
+            "metin": "İbn Battuta Saray’a geldi"
+          },
+          {
+            "tarih": "1340’lar",
+            "metin": "Kara Ölüm ülkeyi sarstı"
+          },
+          {
+            "tarih": "1380",
+            "metin": "Mamay, Kulikovo’da Moskova’ya yenildi"
+          },
+          {
+            "tarih": "1480",
+            "metin": "Moskova’nın bağımlılığı fiilen bitti"
+          },
+          {
+            "tarih": "1502",
+            "metin": "Kırım Hanlığı Saray’ı yıktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Han, Cengiz soyundan gelmek zorundaydı. Ama güçlü komutanlar kimin han olacağını belirleyebiliyordu. Nogay yıllarca böyle bir güçtü.",
+          "Rus prensleri Saray’a gidip yönetme belgesi alırdı. Hanlar bazen birini ötekine karşı destekledi. Vergi toplama hakkını kazanan Moskova bu düzenden zamanla güçlenerek çıktı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Han",
+            "not": "Cengiz Han’ın oğlu Cuci’nin soyundan"
+          },
+          {
+            "ad": "Komutanlar",
+            "deger": "Moğol ve Kıpçak beyleri",
+            "not": "Otlakları ve askerleri yönetir"
+          },
+          {
+            "ad": "Bağlı ülkeler",
+            "deger": "Rus prenslikleri",
+            "not": "Vergi öder, belge alır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Rusya üzerindeki etkisi",
+            "deger": "Yıkım mı, devlet geleneği mi?",
+            "not": "İlk akınlar şehirleri yaktı ve ağır vergi yüzyıllarca sürdü. Posta, vergi ve ticaret düzeninin Moskova’yı ne kadar etkilediği tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet sürülerden, vergiden ve ticaretten yaşıyordu. Volga ile Karadeniz yolları kürkü, balığı, tahılı ve tuzu taşıyordu.",
+          "Kırım limanlarındaki en acı ticaret köle ticaretiydi. Bozkırdan götürülen gençlerin bir bölümü Mısır’da Memlûk askeri oluyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Limanlar",
+            "deger": "Kefe ve Sudak",
+            "not": "Ceneviz ve Venedik tüccarlarının hakları vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köle ticareti",
+            "deger": "Memlûk Mısırı’na yönelikti",
+            "not": "İki devletin yakınlığını da artırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetim dili başlangıçta Moğolcaydı. Halkın dili olan Kıpçak Türkçesi zamanla yazışmaya da girdi. Hanlar İslam’a geçtikten sonra da Ortodoks Kilisesi vergi ayrıcalığını büyük ölçüde korudu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Saray’ın mahalleleri",
+            "deger": "Altı topluluk ayrı semtlerde yaşardı",
+            "not": "İbn Battuta 1333’te böyle anlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Şamanlık, İslam, Hristiyanlık ve Budizm",
+            "not": "1313’ten sonra İslam öne çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Han eşlerinin kendi çadırları ve geliri vardı",
+            "not": "İbn Battuta gördükleri saygıya şaşırır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Göçebeler yazın kuzeye, kışın güneye göçerdi. Büyük çadırlar tekerlekli arabaların üstünde taşınırdı. Et, darı ve kısrak sütünden yapılan kımız günlük yiyecekti.",
+          "Şehirde ise çinili yapılar, hamamlar ve atölyeler vardı. Kışın donan ırmaklar yol olur, kızaklarla mal taşınırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Topraklar Karadeniz’in kuzeyinden Batı Sibirya’ya uzanıyordu. Ağaçsız bozkır, at ordusu için uçsuz bucaksız bir otlaktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Aşağı Volga",
+            "deger": "Saray ve hanın kışlağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kırım ve Karadeniz kıyısı",
+            "deger": "Deniz ticareti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Rus prenslikleri",
+            "deger": "Doğrudan yönetilmez, vergi verirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Golden Horde",
+      "not": "Hanlar, Nogay, din, ticaret, diller ve son",
+      "adres": "https://en.wikipedia.org/wiki/Golden_Horde",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Rus şehirlerinin yıkılışı, kilisenin ayrıcalığı, göç düzeni ve sofra tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

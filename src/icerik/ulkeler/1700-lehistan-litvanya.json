@@ -1,0 +1,263 @@
+{
+  "yil": 1700,
+  "ad": "Lehistan-Litvanya",
+  "altBaslik": "Soyluların kral seçtiği birlik, 1569–1795",
+  "konum": [25, 53],
+  "baskent": {
+    "ad": "Varşova",
+    "konum": [21.01, 52.23]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Lehistan-Litvanya Birliği Avrupa’nın en geniş ülkelerinden biriydi. Kralı babadan oğula geçmez, soylular tarafından seçilirdi. Katolikler, Ortodokslar, Protestanlar, Yahudiler ve Müslüman Tatarlar aynı devlette yaşıyordu.",
+          "1683’te kral Jan Sobieski Viyana’yı kuşatan Osmanlıları yenenlerin başındaydı. Bu zafer ülkenin son büyük parlaklığı oldu.",
+          "1700’de yeni kral II. August, İsveç’e karşı Büyük Kuzey Savaşı’na girdi. Savaş ülkeyi yıktı ve Rusya’yı işlerine karışacak kadar güçlendirdi. Yüz yıl dolmadan birlik haritadan silinecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1700",
+            "deger": "Yaklaşık 8 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yüz ölçümü, 1700",
+            "deger": "Yaklaşık 733 bin km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral, 1697’den sonra",
+            "deger": "II. August",
+            "not": "1704–1709 arasında tahtını yitirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Varşova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1569",
+            "metin": "Lublin Birliği imzalandı"
+          },
+          {
+            "tarih": "1573",
+            "metin": "Dinî hoşgörü yazılı güvenceye alındı"
+          },
+          {
+            "tarih": "1648",
+            "metin": "Kazak ayaklanması ve büyük katliamlar"
+          },
+          {
+            "tarih": "1655",
+            "metin": "İsveç istilası başladı"
+          },
+          {
+            "tarih": "1683",
+            "metin": "Sobieski Viyana’da kazandı"
+          },
+          {
+            "tarih": "1697",
+            "metin": "II. August kral seçildi"
+          },
+          {
+            "tarih": "1699",
+            "metin": "Podolya Osmanlılardan geri alındı"
+          },
+          {
+            "tarih": "1702",
+            "metin": "İsveç, Kliszów’da kazandı"
+          },
+          {
+            "tarih": "1704",
+            "metin": "Leszczyński İsveç desteğiyle kral oldu"
+          },
+          {
+            "tarih": "1772–1795",
+            "metin": "Rusya, Prusya ve Avusturya ülkeyi üç kez bölüştü"
+          },
+          {
+            "tarih": "3 Mayıs 1791",
+            "metin": "Yeni anayasa kabul edildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Soylular “altın özgürlük” dedikleri haklarıyla övünürdü. Kral onların onayı olmadan savaş açamaz, vergi koyamazdı.",
+          "Mecliste tek bir üye itiraz ederek o oturumun bütün kararlarını düşürebiliyordu. Zengin aileler ve yabancı elçiler bu hakkı parayla kullandırmaya başladı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Seçilmiş kral",
+            "not": "Yetkisi antlaşmayla sınırlıdır"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Sejm",
+            "not": "Tek itirazla dağılabilir"
+          },
+          {
+            "ad": "Büyük aileler",
+            "deger": "Magnatlar",
+            "not": "Kendi ordusu ve şehirleri olanlar vardır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Neden yıkıldı?",
+            "deger": "Tek kişilik itiraz hakkı mı, komşular mı?",
+            "not": "Eskiden suç soylulara yüklenirdi. Yeni çalışmalar savaşların yıkımını ve komşuların reformları bilerek engellemesini de vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zenginlik Vistül Irmağı’ndan Gdańsk’a inen tahıldan gelirdi. Büyük çiftliklerde serfler karşılıksız çalışır, çavdar Batı Avrupa’ya satılırdı.",
+          "17. yüzyıldaki savaşlar köyleri boşalttı. Beyler kaybı serflerin iş yükünü artırarak karşılamaya çalıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Gdańsk tüccarları",
+            "deger": "İç tahıl ticaretinin yaklaşık %80’i",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Serflik",
+            "deger": "Köylü toprağa bağlıydı",
+            "not": "Çalışma günleri zamanla arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Soyluların oranı Avrupa’nın çoğundan yüksekti. Birçoğu yoksuldu, ama en zengin bey kadar oy hakkı vardı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Soylular",
+            "deger": "Nüfusun yaklaşık %10–15’i",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yahudiler",
+            "deger": "Avrupa’nın en büyük topluluğu buradaydı",
+            "not": "Kendi mahkeme ve okulları vardı. 1648’de büyük katliamlar yaşadılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Çoğunluk ve en az hakkı olanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Soylu erkekler Doğu etkili uzun kaftan, geniş ipek kuşak ve eğri kılıç taşırdı. Osmanlı halıları ve kumaşları evlerin gururuydu.",
+          "Kasabanın pazar gününde köylü yumurta ve tavuk, Yahudi zanaatkâr elbise ve kundura satardı. Çavdar ekmeği, lahana, mantar ve bira sofradan eksik olmazdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Düz ovalar tarıma da orduların geçişine de elverişliydi. Doğal sınırların azlığı ülkeyi savunmasız bıraktı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Lehistan Krallığı",
+            "deger": "Varşova, Krakov, Gdańsk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Litvanya Büyük Dukalığı",
+            "deger": "Vilnius ve bugünkü Belarus",
+            "not": "Kendi hazinesi ve ordusu vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ukrayna",
+            "deger": "Dinyeper’in batısı",
+            "not": "Doğu yakası Rusya’ya geçmişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Polish–Lithuanian Commonwealth",
+      "not": "Kurumlar, nüfus, dinler, tahıl ve bölüşülme",
+      "adres": "https://en.wikipedia.org/wiki/Polish%E2%80%93Lithuanian_Commonwealth",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Treaty of Karlowitz",
+      "not": "Podolya’nın geri alınması",
+      "adres": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Giyim, pazar, 1655 istilası, Yahudi nüfusunun büyüklüğü ve Ukrayna’nın bölünmesi tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
