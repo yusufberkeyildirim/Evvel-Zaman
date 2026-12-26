@@ -165,7 +165,7 @@ export class Uygulama {
     this.altSayfa.ayarla(false);
     this.kureyiKaydir();
     this.olaylariGoster();
-    this.sayfa.querySelector(`[data-olay="${sira}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    this.altSayfa.goster(this.sayfa.querySelector<HTMLElement>(`[data-olay="${sira}"]`));
     const [lon, lat] = yer.konum;
     this.kure.uc({ lon, lat, k: Math.max(this.kure.iz.bakis.k, 3 * this.kure.buyutme) });
   }
