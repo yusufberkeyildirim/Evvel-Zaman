@@ -40,6 +40,8 @@ src/
 public/veri/         hazır harita resimleri ve sınırlar
   kucuk/             zaman cetvelinde görünen küçük haritalar (yeni dönem ekleyince buraya da bir tane koy)
   kabartma/          yaklaşınca haritaya eklenen ince dağ dokusu (Mapzen Terrain Tiles)
+public/simge/        uygulama simgeleri (manifest.webmanifest bunları kullanır)
+public/sw.js         site telefona kurulunca internetsiz de açılsın diye dosyaları saklar
 test/                denemeler
 ```
 

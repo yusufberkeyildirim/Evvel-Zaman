@@ -48,6 +48,64 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "Yaklaşık 12 bin yıl önce",
+            "metin": "Şanlıurfa yakınındaki Göbeklitepe’de anıtsal taş yapılar kuruldu"
+          },
+          {
+            "tarih": "MÖ 1700 – 1200 dolayı",
+            "metin": "Hititler Hattuşa’dan Anadolu’nun büyük bölümünü yönetti"
+          },
+          {
+            "tarih": "MÖ 334–330",
+            "metin": "Büyük İskender Anadolu’daki Pers egemenliğine son verdi"
+          },
+          {
+            "tarih": "324",
+            "metin": "Konstantin, Byzantion’u yeni başkent olarak seçti"
+          },
+          {
+            "tarih": "1326",
+            "metin": "Bursa, Osmanlı Beyliği’nin başkenti oldu"
+          },
+          {
+            "tarih": "1453",
+            "metin": "II. Mehmed İstanbul’u aldı, Bizans İmparatorluğu sona erdi"
+          },
+          {
+            "tarih": "30 Ekim 1918",
+            "metin": "Mondros Mütarekesi imzalandı"
+          },
+          {
+            "tarih": "23 Nisan 1920",
+            "metin": "Büyük Millet Meclisi Ankara’da açıldı"
+          },
+          {
+            "tarih": "1 Kasım 1922",
+            "metin": "Saltanat kaldırıldı"
+          },
+          {
+            "tarih": "24 Temmuz 1923",
+            "metin": "Lozan Antlaşması imzalandı"
+          },
+          {
+            "tarih": "3 Mart 1924",
+            "metin": "Halifelik kaldırıldı"
+          },
+          {
+            "tarih": "1926",
+            "metin": "İsviçre’den alınan Medeni Kanun kabul edildi"
+          },
+          {
+            "tarih": "2005",
+            "metin": "Avrupa Birliği ile katılım görüşmeleri başladı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -310,6 +368,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Çay ve kahve ikramı misafirliğin vazgeçilmezi. Ege ve Akdeniz’de zeytinyağlılar, Karadeniz’de mısır ve hamsi, Orta Anadolu’da mantı ve keşkek, Güneydoğu’da kebap ve baklava öne çıkar. Edirne’deki Kırkpınar yağlı güreşlerinin 1362’den beri yapıldığı kabul edilir.",
+          "Karagöz ile Hacivat, Nasreddin Hoca fıkraları ve âşıkların bağlamayla söylediği türküler halk kültürünün temel taşları. Mimar Sinan’ın Süleymaniye ve Selimiye camileri Osmanlı mimarisinin doruğu sayılır. Orhan Pamuk 2006’da Nobel Edebiyat Ödülü’nü aldı, Nuri Bilge Ceylan 2008’de Cannes’da en iyi yönetmen seçildi."
+        ]
       }
     ],
     "Coğrafya": [
@@ -369,6 +435,18 @@
     {
       "ad": "Vikipedi, Geography of Turkey",
       "not": "Resmî kaynakla değiştirilecek",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Turkey”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Turkey",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Turkey”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Turkey",
       "karsilastirildi": true
     }
   ]

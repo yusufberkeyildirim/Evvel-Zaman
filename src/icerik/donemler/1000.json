@@ -254,10 +254,18 @@
         }
       },
       "sonuc": "Bizans zaferi",
-      "neOldu": "Bizans askerleri dağ geçidini tutan Bulgar ordusunu arkadan kuşattı. Kaynaklar binlerce esirin gözlerinin kör edildiğini yazar, sayılar tartışmalıdır.",
-      "nedenOnemli": "Bulgar Devleti’nin 1018’de yıkılmasına giden yolu açtı.",
+      "neOldu": "Bizans İmparatoru II. Basileios ile Bulgar Çarı Samuil yıllardır savaşıyordu. Bulgarlar 1014’te Belasitsa dağlarındaki geçidi ağaçtan bir duvarla kapattı ve ilk saldırıları ağır kayıpla geri çevirdi.\n\nKomutan Nikephoros Ksiphias dağın arkasından dolaşıp 29 Temmuz’da Bulgarları arkadan vurdu. Duvar aşıldı, ordu dağıldı. Samuil oğlunun yardımıyla kaçabildi.\n\nKroniklere göre Basileios binlerce esiri yüzer kişilik kümelere ayırıp kör ettirdi, her kümede bir kişiye yol göstersin diye tek göz bıraktırdı. Esir sayısı kaynaklarda 8 bin ile 15 bin arasında değişir, birçok tarihçi bunu abartılı bulur.",
+      "nedenOnemli": "Samuil 6 Ekim 1014’te öldü. Anlatıya göre kör edilen askerlerini görünce yıkılmıştı. Bulgar Devleti dört yıl daha direndi ve 1018’de Bizans’a katıldı.\n\nBizans sınırı yeniden Tuna’ya ulaştı. Basileios sonraki yüzyıllarda “Bulgar Öldüren” adıyla anıldı. Bazı tarihçiler asıl dönüm noktasının savaş değil, Samuil’in ölümü olduğunu düşünür.",
       "devletler": ["Bizans İmparatorluğu", "Bulgar Devleti"],
       "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Kleidion",
+          "not": "Savaşın akışı, esir sayıları ve tarihçilerin görüşleri",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Kleidion",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "Yaz 1014",
