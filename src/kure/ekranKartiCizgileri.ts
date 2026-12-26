@@ -34,7 +34,10 @@ void main() {
   gl_Position = vec4(C + v.xy * O, 1. - v.z, 1.);
 }`;
 const PLAN_RENK = `uniform sampler2D P; varying vec2 u;
-void main() { gl_FragColor = texture2D(P, u); }`;
+void main() {
+  vec2 k = clamp(min(u, 1. - u) / .05, 0., 1.); // kenarlar küreye karışır
+  gl_FragColor = vec4(texture2D(P, u).rgb, 1.) * k.x * k.y;
+}`;
 
 interface Depo {
   kaynak: object;
@@ -58,8 +61,7 @@ export class EkranKartiCizgileri {
   private planY;
   private kose: WebGLBuffer | null;
   private depolar = new Map<string, Depo>();
-  private planDokusu: WebGLTexture | null = null;
-  private plan: YakinPlan | null = null;
+  private planDokulari = new Map<YakinPlan, WebGLTexture>();
 
   constructor(private gl: WebGLRenderingContext) {
     this.cogalt = gl.getExtension('ANGLE_instanced_arrays');
@@ -111,21 +113,22 @@ export class EkranKartiCizgileri {
     }
   }
 
+  planKoy(plan: YakinPlan, doku: WebGLTexture): void {
+    this.planDokulari.set(plan, doku);
+  }
+
   /** Kürenin yüzeyindeki üçgenler savaş bölgesine sığdırılıp resim üzerlerine giydirilir. */
   yakinPlanCiz(g: Gorunum, plan: YakinPlan, ucgenSayisi: number): void {
     const { gl, planY: yer } = this;
+    const doku = this.planDokulari.get(plan);
+    if (!doku) return;
+    for (const [eski, eskiDoku] of this.planDokulari) {
+      if (eski === plan) continue;
+      this.planDokulari.delete(eski);
+      gl.deleteTexture(eskiDoku);
+    }
     gl.activeTexture(gl.TEXTURE4);
-    if (plan !== this.plan) {
-      this.plan = plan;
-      this.planDokusu ??= gl.createTexture();
-      gl.bindTexture(gl.TEXTURE_2D, this.planDokusu);
-      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, plan.resim);
-      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-    } else gl.bindTexture(gl.TEXTURE_2D, this.planDokusu);
+    gl.bindTexture(gl.TEXTURE_2D, doku);
     gl.useProgram(this.planP);
     gl.uniform1i(yer.P, 4);
     gl.uniformMatrix3fv(yer.M, false, satirdanSutuna(g.matris));

@@ -1,4 +1,5 @@
 import type { CizgiSahnesi } from './cizgiler';
+import type { YakinPlan } from './veri';
 
 // Kürenin yüzeyini çizen iki sınıfın ortak yüzü (Java'daki interface).
 // EkranKartiRessami hızlı olandır, ekran kartı kullanılamıyorsa IslemciRessami devreye girer.
@@ -37,6 +38,8 @@ export interface Ressam {
   yakiniHazirla?(): void;
   /** Hazırlanmış yılı gösterir. Yumuşak geçiş yapılacaksa true döner. */
   goster(yil: number): boolean;
+  /** Savaşın yakın planını çizilmeye hazır eder ve resmini kapatır. */
+  planHazirla(plan: YakinPlan): Promise<void>;
   /** Seçili ülkelerin renklerini taşıyan düz harita, null ise seçim kalkar. */
   maskeKoy(maske: ImageData | null): void;
   /**

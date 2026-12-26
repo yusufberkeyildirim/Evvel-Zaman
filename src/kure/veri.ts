@@ -57,7 +57,10 @@ export interface IlVerisi {
   adlar: [string, number, number][];
 }
 export interface YakinPlan {
-  resim: HTMLCanvasElement;
+  /** Ressam hazırladıktan sonra kapatılır, belleği boşuna tutmaz. */
+  resim: ImageBitmap;
+  /** Kenarları saydamlaştırılmış kopya. Yalnızca ekran kartı yoksa gerekir. */
+  tuval?: HTMLCanvasElement;
   bati: number;
   guney: number;
   dogu: number;
@@ -193,30 +196,12 @@ export async function yakinPlanHazirla(savaslar: string[], boylar: PlanBoyu[]): 
   }
 }
 
-/** Savaşın yakın plan haritası. Kenarları küreye karışsın diye saydamlaştırılır. */
+/** Savaşın yakın plan haritası. Çizilmeden önce ressamın "planHazirla" adımından geçer. */
 export async function yakinPlanAl(savasId: string, boy: PlanBoyu): Promise<YakinPlan | null> {
   const inen = await yakinPlaniIndir(savasId, boy);
   if (!inen) return null;
   const [bati, guney, dogu, kuzey] = inen.kenarlar;
-  const resim = await createImageBitmap(inen.blob);
-  const tuval = tuvalAc(resim.width, resim.height);
-  const c = tuval.getContext('2d')!;
-  c.drawImage(resim, 0, 0);
-  resim.close();
-  c.globalCompositeOperation = 'destination-in';
-  for (const [x, y] of [
-    [tuval.width, 0],
-    [0, tuval.height]
-  ]) {
-    const gecis = c.createLinearGradient(0, 0, x, y);
-    gecis.addColorStop(0, 'transparent');
-    gecis.addColorStop(0.05, '#000');
-    gecis.addColorStop(0.95, '#000');
-    gecis.addColorStop(1, 'transparent');
-    c.fillStyle = gecis;
-    c.fillRect(0, 0, tuval.width, tuval.height);
-  }
-  return { resim: tuval, bati, guney, dogu, kuzey };
+  return { resim: await createImageBitmap(inen.blob), bati, guney, dogu, kuzey };
 }
 
 export function tuvalAc(en: number, boy: number): HTMLCanvasElement {

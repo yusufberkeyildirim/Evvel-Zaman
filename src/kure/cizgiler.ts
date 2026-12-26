@@ -94,7 +94,8 @@ function yolaEkle(c: CanvasRenderingContext2D, iz: Izdusum, cizgi: Cizgi): void 
 /** Resmi küçük parçalara bölüp kürenin eğimine oturtur. */
 function yakinPlanCiz(c: CanvasRenderingContext2D, iz: Izdusum, plan: YakinPlan, en: number, boy: number, olcek: number): void {
   const [X, Y] = [24, 14];
-  const { resim } = plan;
+  const resim = plan.tuval;
+  if (!resim) return;
   const w = resim.width / X;
   const h = resim.height / Y;
   const noktalar: [number, number, number][] = [];

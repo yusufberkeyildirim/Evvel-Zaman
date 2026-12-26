@@ -1,4 +1,4 @@
-import { HARITA_BOY, HARITA_EN, resimAl, tuvalAc } from './veri';
+import { HARITA_BOY, HARITA_EN, resimAl, tuvalAc, type YakinPlan } from './veri';
 import { tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
 /** Ekran kartı yoksa küreyi işlemciyle, nokta nokta çizer. */
@@ -36,6 +36,29 @@ export class IslemciRessami implements Ressam {
     this.simdiki = this.resimler.get(yil) ?? null;
     this.boyali = null;
     return false;
+  }
+
+  /** Resmin kenarları küreye karışsın diye saydamlaştırılır. */
+  async planHazirla(plan: YakinPlan): Promise<void> {
+    const { resim } = plan;
+    const tuval = tuvalAc(resim.width, resim.height);
+    const c = tuval.getContext('2d')!;
+    c.drawImage(resim, 0, 0);
+    resim.close();
+    c.globalCompositeOperation = 'destination-in';
+    for (const [x, y] of [
+      [tuval.width, 0],
+      [0, tuval.height]
+    ]) {
+      const gecis = c.createLinearGradient(0, 0, x, y);
+      gecis.addColorStop(0, 'transparent');
+      gecis.addColorStop(0.05, '#000');
+      gecis.addColorStop(0.95, '#000');
+      gecis.addColorStop(1, 'transparent');
+      c.fillStyle = gecis;
+      c.fillRect(0, 0, tuval.width, tuval.height);
+    }
+    plan.tuval = tuval;
   }
 
   maskeKoy(maske: ImageData | null): void {
