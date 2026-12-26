@@ -3,6 +3,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { donemler, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
+import { GAZETE_GUNLERI, gazeteAl, gunAdi } from '../src/model/gazete';
 import type { Konum } from '../src/model/turler';
 import { paragraflaraAyir } from '../src/arayuz/html';
 import { yilAdi } from '../src/model/yil';
@@ -89,6 +90,28 @@ it('savaşların yakın plan haritasının hem ayrıntılısı hem hızlı açı
     expect(existsSync(`public/veri/savas/${dosya}.webp`), dosya).toBe(true);
     expect(existsSync(`public/veri/savas/on/${dosya}.webp`), dosya).toBe(true);
   }
+});
+
+it.each(GAZETE_GUNLERI)('%s gazetesi: tarihi doğru, her haberin iki kaynağı var', async (gun) => {
+  const { tarih, haberler } = await gazeteAl(gun);
+  expect(tarih).toBe(gun);
+  expect(new Date(`${gun}T00:00:00Z`).toISOString().slice(0, 10)).toBe(gun);
+  expect(haberler.length).toBeGreaterThan(0);
+  for (const h of haberler) {
+    expect(h.baslik && h.metin, h.baslik).toBeTruthy();
+    const siteler = h.kaynaklar.map((k) => new URL(k.adres));
+    expect(new Set(siteler.map((s) => s.hostname)).size, h.baslik).toBeGreaterThanOrEqual(2);
+    expect(
+      siteler.every((s) => s.protocol === 'https:'),
+      h.baslik
+    ).toBe(true);
+    if (h.yer) expect(dogruMu(h.yer.konum), h.baslik).toBe(true);
+  }
+});
+
+it('gün adları', () => {
+  expect(gunAdi('2026-12-26')).toBe('26 Aralık');
+  expect(gunAdi('2026-12-26', true)).toBe('26 Aralık 2026 Cumartesi');
 });
 
 it('yıl adları', () => {

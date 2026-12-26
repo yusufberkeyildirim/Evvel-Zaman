@@ -6,6 +6,7 @@ import type { YaziDeposu, YerTutucu } from './yazilar';
 export interface OlayYeri extends AdliYer {
   /** Olayın dönem dosyasındaki sırası. */
   sira: number;
+  /** Adın yanına yazılır. Boşsa yalnızca ad görünür. */
   tarih: string;
   secili: boolean;
 }
@@ -43,7 +44,7 @@ function isaretCiz(c: CanvasRenderingContext2D, x: number, y: number, secili: bo
 }
 
 function adYaz(c: CanvasRenderingContext2D, o: OlayYeri, x: number, y: number, depo: YaziDeposu, yer: YerTutucu): void {
-  const resim = depo.hakVarsaAl(`${o.ad}, ${o.tarih}`, o.secili ? 17 : 15, 'sehir');
+  const resim = depo.hakVarsaAl(o.tarih ? `${o.ad}, ${o.tarih}` : o.ad, o.secili ? 17 : 15, 'sehir');
   if (!resim) return;
   const { tuval, w, h } = resim;
   const bosluk = o.secili ? 10 : 7;

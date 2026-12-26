@@ -1,0 +1,74 @@
+{
+  "tarih": "2026-12-26",
+  "haberler": [
+    {
+      "baslik": "Noel ateşkesi bitti, Kiev yeniden füzeyle vuruldu",
+      "metin": "Rusya ile Ukrayna arasında ABD’nin aracılığıyla ilan edilen 48 saatlik Noel ateşkesi sona erdi. Yaklaşık bir saat sonra Rusya, Kiev’e balistik füzelerle saldırdı. Kentte bir kişi öldü, 13 kişi yaralandı; bazı semtler elektriksiz ve susuz kaldı.\n\nRusya Savunma Bakanlığı, askerî üretim tesislerini beslediğini söylediği bir enerji santralini hedef aldığını açıkladı. İki taraf da ateşkes sırasında binlerce ihlal yapıldığını söyleyerek birbirini suçladı. Yılbaşı ve Ortodoks Noeli için iki kısa ateşkes daha planlanıyor.",
+      "yer": { "ad": "Kiev", "konum": [30.52, 50.45] },
+      "kaynaklar": [
+        {
+          "ad": "The Moscow Times",
+          "adres": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620"
+        },
+        { "ad": "Euronews", "adres": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends" },
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+        }
+      ]
+    },
+    {
+      "baslik": "Bangladeş’te Şeyh Hasina gerilimi",
+      "metin": "Devrik başbakan Şeyh Hasina’nın partisi Avami Birliği, Hasina’nın 28 Aralık Pazartesi günü Hindistan’dan kara yoluyla ülkeye dönmeye çalışacağını duyurdu. Polise göre Faridpur’da yaklaşık 15 bin parti destekçisi toplandı, bazıları molotofkokteyli attı ve gişeleri ateşe verdi. Kapatılan yollar yüzünden ülkenin güneyindeki birçok ilin Dakka ile bağlantısı kesildi.\n\nHasina, Ağustos 2024’teki öğrenci öncülüğündeki ayaklanmayla devrilmiş, göstericilere yönelik şiddet nedeniyle yokluğunda idama mahkûm edilmişti. Kendisi suçlamaları reddediyor. Hükümet, ancak iade edilip yargılanmak üzere dönebileceğini söylüyor.",
+      "yer": { "ad": "Faridpur", "konum": [89.84, 23.6] },
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+        },
+        {
+          "ad": "AFP, Pakistan Today",
+          "adres": "https://www.pakistantoday.com.pk/2026/12/26/bangladesh-braces-for-showdown-as-hasinas-return-looms"
+        }
+      ]
+    },
+    {
+      "baslik": "İsrail’in Gazze’ye saldırılarında sekiz kişi öldü",
+      "metin": "Filistin Sivil Savunması, cumartesi günkü İsrail saldırılarında biri çocuk sekiz Filistinlinin öldüğünü açıkladı. İsrail ordusu, Gazze’de silahlı kişilere karşı birkaç saldırı düzenlediğini bildirdi.\n\nGazze Sağlık Bakanlığı, 2025’teki ateşkesten bu yana 1.800’den fazla Filistinlinin öldürüldüğünü söylüyor. Aynı sürede Gazze’de beş İsrail askeri öldü. Hamas’ın silah bırakmasına ilişkin görüşmeler sürüyor.",
+      "yer": { "ad": "Gazze", "konum": [34.46, 31.5] },
+      "not": "Can kaybı sayısı Filistin Sivil Savunması’nın açıklamasıdır.",
+      "kaynaklar": [
+        { "ad": "The New Arab", "adres": "https://www.newarab.com/news/israeli-strikes-gaza-kill-eight-people" },
+        {
+          "ad": "Reuters, WHTC",
+          "adres": "https://whtc.com/2026/12/26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say/"
+        }
+      ]
+    },
+    {
+      "baslik": "Çad, Boko Haram saldırısında 56 askerini kaybettiğini açıkladı",
+      "metin": "Çad ordusu, 24 Aralık’ta Çad Gölü bölgesinde devriye gezen askerlerin saldırıya uğradığını, 56 askerin öldüğünü ve 145 askerin yaralandığını duyurdu. Ordu, 200’den fazla Boko Haram üyesinin de öldürüldüğünü söyledi.\n\nAçıklama cuma akşamı geç saatlerde yapıldı. Afrika Birliği Komisyonu Başkanı Mahmud Ali Yusuf cumartesi günü saldırıyı kınadı ve bölge ülkelerini daha güçlü bir ortak karşılık vermeye çağırdı.",
+      "yer": { "ad": "Çad Gölü", "konum": [14.0, 13.3] },
+      "not": "Bütün sayılar Çad ordusunun açıklamasıdır, bağımsız olarak doğrulanmadı.",
+      "kaynaklar": [
+        { "ad": "El Cezire", "adres": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack" },
+        {
+          "ad": "AP, KSAT",
+          "adres": "https://www.ksat.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/"
+        }
+      ]
+    },
+    {
+      "baslik": "Van depremlerinin hasarı ortaya çıkıyor",
+      "metin": "Van’ın Muradiye ilçesinde 20 ve 21 Aralık’ta olan 5,7 ve 5,4 büyüklüğündeki iki depremin ardından hasar tespiti sürüyor. İncelenen 15.644 konut, ahır ve benzeri birimden 1.308’inin ağır hasarlı ya da yıkık olduğu belirlendi. Çalışmaya yaklaşık 300 ekip katılıyor.",
+      "yer": { "ad": "Muradiye", "konum": [43.77, 38.99] },
+      "kaynaklar": [
+        {
+          "ad": "AA, Habertürk",
+          "adres": "https://www.haberturk.com/ekonomi/van-da-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi-3938058"
+        },
+        { "ad": "CNN Türk", "adres": "https://www.cnnturk.com/turkiye/van-muradiye-depreminin-bilancosu-belli-oldu-3513985" }
+      ]
+    }
+  ]
+}
