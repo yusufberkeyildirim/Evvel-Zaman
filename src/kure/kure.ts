@@ -28,6 +28,7 @@ import {
   type DogaVerisi,
   type HaritaUlkesi,
   type IlVerisi,
+  type PlanBoyu,
   type YakinPlan,
   type YilHaritasi
 } from './veri';
@@ -112,9 +113,8 @@ export class Kure {
   private yilIstegi = 0;
   private hazirlikSayaci = 0;
   /** Küre dönerken kullanılan çözünürlük. Cihaz yavaş kalırsa düşer, küre durunca hep tam çözünürlükle çizilir. */
-  private kalite = DOKUNMATIK ? 0.75 : 1;
-  private ortalamaSure = 16;
-  private olculenKare = 0;
+  private kalite = 1;
+  private sonSureler: number[] = [];
   /** Çözünürlük düşürülmeden önceki kare süresi ve çözünürlük. */
   private yavasSure = 0;
   private oncekiKalite = 1;
@@ -131,7 +131,7 @@ export class Kure {
   ) {
     this.sinirC = sinirT.getContext('2d')!;
     this.yaziC = yaziT.getContext('2d')!;
-    this.ressam = EkranKartiRessami.dene(haritaT, () => this.yuzeyiYenile()) ?? new IslemciRessami(haritaT);
+    this.ressam = EkranKartiRessami.dene(haritaT, (sifirlandi) => this.yuzeyiYenile(sifirlandi)) ?? new IslemciRessami(haritaT);
     dogaAl()
       .then((doga) => {
         this.doga = doga;
@@ -220,22 +220,26 @@ export class Kure {
   /** Küçük resim hemen görünür, ayrıntılısı inince yerini alır. */
   private yakinPlaniGetir(savas: Savas): void {
     let tamGeldi = false;
-    for (const boy of ['on', 'tam'] as const) {
-      yakinPlanAl(savas.id, boy)
-        .then((plan) => {
-          if (!plan || tamGeldi || this.savas?.savas !== savas) return;
-          tamGeldi = boy === 'tam';
-          this.savas.yakinPlan = plan;
-          this.sonKonum = '';
-          this.iste();
-        })
-        .catch(() => {});
-    }
+    const gecersiz = () => tamGeldi || this.savas?.savas !== savas;
+    const getir = async (boy: PlanBoyu) => {
+      if (gecersiz()) return;
+      const plan = await yakinPlanAl(savas.id, boy);
+      if (!plan || gecersiz()) return plan?.resim.close();
+      await this.ressam.planHazirla(plan);
+      if (gecersiz()) return;
+      tamGeldi = boy === 'tam';
+      this.savas!.yakinPlan = plan;
+      this.sonKonum = '';
+      this.iste();
+    };
+    getir('tam').catch(() => {});
+    // Ayrıntılısı önceden indiyse küçüğü hiç gerekmez
+    setTimeout(() => getir('on').catch(() => {}), 150);
   }
 
-  /** Listedeki savaşların haritalarını önceden indirir. Telefonda yalnızca küçükleri iner. */
+  /** Listedeki savaşların haritalarını önceden indirir. */
   savaslariHazirla(savaslar: string[]): void {
-    if (savaslar.length && !veriTasarrufu()) void yakinPlanHazirla(savaslar, DOKUNMATIK ? ['on'] : ['on', 'tam']);
+    if (savaslar.length && !veriTasarrufu()) void yakinPlanHazirla(savaslar, ['on', 'tam']);
   }
 
   /** Dönemin olaylarını geçtikleri yerde işaretler. Boş liste işaretleri kaldırır. */
@@ -357,7 +361,7 @@ export class Kure {
     if (!en || !boy) return;
     this.en = en;
     this.boy = boy;
-    this.olcek = Math.min(2, window.devicePixelRatio || 1);
+    this.olcek = Math.min(DOKUNMATIK ? 3 : 2, window.devicePixelRatio || 1); // telefon ekranının noktaları daha sık
     if (this.olcek !== this.depo.olcek) this.depo.temizle();
     this.depo.olcek = this.olcek;
     this.hedefYer = this.ortaYer();
@@ -417,7 +421,11 @@ export class Kure {
   }
 
   /** Ekran kartına yeni bir resim geldi: küre duruyorsa bile yeniden çizilir. */
-  private yuzeyiYenile(): void {
+  private yuzeyiYenile(sifirlandi: boolean): void {
+    if (sifirlandi && this.savas) {
+      this.savas.yakinPlan = null;
+      this.yakinPlaniGetir(this.savas.savas);
+    }
     this.sonKonum = '';
     this.iste();
   }
@@ -447,8 +455,10 @@ export class Kure {
     if (suruyor || degisti || this.yenidenBoya) {
       // Telefonda uzaktan bakarken harita resmi zaten keskindir, çizgiler yalnızca yaklaşınca gerekir
       const resimYeter = DOKUNMATIK && 2 * Math.PI * this.iz.yaricap * this.olcek < HARITA_EN * 2.4;
-      const cizgiler = this.kalite > 0.5 && !resimYeter ? this.cizgiSahnesi() : undefined;
-      this.ressam.ciz(this.gorunum(gizliAlt), hizli ? this.olcek * this.kalite : 0.5, cizgiler);
+      const hareketli = suruyor || this.tutuluyor;
+      const cizgiler = this.savasiKartCizer || (this.kalite > 0.5 && !resimYeter) ? this.cizgiSahnesi() : undefined;
+      const hareketOlcegi = Math.min(2, this.olcek) * this.kalite;
+      this.ressam.ciz(this.gorunum(gizliAlt), !hizli ? 0.5 : hareketli ? hareketOlcegi : this.olcek, cizgiler);
     }
     this.yenidenBoya = false;
 
@@ -518,19 +528,21 @@ export class Kure {
   /** Kareler yetişmiyorsa çözünürlüğü düşürür. Düşürmek hızlandırmadıysa sorun çözünürlük değildir, geri alır. */
   private hiziOlc(ms: number): void {
     if (this.kaliteSabit) return;
-    this.ortalamaSure += (Math.min(120, ms) - this.ortalamaSure) * 0.2;
-    if (++this.olculenKare < 16 || this.ortalamaSure < 24) return;
-    if (this.yavasSure && this.ortalamaSure > this.yavasSure * 0.85) {
+    this.sonSureler.push(ms);
+    if (this.sonSureler.length < 20) return;
+    // Ortanca süreye bakılır: bir savaş açılırken takılan tek kare çözünürlüğü düşürmesin
+    const sure = this.sonSureler.sort((a, b) => a - b)[10];
+    this.sonSureler = [];
+    if (sure < 24) return;
+    if (this.yavasSure && sure > this.yavasSure * 0.85) {
       this.kalite = this.oncekiKalite;
       this.kaliteSabit = true; // örneğin pil tasarrufundaki telefon ekranı zaten yarı hızda yeniler
       return;
     }
     if (this.kalite <= 0.5) return;
-    this.yavasSure = this.ortalamaSure;
+    this.yavasSure = sure;
     this.oncekiKalite = this.kalite;
     this.kalite = this.kalite > 0.75 ? 0.7 : 0.5;
-    this.olculenKare = 0;
-    this.ortalamaSure = 16;
   }
 
   // ---------- Sınırlar: hareket ederken gizlenir, durunca çizilir ----------
@@ -545,7 +557,7 @@ export class Kure {
     if (this.kare && (this.ucus || this.hiz || this.hedefYakinlik || this.hedefYer)) return;
     // Ekran kartı tam çözünürlükle, işlemci pürüzsüz ama tek kat çizer
     if (this.ressam.tur === 'islemci') this.ressam.ciz(this.gorunum(), 1);
-    else this.ressam.ciz(this.gorunum(), this.olcek);
+    else this.ressam.ciz(this.gorunum(), this.olcek, this.savasiKartCizer ? this.cizgiSahnesi() : undefined);
     this.sinirlariCiz();
     this.sinirGoster(true, this.ressam.tur === 'islemci' ? 'opacity .14s' : 'none');
   }
@@ -558,6 +570,10 @@ export class Kure {
   private sinirTemizle(): void {
     this.sinirC.setTransform(this.olcek, 0, 0, this.olcek, 0, 0);
     this.sinirC.clearRect(0, 0, this.en, this.boy);
+  }
+  /** Savaş açıkken küre dururken de her şeyi ekran kartı çizer: büyük yakın planı tuvale aktarmak telefonda takılma yapar. */
+  private get savasiKartCizer(): boolean {
+    return !!this.savas && this.ressam.tur === 'ekranKarti';
   }
   private cizgiSahnesi(): CizgiSahnesi {
     return {
@@ -572,6 +588,7 @@ export class Kure {
   private sinirlariCiz(): void {
     if (!this.harita) return;
     this.sinirTemizle();
+    if (this.savasiKartCizer) return;
     cizgileriCiz(this.sinirC, this.iz, this.cizgiSahnesi(), this.en, this.boy, this.olcek);
   }
 

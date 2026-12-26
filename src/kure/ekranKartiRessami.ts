@@ -1,7 +1,7 @@
 import type { CizgiSahnesi } from './cizgiler';
 import { EkranKartiCizgileri } from './ekranKartiCizgileri';
 import { programKur } from './glsl';
-import { HARITA_EN, kabartmaAl, KABARTMA_DILIMI, resimAl } from './veri';
+import { HARITA_EN, kabartmaAl, KABARTMA_DILIMI, resimAl, type YakinPlan } from './veri';
 import { DOKUNMATIK, tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
 // Aşağıdaki iki metin ekran kartında çalışan GLSL programlarıdır.
@@ -29,6 +29,7 @@ void main() {
 }`;
 /** Harita resmi ekran kartına bu yükseklikte dilimlerle gönderilir. */
 const DILIM = 256;
+const PLAN_DILIMI = 428;
 const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'K', 'gecis', 'sec', 'kabartma'] as const;
 
 /** Küreyi ekran kartıyla (WebGL) çizer. */
@@ -53,7 +54,7 @@ export class EkranKartiRessami implements Ressam {
   private kayip = false;
 
   /** Ekran kartı kullanılamıyorsa null döner. */
-  static dene(tuval: HTMLCanvasElement, geriGeldi: () => void): EkranKartiRessami | null {
+  static dene(tuval: HTMLCanvasElement, geriGeldi: (sifirlandi: boolean) => void): EkranKartiRessami | null {
     const zorla = new URLSearchParams(location.search).has('ekranKarti'); // yalnızca denemeler için
     const gl = tuval.getContext('webgl', {
       alpha: false,
@@ -68,7 +69,7 @@ export class EkranKartiRessami implements Ressam {
   private constructor(
     private tuval: HTMLCanvasElement,
     private gl: WebGLRenderingContext,
-    private geriGeldi: () => void
+    private geriGeldi: (sifirlandi: boolean) => void
   ) {
     this.kur();
     tuval.addEventListener('webglcontextlost', (olay) => {
@@ -83,7 +84,7 @@ export class EkranKartiRessami implements Ressam {
       if (this.simdiki !== null) await this.hazirla(this.simdiki);
       this.kayip = false;
       this.maskeKoy(this.maske);
-      geriGeldi();
+      geriGeldi(true);
     });
   }
 
@@ -179,20 +180,30 @@ export class EkranKartiRessami implements Ressam {
     this.kabartmaIstendi = true;
     try {
       const dilimAl = async (y: number) => createImageBitmap(await kabartmaAl(y / KABARTMA_DILIMI));
-      this.kabartma = await this.dokuyaYukle(8192, 4096, gl.LUMINANCE, KABARTMA_DILIMI, dilimAl);
-      this.geriGeldi();
+      this.kabartma = await this.dokuyaYukle(8192, 4096, gl.LUMINANCE, KABARTMA_DILIMI, dilimAl, false);
+      this.geriGeldi(false);
     } catch {
       // inmezse harita bugüne kadarki gibi, kabartmasız görünür
     }
   }
 
-  /** Resim tek seferde yüklenirse o an kare atlanır, bu yüzden dilim dilim gönderilir. */
+  async planHazirla(plan: YakinPlan): Promise<void> {
+    const { resim } = plan;
+    const { width: en, height: boy } = resim;
+    const cizgiler = this.cizgiler; // ekran kartı bu arada sıfırlanırsa yenisine karışmasın
+    const dilimAl = (y: number) => createImageBitmap(resim, 0, y, en, Math.min(PLAN_DILIMI, boy - y));
+    cizgiler.planKoy(plan, await this.dokuyaYukle(en, boy, this.gl.RGB, PLAN_DILIMI, dilimAl, false));
+    resim.close();
+  }
+
+  /** Resim tek seferde yüklenirse o an kare atlanır, bu yüzden dilim dilim gönderilir. Hep büyütülerek görünen resme küçük kopya gerekmez. */
   private async dokuyaYukle(
     en: number,
     boy: number,
     bicim: number,
     dilimBoyu: number,
-    dilimAl: (y: number) => Promise<ImageBitmap>
+    dilimAl: (y: number) => Promise<ImageBitmap>,
+    kucukKopyalar = true
   ): Promise<WebGLTexture> {
     const gl = this.gl;
     const doku = gl.createTexture()!;
@@ -210,8 +221,8 @@ export class EkranKartiRessami implements Ressam {
       await new Promise((bitti) => setTimeout(bitti, 12));
     }
     bagla();
-    if (bicim === gl.LUMINANCE) {
-      this.dokuAyari(gl.LINEAR); // kabartma hep büyütülerek gösterilir, küçük kopyaları gerekmez
+    if (!kucukKopyalar) {
+      this.dokuAyari(gl.LINEAR);
       return doku;
     }
     gl.generateMipmap(gl.TEXTURE_2D);
