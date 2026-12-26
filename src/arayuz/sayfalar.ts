@@ -100,6 +100,7 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
     blokCiz({ tur: 'olay', baslik: gelismeBasligi(yil), olaylar: donem.gelismeler, haritada: true }) +
     savasListesiCiz(savasListesi(yil, null), '', 'Dönemin savaşları', 4) +
     ulkeDugmeleri('Haritada bir yer seç', [...onerilen]) +
+    (donem.kaynaklar ? kaynakListesi(donem.kaynaklar, 'Kaynaklar') : '') +
     KONTROL_NOTU
   );
 }

@@ -29,8 +29,17 @@ export function savasBul(yil: number, id: string | null): Savas | undefined {
   return donemBul(yil).savaslar.find((s) => s.id === id);
 }
 
+/** Savaşın hangi dönemin dosyasında olduğu. */
+export function savasinYili(id: string): number | undefined {
+  return donemler.find((d) => d.savaslar.some((s) => s.id === id))?.yil;
+}
+
 /** Ülke verilmezse dönemin genel listesi, verilirse o ülkenin savaşları. */
 export function savasListesi(yil: number, ulke: string | null): Savas[] {
   const savaslar = donemBul(yil).savaslar;
-  return ulke ? savaslar.filter((s) => s.devletler.includes(ulke)) : savaslar.filter((s) => !s.yalnizUlkede);
+  if (!ulke) return savaslar.filter((s) => !s.yalnizUlkede);
+  const kendi = savaslar.filter((s) => s.devletler.includes(ulke));
+  // Bugünkü ülkenin sayfası, eski dönem dosyalarındaki yakın tarihli savaşlarını da gösterir
+  const eski = yil === BUGUN ? donemler.flatMap((d) => d.savaslar).filter((s) => s.bugunkuDevletler?.includes(ulke)) : [];
+  return [...kendi, ...eski];
 }
