@@ -32,14 +32,17 @@ export class Arama {
   private oneriler: Oneri[] = [];
 
   constructor(
-    form: HTMLFormElement,
+    private form: HTMLFormElement,
     private kutu: HTMLInputElement,
     private liste: HTMLElement,
     private harita: () => YilHaritasi | null,
     private olaylar: AramaOlaylari
   ) {
     kutu.addEventListener('input', () => this.ara());
-    kutu.addEventListener('focus', () => this.ara());
+    kutu.addEventListener('focus', () => {
+      form.classList.add('acik'); // telefonda kutu bütün satıra yayılır
+      this.ara();
+    });
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (kutu.value.trim()) this.sec(0);
@@ -58,6 +61,7 @@ export class Arama {
   }
   kapat(): void {
     this.liste.hidden = true;
+    this.form.classList.remove('acik');
   }
 
   private sec(i: number): void {

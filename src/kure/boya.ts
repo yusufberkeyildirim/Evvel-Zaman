@@ -1,20 +1,21 @@
 // Seçilen ülkeleri ya da savaşın taraflarını boyamak için düz harita üzerinde bir maske hazırlar.
 import type { Renk } from './ressam';
-import { CIZGI, HARITA_BOY, HARITA_EN, kimlikYeri, tuvalAc, type Cizgi, type YilHaritasi } from './veri';
+import { CIZGI, HARITA_BOY, HARITA_EN, kimlikYeri, type Cizgi, type YilHaritasi } from './veri';
 
 /** Ülke adı ve boyanacağı renk. Aynı renk nesnesini paylaşanlar tek bölge sayılır. */
 export type Boya = Map<string, Renk>;
 
 export interface Maske {
-  tuval: HTMLCanvasElement;
+  /** Hep aynı 2048 x 1024 resim kullanılır, her seçimde 8 MB yer açılmaz. */
+  resim: ImageData;
   /** Boyanan bölgelerin dış sınırı. */
   disSinir: Cizgi[];
 }
 
+let ortakResim: ImageData | null = null;
+
 export function maskeHazirla(harita: YilHaritasi, kimlik: Uint16Array, kiyi: Cizgi[], boya: Boya): Maske {
-  const tuval = tuvalAc(HARITA_EN, HARITA_BOY);
-  const c = tuval.getContext('2d', { willReadFrequently: true })!;
-  const resim = c.createImageData(HARITA_EN, HARITA_BOY);
+  const resim = (ortakResim ??= new ImageData(HARITA_EN, HARITA_BOY));
   const noktalar = new Uint32Array(resim.data.buffer);
   const renkler = new Uint32Array(harita.ulkeler.length + 1);
   const cizgiSayaci = new Map<Renk, Map<number, number>>();
@@ -32,7 +33,6 @@ export function maskeHazirla(harita: YilHaritasi, kimlik: Uint16Array, kiyi: Ciz
     for (const n of ulke.cizgiler) sayac.set(n, (sayac.get(n) ?? 0) + 1);
   }
   for (let i = 0; i < noktalar.length; i++) noktalar[i] = renkler[kimlik[i]];
-  c.putImageData(resim, 0, 0);
 
   // Aynı bölgenin iki ülkesi arasında kalan çizgi iki kez sayılır, dış sınır ise bir kez
   const disSinir: Cizgi[] = [];
@@ -40,7 +40,13 @@ export function maskeHazirla(harita: YilHaritasi, kimlik: Uint16Array, kiyi: Ciz
 
   const boyali = (x: number, y: number) => {
     const yer = kimlikYeri(x / 100, y / 100);
-    return [0, -1, 1, -HARITA_EN, HARITA_EN].some((fark) => renkler[kimlik[yer + fark]] > 0);
+    return (
+      renkler[kimlik[yer]] > 0 ||
+      renkler[kimlik[yer - 1]] > 0 ||
+      renkler[kimlik[yer + 1]] > 0 ||
+      renkler[kimlik[yer - HARITA_EN]] > 0 ||
+      renkler[kimlik[yer + HARITA_EN]] > 0
+    );
   };
   for (const cizgi of kiyi) {
     let parca: Cizgi = [CIZGI.kiyi];
@@ -54,5 +60,5 @@ export function maskeHazirla(harita: YilHaritasi, kimlik: Uint16Array, kiyi: Ciz
     }
     bitir();
   }
-  return { tuval, disSinir };
+  return { resim, disSinir };
 }

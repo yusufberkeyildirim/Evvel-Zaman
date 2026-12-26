@@ -94,12 +94,16 @@ function yerCiz(c: CanvasRenderingContext2D, iz: Izdusum, y: AdliYer & { simdi: 
   c.arc(px, py, r, 0, 7);
   c.fill();
   c.stroke();
-  // Sırayla sağı, solu, üstü ve altı dener
+  // Sırayla sağı, solu, üstü, altı ve köşeleri dener
   const secenekler = [
     [px + 8, py - h / 2],
     [px - 8 - w, py - h / 2],
     [px - w / 2, py - 8 - h],
-    [px - w / 2, py + 8]
+    [px - w / 2, py + 8],
+    [px + 4, py - 4 - h],
+    [px + 4, py + 4],
+    [px - 4 - w, py - 4 - h],
+    [px - 4 - w, py + 4]
   ];
   const secilen = secenekler.find(([a, b]) => yer.bosMu([a, b, a + w, b + h])) ?? (y.simdi ? secenekler[2] : undefined);
   yer.doldur([px - r, py - r, px + r, py + r]);

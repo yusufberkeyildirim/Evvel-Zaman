@@ -4,6 +4,7 @@ import type { Evre, Konum, Savas } from '../model/turler';
 import { sigdir, sinirla } from '../kure/geometri';
 import { Kure } from '../kure/kure';
 import type { HaritaUlkesi } from '../kure/veri';
+import { AltSayfa } from './altSayfa';
 import { Arama } from './arama';
 import { bosSecim, type Durum } from './durum';
 import { evreleriCiz, gecmisCiz, sayfaCiz } from './sayfalar';
@@ -11,8 +12,6 @@ import { ZamanSeridi } from './zamanSeridi';
 
 /** "Sırayla göster" her evrede bu kadar bekler (ms). */
 const EVRE_SURESI = 5000;
-/** Bu genişliğin altında sayfa alttan açılır. stil.css ile aynı olmalı. */
-const TELEFON = 820;
 
 function bul<T extends Element = HTMLElement>(secici: string): T {
   const oge = document.querySelector<T>(secici);
@@ -29,6 +28,7 @@ export class Uygulama {
   private oynatmaSayaci = 0;
   readonly kure: Kure;
   private serit: ZamanSeridi;
+  private altSayfa = new AltSayfa(this.ana, this.sayfa, () => this.dunyayaDon());
   private arama: Arama;
 
   constructor() {
@@ -103,6 +103,7 @@ export class Uygulama {
     const konum = nokta ?? ulkeYazisiBul(yil, ulke.ad)?.konum ?? ulke.merkez;
     // Bir ülkeden ötekine geçince aynı sekme açık kalır
     this.durum = { ...bosSecim(), yil, genis, ulke: ulke.ad, nokta: konum, sekme: onceki ? sekme : '' };
+    this.altSayfa.ayarla(false);
     this.ciz();
     this.kure.ulkeyeUc(ulke);
   }
@@ -127,6 +128,7 @@ export class Uygulama {
     if (this.durum.donemAcik && !this.durum.savasId) this.dunyayaDon();
     else {
       this.durum = { ...bosSecim(), yil: this.durum.yil, donemAcik: true };
+      this.altSayfa.ayarla(false);
       this.ciz();
     }
   }
@@ -136,6 +138,7 @@ export class Uygulama {
   private savasAc(id: string): void {
     this.durum.savasId = id;
     this.durum.evre = 0;
+    this.altSayfa.ayarla(false); // telefonda harita da görünsün
     this.ciz();
     this.evreyeUc();
   }
@@ -162,15 +165,17 @@ export class Uygulama {
   private evreyeUc(): void {
     const savas = savasBul(this.durum.yil, this.durum.savasId);
     if (!savas) return;
+    const { buyutme } = this.kure;
     if (!savas.evreler.length) {
-      this.kure.uc(sigdir(savas.cerceve ?? [savas.konum], 4));
+      this.kure.uc(sigdir(savas.cerceve ?? [savas.konum], 4 * buyutme));
       return;
     }
     const noktalar = (e: Evre): Konum[] => [...e.oklar.flatMap((o) => [o.bas, o.son]), ...e.yerler.map((y) => y.konum)];
     const evreninki = noktalar(savas.evreler[this.durum.evre]);
     // Evreler bütün savaş alanından en çok 3,4 kat yakından gösterilir, yoksa nerede olduğumuz anlaşılmaz
-    const butunAlan = sigdir(savas.evreler.flatMap(noktalar), 40);
-    if (evreninki.length) this.kure.uc(sigdir(evreninki, Math.min(70, 3.4 * butunAlan.k)), 900);
+    const butunAlan = sigdir(savas.evreler.flatMap(noktalar), 40 * buyutme, 0.01 / buyutme);
+    if (evreninki.length)
+      this.kure.uc(sigdir(evreninki, Math.min(70 * buyutme, 3.4 * Math.min(2, buyutme) * butunAlan.k), 0.01 / buyutme), 900);
   }
 
   private evreleriYaz(savas: Savas): void {
@@ -230,6 +235,9 @@ export class Uygulama {
   private async gecmisiYaz(): Promise<void> {
     const alan = document.getElementById('gecmis');
     if (!alan || !this.durum.nokta) return;
+    // Bütün yılların haritası okunur. Telefonda küre ülkeye uçarken takılmasın diye önce uçuş biter.
+    if (this.altSayfa.telefon) await new Promise((bitti) => setTimeout(bitti, 1200));
+    if (!alan.isConnected) return;
     try {
       alan.innerHTML = await gecmisCiz(this.durum.nokta, this.durum.yil); // sayfa bu arada değiştiyse eski alan zaten ekranda değildir
     } catch {
@@ -237,9 +245,11 @@ export class Uygulama {
     }
   }
 
-  /** Küre, sayfanın kapatmadığı yerin ortasına kayar. Telefonda harita zaten sayfanın üstünde biter. */
+  /** Küre, sayfanın kapatmadığı yerin ortasına kayar. */
   private kureyiKaydir(): void {
-    this.kure.sagPayAyarla(this.sayfaAcik && window.innerWidth > TELEFON ? this.sayfa.offsetWidth : 0);
+    if (!this.sayfaAcik) this.kure.kapaliYerAyarla(0, 0);
+    else if (this.altSayfa.telefon) this.kure.kapaliYerAyarla(0, this.altSayfa.kapattigi);
+    else this.kure.kapaliYerAyarla(this.sayfa.offsetWidth, 0);
   }
 
   private bildir(yazi: string | null, yenidenDene?: () => void): void {
@@ -259,6 +269,7 @@ export class Uygulama {
     const { sekme, ulke, savas, evre, yil, git } = dugme.dataset;
     if (sekme) {
       this.durum.sekme = sekme;
+      this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
       this.ciz();
     } else if (ulke) this.adiylaAc(ulke);
     else if (savas) this.savasAc(savas);
@@ -270,6 +281,7 @@ export class Uygulama {
     else if (git === 'donem') this.donemAcKapat();
     else if (git === 'oynat') this.oynatDurdur();
     else if (git === 'geri') this.savastanGeri();
+    else if (git === 'boy') this.altSayfa.ayarla(!this.altSayfa.tam);
     else if (git === 'genis') {
       this.durum.genis = !this.durum.genis;
       this.ciz();

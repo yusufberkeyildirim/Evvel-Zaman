@@ -34,11 +34,11 @@ export class IslemciRessami implements Ressam {
     return false;
   }
 
-  maskeKoy(maske: HTMLCanvasElement | null): void {
+  maskeKoy(maske: ImageData | null): void {
     this.boyali = null;
     if (!maske || !this.simdiki) return;
     const a = new Uint8Array(this.simdiki.buffer);
-    const m = maske.getContext('2d')!.getImageData(0, 0, HARITA_EN, HARITA_BOY).data;
+    const m = maske.data;
     const b = new Uint8Array(a.length);
     for (let i = 0; i < a.length; i += 4) {
       const isik = a[i] * 0.3 + a[i + 1] * 0.59 + a[i + 2] * 0.11;

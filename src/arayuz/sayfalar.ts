@@ -40,7 +40,8 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
     .map((s) => `<button type="button" data-sekme="${s}" aria-pressed="${s === sekme}">${s}</button>`)
     .join('');
   return `<div class="bas">
-      <div class="yol">${ustYol(durum, !!savas)}</div>
+      <button type="button" class="tutamak" data-git="boy" aria-label="Sayfayı büyüt ya da küçült"></button>
+      <div class="yol${savas ? '' : ' sade'}">${ustYol(durum, !!savas)}</div>
       <h2>${temiz(baslik)}</h2><p>${temiz(altBaslik)}</p><div class="sekme">${sekmeDugmeleri}</div>
     </div><div class="govde">${govde}</div>`;
 }
@@ -124,7 +125,12 @@ function komsuAdlari(ulke: string, harita: YilHaritasi): string[] {
 }
 
 function kaynaklar(yazi: UlkeYazisi): string {
-  const liste = yazi.kaynaklar.map((k) => ({ ad: k.karsilastirildi ? 'Karşılaştırıldı' : 'Kontrol edilecek', deger: k.ad, not: k.not }));
+  const liste = yazi.kaynaklar.map((k) => ({
+    ad: k.karsilastirildi ? 'Karşılaştırıldı' : 'Kontrol edilecek',
+    deger: k.ad,
+    not: k.not,
+    adres: k.adres
+  }));
   const aciklama: Satir[] = [
     { ad: 'Kayıtlı', deger: 'Belgesi var', not: 'Yazılı kayıt ya da resmî veri var.' },
     { ad: 'Tahmin', deger: 'Hesaplanmış', not: 'Araştırmacıların hesabı, aralık değişebilir.' },

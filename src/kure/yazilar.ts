@@ -72,9 +72,17 @@ export class YerTutucu {
 export class YaziDeposu {
   private resimler = new Map<string, YaziResmi>();
   olcek = 1;
+  /** Bu karede daha kaç yeni yazı hazırlanabilir? Küre dönerken sınırlıdır ki kare takılmasın. */
+  hak = Infinity;
 
   temizle(): void {
     this.resimler.clear();
+  }
+
+  /** Yazı hazır değilse ve bu karenin hakkı bittiyse null döner, yazı sonraki kareye kalır. */
+  hakVarsaAl(metin: string, boy: number, tur: YaziTuru): YaziResmi | null {
+    if (!this.resimler.has(metin + boy + tur) && this.hak-- <= 0) return null;
+    return this.al(metin, boy, tur);
   }
 
   al(metin: string, boy: number, tur: YaziTuru): YaziResmi {
@@ -169,7 +177,7 @@ export class Adlar {
     });
     c.globalAlpha = 1;
     this.gorunen = istenen;
-    return suruyor;
+    return suruyor || this.depo.hak < 0; // sonraki kareye kalan yazı varsa
   }
 
   /** Önemli olandan başlayarak sığan adları seçer. */
@@ -182,7 +190,8 @@ export class Adlar {
     const ortala = (anahtar: string, ad: string, lon: number, lat: number, boy: number, tur: YaziTuru) => {
       const [x, y, z] = iz.ekran(lon, lat);
       if (z < 0.42 || !yer.ekrandaMi(x, y)) return;
-      const resim = this.depo.al(ad, boy, tur);
+      const resim = this.depo.hakVarsaAl(ad, boy, tur);
+      if (!resim) return;
       const kutu: Kutu = [x - resim.w / 2, y - resim.h / 2, x + resim.w / 2, y + resim.h / 2];
       if (!yer.bosMu(kutu)) return;
       yer.doldur(kutu);
@@ -192,7 +201,8 @@ export class Adlar {
     const noktayla = (anahtar: string, ad: string, [lon, lat]: Konum, boy: number, tur: YaziTuru, baskent: boolean): boolean => {
       const [x, y, z] = iz.ekran(lon, lat);
       if (z < 0.42 || x < 4 || y < 4 || !yer.ekrandaMi(x, y)) return false;
-      const resim = this.depo.al(ad, boy, tur);
+      const resim = this.depo.hakVarsaAl(ad, boy, tur);
+      if (!resim) return false;
       const sag: Kutu = [x + 5, y - resim.h / 2, x + 5 + resim.w, y + resim.h / 2];
       const sol: Kutu = [x - 5 - resim.w, sag[1], x - 5, sag[3]];
       const kutu = [sag, sol].find((k) => yer.bosMu(k));
@@ -221,7 +231,12 @@ export class Adlar {
     genisler(46)
       .filter((u) => !sahne.boyali(u.ad))
       .forEach((u) => ulkeAdi(u, false));
-    for (const [ad, lon, lat] of OKYANUSLAR) ortala(ad + lon, ad, lon, lat, 19, 'deniz');
+    const okyanusBoyu = iz.yaricap < 200 ? 15 : 19;
+    for (const [ad, lon, lat] of OKYANUSLAR) {
+      const [x, y] = iz.ekran(lon, lat);
+      // Kürenin kenarına çok yakınsa yazı boşluğa taşar
+      if (iz.yaricap - Math.hypot(x - iz.cx, y - iz.cy) > okyanusBoyu) ortala(ad + lon, ad, lon, lat, okyanusBoyu, 'deniz');
+    }
     if (!doga) return secilen;
 
     for (const [ad, lon, lat, esik] of doga.deniz) {
