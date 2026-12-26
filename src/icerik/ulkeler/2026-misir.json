@@ -49,6 +49,52 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 3150 dolayı",
+            "metin": "Yukarı ve Aşağı Mısır tek bir hükümdarın yönetiminde birleşti. Gelenek bu kralı Menes diye anar"
+          },
+          {
+            "tarih": "MÖ 2700 – 2200 dolayı",
+            "metin": "Eski Krallık dönemi. Büyük piramitler bu çağda yapıldı"
+          },
+          {
+            "tarih": "MÖ 1550 – 1070 dolayı",
+            "metin": "Yeni Krallık dönemi. Mısır Nübye’den Suriye’ye uzanan bir güç oldu"
+          },
+          {
+            "tarih": "MÖ 525",
+            "metin": "Pers Ahameniş İmparatorluğu Mısır’ı aldı"
+          },
+          {
+            "tarih": "639–642",
+            "metin": "Arap orduları Mısır’ı Bizans’tan aldı. Ülke sonraki yüzyıllarda Müslümanlaştı ve Arapça yayıldı"
+          },
+          {
+            "tarih": "1517",
+            "metin": "Osmanlılar Memlûk Devleti’ne son verdi, Mısır Osmanlı eyaleti oldu"
+          },
+          {
+            "tarih": "1798",
+            "metin": "Napolyon’un ordusu Mısır’a çıktı"
+          },
+          {
+            "tarih": "1805",
+            "metin": "Kavalalı Mehmed Ali Paşa vali oldu, orduyu ve yönetimi yeniden kurdu"
+          },
+          {
+            "tarih": "1869",
+            "metin": "Süveyş Kanalı açıldı"
+          },
+          {
+            "tarih": "1882",
+            "metin": "Britanya, Tel el-Kebir Savaşı’ndan sonra ülkeyi denetimine aldı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -290,6 +336,14 @@
             "kesinlik": "tartismali"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Gündelik sofranın temelinde bakladan yapılan ful, pirinç, mercimek ve makarnanın karıştığı kuşari ile mülûhiye var. Futbol en sevilen spor. Millî takım, yedi şampiyonlukla Afrika Uluslar Kupası’nı en çok kazanan takım.",
+          "Kahire, 1930’lardan beri Arap dünyasının sinema merkezi. Filmler ve şarkılar sayesinde Mısır lehçesi birçok Arap ülkesinde anlaşılır. Necib Mahfuz 1988’de Nobel Edebiyat Ödülü’nü alan ilk Arapça yazar oldu."
+        ]
       }
     ],
     "Coğrafya": [
@@ -361,6 +415,18 @@
       "ad": "Vikipedi (İngilizce): Egypt, Geography of Egypt, Demographics of Egypt, Senate, 2013 coup d’état",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/Egypt",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Egypt”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Egypt",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Egypt”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Egypt",
       "karsilastirildi": true
     }
   ]

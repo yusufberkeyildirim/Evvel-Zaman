@@ -550,6 +550,712 @@
       ]
     },
     {
+      "id": "2026|Rusya-0",
+      "ad": "Borodino Savaşı",
+      "tarih": "7 Eylül 1812",
+      "yerAdi": "Borodino, Moskova’nın batısı",
+      "konum": [35.82, 55.52],
+      "taraflar": {
+        "a": {
+          "ad": "Rus ordusu, Kutuzov",
+          "haritadakiAdlar": ["Rusya"]
+        },
+        "b": {
+          "ad": "Fransa ve müttefikleri, Napolyon",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "Fransızlar alanı aldı, Rus ordusu dağılmadan çekildi. Kimin kazandığı bugün de tartışılıyor",
+      "neOldu": "Napolyon, 600 binden fazla askerle 24 Haziran 1812’de Niemen Irmağı’nı geçip Rusya’ya girdi. Rus ordusu aylarca çekildi. Komutayı alan Kutuzov, Moskova yolundaki Borodino köyünde durup savaşmaya karar verdi.\n\nSavaş, sabah altı sularında 102 Fransız topunun ateşiyle başladı. Gün boyunca toprak tabyalar defalarca el değiştirdi. Akşama iki ordu da tükenmişti. Napolyon elindeki son gücü, 18.500 kişilik Muhafız birliğini savaşa sokmadı.\n\nTek günde Fransız tarafı için 30 ile 42 bin, Rus tarafı için 40 ile 53 bin arası ölü, yaralı ve kayıp tahmin edilir.",
+      "nedenOnemli": "Napolyon bir hafta sonra Moskova’ya girdi ama şehri boşaltılmış ve yanmış buldu. Çar barış istemedi. Yaklaşık beş hafta bekledikten sonra geri çekilmek zorunda kaldı.\n\nAçlık, soğuk ve saldırılar Büyük Ordu’yu eritti. Sefere çıkanlardan yaklaşık 112 bini geri dönebildi. Napolyon’un Avrupa’daki üstünlüğü bu seferle sarsıldı.",
+      "devletler": ["Rusya", "Fransa"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil. Rusya o yıllarda eski takvimi kullanıyordu, savaşın o takvimdeki tarihi 26 Ağustos’tur. Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Borodino”",
+          "not": "Tarihler, asker sayıları, kayıp tahminleri ve sonuç tartışması",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Borodino",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "5–6 Eylül",
+          "ad": "Şevardino tabyası",
+          "metin": "Fransızlar önce Rus hattının önündeki Şevardino tabyasını aldı. Bu sırada Ruslar asıl hattaki toprak tabyaları güçlendiriyordu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [35.2, 55.45],
+              "son": [35.75, 55.5],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Şevardino",
+              "konum": [35.78, 55.51]
+            }
+          ]
+        },
+        {
+          "tarih": "7 Eylül",
+          "ad": "Tabyalar için boğuşma",
+          "metin": "Fransızlar sol kanattaki Bagration tabyalarını ve ortadaki Rayevski tabyasını hedef aldı. General Bagration ölümcül yara aldı. Rayevski tabyası öğleden sonra düştü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [35.41, 55.5],
+              "son": [35.86, 55.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [36.313, 55.6],
+              "son": [35.87, 55.52],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Borodino",
+              "konum": [35.82, 55.53]
+            }
+          ]
+        },
+        {
+          "tarih": "8–14 Eylül",
+          "ad": "Moskova’ya çekiliş",
+          "metin": "Kutuzov ordusunu kurtarmayı Moskova’yı savunmaya tercih etti. Fransızlar boşalan şehre girdi, çıkan yangın şehrin büyük bölümünü kül etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [35.95, 55.55],
+              "son": [37.5, 55.72],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [35.7, 55.45],
+              "son": [37.4, 55.65],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Moskova",
+              "konum": [37.62, 55.75]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Amerika Birleşik Devletleri-0",
+      "ad": "Gettysburg Savaşı",
+      "tarih": "1–3 Temmuz 1863",
+      "yerAdi": "Gettysburg, Pennsylvania",
+      "konum": [-77.23, 39.82],
+      "taraflar": {
+        "a": {
+          "ad": "Birlik (Kuzey), General Meade",
+          "haritadakiAdlar": []
+        },
+        "b": {
+          "ad": "Konfederasyon (Güney), General Lee",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Birlik ordusunun zaferi",
+      "neOldu": "Amerikan İç Savaşı’nın üçüncü yılında General Robert E. Lee, savaşı kendi toprağı Virginia’dan uzaklaştırmak ve Kuzey’i barışa zorlamak için kuzeye yürüdü. İki ordu küçük Gettysburg kasabasında karşılaştı.\n\nÜç gün süren savaşta Birlik ordusu kasabanın güneyindeki tepeleri tuttu. Lee son gün merkezden saldırdı ama hattı yaramadı, 4 Temmuz’da çekilmeye başladı.\n\nİki taraftan toplam 46 ile 51 bin kişi öldü, yaralandı, esir düştü ya da kayboldu.",
+      "nedenOnemli": "Lee bir daha Kuzey’e böyle büyük bir saldırı yapamadı. Aynı günlerde batıda Vicksburg da Birlik’e teslim olunca savaşın yönü değişti. Yine de bazı tarihçiler Gettysburg’un tek başına belirleyici olmadığını düşünür.\n\nBaşkan Lincoln 19 Kasım 1863’te buradaki asker mezarlığının açılışında kısa konuşmasını yaptı. Gettysburg Konuşması, Amerikan tarihinin en çok bilinen metinlerinden biri oldu.",
+      "devletler": ["Amerika Birleşik Devletleri"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Gettysburg”",
+          "not": "Üç günün akışı, komutanlar, kayıplar ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "1 Temmuz",
+          "ad": "Kasabada karşılaşma",
+          "metin": "Konfederasyon birlikleri kuzeyden ve batıdan geldi. Sayıca az olan Birlik askerleri kasabadan geçip güneydeki yüksek yerlere çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-77.684, 39.955],
+              "son": [-77.25, 39.835],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [-77.052, 40.255],
+              "son": [-77.225, 39.84],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gettysburg",
+              "konum": [-77.231, 39.831]
+            }
+          ]
+        },
+        {
+          "tarih": "2 Temmuz",
+          "ad": "Kanatlara saldırı",
+          "metin": "Lee iki kanadı da zorladı. Küçük Yuvarlak Tepe, Buğday Tarlası ve Şeftali Bahçesi çevresinde ağır çarpışmalar oldu. Birlik hattı dayandı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-77.685, 39.859],
+              "son": [-77.24, 39.792],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [-76.917, 40.153],
+              "son": [-77.222, 39.822],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Küçük Yuvarlak Tepe",
+              "konum": [-77.2365, 39.792]
+            }
+          ]
+        },
+        {
+          "tarih": "3 Temmuz",
+          "ad": "Pickett’in saldırısı",
+          "metin": "İki saat kadar süren top ateşinden sonra binlerce Konfederasyon askeri açık araziden merkeze yürüdü. Saldırı ağır kayıpla püskürtüldü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-77.687, 39.813],
+              "son": [-77.237, 39.813],
+              "kavis": 0
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mezarlık Sırtı",
+              "konum": [-77.2355, 39.813]
+            }
+          ]
+        },
+        {
+          "tarih": "4–14 Temmuz",
+          "ad": "Güneye çekiliş",
+          "metin": "Lee ordusunu yağmur altında Potomac Irmağı’na çekti ve sular alçalınca karşıya geçti. Lincoln, Meade’in onu durduramamasına kızdı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-77.3, 39.78],
+              "son": [-77.83, 39.6],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [-77.2, 39.75],
+              "son": [-77.65, 39.57],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Falling Waters",
+              "konum": [-77.87, 39.56]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Almanya-0",
+      "ad": "Sedan Savaşı",
+      "tarih": "1–2 Eylül 1870",
+      "yerAdi": "Sedan, Belçika sınırına yakın",
+      "konum": [4.94, 49.7],
+      "taraflar": {
+        "a": {
+          "ad": "Prusya ve öteki Alman devletleri, Moltke",
+          "haritadakiAdlar": ["Almanya"]
+        },
+        "b": {
+          "ad": "Fransa, III. Napolyon ve MacMahon",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "Kesin Alman zaferi, Fransa imparatoru esir düştü",
+      "neOldu": "Fransa ile Prusya arasındaki savaşın altıncı haftasında bir Fransız ordusu Metz’de kuşatılmıştı. Onu kurtarmaya giden ikinci ordu 30 Ağustos’ta Beaumont’ta yenildi ve küçük Sedan kalesine sıkıştı.\n\nYaklaşık 200 bin kişilik Alman orduları 1 Eylül sabahı şehri çepeçevre sardı. Fransızların yarma denemeleri ve süvari hücumları sonuç vermedi. İmparator III. Napolyon o akşam beyaz bayrak çektirdi.\n\nFransa 3.220 ölü, 14.811 yaralı ve yaklaşık 104 bin esir verdi. Alman kaybı 9.860 kişiydi.",
+      "nedenOnemli": "Haber Paris’e ulaşınca imparatorluk yıkıldı, 4 Eylül’de cumhuriyetçi bir hükûmet kuruldu. Savaş yine de bitmedi, Paris kuşatıldı.\n\nSavaşın sonunda Alman devletleri birleşti, Ocak 1871’de Alman İmparatorluğu kuruldu. Fransa Alsace’ın çoğunu ve Lorraine’in bir bölümünü yitirdi, beş milyar frank tazminat ödedi. Bu kırgınlık 1914’e giden gerginliğin parçalarından biri oldu.",
+      "devletler": ["Almanya", "Fransa"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil. Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Sedan”",
+          "not": "Kuşatmanın akışı, asker ve esir sayıları, imparatorluğun yıkılışı",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Sedan",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Franco-Prussian War”",
+          "not": "İmparatorluğun kuruluşu, toprak kaybı ve tazminat",
+          "adres": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "30–31 Ağustos",
+          "ad": "Sedan’a sıkışma",
+          "metin": "Beaumont’ta yenilen Fransız ordusu Meuse Irmağı kıyısındaki Sedan’a çekildi. Arkasında Belçika sınırı vardı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [5.248, 49.326],
+              "son": [4.97, 49.68],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [5.293, 49.263],
+              "son": [5.02, 49.62],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Beaumont",
+              "konum": [5.06, 49.54]
+            }
+          ]
+        },
+        {
+          "tarih": "1 Eylül",
+          "ad": "Çember kapanıyor",
+          "metin": "Bavyeralılar şafakta güneydeki Bazeilles köyüne saldırdı. Prusya kolorduları batıdan dolaşıp kuzeyde çemberi kapattı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [4.921, 49.23],
+              "son": [4.985, 49.675],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [4.612, 49.432],
+              "son": [4.93, 49.75],
+              "kavis": -0.35
+            },
+            {
+              "taraf": "a",
+              "bas": [5.373, 49.521],
+              "son": [4.98, 49.74],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sedan",
+              "konum": [4.94, 49.7]
+            }
+          ]
+        },
+        {
+          "tarih": "2 Eylül",
+          "ad": "Teslim",
+          "metin": "General Wimpffen teslim belgesini saat 11.30’da imzaladı. III. Napolyon ertesi gün Kassel yakınındaki bir şatoya esir olarak götürüldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [4.48, 49.7],
+              "son": [4.93, 49.7],
+              "kavis": 0
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sedan",
+              "konum": [4.94, 49.7]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Japonya-0",
+      "ad": "Rus–Japon Savaşı",
+      "tarih": "1904–1905",
+      "yerAdi": "Mançurya, Kore ve Japon Denizi",
+      "konum": [123.4, 40.5],
+      "taraflar": {
+        "a": {
+          "ad": "Japonya",
+          "haritadakiAdlar": ["Japonya"]
+        },
+        "b": {
+          "ad": "Rusya İmparatorluğu",
+          "haritadakiAdlar": ["Rusya"]
+        }
+      },
+      "sonuc": "Japon zaferi, Portsmouth Antlaşması",
+      "neOldu": "Rusya Mançurya’ya yerleşmiş, buz tutmayan Port Arthur limanını kiralamıştı. Japonya ise Kore’yi kendi güvenliği için vazgeçilmez görüyordu. Görüşmeler sonuçsuz kalınca Japon donanması Şubat 1904’te Port Arthur’daki Rus gemilerine gece baskını yaptı.\n\nJaponlar karada Yalu’dan Mukden’e ilerledi. Port Arthur aylar süren kuşatmadan sonra 2 Ocak 1905’te düştü. Baltık Denizi’nden yola çıkan Rus filosu yedi ay sonra Tsuşima’da neredeyse bütünüyle yok edildi.\n\nRusya için 43 ile 71 bin, Japonya için 80 ile 86 bin ölü tahmin edilir. Bunların önemli bölümü hastalıktan öldü.",
+      "nedenOnemli": "Modern çağda bir Asya devleti ilk kez büyük bir Avrupa gücünü yendi. Haber, sömürge altındaki birçok ülkede yankı buldu. Rusya’da ise yenilgi 1905 Devrimi’ni hızlandırdı.\n\nJaponya Port Arthur’un kirasını, Güney Mançurya demiryolunu ve Sahalin’in güneyini aldı, 1910’da da Kore’yi ilhak etti. Kore için sonuç, 35 yıl sürecek Japon yönetimi oldu.",
+      "devletler": ["Japonya", "Rusya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil. Savaş büyük ölçüde o sırada tarafsız olan Çin’in topraklarında yapıldı. Port Arthur bugünkü Dalian’ın Lüşunkou ilçesidir.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Russo-Japanese War”",
+          "not": "Savaşın nedenleri, tarihler, kayıp aralıkları ve antlaşma",
+          "adres": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Şubat – Mayıs 1904",
+          "ad": "Baskın ve Yalu",
+          "metin": "Japon donanması Port Arthur’a saldırdı, ordu Kore’ye çıktı. 1 Mayıs’taki Yalu Savaşı ilk büyük kara çarpışmasıydı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [129.5, 33.5],
+              "son": [121.6, 38.6],
+              "kavis": 0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [126.7, 37.5],
+              "son": [124.4, 40.1],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Port Arthur",
+              "konum": [121.25, 38.8]
+            },
+            {
+              "ad": "Yalu",
+              "konum": [124.5, 40.2]
+            }
+          ]
+        },
+        {
+          "tarih": "1904 yazı – Ocak 1905",
+          "ad": "Port Arthur kuşatması",
+          "metin": "Japonlar aralıkta limana bakan tepeyi alınca Rus gemilerini topla batırdı. Kale 2 Ocak’ta teslim oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [122.2, 39.5],
+              "son": [121.4, 38.9],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Port Arthur",
+              "konum": [121.25, 38.8]
+            }
+          ]
+        },
+        {
+          "tarih": "Şubat – Mart 1905",
+          "ad": "Mukden",
+          "metin": "Yüz binlerce askerin çarpıştığı üç haftalık savaştan sonra Ruslar kuzeye çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [123, 41],
+              "son": [123.3, 41.7],
+              "kavis": -0.25
+            },
+            {
+              "taraf": "b",
+              "bas": [123.5, 41.85],
+              "son": [124.3, 42.8],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mukden (Şenyang)",
+              "konum": [123.43, 41.8]
+            }
+          ]
+        },
+        {
+          "tarih": "27–28 Mayıs 1905",
+          "ad": "Tsuşima",
+          "metin": "Dünyanın yarısını dolaşan Rus filosu, Kore ile Japonya arasındaki boğazda Amiral Togo’nun gemilerine yenildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [126.5, 31.5],
+              "son": [129.6, 34.3],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [128.6, 35.1],
+              "son": [129.9, 34.7],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tsuşima",
+              "konum": [129.3, 34.4]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|İtalya-0",
+      "ad": "Caporetto Savaşı",
+      "tarih": "24 Ekim – 19 Kasım 1917",
+      "yerAdi": "Kobarid, bugünkü Slovenya",
+      "konum": [13.58, 46.25],
+      "taraflar": {
+        "a": {
+          "ad": "İtalya, Cadorna",
+          "haritadakiAdlar": ["İtalya"]
+        },
+        "b": {
+          "ad": "Avusturya-Macaristan ve Almanya",
+          "haritadakiAdlar": ["Avusturya", "Macaristan", "Almanya"]
+        }
+      },
+      "sonuc": "Ağır İtalyan yenilgisi, cephe Piave Irmağı’na geriledi",
+      "neOldu": "İtalya 1915’ten beri Isonzo Irmağı boyunca on bir büyük saldırı yapmış, çok kayıp verip az ilerlemişti. 1917 sonbaharında Almanya, yorulan müttefiki Avusturya-Macaristan’a yardım için birlik gönderdi.\n\n24 Ekim gecesi zehirli gaz ve yoğun top ateşiyle başlayan saldırı, dağ vadilerinden hızla ilerledi. Bazı birlikler ilk gün 25 kilometre yol aldı. İtalyan ordusu önce Tagliamento, sonra Piave Irmağı’nın arkasına çekildi.\n\nİtalya yaklaşık 10 ile 13 bin ölü ve 30 bin yaralı verdi. 265 binden çok asker esir düştü, yüz binlercesi birliğinden koptu.",
+      "nedenOnemli": "Başkomutan Cadorna’nın yerine Armando Diaz geçti, hükûmet değişti. Yeni komuta askerin beslenmesine, iznine ve moraline daha çok önem verdi. Piave’de tutunan ordu ertesi yıl saldırıya geçti.\n\n“Caporetto” sözü İtalyancada bugün de büyük bozgun anlamında kullanılır. Yenilgiden sonra müttefikler ortak bir Yüksek Savaş Konseyi kurdu.",
+      "devletler": ["İtalya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Caporetto”",
+          "not": "Saldırının akışı, kayıp ve esir sayıları, sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "24 Ekim",
+          "ad": "Gaz ve sis içinde saldırı",
+          "metin": "Saat 02.00’de Bovec yakınında gaz atıldı, sabah binlerce top ateş açtı. Alman ve Avusturya-Macaristan birlikleri vadilerden ilerledi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [13.75, 46.4],
+              "son": [13.56, 46.32],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [13.78, 46.13],
+              "son": [13.6, 46.24],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bovec",
+              "konum": [13.55, 46.34]
+            },
+            {
+              "ad": "Kobarid (Caporetto)",
+              "konum": [13.58, 46.25]
+            }
+          ]
+        },
+        {
+          "tarih": "30 Ekim – 4 Kasım",
+          "ad": "Tagliamento’nun ardına",
+          "metin": "Cadorna genel çekilme emri verdi. Askerlerle birlikte siviller de yollara düştü, ırmağı geçmek dört gün sürdü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [13.4, 46.05],
+              "son": [12.95, 46],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [13.6, 46.2],
+              "son": [13.15, 46.1],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Udine",
+              "konum": [13.24, 46.06]
+            },
+            {
+              "ad": "Tagliamento",
+              "konum": [12.95, 46.1]
+            }
+          ]
+        },
+        {
+          "tarih": "10–19 Kasım",
+          "ad": "Piave’de tutunma",
+          "metin": "İtalyan ordusu Piave Irmağı ve Grappa Dağı arasında yeni bir hat kurdu. Saldırı burada durdu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [12.85, 45.95],
+              "son": [12.4, 45.8],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [12.8, 46.1],
+              "son": [12.35, 45.95],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Piave",
+              "konum": [12.35, 45.82]
+            },
+            {
+              "ad": "Grappa Dağı",
+              "konum": [11.8, 45.87]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|İtalya-1",
+      "ad": "Vittorio Veneto Savaşı",
+      "tarih": "24 Ekim – 4 Kasım 1918",
+      "yerAdi": "Piave Irmağı ve Grappa Dağı",
+      "konum": [12.3, 45.98],
+      "taraflar": {
+        "a": {
+          "ad": "İtalya ve müttefikleri, Diaz",
+          "haritadakiAdlar": ["İtalya", "Birleşik Krallık", "Fransa"]
+        },
+        "b": {
+          "ad": "Avusturya-Macaristan",
+          "haritadakiAdlar": ["Avusturya", "Macaristan"]
+        }
+      },
+      "sonuc": "İtalyan zaferi, Villa Giusti Ateşkesi",
+      "neOldu": "Caporetto’nun yıldönümünde İtalya, yanında İngiliz ve Fransız tümenleriyle genel saldırıya geçti. Önce Grappa Dağı’nda ağır çarpışmalar oldu, sonra birlikler Piave Irmağı’nı aştı.\n\nAynı günlerde Avusturya-Macaristan içten çözülüyordu. 28 Ekim’de Çekler bağımsızlığını ilan etti, Macaristan askerlerini geri çağırdı. Ordu dağılmaya başladı. Ateşkes 3 Kasım’da imzalandı, 4 Kasım saat 15.00’te yürürlüğe girdi.\n\nİtalya on günde 37.461 ölü ve yaralı verdi. Esir düşen Avusturya-Macaristan askerleri için 300 bin ile 448 bin arasında sayılar verilir.",
+      "nedenOnemli": "Savaş, yüzyıllardır Orta Avrupa’yı yöneten Habsburg İmparatorluğu’nun sonu oldu. İtalya Trento ve Trieste’ye girdi. 4 Kasım İtalya’da bugün de Millî Birlik ve Silahlı Kuvvetler Günü olarak anılır.\n\nTarihçiler zaferin payını tartışır. Kimine göre savaşı bu saldırı bitirdi, kimine göre saldırı zaten çökmekte olan bir devlete son darbeyi vurdu.",
+      "devletler": ["İtalya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Vittorio Veneto”",
+          "not": "Tarihler, tümen ve kayıp sayıları, ateşkes ve tarihçilerin tartışması",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Vittorio_Veneto",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "24 Ekim",
+          "ad": "Grappa Dağı",
+          "metin": "İlk saldırı dağlık kesimde yapıldı. İtalyan kayıplarının çoğu burada verildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [11.75, 45.78],
+              "son": [11.8, 45.88],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Grappa Dağı",
+              "konum": [11.8, 45.87]
+            }
+          ]
+        },
+        {
+          "tarih": "27–30 Ekim",
+          "ad": "Piave’nin aşılması",
+          "metin": "Birlikler ırmağın doğu kıyısına geçti ve 30 Ekim’de Vittorio Veneto’ya girdi. Avusturya-Macaristan komutanlığı genel çekilme emri verdi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [12.25, 45.78],
+              "son": [12.3, 45.97],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [12.35, 46],
+              "son": [12.7, 46.2],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Vittorio Veneto",
+              "konum": [12.3, 45.98]
+            }
+          ]
+        },
+        {
+          "tarih": "3–4 Kasım",
+          "ad": "Trento, Trieste ve ateşkes",
+          "metin": "İtalyan askerleri aynı gün Trento’ya girdi ve denizden Trieste’ye çıktı. Ateşkes ertesi gün başladı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [11.5, 45.75],
+              "son": [11.13, 46.05],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [12.4, 45.4],
+              "son": [13.7, 45.62],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Trento",
+              "konum": [11.12, 46.07]
+            },
+            {
+              "ad": "Trieste",
+              "konum": [13.77, 45.65]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026|Türkiye-0",
       "ad": "Sakarya Meydan Muharebesi",
       "tarih": "1921",
@@ -738,6 +1444,2411 @@
       ]
     },
     {
+      "id": "2026|Fransa-0",
+      "ad": "Fransa’nın düşüşü",
+      "tarih": "10 Mayıs – 25 Haziran 1940",
+      "yerAdi": "Belçika, Hollanda ve Fransa",
+      "konum": [3.6, 49.6],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa, Birleşik Krallık ve müttefikleri",
+          "haritadakiAdlar": ["Fransa", "Birleşik Krallık", "Belçika", "Hollanda"]
+        },
+        "b": {
+          "ad": "Almanya, sonradan İtalya",
+          "haritadakiAdlar": ["Almanya", "İtalya"]
+        }
+      },
+      "sonuc": "Alman zaferi, 22 Haziran ateşkesi",
+      "neOldu": "Fransa, Alman sınırını Maginot Hattı denen kalelerle korumuş, en iyi birliklerini Belçika’ya göndermişti. Alman tankları ise geçilmesi zor sanılan Ardenler ormanından geldi ve 13 Mayıs’ta Sedan yakınında Meuse Irmağı’nı aştı.\n\nTanklar bir hafta içinde Manş Denizi’ne ulaştı, kuzeydeki müttefik orduları kuşatıldı. 26 Mayıs – 4 Haziran arasında Dunkerque’ten 338.226 asker gemilerle kurtarıldı ama ağır silahların neredeyse tümü geride kaldı.\n\nParis 14 Haziran’da çarpışmasız düştü. Müttefikler yaklaşık 73 bin ölü verdi, 1 milyon 756 bin asker esir düştü. Alman kaybı 27.074 ölü ve 111.034 yaralıydı.",
+      "nedenOnemli": "Altı haftada Avrupa’nın en güçlü sayılan ordularından biri yenildi. Fransa’nın kuzeyi ve batısı işgal edildi, güneyde Almanya ile iş birliği yapan Vichy yönetimi kuruldu. General de Gaulle Londra’dan direniş çağrısı yaptı.\n\nBirleşik Krallık Almanya’nın karşısında yalnız kaldı ve Britanya Muharebesi başladı. Fransa 1944’teki çıkarmalardan sonra kurtarıldı.",
+      "devletler": ["Fransa", "Almanya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of France”",
+          "not": "Savaşın akışı, kayıplar ve ateşkes",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_France",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Dunkirk evacuation”",
+          "not": "Kurtarılan asker sayısı ve bırakılan silahlar",
+          "adres": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "10–15 Mayıs",
+          "ad": "Ardenler ve Sedan",
+          "metin": "Almanlar Hollanda ve Belçika’ya girince müttefikler kuzeye yürüdü. Asıl darbe güneyden, Ardenler’den geldi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [6.3, 50],
+              "son": [4.95, 49.7],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [6.6, 51.7],
+              "son": [4.5, 51.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [3.2, 50.4],
+              "son": [4.5, 50.8],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Sedan",
+              "konum": [4.94, 49.7]
+            },
+            {
+              "ad": "Ardenler",
+              "konum": [5.6, 50.1]
+            }
+          ]
+        },
+        {
+          "tarih": "16 Mayıs – 4 Haziran",
+          "ad": "Denize ulaşma ve Dunkerque",
+          "metin": "Tanklar 20 Mayıs’ta Manş kıyısına vardı. Kuşatılan askerlerin büyük bölümü denizden İngiltere’ye taşındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [4.9, 49.7],
+              "son": [1.7, 50.15],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [2.4, 51.05],
+              "son": [1.4, 51.15],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dunkerque",
+              "konum": [2.38, 51.04]
+            },
+            {
+              "ad": "Amiens",
+              "konum": [2.3, 49.89]
+            }
+          ]
+        },
+        {
+          "tarih": "5–25 Haziran",
+          "ad": "Paris ve ateşkes",
+          "metin": "İkinci Alman saldırısı güneye indi. İtalya 10 Haziran’da savaşa girdi. Ateşkes 22 Haziran’da Compiègne’de imzalandı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [2.3, 49.9],
+              "son": [2.35, 48.95],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [4.5, 49.5],
+              "son": [4.9, 47.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [7.5, 44.6],
+              "son": [6.8, 44.4],
+              "kavis": 0
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Paris",
+              "konum": [2.35, 48.86]
+            },
+            {
+              "ad": "Compiègne",
+              "konum": [2.83, 49.42]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Birleşik Krallık-0",
+      "ad": "Britanya Muharebesi",
+      "tarih": "10 Temmuz – 31 Ekim 1940",
+      "yerAdi": "Güney İngiltere ve Manş Denizi",
+      "konum": [0.4, 51.1],
+      "taraflar": {
+        "a": {
+          "ad": "Birleşik Krallık ve müttefik pilotlar, Dowding",
+          "haritadakiAdlar": ["Birleşik Krallık"]
+        },
+        "b": {
+          "ad": "Almanya, Göring",
+          "haritadakiAdlar": ["Almanya"]
+        }
+      },
+      "sonuc": "Birleşik Krallık’ın zaferi, çıkarma ertelendi",
+      "neOldu": "Fransa düştükten sonra Hitler İngiltere’ye çıkarma hazırlığı emri verdi. Bunun için önce gökyüzüne egemen olmak gerekiyordu. Alman hava kuvvetleri önce Manş’taki gemileri, sonra havaalanlarını ve radarları vurdu.\n\nİngilizler radar istasyonlarını, gözcüleri ve telefon hatlarını tek bir merkeze bağlamıştı. Dowding düzeni denen bu ağ, az sayıdaki avcı uçağını doğru yere yollamayı sağladı. Eylülde Almanlar havaalanlarını bırakıp Londra’ya yöneldi.\n\nBu dönem için İngiliz tarafında 1.744, Alman ve İtalyan tarafında 1.977 uçak kaybı verilir. İki tarafın o günlerde açıkladığı sayılar gerçeğin çok üstündeydi.",
+      "nedenOnemli": "Tarihte bütünüyle uçaklarla yapılan ilk büyük savaştır. Almanya savaşta ilk kez hedefine ulaşamadı. Birleşik Krallık ayakta kaldığı için dört yıl sonra Normandiya’ya buradan çıkılabildi.\n\nHava saldırıları gece bombardımanı olarak sürdü. “Blitz” denen bu dönem 7 Eylül 1940’tan Mayıs 1941’e kadar devam etti ve 40 binden çok sivil öldü. Londra 57 günün 56’sında bombalandı.",
+      "devletler": ["Birleşik Krallık", "Almanya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Tarihler İngiliz resmî anlatısına göredir, Alman tarihçileri savaşı daha uzun bir dönem olarak ele alır.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Britain”",
+          "not": "Tarihler, hava savunma düzeni ve kayıplar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Britain Day”",
+          "not": "15 Eylül saldırısı, çıkarmanın ertelenmesi, abartılı sayılar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Britain_Day",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “The Blitz”",
+          "not": "Gece bombardımanı ve sivil kayıplar",
+          "adres": "https://en.wikipedia.org/wiki/The_Blitz",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Temmuz 1940",
+          "ad": "Manş üzerindeki savaş",
+          "metin": "Alman uçakları gemi konvoylarına ve limanlara saldırdı. İki taraf birbirinin gücünü ölçtü.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [1.6, 50.4],
+              "son": [0.8, 50.75],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [-1.5, 49.6],
+              "son": [-1.4, 50.5],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Manş Denizi",
+              "konum": [-0.3, 50.3]
+            }
+          ]
+        },
+        {
+          "tarih": "Ağustos – 6 Eylül",
+          "ad": "Havaalanları hedefte",
+          "metin": "Saldırı güneydeki havaalanlarına ve radarlara döndü. İngiliz pilotları gün içinde defalarca havalandı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [1.8, 50.7],
+              "son": [0.6, 51.2],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [0.2, 49.6],
+              "son": [-0.6, 50.8],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [0, 51.4],
+              "son": [0.8, 51],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Biggin Hill",
+              "konum": [0.03, 51.33]
+            }
+          ]
+        },
+        {
+          "tarih": "7 Eylül – Ekim",
+          "ad": "Londra",
+          "metin": "15 Eylül’de Londra’ya iki büyük gündüz saldırısı püskürtüldü. Hitler 17 Eylül’de çıkarmayı belirsiz bir tarihe erteledi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [2.3, 50.6],
+              "son": [0.1, 51.4],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [-0.3, 51.9],
+              "son": [0.1, 51.6],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Londra",
+              "konum": [-0.12, 51.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Japonya-1",
+      "ad": "Midway Deniz Savaşı",
+      "tarih": "4–7 Haziran 1942",
+      "yerAdi": "Midway Adası, Büyük Okyanus",
+      "konum": [-177.4, 28.9],
+      "taraflar": {
+        "a": {
+          "ad": "ABD, Amiral Nimitz",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri"]
+        },
+        "b": {
+          "ad": "Japonya, Amiral Yamamoto",
+          "haritadakiAdlar": ["Japonya"]
+        }
+      },
+      "sonuc": "Amerikan zaferi",
+      "neOldu": "Pearl Harbor baskınından altı ay sonra Japonya, Midway Adası’na saldırarak kalan Amerikan uçak gemilerini tuzağa çekmek istedi. Amerikalılar ise Japon donanma şifresinin bir bölümünü çözmüştü. Saldırının yerini ve yaklaşık gününü önceden biliyorlardı.\n\n4 Haziran sabahı Japon uçakları adayı bombaladı. Gemilerin güverteleri yakıt ve bombayla doluyken Amerikan pike bombardıman uçakları geldi. Kaga, Akagi ve Soryu dakikalar içinde alev aldı, dördüncü gemi Hiryu aynı gün vuruldu.\n\nJaponya dört uçak gemisi, bir ağır kruvazör ve 3.057 kişi yitirdi. ABD bir uçak gemisi, bir muhrip ve yaklaşık 307 kişi kaybetti.",
+      "nedenOnemli": "Pasifik savaşının dönüm noktalarından biri sayılır. Japonya bir daha böyle geniş bir deniz saldırısı yapamadı, savaşta öncelik ABD’ye geçti.\n\nSavaşan gemilerin birbirini hiç görmediği bu çarpışma, denizde üstünlüğün zırhlılardan uçak gemilerine geçtiğini gösterdi.",
+      "devletler": ["Japonya", "Amerika Birleşik Devletleri"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Midway”",
+          "not": "Şifre çözme, saldırının akışı, batan gemiler ve kayıplar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "4 Haziran, sabah",
+          "ad": "Midway’e hava saldırısı",
+          "metin": "108 Japon uçağı adadaki üssü vurdu. Amerikan uçaklarının ilk saldırıları ağır kayıpla sonuçsuz kaldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-179.6, 30.4],
+              "son": [-177.6, 28.4],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Midway",
+              "konum": [-177.37, 28.2]
+            }
+          ]
+        },
+        {
+          "tarih": "4 Haziran, öğleye doğru",
+          "ad": "Üç uçak gemisi yanıyor",
+          "metin": "Pike bombardıman uçakları üç Japon uçak gemisini yakaladı. Savaşın kaderi birkaç dakikada değişti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-176.2, 31.2],
+              "son": [-178.9, 30.5],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Japon uçak gemileri",
+              "konum": [-179, 30.4]
+            }
+          ]
+        },
+        {
+          "tarih": "4–7 Haziran",
+          "ad": "Karşılıklı son darbeler",
+          "metin": "Hiryu’nun uçakları Yorktown’ı ağır hasara uğrattı, Hiryu da vuruldu. Yorktown bir denizaltının torpilleriyle 7 Haziran’da battı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-179, 30.8],
+              "son": [-176.7, 30.7],
+              "kavis": -0.2
+            },
+            {
+              "taraf": "a",
+              "bas": [-176.3, 30.9],
+              "son": [-178.8, 31.3],
+              "kavis": -0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yorktown",
+              "konum": [-176.5, 30.6]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Birleşik Krallık-1",
+      "ad": "İkinci El Alameyn Savaşı",
+      "tarih": "23 Ekim – 11 Kasım 1942",
+      "yerAdi": "El Alameyn, Mısır’ın kuzey kıyısı",
+      "konum": [28.95, 30.83],
+      "taraflar": {
+        "a": {
+          "ad": "Britanya Sekizinci Ordusu, Montgomery",
+          "haritadakiAdlar": ["Birleşik Krallık", "Avustralya", "Yeni Zelanda", "Hindistan", "Güney Afrika"]
+        },
+        "b": {
+          "ad": "Almanya ve İtalya, Rommel",
+          "haritadakiAdlar": ["Almanya", "İtalya"]
+        }
+      },
+      "sonuc": "Müttefik zaferi",
+      "neOldu": "Rommel’in Alman ve İtalyan birlikleri 1942 yazında İskenderiye’ye yaklaşık yüz kilometre kala, El Alameyn’de durdurulmuştu. Montgomery saldırmadan önce aylarca asker, tank ve yakıt biriktirdi. Karşısındakilerin yakıtı ise azalıyordu.\n\nSaldırı 23 Ekim gecesi yaklaşık bin topun ateşiyle başladı. Mayın tarlaları arasında on iki gün süren yıpratma savaşından sonra 4 Kasım’da Rommel çekilme emri verdi.\n\nMüttefikler 13.560 ölü, yaralı ve kayıp verdi. Karşı taraf için tahminler 41.800 ile 73 bin arasında değişir, bunların yaklaşık 30 bini esirdir.",
+      "nedenOnemli": "Süveyş Kanalı ve Orta Doğu petrolü üzerindeki tehdit kalktı. Churchill bu zafer için “Bu son değil. Sonun başlangıcı bile değil. Ama belki başlangıcın sonu” dedi.\n\nBirkaç gün sonra Amerikan ve İngiliz birlikleri Fas ve Cezayir’e çıktı. Mısır ise savaşmayan bir ülke olduğu hâlde topraklarında iki yabancı ordunun çarpışmasını yaşadı. Çölde kalan mayınlar sonraki on yıllarda da can aldı.",
+      "devletler": ["Birleşik Krallık", "Mısır", "Almanya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Second Battle of El Alamein”",
+          "not": "Tarihler, asker ve tank sayıları, kayıplar",
+          "adres": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "23–25 Ekim",
+          "ad": "Mayın tarlalarında yol açma",
+          "metin": "Piyade gece mayın tarlalarına girdi, mühendisler tanklar için geçit açtı. İlerleyiş beklenenden yavaş oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [29.35, 30.85],
+              "son": [28.9, 30.85],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [29.3, 30.6],
+              "son": [28.85, 30.6],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "El Alameyn",
+              "konum": [28.95, 30.83]
+            }
+          ]
+        },
+        {
+          "tarih": "26 Ekim – 1 Kasım",
+          "ad": "Yıpratma savaşı",
+          "metin": "Rommel’in karşı saldırıları sonuç vermedi. Batan tankerler yüzünden yakıtı tükeniyordu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [28.384, 30.822],
+              "son": [28.83, 30.88],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [29.296, 30.911],
+              "son": [28.85, 30.97],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Böbrek Sırtı",
+              "konum": [28.8, 30.87]
+            }
+          ]
+        },
+        {
+          "tarih": "2–11 Kasım",
+          "ad": "Yarma ve çekilme",
+          "metin": "Son saldırı 2 Kasım’da başladı. 4 Kasım’da cephe çöktü, Rommel’in ordusu Libya’ya doğru çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [28.85, 30.9],
+              "son": [27.5, 31.2],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [28.4, 30.85],
+              "son": [25.3, 31.4],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Marsa Matruh",
+              "konum": [27.24, 31.35]
+            },
+            {
+              "ad": "Halfaya Geçidi",
+              "konum": [25.18, 31.5]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Rusya-1",
+      "ad": "Kursk Savaşı",
+      "tarih": "5 Temmuz – 23 Ağustos 1943",
+      "yerAdi": "Kursk, Orel ve Belgorod çevresi",
+      "konum": [36.2, 51.7],
+      "taraflar": {
+        "a": {
+          "ad": "Sovyetler Birliği",
+          "haritadakiAdlar": ["Rusya", "Ukrayna"]
+        },
+        "b": {
+          "ad": "Almanya",
+          "haritadakiAdlar": ["Almanya"]
+        }
+      },
+      "sonuc": "Sovyet zaferi",
+      "neOldu": "Stalingrad’dan sonra cephede, Kursk çevresinde batıya doğru büyük bir çıkıntı oluşmuştu. Hitler bu çıkıntıyı kuzeyden ve güneyden keserek üstünlüğü geri almak istedi. Sovyetler planı önceden öğrendi, bölgeyi kat kat siper, mayın ve topla doldurdu.\n\nAlman saldırısı 5 Temmuz’da başladı. Kuzeyde birkaç günde durdu, güneyde Prohorovka’ya kadar ilerledi. Müttefikler Sicilya’ya çıkınca Hitler 13 Temmuz’da harekâtı bitirme kararı verdi. Kızıl Ordu iki büyük karşı saldırıyla Orel, Belgorod ve Harkov’u aldı.\n\nSavaşın bütünü için Sovyet kaybı yaklaşık 863 bin kişidir, bunun 254 bini ölü ve kayıptır. Alman kaybı için tahminler 165 bin ile 500 bin arasında değişir.",
+      "nedenOnemli": "Almanya doğuda bir daha büyük bir saldırı yapamadı. Sovyetler ilk kez bir yaz saldırısını başarıyla yürüttü ve savaşın sonuna kadar öncelik onlarda kaldı.\n\nProhorovka uzun süre tarihin en büyük tank savaşı ve kesin Sovyet zaferi diye anlatıldı. Bugünkü araştırmalar Sovyetlerin orada çok daha fazla tank yitirdiğini, ama Alman ilerleyişini durdurduğunu gösteriyor.",
+      "devletler": ["Rusya", "Almanya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Kursk”",
+          "not": "Harekâtın tarihleri, asker sayıları ve kayıp tahminleri",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Prokhorovka”",
+          "not": "12 Temmuz tank savaşı ve yeni araştırmalar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Prokhorovka",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "5–11 Temmuz",
+          "ad": "İki yönden saldırı",
+          "metin": "Alman orduları çıkıntıyı kuzeyden ve güneyden sıkıştırdı. Kuzeyde ilerleyiş Ponıri ve Olhovatka’da durdu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [36.1, 52.7],
+              "son": [36.2, 52.35],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [36.3, 50.6],
+              "son": [36.5, 50.98],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Ponıri",
+              "konum": [36.3, 52.31]
+            },
+            {
+              "ad": "Kursk",
+              "konum": [36.19, 51.73]
+            }
+          ]
+        },
+        {
+          "tarih": "12 Temmuz",
+          "ad": "Prohorovka",
+          "metin": "Yaklaşık 616 Sovyet ve 294 Alman tankı ve saldırı topu aynı kesimde karşılaştı. Sovyet kaybı ağırdı ama Almanlar kasabayı alamadı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [37.2, 51.15],
+              "son": [36.8, 51.05],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [36.45, 50.95],
+              "son": [36.68, 51.02],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Prohorovka",
+              "konum": [36.73, 51.04]
+            }
+          ]
+        },
+        {
+          "tarih": "12 Temmuz – 23 Ağustos",
+          "ad": "Karşı saldırılar",
+          "metin": "Kızıl Ordu önce kuzeyde Orel’e, 3 Ağustos’ta da güneyde Belgorod ve Harkov’a yürüdü. Harkov 23 Ağustos’ta alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [37.2, 53.3],
+              "son": [36.2, 53],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [36.4, 51.1],
+              "son": [36.5, 50.65],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [36.4, 50.5],
+              "son": [36.25, 50.05],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Orel",
+              "konum": [36.06, 52.97]
+            },
+            {
+              "ad": "Belgorod",
+              "konum": [36.58, 50.6]
+            },
+            {
+              "ad": "Harkov",
+              "konum": [36.23, 49.99]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|İtalya-2",
+      "ad": "Monte Cassino Savaşı",
+      "tarih": "17 Ocak – 18 Mayıs 1944",
+      "yerAdi": "Cassino, Roma’nın güneydoğusu",
+      "konum": [13.81, 41.49],
+      "taraflar": {
+        "a": {
+          "ad": "Müttefikler",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri", "Birleşik Krallık", "Polonya", "Fransa", "Hindistan", "Yeni Zelanda", "Kanada"]
+        },
+        "b": {
+          "ad": "Almanya, Kesselring",
+          "haritadakiAdlar": ["Almanya"]
+        }
+      },
+      "sonuc": "Müttefik zaferi, Roma’nın yolu açıldı",
+      "neOldu": "İtalya 1943’te müttefiklerle ateşkes yapınca Almanya ülkeyi işgal etti. Yarımada boyunca kurulan savunma hatlarının en güçlüsü, Cassino’daki manastır tepesine dayanan Gustav Hattı’ydı.\n\nMüttefikler dört ayda dört kez saldırdı. 15 Şubat’ta, içinde Alman askeri olduğu düşünülen altıncı yüzyıldan kalma Benedikten manastırını bombaladılar. Manastırda ölenler, oraya sığınmış yaklaşık 230 İtalyan sivildi. Almanlar yıkıntılara bombardımandan sonra yerleşti.\n\nPolonyalı askerler 18 Mayıs sabahı tepeye bayraklarını çekti. Kayıp sayıları kaynaklara göre çok değişir. Yaygın bir tahmin müttefikler için 55 bin, Almanlar için en az 20 bin ölü ve yaralıdır.",
+      "nedenOnemli": "Roma 4 Haziran 1944’te alındı. Normandiya Çıkarması iki gün sonra başladığı için dünyanın gözü hemen oraya döndü.\n\nManastırın bombalanması bugün de savaşta kültür mirasının korunması tartışılırken anlatılan bir örnektir. Amerikan ordusu 1969’da binada o sırada Alman askeri bulunmadığını kabul etti. Manastır savaştan sonra yeniden yapıldı. Cassino kasabasında 2.026 kişi öldü.",
+      "devletler": ["İtalya", "Almanya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Kayıp sayıları, sayılan döneme ve bölgeye göre kaynaklarda farklıdır. Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Monte Cassino”",
+          "not": "Dört saldırı, manastırın bombalanması, kayıp tahminleri",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "17 Ocak – 11 Şubat",
+          "ad": "İlk saldırı",
+          "metin": "Amerikan birlikleri Gari Irmağı’nı geçmeye çalışırken ağır kayıp verdi. Aynı günlerde Anzio’ya da çıkarma yapıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [14.291, 41.362],
+              "son": [13.85, 41.45],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [13.3, 41.1],
+              "son": [12.65, 41.44],
+              "kavis": 0.2
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cassino",
+              "konum": [13.83, 41.49]
+            },
+            {
+              "ad": "Anzio",
+              "konum": [12.63, 41.45]
+            }
+          ]
+        },
+        {
+          "tarih": "15 Şubat – 23 Mart",
+          "ad": "Manastırın bombalanması",
+          "metin": "Manastır, ardından kasaba havadan yıkıldı. Hint, Gurka ve Yeni Zelanda birliklerinin saldırıları tepeyi alamadı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [14.267, 41.609],
+              "son": [13.83, 41.5],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Manastır Tepesi",
+              "konum": [13.814, 41.49]
+            }
+          ]
+        },
+        {
+          "tarih": "11–18 Mayıs",
+          "ad": "Hattın yarılması",
+          "metin": "Bütün cephede birden saldırıya geçildi. Fransız birlikleri dağlardan, Polonyalılar manastır tepesinden ilerledi. Almanlar çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [14.052, 41.199],
+              "son": [13.65, 41.4],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [14.18, 41.77],
+              "son": [13.82, 41.5],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [13.833, 41.476],
+              "son": [13.4, 41.6],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Manastır Tepesi",
+              "konum": [13.814, 41.49]
+            }
+          ]
+        },
+        {
+          "tarih": "23 Mayıs – 4 Haziran",
+          "ad": "Roma’ya",
+          "metin": "Anzio’daki birlikler de çemberi kırdı. Komutan Clark’ın çekilen orduyu kesmek yerine Roma’ya dönmesi bugün de eleştirilir.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [12.723, 41.459],
+              "son": [12.5, 41.85],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [13.6, 41.5],
+              "son": [12.8, 41.75],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Roma",
+              "konum": [12.5, 41.9]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Japonya-2",
+      "ad": "Okinawa Savaşı",
+      "tarih": "1 Nisan – 22 Haziran 1945",
+      "yerAdi": "Okinawa Adası",
+      "konum": [127.8, 26.35],
+      "taraflar": {
+        "a": {
+          "ad": "ABD ve müttefikleri",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri", "Birleşik Krallık"]
+        },
+        "b": {
+          "ad": "Japonya, General Ushijima",
+          "haritadakiAdlar": ["Japonya"]
+        }
+      },
+      "sonuc": "Amerikan zaferi, ada işgal edildi",
+      "neOldu": "Okinawa, Japonya’nın ana adalarına yapılacak bir çıkarma için üs olacaktı. Japon komutanlığı kıyıda savaşmak yerine adanın güneyindeki tepelere, mağaralara ve Şuri Kalesi çevresine çekildi.\n\nKarada siper savaşı sürerken yüzlerce uçak intihar saldırısıyla gemilere daldı. Dünyanın en büyük savaş gemisi Yamato, dönüş umudu olmayan bir göreve gönderildi ve adaya ulaşamadan batırıldı.\n\nABD 12 binden çok ölü ve kayıp verdi. Japon ordusunun ölü sayısı yaklaşık 94 bin olarak verilir, bunun içinde askere alınan Okinawalılar da vardır.",
+      "nedenOnemli": "En ağır bedeli ada halkı ödedi. Okinawa ilinin kayıtlarına göre yaklaşık 149 bin Okinawalı savaşta öldü ya da kayboldu. Bazı aileler ordunun baskısıyla topluca canına kıydı. Bu baskının ders kitaplarında nasıl anlatılacağı Japonya’da 2007’de büyük protestolara yol açtı.\n\nSavaşın kanlı geçmesinin atom bombası kararını ne kadar etkilediği tarihçiler arasında tartışılır. Ada 1972’ye kadar ABD yönetiminde kaldı, Amerikan üsleri bugün de orada.",
+      "devletler": ["Japonya", "Amerika Birleşik Devletleri"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Okinawa”",
+          "not": "Çıkarma, Şuri hattı, kayıplar, sivil ölümler ve ders kitabı tartışması",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "26 Mart – 7 Nisan",
+          "ad": "Çıkarma",
+          "metin": "Önce Kerama adaları alındı. 1 Nisan’daki asıl çıkarma neredeyse direnişsiz geçti, iki havaalanı aynı gün ele geçti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [127.27, 26.349],
+              "son": [127.72, 26.36],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [126.966, 25.879],
+              "son": [127.3, 26.18],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Hagushi kıyısı",
+              "konum": [127.73, 26.36]
+            },
+            {
+              "ad": "Kerama adaları",
+              "konum": [127.32, 26.19]
+            }
+          ]
+        },
+        {
+          "tarih": "6–7 Nisan",
+          "ad": "İntihar uçakları ve Yamato",
+          "metin": "Kyuşu’dan kalkan yaklaşık 400 uçak gemilere saldırdı. Yamato ve beş savaş gemisi 7 Nisan’da batırıldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [130.8, 31.4],
+              "son": [128.1, 27],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [131.5, 32.6],
+              "son": [128.3, 30.8],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yamato’nun battığı yer",
+              "konum": [128.1, 30.4]
+            }
+          ]
+        },
+        {
+          "tarih": "Nisan – 29 Mayıs",
+          "ad": "Şuri hattı",
+          "metin": "Haftalarca tepe tepe savaşıldı, yağmur alanı çamura çevirdi. Şuri Kalesi 29 Mayıs’ta alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [127.913, 26.641],
+              "son": [127.73, 26.23],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Şuri Kalesi",
+              "konum": [127.72, 26.217]
+            },
+            {
+              "ad": "Naha",
+              "konum": [127.68, 26.21]
+            }
+          ]
+        },
+        {
+          "tarih": "Haziran",
+          "ad": "Güneydeki son direniş",
+          "metin": "Askerler ve siviller adanın güney ucuna sıkıştı. İki tarafın komutanı da savaşın son günlerinde öldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [127.76, 26.557],
+              "son": [127.71, 26.11],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mabuni",
+              "konum": [127.72, 26.095]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Almanya-1",
+      "ad": "Berlin Savaşı",
+      "tarih": "16 Nisan – 2 Mayıs 1945",
+      "yerAdi": "Berlin ve Oder Irmağı",
+      "konum": [13.6, 52.5],
+      "taraflar": {
+        "a": {
+          "ad": "Sovyetler Birliği ve Polonya birlikleri",
+          "haritadakiAdlar": ["Rusya", "Polonya"]
+        },
+        "b": {
+          "ad": "Almanya",
+          "haritadakiAdlar": ["Almanya"]
+        }
+      },
+      "sonuc": "Sovyet zaferi, Berlin teslim oldu",
+      "neOldu": "1945 baharında batıdan Amerikalılar ve İngilizler, doğudan Sovyetler Almanya’nın içlerine girmişti. Kızıl Ordu yaklaşık 2,5 milyon asker ve 6.250 tankla Berlin’e son saldırıya geçti. Şehri tükenmiş birlikler, yaşlılar ve çocuk yaştaki gençler savunuyordu.\n\nSeelow tepelerindeki savunma dört günde aşıldı, şehir 25 Nisan’da kuşatıldı. Hitler 30 Nisan’da sığınağında canına kıydı. Şehrin komutanı 2 Mayıs’ta teslim oldu.\n\nSovyet arşivlerine göre 81.116 asker öldü ya da kayboldu, 280 bin kişi yaralandı. Alman askerî ölüleri için 92 ile 100 bin, bütün harekâttaki sivil ölümler için yaklaşık 125 bin tahmini verilir.",
+      "nedenOnemli": "Avrupa’da savaş birkaç gün içinde bitti. Almanya dört işgal bölgesine, Berlin de dört kesime ayrıldı. Bu bölünme Soğuk Savaş’ın ve 1961’de yapılan Berlin Duvarı’nın zeminini hazırladı.\n\nŞehrin alınması sırasında ve sonrasında çok sayıda kadın tecavüze uğradı. Sık verilen tahmin 100 bindir. Rus tarihçilerin bir bölümü bu olayların yaygınlığına itiraz eder.",
+      "devletler": ["Almanya", "Rusya"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir, o günün sınırlarını değil.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Berlin”",
+          "not": "Tarihler, asker sayıları, asker ve sivil kayıpları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "16–19 Nisan",
+          "ad": "Seelow Tepeleri",
+          "metin": "Sovyet orduları Oder Irmağı’ndan saldırdı. Berlin yolundaki son güçlü savunma dört günde kırıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [14.65, 52.55],
+              "son": [14.35, 52.53],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [14.7, 51.6],
+              "son": [14, 51.8],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Seelow",
+              "konum": [14.38, 52.53]
+            }
+          ]
+        },
+        {
+          "tarih": "20–25 Nisan",
+          "ad": "Şehrin kuşatılması",
+          "metin": "Toplar 20 Nisan’da Berlin’e ulaştı. İki Sovyet cephesi kuzeyden ve güneyden dolaşarak şehri sardı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [14.2, 52.65],
+              "son": [13.1, 52.6],
+              "kavis": 0.25
+            },
+            {
+              "taraf": "a",
+              "bas": [13.9, 51.9],
+              "son": [13.05, 52.35],
+              "kavis": -0.25
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Potsdam",
+              "konum": [13.06, 52.4]
+            }
+          ]
+        },
+        {
+          "tarih": "26 Nisan – 2 Mayıs",
+          "ad": "Sokak savaşı ve teslim",
+          "metin": "Sokak sokak süren çarpışmalar hükûmet binalarına ulaştı. Reichstag 30 Nisan’da basıldı, 2 Mayıs’ta şehir teslim oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [13.4, 52.44],
+              "son": [13.38, 52.51],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [13.33, 52.56],
+              "son": [13.37, 52.52],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Reichstag",
+              "konum": [13.376, 52.519]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Hindistan-0",
+      "ad": "Birinci Keşmir Savaşı",
+      "tarih": "Ekim 1947 – 1 Ocak 1949",
+      "yerAdi": "Keşmir",
+      "konum": [74.6, 34],
+      "taraflar": {
+        "a": {
+          "ad": "Hindistan ve Cammu-Keşmir devlet kuvvetleri",
+          "haritadakiAdlar": ["Hindistan"]
+        },
+        "b": {
+          "ad": "Pakistan, Peştun aşiret milisleri ve Azad Keşmir güçleri",
+          "haritadakiAdlar": ["Pakistan"]
+        }
+      },
+      "sonuc": "Birleşmiş Milletler aracılığıyla ateşkes, Keşmir bölündü",
+      "neOldu": "Britanya Hindistanı 1947’de Hindistan ve Pakistan olarak ikiye ayrıldı. Halkının çoğu Müslüman, hükümdarı Hindu olan Cammu-Keşmir hangi ülkeye katılacağına karar vermemişti. Punç’ta ayaklanma çıktı, 22 Ekim’de Pakistan tarafından gelen aşiret milisleri bölgeye girdi.\n\nMihrace 26 Ekim’de Hindistan’a katılma belgesini imzaladı ve yardım istedi. Uçakla Srinagar’a indirilen Hint askerleri şehri tuttu, sonra Baramulla ve Uri’yi geri aldı. 1948’de Pakistan ordusu da savaşa girdi.\n\nHint ordusu 1.103 ile 1.500 arası ölü verdi. Pakistan tarafı için yaklaşık 6 bin ölü tahmini verilir.",
+      "nedenOnemli": "Ateşkesle eski devletin yaklaşık üçte ikisi Hindistan’da, üçte biri Pakistan’da kaldı. Halkın geleceğini belirlemesi için öngörülen oylama hiç yapılmadı.\n\nHindistan katılımın hukuka uygun olduğunu, Pakistan ise belgenin hile ve şiddetle alındığını ve son sözün halka ait olduğunu savunur. İki ülke sonraki savaşlarını da büyük ölçüde bu soru yüzünden yaptı.",
+      "devletler": ["Hindistan", "Pakistan"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Keşmir’in durumu bugün de anlaşmazlık konusudur. Harita fiilî sınırları gösterir.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Indo-Pakistani war of 1947–1948”",
+          "not": "Tarihler, iki tarafın görüşü, kayıplar ve ateşkes",
+          "adres": "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1947%E2%80%931948",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "22–26 Ekim 1947",
+          "ad": "Milislerin ilerleyişi",
+          "metin": "Milisler Baramulla’ya ulaştı ama yağma yüzünden oyalandı. Bu gecikme Srinagar’ı kurtaran nedenlerden biri sayılır.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [73.5, 34.35],
+              "son": [74.3, 34.2],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Muzafferabad",
+              "konum": [73.47, 34.37]
+            },
+            {
+              "ad": "Baramulla",
+              "konum": [74.34, 34.2]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim sonu – Kasım 1947",
+          "ad": "Hava köprüsü",
+          "metin": "Hint askerleri Srinagar’a uçakla taşındı. Milisler vadiden çıkarıldı, Uri geri alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [76.5, 31.5],
+              "son": [74.85, 33.95],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [74.7, 34.1],
+              "son": [74.1, 34.08],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Srinagar",
+              "konum": [74.8, 34.08]
+            },
+            {
+              "ad": "Uri",
+              "konum": [74.03, 34.08]
+            }
+          ]
+        },
+        {
+          "tarih": "1948",
+          "ad": "Dağlarda savaş",
+          "metin": "Skardu ağustosta Pakistan tarafına geçti. Hint birlikleri Zoji Geçidi’ni aşıp Kargil’e ulaştı, bir yıldan uzun süre kuşatılan Punç’u kurtardı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [75.1, 34.25],
+              "son": [76, 34.5],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [74.6, 35.6],
+              "son": [75.5, 35.35],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [74.4, 33.3],
+              "son": [74.12, 33.72],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Zoji Geçidi",
+              "konum": [75.47, 34.28]
+            },
+            {
+              "ad": "Kargil",
+              "konum": [76.13, 34.56]
+            },
+            {
+              "ad": "Punç",
+              "konum": [74.09, 33.77]
+            },
+            {
+              "ad": "Skardu",
+              "konum": [75.63, 35.3]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Çin-0",
+      "ad": "Huaihai Seferi",
+      "tarih": "6 Kasım 1948 – 10 Ocak 1949",
+      "yerAdi": "Şuzhou çevresi",
+      "konum": [117.2, 33.9],
+      "taraflar": {
+        "a": {
+          "ad": "Komünist Halk Kurtuluş Ordusu",
+          "haritadakiAdlar": ["Çin"]
+        },
+        "b": {
+          "ad": "Milliyetçi hükûmet ordusu (Kuomintang)",
+          "haritadakiAdlar": ["Tayvan"]
+        }
+      },
+      "sonuc": "Komünistlerin kesin zaferi",
+      "neOldu": "Japonya’ya karşı savaş 1945’te bitince Çin’de komünistlerle Çan Kay Şek’in milliyetçi hükûmeti arasındaki iç savaş yeniden alevlendi. 1948 sonunda milliyetçiler Yangtze’nin kuzeyini korumak için Şuzhou çevresine yaklaşık 800 bin asker topladı.\n\nKomünistler bu orduyu parça parça kuşattı. Bir milliyetçi birliğin büyük bölümü savaşın başında taraf değiştirdi. Köylüler milisle ve ikmalle savaşa katıldı. Altmış beş günde üç büyük ordu yok edildi.\n\nMilliyetçilerin kaybı yaklaşık 555 bindir, bunun 327 bini esir düştü ya da taraf değiştirdi. Komünistlerin kaybı için 134 bin sayısı verilir.",
+      "nedenOnemli": "Çan Kay Şek 21 Ocak 1949’da başkanlıktan çekildi. Komünist ordu nisanda Yangtze’yi geçti, 23 Nisan’da başkent Nankin’e, 27 Mayıs’ta Şanghay’a girdi.\n\nÇin Halk Cumhuriyeti 1 Ekim 1949’da Pekin’de ilan edildi, milliyetçi hükûmet Tayvan’a geçti. Bugünkü Çin ile Tayvan arasındaki anlaşmazlık bu iç savaştan kaldı.",
+      "devletler": ["Çin"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Haritada milliyetçi hükûmetin sonradan geçtiği Tayvan işaretlenir. Savaş sırasında bu hükûmet Çin’in büyük bölümünü yönetiyordu.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Huaihai campaign”",
+          "not": "Seferin evreleri, asker sayıları ve kayıplar",
+          "adres": "https://en.wikipedia.org/wiki/Huaihai_campaign",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Yangtze River Crossing campaign”",
+          "not": "Yangtze’nin geçilmesi, Nankin ve Şanghay",
+          "adres": "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "6–22 Kasım 1948",
+          "ad": "İlk çember",
+          "metin": "Doğudaki milliyetçi ordu Nianzhuang’da kuşatılıp yok edildi. Suxian alınınca Şuzhou’nun güneyle bağlantısı koptu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [118.6, 34.9],
+              "son": [117.9, 34.4],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [116.2, 33.6],
+              "son": [116.95, 33.65],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [117.3, 34.25],
+              "son": [117.7, 34.3],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Nianzhuang",
+              "konum": [117.75, 34.3]
+            },
+            {
+              "ad": "Suxian",
+              "konum": [116.97, 33.64]
+            },
+            {
+              "ad": "Şuzhou",
+              "konum": [117.19, 34.26]
+            }
+          ]
+        },
+        {
+          "tarih": "23 Kasım – 15 Aralık",
+          "ad": "İkinci çember",
+          "metin": "Güneyden yardıma gelen ordu Shuangduiji’de sarıldı. Şuzhou’daki birlikler şehri bırakıp batıya çekilirken kuşatıldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [115.5, 33],
+              "son": [116.8, 33.4],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [117, 33.7],
+              "son": [116.9, 33.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [117.1, 34.2],
+              "son": [116.4, 33.95],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Shuangduiji",
+              "konum": [116.9, 33.42]
+            }
+          ]
+        },
+        {
+          "tarih": "6–10 Ocak 1949",
+          "ad": "Son darbe",
+          "metin": "Karda aç kalan iki ordu dört günde çözüldü. Komutan Du Yuming esir düştü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [116.9, 34],
+              "son": [116.4, 33.95],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [115.8, 33.8],
+              "son": [116.25, 33.93],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Chenguanzhuang",
+              "konum": [116.33, 33.95]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Çin-1",
+      "ad": "Kore Savaşı",
+      "tarih": "25 Haziran 1950 – 27 Temmuz 1953",
+      "yerAdi": "Kore Yarımadası",
+      "konum": [127.2, 38.2],
+      "taraflar": {
+        "a": {
+          "ad": "Kuzey Kore ve Çin, Sovyet desteğiyle",
+          "haritadakiAdlar": ["Kuzey Kore", "Çin"]
+        },
+        "b": {
+          "ad": "Güney Kore ve Birleşmiş Milletler gücü",
+          "haritadakiAdlar": ["Güney Kore", "Amerika Birleşik Devletleri", "Birleşik Krallık", "Türkiye"]
+        }
+      },
+      "sonuc": "Ateşkes, yarımada bölünmüş kaldı",
+      "neOldu": "Kore 1945’te Japon yönetiminden çıkınca 38. enlemden ikiye ayrılmıştı. Kuzey ordusu 25 Haziran 1950’de güneye girdi ve üç günde Seul’ü aldı. Birleşmiş Milletler kararıyla çoğu Amerikalı bir güç Güney’e yardıma geldi. Türkiye de Ekim 1950’de ulaşan yaklaşık 5 bin kişilik bir tugay gönderdi.\n\n15 Eylül’deki İnçon çıkarmasıyla durum tersine döndü, Birleşmiş Milletler birlikleri Çin sınırına yaklaştı. Çin 19 Ekim’den başlayarak “gönüllü” adıyla yüz binlerce askerini Yalu’dan geçirdi ve onları güneye itti. Seul bir yıl içinde dört kez el değiştirdi.\n\n1951 ortasında cephe bugünkü sınıra yakın bir çizgide dondu, görüşmeler iki yıl sürdü. Yaklaşık bir milyon asker, 1,5 ile 3 milyon arası sivil öldüğü tahmin edilir. Çin için 183 ile 198 bin ölü verilir. Kunuri’de ağır kayıp veren Türk Tugayı savaş boyunca 721 ölü verdi.",
+      "nedenOnemli": "Barış antlaşması hiç imzalanmadı. İki Kore arasındaki askersiz bölge bugün de dünyanın en sıkı korunan sınırlarından biri.\n\nYeni kurulan Çin Halk Cumhuriyeti ABD ile doğrudan çarpıştı ve Asya’da ağırlığını gösterdi. Bunun bedeli ağır oldu, Çin ile Batı yıllarca birbirinden koptu. Türkiye bu savaştan sonra 1952’de NATO’ya girdi.",
+      "devletler": ["Çin", "Amerika Birleşik Devletleri", "Kuzey Kore", "Güney Kore", "Türkiye"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Korean War”",
+          "not": "Tarihler, Çin’in girişi, kayıp aralıkları ve ateşkes",
+          "adres": "https://en.wikipedia.org/wiki/Korean_War",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Turkish Brigade”",
+          "not": "Türk Tugayı’nın savaşa katılması ve kayıpları",
+          "adres": "https://en.wikipedia.org/wiki/Turkish_Brigade",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Haziran – Eylül 1950",
+          "ad": "Kuzey’in ilerleyişi",
+          "metin": "Kuzey ordusu yarımadanın güneydoğu ucundaki Pusan çevresi dışında her yeri aldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [126.8, 38.1],
+              "son": [127, 37.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [127.1, 37.3],
+              "son": [128.4, 35.9],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Seul",
+              "konum": [126.98, 37.57]
+            },
+            {
+              "ad": "Pusan",
+              "konum": [129.07, 35.18]
+            }
+          ]
+        },
+        {
+          "tarih": "Eylül – Ekim 1950",
+          "ad": "İnçon ve kuzeye yürüyüş",
+          "metin": "İnçon’a yapılan çıkarma Kuzey ordusunun arkasını kesti. Pyongyang 19 Ekim’de alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [125.6, 37],
+              "son": [126.6, 37.45],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [127, 37.7],
+              "son": [125.8, 39],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [128.9, 35.4],
+              "son": [127.3, 36.8],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "İnçon",
+              "konum": [126.63, 37.46]
+            },
+            {
+              "ad": "Pyongyang",
+              "konum": [125.75, 39.03]
+            }
+          ]
+        },
+        {
+          "tarih": "Ekim 1950 – Ocak 1951",
+          "ad": "Çin savaşa giriyor",
+          "metin": "Çin birlikleri geceleri yürüyüp dağlarda gizlendi, sonra saldırdı. Chosin Gölü’nde dondurucu soğukta savaşıldı. Seul 4 Ocak’ta yeniden düştü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [124.4, 40.2],
+              "son": [126, 39.3],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [126.3, 41.2],
+              "son": [127.2, 40.4],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [126.2, 38.8],
+              "son": [126.9, 37.7],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yalu Irmağı",
+              "konum": [124.6, 40.3]
+            },
+            {
+              "ad": "Chosin Gölü",
+              "konum": [127.2, 40.48]
+            }
+          ]
+        },
+        {
+          "tarih": "1951 – 27 Temmuz 1953",
+          "ad": "Donan cephe",
+          "metin": "Seul martta geri alındı. İki yıl boyunca aynı tepeler için savaşıldı, ateşkes 27 Temmuz 1953’te imzalandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [127, 38.5],
+              "son": [127.05, 38.15],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [127.4, 37.7],
+              "son": [127.4, 38.1],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Panmunjom",
+              "konum": [126.68, 37.96]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Fransa-1",
+      "ad": "Dien Bien Phu Savaşı",
+      "tarih": "13 Mart – 7 Mayıs 1954",
+      "yerAdi": "Dien Bien Phu, Vietnam’ın kuzeybatısı",
+      "konum": [103.02, 21.39],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa ve sömürge birlikleri, de Castries",
+          "haritadakiAdlar": ["Fransa"]
+        },
+        "b": {
+          "ad": "Viet Minh, Giap",
+          "haritadakiAdlar": ["Vietnam"]
+        }
+      },
+      "sonuc": "Viet Minh zaferi, Fransa Çinhindi’nden çekildi",
+      "neOldu": "Fransa 1946’dan beri Vietnam’daki sömürge yönetimini Viet Minh’e karşı korumaya çalışıyordu. Kasım 1953’te paraşütçülerle Laos sınırına yakın bir vadiye indi, burada güçlü bir üs kurup düşmanı açık savaşa çekmek istedi.\n\nGeneral Giap’ın birlikleri ağır topları sökerek ormandan ve dağlardan taşıdı, çevredeki tepelere yerleştirdi. 13 Mart’ta saldırı başladı. Havaalanı ertesi gün kullanılamaz oldu, kuşatılanlara yardım yalnızca paraşütle atılabildi. Üs 7 Mayıs’ta düştü.\n\nFransızlardan 1.142 ile 2.293 arası asker çarpışmada öldü, 11.721 kişi esir düştü. Esirlerin yalnızca 3.290’ı geri dönebildi. Viet Minh ölüleri için Vietnam 4.020, Batılı kaynaklar 8 bin dolayında sayı verir.",
+      "nedenOnemli": "Bir sömürge halkının ordusu, Avrupalı bir orduyu büyük bir meydan savaşında yendi. Haber Afrika ve Asya’daki bağımsızlık hareketlerine cesaret verdi. Cezayir Savaşı altı ay sonra başladı.\n\nTemmuzda Cenevre’de Vietnam 17. enlemden geçici olarak ikiye ayrıldı. Birleşme için 1956’da yapılacağı söylenen seçim yapılmadı. Bu durum ABD’nin gireceği Vietnam Savaşı’na yol açtı.",
+      "devletler": ["Fransa", "Vietnam"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of Dien Bien Phu”",
+          "not": "Kuşatmanın akışı, asker sayıları, farklı kayıp tahminleri ve Cenevre",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "20 Kasım 1953",
+          "ad": "Paraşütle iniş",
+          "metin": "Yaklaşık 9 bin asker üç günde vadiye indi. Havaalanı onarıldı, çevresine adları kadın adı olan savunma noktaları kuruldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [105.8, 21],
+              "son": [103.1, 21.4],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Hanoi",
+              "konum": [105.85, 21.03]
+            },
+            {
+              "ad": "Dien Bien Phu",
+              "konum": [103.02, 21.39]
+            }
+          ]
+        },
+        {
+          "tarih": "13–17 Mart 1954",
+          "ad": "Kuzeydeki tepeler düşüyor",
+          "metin": "Béatrice, Gabrielle ve Anne-Marie noktaları birkaç günde yitirildi. Fransız topçu komutanı canına kıydı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [103.386, 21.708],
+              "son": [103.04, 21.42],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [102.682, 21.748],
+              "son": [103, 21.43],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gabrielle ve Béatrice",
+              "konum": [103.03, 21.43]
+            }
+          ]
+        },
+        {
+          "tarih": "30 Mart – 7 Mayıs",
+          "ad": "Siperler yaklaşıyor",
+          "metin": "Viet Minh kazdığı siperlerle hattı adım adım daralttı. 7 Mayıs’ta komutanlık ele geçirildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [103.478, 21.422],
+              "son": [103.03, 21.385],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [102.564, 21.27],
+              "son": [103, 21.383],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Fransız karargâhı",
+              "konum": [103.012, 21.384]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Fransa-2",
+      "ad": "Cezayir Bağımsızlık Savaşı",
+      "tarih": "1 Kasım 1954 – 5 Temmuz 1962",
+      "yerAdi": "Cezayir",
+      "konum": [3.6, 35.8],
+      "taraflar": {
+        "a": {
+          "ad": "Fransa",
+          "haritadakiAdlar": ["Fransa"]
+        },
+        "b": {
+          "ad": "Ulusal Kurtuluş Cephesi (FLN)",
+          "haritadakiAdlar": ["Cezayir"]
+        }
+      },
+      "sonuc": "Cezayir bağımsız oldu",
+      "neOldu": "Cezayir 1830’dan beri Fransa’nın elindeydi ve Fransa’nın bir parçası sayılıyordu. Yaklaşık bir milyon Avrupalı yerleşimci orada yaşıyor, Müslüman çoğunluk ise eşit haklardan yoksundu. FLN 1 Kasım 1954’te ülkenin birçok yerinde aynı anda saldırıya geçti.\n\nFransa yüz binlerce asker gönderdi. Ordu köyleri boşalttı, 1957’de başkentteki örgütü işkenceye de başvurarak dağıttı. FLN de sivillere saldırılar düzenledi, kendisine katılmayanları hedef aldı.\n\nKriz Mayıs 1958’de Fransa’da hükûmeti düşürdü, de Gaulle iktidara döndü. Bağımsızlık yanlısı politikasına karşı 1961’de generaller darbe girişiminde bulundu, OAS adlı örgüt saldırılar yaptı. Evian Anlaşması’yla 19 Mart 1962’de ateşkes başladı.",
+      "nedenOnemli": "Ölü sayısı bugün de tartışılır. Cezayir yaklaşık 1,5 milyon kişiden söz eder, Fransız kaynakları çoğunlukla 350 bin dolayında verir, bazı tarihçilerin tahmini bu ikisinin arasındadır. Fransız ordusu yaklaşık 25 bin asker yitirdi.\n\nBir yıl içinde yerleşimcilerin çoğu Cezayir’den ayrıldı. Fransa’nın yanında savaşan ve “harki” denen Cezayirlilerin on binlercesi öldürüldü. Fransa’nın bugünkü anayasası da bu krizin ürünüdür. Savaşın hatırası iki ülkenin ilişkisini hâlâ etkiliyor.",
+      "devletler": ["Fransa", "Cezayir"],
+      "yalnizUlkede": true,
+      "kesinlik": "tartismali",
+      "not": "Ölü sayıları iki ülkenin kaynaklarında çok farklıdır, bu yüzden tek bir sayı verilmedi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Algerian War”",
+          "not": "Olayların tarihleri, işkence, harkiler ve farklı kayıp tahminleri",
+          "adres": "https://en.wikipedia.org/wiki/Algerian_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "1954–1956",
+          "ad": "Ayaklanma yayılıyor",
+          "metin": "İlk saldırılar doğudaki Aurès dağlarında yoğunlaştı. Ağustos 1955’te Philippeville’de siviller öldürüldü, misillemede çok daha fazla insan can verdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [6.5, 35.4],
+              "son": [6.8, 36.7],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [6.2, 35.4],
+              "son": [4.3, 36.4],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Aurès Dağları",
+              "konum": [6.6, 35.3]
+            },
+            {
+              "ad": "Philippeville (Skikda)",
+              "konum": [6.9, 36.88]
+            }
+          ]
+        },
+        {
+          "tarih": "1956–1957",
+          "ad": "Cezayir Muharebesi",
+          "metin": "FLN’nin bombalı saldırılarına karşı şehir paraşütçülere bırakıldı. Örgüt dağıtıldı ama işkence haberleri Fransa’da büyük tepki doğurdu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [5, 43],
+              "son": [3.1, 36.9],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cezayir şehri",
+              "konum": [3.06, 36.75]
+            }
+          ]
+        },
+        {
+          "tarih": "1958–1960",
+          "ad": "Sınır hatları ve de Gaulle",
+          "metin": "Tunus sınırına elektrikli tel ve mayınla Morice Hattı kuruldu. Ordu kırda üstünlük sağladı ama de Gaulle 1959’da halkın kendi geleceğini belirlemesinden söz etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [3.2, 36.5],
+              "son": [7.9, 36.4],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [8.9, 35.9],
+              "son": [8.2, 35.9],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Morice Hattı",
+              "konum": [8.2, 35.6]
+            }
+          ]
+        },
+        {
+          "tarih": "1961–1962",
+          "ad": "Darbe girişimi ve bağımsızlık",
+          "metin": "Generallerin girişimi birkaç günde çöktü. Temmuz 1962’deki halk oylamasında 5,99 milyon kişi bağımsızlığa evet dedi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [3, 36.9],
+              "son": [5.2, 43.1],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cezayir şehri",
+              "konum": [3.06, 36.75]
+            },
+            {
+              "ad": "Oran",
+              "konum": [-0.63, 35.7]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Amerika Birleşik Devletleri-1",
+      "ad": "Vietnam Savaşı",
+      "tarih": "1955 – 30 Nisan 1975",
+      "yerAdi": "Vietnam, Laos ve Kamboçya",
+      "konum": [107.3, 15.5],
+      "taraflar": {
+        "a": {
+          "ad": "Güney Vietnam, ABD ve müttefikleri",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri", "Güney Kore", "Avustralya"]
+        },
+        "b": {
+          "ad": "Kuzey Vietnam ve Viet Kong, Sovyet ve Çin desteğiyle",
+          "haritadakiAdlar": ["Vietnam"]
+        }
+      },
+      "sonuc": "Kuzey Vietnam’ın zaferi, ülke birleşti",
+      "neOldu": "Fransa çekilince Vietnam ikiye ayrılmıştı. Kuzey’de Ho Chi Minh’in komünist yönetimi, Güney’de ABD’nin desteklediği hükûmet vardı. ABD’nin danışman ve silah yardımı 1965’te doğrudan savaşa dönüştü. En yüksek noktada ülkede yaklaşık 540 bin Amerikan askeri vardı.\n\nSavaş ormanda gerilla baskınları, köy aramaları ve ağır bombardımanla geçti. 1968’deki Tet Saldırısı askerî bakımdan püskürtüldü ama Amerikan halkında savaşın kazanılabileceği inancını sarstı. Aynı yıl My Lai’de Amerikan askerleri yüzlerce köylüyü öldürdü.\n\nABD Paris Anlaşması’yla 1973’te çekildi. Kuzey ordusu 30 Nisan 1975’te Saygon’a girdi. ABD 58 binden çok asker yitirdi. Vietnamlı asker ve sivil ölüleri için tahminler 970 bin ile 3 milyon arasındadır.",
+      "nedenOnemli": "Vietnam 1976’da tek devlet oldu. Yüz binlerce insan teknelerle ülkeden kaçtı. Laos ve Kamboçya da savaşa sürüklendi, Kamboçya’da Kızıl Kmerler iktidara gelip soykırım yaptı.\n\nABD’de savaş karşıtı hareket, hükûmete güvensizlik ve uzak ülkelere asker gönderme konusunda uzun süren bir çekingenlik doğdu. Orman üzerine atılan Portakal Gazı’nın sağlığa etkileri bugün de sürüyor.",
+      "devletler": ["Amerika Birleşik Devletleri", "Vietnam"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Güney Vietnam bugünkü haritada ayrı bir ülke olmadığı için taraflarda yalnız Vietnam işaretlenir.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Vietnam War”",
+          "not": "Tarihler, asker sayıları, kayıp aralıkları ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Vietnam_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Ağustos 1964 – 1965",
+          "ad": "ABD savaşa giriyor",
+          "metin": "Tonkin Körfezi olayından sonra Kongre başkana geniş yetki verdi. Olaydaki ikinci saldırının hiç yaşanmadığı sonradan anlaşıldı. 8 Mart 1965’te 3.500 deniz piyadesi Da Nang’a çıktı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [110, 16.6],
+              "son": [108.3, 16.1],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [108.3, 19],
+              "son": [106.3, 20.2],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Da Nang",
+              "konum": [108.2, 16.07]
+            },
+            {
+              "ad": "Tonkin Körfezi",
+              "konum": [107.8, 19.8]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak – Şubat 1968",
+          "ad": "Tet Saldırısı",
+          "metin": "Vietnam yeni yılında şehirlere aynı anda saldırıldı. Eski başkent Hue 26 gün elde tutuldu, burada yaklaşık 2.800 kişi infaz edildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [106.6, 17.5],
+              "son": [107.5, 16.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [106.2, 11.6],
+              "son": [106.6, 10.9],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Hue",
+              "konum": [107.59, 16.46]
+            },
+            {
+              "ad": "Saygon",
+              "konum": [106.66, 10.77]
+            }
+          ]
+        },
+        {
+          "tarih": "1969 – 1973",
+          "ad": "Çekilme ve genişleyen savaş",
+          "metin": "ABD asker sayısını azalttı ama Kamboçya ve Laos’a da girdi. 1972 sonunda Hanoi ağır bombalandı. Paris Anlaşması 27 Ocak 1973’te imzalandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [106.3, 11.4],
+              "son": [105.7, 12],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [107, 16.7],
+              "son": [106.2, 16.7],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [108, 18.6],
+              "son": [106, 20.8],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Hanoi",
+              "konum": [105.85, 21.03]
+            }
+          ]
+        },
+        {
+          "tarih": "Mart – 30 Nisan 1975",
+          "ad": "Saygon’un düşüşü",
+          "metin": "Kuzey ordusu ülkenin ortasından başlayıp haftalar içinde güneye indi. Son Amerikalılar helikopterlerle ayrıldı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [107.5, 16.6],
+              "son": [108.8, 14],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [108.1, 12.8],
+              "son": [106.8, 11],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Saygon",
+              "konum": [106.66, 10.77]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Mısır-0",
+      "ad": "Süveyş Krizi",
+      "tarih": "29 Ekim – 7 Kasım 1956",
+      "yerAdi": "Süveyş Kanalı ve Sina",
+      "konum": [32.6, 30.6],
+      "taraflar": {
+        "a": {
+          "ad": "Mısır, Cemal Abdünnasır",
+          "haritadakiAdlar": ["Mısır"]
+        },
+        "b": {
+          "ad": "İsrail, Birleşik Krallık ve Fransa",
+          "haritadakiAdlar": ["İsrail", "Birleşik Krallık", "Fransa"]
+        }
+      },
+      "sonuc": "Askerî başarı saldıranların, siyasî sonuç Mısır’ın oldu",
+      "neOldu": "Nasır 26 Temmuz 1956’da, o güne kadar İngiliz ve Fransız hissedarların elindeki Süveyş Kanalı Şirketi’ni millîleştirdi. Kanal geliriyle Asvan Barajı’nı yapmak istiyordu, çünkü ABD ve İngiltere krediden vazgeçmişti.\n\nİngiltere, Fransa ve İsrail Paris yakınındaki Sèvres’de gizlice anlaştı. İsrail 29 Ekim’de Sina’ya girdi. İngiltere ile Fransa da iki tarafı ayırma gerekçesiyle Mısır’ı bombaladı ve Port Said’e asker çıkardı.\n\nABD ve Sovyetler Birliği saldırıya karşı çıktı. Birleşmiş Milletler ateşkes istedi, Washington Londra’ya ekonomik baskı yaptı. İngiltere 6 Kasım’da durdu. İsrail 172, İngiltere 22, Fransa 10 asker yitirdi. Mısır’ın ölü sayısı kesin bilinmiyor, 1.650 ile 3 bin arası tahmin verilir.",
+      "nedenOnemli": "Yabancı askerler çekildi, kanal Mısır’da kaldı ve Nisan 1957’de yeniden açıldı. Nasır Arap dünyasının en etkili önderi oldu. İngiltere başbakanı Eden görevden ayrıldı.\n\nİngiltere ve Fransa’nın artık ABD’nin onayı olmadan büyük bir savaşa giremeyeceği görüldü. Birleşmiş Milletler ilk büyük barış gücünü bu kriz için kurdu.",
+      "devletler": ["Mısır", "Birleşik Krallık", "Fransa", "İsrail"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Mısır bu savaşa “Üçlü Saldırı” der.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Suez Crisis”",
+          "not": "Gizli anlaşma, savaşın akışı, kayıplar ve siyasî sonuç",
+          "adres": "https://en.wikipedia.org/wiki/Suez_Crisis",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "29 Ekim – 5 Kasım",
+          "ad": "İsrail Sina’da",
+          "metin": "İsrail paraşütçüleri Mitla Geçidi yakınına indi, birlikler yarımadayı geçti. Şarm eş-Şeyh 5 Kasım’da alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.5, 30.9],
+              "son": [33, 30.2],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [34.9, 29.6],
+              "son": [34.35, 28],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mitla Geçidi",
+              "konum": [32.9, 30.05]
+            },
+            {
+              "ad": "Şarm eş-Şeyh",
+              "konum": [34.3, 27.92]
+            }
+          ]
+        },
+        {
+          "tarih": "31 Ekim – 6 Kasım",
+          "ad": "Port Said çıkarması",
+          "metin": "İngiliz ve Fransız uçakları havaalanlarını vurdu. 5 Kasım’da paraşütçüler, 6 Kasım’da denizden birlikler Port Said’e indi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [33.2, 34],
+              "son": [32.35, 31.35],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [30.5, 33.5],
+              "son": [32.2, 31.4],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Port Said",
+              "konum": [32.3, 31.26]
+            }
+          ]
+        },
+        {
+          "tarih": "Kasım 1956 – Mart 1957",
+          "ad": "Çekilme",
+          "metin": "Birleşmiş Milletler gücü geldi. İngiliz ve Fransızlar aralıkta, İsrail Mart 1957’de Sina ve Gazze’den çekildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [32.3, 31.35],
+              "son": [32.9, 33.2],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [33.2, 30.3],
+              "son": [34.5, 31],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Süveyş Kanalı",
+              "konum": [32.35, 30.6]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Hindistan-1",
+      "ad": "Çin–Hindistan Savaşı",
+      "tarih": "20 Ekim – 21 Kasım 1962",
+      "yerAdi": "Himalaya sınırı",
+      "konum": [86, 31],
+      "taraflar": {
+        "a": {
+          "ad": "Çin",
+          "haritadakiAdlar": ["Çin"]
+        },
+        "b": {
+          "ad": "Hindistan",
+          "haritadakiAdlar": ["Hindistan"]
+        }
+      },
+      "sonuc": "Çin’in askerî zaferi, tek taraflı ateşkes",
+      "neOldu": "İki ülke arasındaki sınır sömürge döneminden belirsiz kalmıştı. Batıda Aksai Çin, doğuda McMahon Hattı tartışmalıydı. Çin Aksai Çin’den yol geçirdi, Hindistan 1959’da Dalay Lama’ya sığınma verdi ve sonradan ileri karakollar kurdu.\n\nÇin 20 Ekim’de birbirinden bin kilometre uzak iki kesimde birden saldırdı. Yüksek ve soğuk dağlarda hazırlıksız yakalanan Hint birlikleri geriledi. Çin kasımda ateşkes ilan etti ve doğuda ilerlediği yerlerden çekildi, Aksai Çin’i elinde tuttu.\n\nÇin kendi kaybını 722 ölü olarak açıkladı. Hindistan 1.383 ölü, 1.696 kayıp ve 3.968 esir verdi.",
+      "nedenOnemli": "Hindistan için büyük bir sarsıntı oldu. Savunma bakanı görevi bıraktı, ordu büyütülüp yenilendi, ülke sonraki yıllarda silah için Sovyetler Birliği’ne yaklaştı.\n\nHindistan Aksai Çin’in Ladakh’ın, Çin ise kendi Sincan bölgesinin parçası olduğunu savunur. Sınır bugün de kesin olarak çizilmiş değil.",
+      "devletler": ["Hindistan", "Çin"],
+      "yalnizUlkede": true,
+      "kesinlik": "tartismali",
+      "not": "Kaynak sayfanın tarafsızlığı tartışmalı olarak işaretlenmiş, kayıp sayıları kaynaklar arasında farklıdır.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Sino-Indian War”",
+          "not": "Tarihler, iki tarafın iddiası, kayıplar ve ateşkes",
+          "adres": "https://en.wikipedia.org/wiki/Sino-Indian_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "20–24 Ekim",
+          "ad": "İki kesimde saldırı",
+          "metin": "Doğuda Namka Çu vadisi ve Tavang, batıda Çip Çap vadisi ve Pangong Gölü çevresi Çin’in eline geçti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [91.9, 28.2],
+              "son": [91.85, 27.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [79.5, 35],
+              "son": [78.4, 34.9],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tavang",
+              "konum": [91.87, 27.59]
+            },
+            {
+              "ad": "Pangong Gölü",
+              "konum": [78.7, 33.75]
+            }
+          ]
+        },
+        {
+          "tarih": "24 Ekim – 14 Kasım",
+          "ad": "Üç haftalık ara",
+          "metin": "Çin başbakanı Zhou Enlai iki tarafın da 20 kilometre çekilmesini önerdi. Nehru öneriyi kabul etmedi.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Tavang",
+              "konum": [91.87, 27.59]
+            },
+            {
+              "ad": "Aksai Çin",
+              "konum": [79.3, 35.2]
+            }
+          ]
+        },
+        {
+          "tarih": "14–21 Kasım",
+          "ad": "Se La, Bomdila ve Rezang La",
+          "metin": "Doğuda Se La ve Bomdila düştü. Batıda Rezang La’da küçük bir Hint birliği neredeyse son askerine kadar direndi. Ardından Çin ateşkes ilan etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [91.95, 27.6],
+              "son": [92.4, 27.27],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [79.1, 33.5],
+              "son": [78.75, 33.42],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bomdila",
+              "konum": [92.42, 27.26]
+            },
+            {
+              "ad": "Rezang La",
+              "konum": [78.8, 33.42]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Mısır-1",
+      "ad": "Altı Gün Savaşı",
+      "tarih": "5–10 Haziran 1967",
+      "yerAdi": "Sina, Batı Şeria ve Golan",
+      "konum": [33.8, 30.4],
+      "taraflar": {
+        "a": {
+          "ad": "Mısır, Ürdün ve Suriye",
+          "haritadakiAdlar": ["Mısır", "Ürdün", "Suriye"]
+        },
+        "b": {
+          "ad": "İsrail",
+          "haritadakiAdlar": ["İsrail"]
+        }
+      },
+      "sonuc": "İsrail’in kesin zaferi, Mısır Sina’yı yitirdi",
+      "neOldu": "Mayıs 1967’de Nasır, Sovyetlerden gelen yanlış bir bilgi üzerine Sina’ya asker yığdı, Birleşmiş Milletler gücünü çıkardı ve Tiran Boğazı’nı İsrail gemilerine kapattı. İsrail bunu savaş nedeni sayacağını önceden duyurmuştu.\n\n5 Haziran sabahı neredeyse bütün İsrail hava kuvvetleri alçaktan uçarak Mısır havaalanlarını vurdu. Yaklaşık 300 Mısır uçağı yerdeyken yok edildi. Hava desteği kalmayan Mısır ordusu dağınık biçimde çekildi, İsrail birlikleri üç günde kanala ulaştı.\n\nMısır için 9.800 ile 15 bin arası ölü ve kayıp, İsrail için 776 ile 983 arası ölü verilir.",
+      "nedenOnemli": "İsrail altı günde Sina ile Gazze’yi, Doğu Kudüs’le birlikte Batı Şeria’yı ve Golan Tepeleri’ni ele geçirdi. Yaklaşık 300 bin Filistinli yerinden oldu. Bugünkü Orta Doğu sorununun birçok başlığı bu savaştan kaldı.\n\nSüveyş Kanalı 1975’e kadar kapalı kaldı. İsrail ilk vuruşu kendini savunma sayar, Mısır ve birçok ülke ise saldırı olarak niteler. Mısır Sina’yı savaşla ve ardından barışla geri aldı.",
+      "devletler": ["Mısır", "İsrail"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Harita bugünkü sınırları gösterir. Yok edilen Mısır uçağı sayısı kaynaklarda farklıdır.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Six-Day War”",
+          "not": "Savaş öncesi gerginlik, hava saldırısı, kayıplar ve işgal edilen topraklar",
+          "adres": "https://en.wikipedia.org/wiki/Six-Day_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "5 Haziran, sabah",
+          "ad": "Hava baskını",
+          "metin": "İsrail uçakları Akdeniz üzerinden dolaşıp Mısır havaalanlarını vurdu. Savaşın sonucu büyük ölçüde ilk saatlerde belli oldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.6, 31.8],
+              "son": [31.4, 30.4],
+              "kavis": -0.3
+            },
+            {
+              "taraf": "b",
+              "bas": [34.7, 31.2],
+              "son": [32.4, 30.4],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kahire",
+              "konum": [31.24, 30.04]
+            }
+          ]
+        },
+        {
+          "tarih": "5–8 Haziran",
+          "ad": "Sina’nın düşüşü",
+          "metin": "Üç İsrail tümeni Refah, El Ariş ve Ebu Uceyle’den ilerledi. Mısır’ın çekilen birlikleri Mitla ve Gidi geçitlerinde vuruldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.2, 31.2],
+              "son": [32.6, 30.7],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [34.4, 30.8],
+              "son": [32.95, 30.1],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [33.8, 30.6],
+              "son": [32.6, 30.1],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "El Ariş",
+              "konum": [33.8, 31.13]
+            },
+            {
+              "ad": "Ebu Uceyle",
+              "konum": [34.13, 30.84]
+            },
+            {
+              "ad": "Mitla Geçidi",
+              "konum": [32.9, 30.05]
+            }
+          ]
+        },
+        {
+          "tarih": "5–10 Haziran",
+          "ad": "Batı Şeria ve Golan",
+          "metin": "Ürdün savaşa girince Doğu Kudüs ve Batı Şeria, son iki günde de Suriye’nin Golan Tepeleri alındı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [34.95, 31.85],
+              "son": [35.4, 31.85],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [35.55, 33.1],
+              "son": [35.85, 33.1],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kudüs",
+              "konum": [35.22, 31.78]
+            },
+            {
+              "ad": "Golan Tepeleri",
+              "konum": [35.8, 33]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Hindistan-2",
+      "ad": "Hindistan–Pakistan Savaşı ve Bangladeş’in doğuşu",
+      "tarih": "3–16 Aralık 1971",
+      "yerAdi": "Doğu Pakistan ve batı sınırı",
+      "konum": [90, 24],
+      "taraflar": {
+        "a": {
+          "ad": "Hindistan ve Bengal direnişi (Mukti Bahini)",
+          "haritadakiAdlar": ["Hindistan", "Bangladeş"]
+        },
+        "b": {
+          "ad": "Pakistan",
+          "haritadakiAdlar": ["Pakistan"]
+        }
+      },
+      "sonuc": "Hindistan’ın zaferi, Bangladeş bağımsız oldu",
+      "neOldu": "Pakistan 1947’de Hindistan’ın iki yanında, aralarında yaklaşık 1.600 kilometre olan iki parça hâlinde kurulmuştu. 1970 seçimini doğudaki Bengal partisi kazandı ama yönetim ona verilmedi. Ordu 25 Mart 1971’de Dakka’da sert bir bastırma harekâtına girişti.\n\nPakistan ordusu ve yandaş milisler çok sayıda sivili öldürdü, yüz binlerce kadına tecavüz edildi. 8 ile 10 milyon insan Hindistan’a kaçtı. Hindistan Bengal direnişçilerini destekledi. Pakistan 3 Aralık’ta Hint havaalanlarını vurunca açık savaş başladı.\n\nHint birlikleri doğuda on üç günde Dakka’ya ulaştı. 16 Aralık’ta General Niazi teslim oldu, yaklaşık 90 bin kişi esir düştü. İki ordudan binlerce asker öldü.",
+      "nedenOnemli": "Dünya haritasına yeni bir ülke, Bangladeş eklendi. Pakistan nüfusunun yarıdan fazlasını yitirdi ve kısa süre sonra gizli nükleer programına başladı.\n\nÖldürülen sivillerin sayısı tartışmalıdır, tahminler 300 bin ile 3 milyon arasında değişir. 1972’deki Simla Anlaşması’yla iki ülke Keşmir’deki Kontrol Hattı üzerinde uzlaştı.",
+      "devletler": ["Hindistan", "Pakistan", "Bangladeş"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Indo-Pakistani war of 1971”",
+          "not": "Savaşın öncesi, tarihler, teslim, kayıp ve sivil ölüm tahminleri",
+          "adres": "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1971",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "25 Mart – Kasım 1971",
+          "ad": "Baskı ve göç",
+          "metin": "Dakka’da başlayan harekât bütün Doğu Pakistan’a yayıldı. Milyonlarca kişi Hindistan’a sığındı, direniş örgütlendi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [90.4, 23.8],
+              "son": [89.2, 23.2],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [90.4, 23.8],
+              "son": [91.8, 24.8],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dakka",
+              "konum": [90.4, 23.8]
+            },
+            {
+              "ad": "Kalküta",
+              "konum": [88.36, 22.57]
+            }
+          ]
+        },
+        {
+          "tarih": "3–4 Aralık",
+          "ad": "Batıda savaş açılıyor",
+          "metin": "Pakistan uçakları Hint üslerini vurdu. Hint donanması Karaçi limanına saldırdı, çölde Longewala’da Pakistan tankları durduruldu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [74.3, 31.5],
+              "son": [75, 31],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [69.5, 21.6],
+              "son": [67.1, 24.6],
+              "kavis": -0.15
+            },
+            {
+              "taraf": "b",
+              "bas": [70, 27.6],
+              "son": [70.6, 27.5],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Karaçi",
+              "konum": [67, 24.86]
+            },
+            {
+              "ad": "Longewala",
+              "konum": [70.16, 27.52]
+            }
+          ]
+        },
+        {
+          "tarih": "4–16 Aralık",
+          "ad": "Dakka’ya yürüyüş",
+          "metin": "Hint birlikleri ve direnişçiler üç yönden ilerledi, Meghna Irmağı’nı aştı. Dakka 16 Aralık’ta teslim oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [91.3, 23.8],
+              "son": [90.55, 23.8],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [88.8, 23.2],
+              "son": [90.2, 23.6],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [90, 25.3],
+              "son": [90.3, 24.1],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dakka",
+              "konum": [90.4, 23.8]
+            },
+            {
+              "ad": "Tangail",
+              "konum": [89.92, 24.25]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Mısır-2",
+      "ad": "Ekim Savaşı (Yom Kippur Savaşı)",
+      "tarih": "6–25 Ekim 1973",
+      "yerAdi": "Süveyş Kanalı ve Golan",
+      "konum": [32.6, 30.4],
+      "taraflar": {
+        "a": {
+          "ad": "Mısır ve Suriye",
+          "haritadakiAdlar": ["Mısır", "Suriye"]
+        },
+        "b": {
+          "ad": "İsrail",
+          "haritadakiAdlar": ["İsrail"]
+        }
+      },
+      "sonuc": "Ateşkes. Savaş barış görüşmelerinin yolunu açtı",
+      "neOldu": "Mısır ve Suriye, 1967’de yitirdikleri toprakları geri almak için 6 Ekim 1973’te aynı anda saldırdı. Gün, Yahudilerin kutsal günü Yom Kippur’a ve Müslümanların ramazan ayına denk geliyordu.\n\nMısır askerleri kanalı botlarla geçti, kum setlerini su tazyikiyle açtı ve İsrail’in Bar-Lev Hattı’nı aştı. İlk İsrail karşı saldırıları başarısız oldu. Bir hafta sonra denge değişti, İsrail birlikleri kanalın batısına geçti ve Mısır’ın Üçüncü Ordusu’nu kuşattı.\n\nMısır için 5 ile 15 bin, Suriye için 3 bin ile 3.500, İsrail için 2.521 ile 2.800 arası ölü verilir. Ateşkeste Mısır kanalın doğusunda, İsrail batısında toprak tutuyordu.",
+      "nedenOnemli": "Mısır’da kanalın geçilmesi büyük zafer olarak kutlanır. İsrail ise savaşı toparlanma ve askerî üstünlükle bitirdiğini anlatır. İki taraf da karşısındakini savaşla dize getiremeyeceğini gördü.\n\nEnver Sedat 1977’de Kudüs’e gitti. 26 Mart 1979’da imzalanan barışla Sina Mısır’a döndü, Mısır İsrail’i tanıyan ilk Arap ülkesi oldu. Bu yüzden Arap Birliği’nden on yıl uzaklaştırıldı. Savaş sırasında Arap ülkelerinin petrol ambargosu dünya ekonomisini sarstı.",
+      "devletler": ["Mısır", "İsrail"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Yom Kippur War”",
+          "not": "Kanalın geçilmesi, kuşatma, kayıplar ve ateşkes",
+          "adres": "https://en.wikipedia.org/wiki/Yom_Kippur_War",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Egypt–Israel peace treaty”",
+          "not": "Barış antlaşması ve Arap ülkelerinin tepkisi",
+          "adres": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Israel_peace_treaty",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "6–8 Ekim",
+          "ad": "Kanalın geçilmesi",
+          "metin": "İlk dalgada 32 bin Mısır askeri karşıya geçti. İsrail’in 8 Ekim’deki karşı saldırısı ağır tank kaybıyla durdu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [32.1, 30.75],
+              "son": [32.55, 30.75],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [32.2, 30.1],
+              "son": [32.7, 30.1],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [33.4, 30.6],
+              "son": [32.75, 30.6],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bar-Lev Hattı",
+              "konum": [32.5, 30.5]
+            },
+            {
+              "ad": "İsmailiye",
+              "konum": [32.27, 30.6]
+            }
+          ]
+        },
+        {
+          "tarih": "14 Ekim",
+          "ad": "Çölde tank savaşı",
+          "metin": "Mısır tankları hava savunmasının koruduğu alandan çıkıp geçitlere yürüdü. En az 250 Mısır tankı yitirildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [32.65, 30.4],
+              "son": [33, 30.3],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [33.4, 30.3],
+              "son": [33.05, 30.35],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Mitla Geçidi",
+              "konum": [32.9, 30.05]
+            }
+          ]
+        },
+        {
+          "tarih": "15–25 Ekim",
+          "ad": "İsrail kanalın batısında",
+          "metin": "İsrail birlikleri Deversoir’da iki Mısır ordusunun arasından geçti ve güneye dönüp Süveyş şehrini sardı. Ateşkes 25 Ekim’de tuttu.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [32.7, 30.45],
+              "son": [32.3, 30.4],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [32.25, 30.35],
+              "son": [32.45, 29.98],
+              "kavis": -0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Deversoir",
+              "konum": [32.33, 30.43]
+            },
+            {
+              "ad": "Süveyş",
+              "konum": [32.55, 29.97]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026|Türkiye-2",
       "ad": "Kıbrıs Harekâtı",
       "tarih": "Temmuz–Ağustos 1974",
@@ -822,6 +3933,631 @@
             {
               "ad": "Lefke",
               "konum": [32.85, 35.11]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Çin-2",
+      "ad": "Çin–Vietnam Savaşı",
+      "tarih": "17 Şubat – 16 Mart 1979",
+      "yerAdi": "Vietnam’ın kuzey sınırı",
+      "konum": [106.2, 22.4],
+      "taraflar": {
+        "a": {
+          "ad": "Çin",
+          "haritadakiAdlar": ["Çin"]
+        },
+        "b": {
+          "ad": "Vietnam",
+          "haritadakiAdlar": ["Vietnam"]
+        }
+      },
+      "sonuc": "Çin çekildi, iki taraf da zafer ilan etti",
+      "neOldu": "Vietnam 1978 sonunda Kamboçya’ya girip Çin’in desteklediği Kızıl Kmer yönetimini devirdi. Aynı yıl Sovyetler Birliği’yle dostluk antlaşması da yapmıştı. Çin buna karşılık vermeye, kendi deyişiyle Vietnam’a “ders vermeye” karar verdi.\n\nYaklaşık 200 bin Çin askeri 17 Şubat’ta sınırı geçti. Vietnam’ın deneyimli milisleri dağlarda güçlü direndi. Lang Son 6 Mart’ta düşünce Çin amacına ulaştığını söyleyip çekildi.\n\nKayıp iddiaları birbirinden çok uzaktır. Çin kaynakları yaklaşık 7 bin, Vietnam 26 bin Çinli ölü verir. Vietnam kendi asker kaybını 7 bin, sivil ölümleri 10 bin olarak açıklar, Çin’in iddiası bunun kat kat üstündedir.",
+      "nedenOnemli": "İki komünist komşunun savaşı, Soğuk Savaş’ın yalnızca iki bloktan oluşmadığını gösterdi. Vietnam 1989’a kadar Kamboçya’da kaldı, yani Çin asıl hedefine ulaşamadı.\n\nOrdunun aksayan yönleri Deng Xiaoping’in askerî reformlarını hızlandırdı. Sınır çatışmaları on yıl daha sürdü, ilişkiler 1991’de düzeldi. Bu, Çin’in bugüne kadarki son büyük savaşıdır.",
+      "devletler": ["Çin", "Vietnam"],
+      "yalnizUlkede": true,
+      "kesinlik": "tartismali",
+      "not": "İki tarafın açıkladığı kayıp sayıları birbirini tutmaz, bağımsız biçimde doğrulanmadı.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Sino-Vietnamese War”",
+          "not": "Nedenler, tarihler, iki tarafın kayıp iddiaları ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Sino-Vietnamese_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "17–25 Şubat",
+          "ad": "Sınırın geçilmesi",
+          "metin": "Çin doğuda Guangxi, batıda Yunnan üzerinden saldırdı. Cao Bang ve Lao Cai çevresinde ağır çarpışmalar oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [106.9, 23.1],
+              "son": [106.35, 22.75],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [103.9, 23],
+              "son": [103.97, 22.55],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [107.2, 22.2],
+              "son": [106.85, 21.95],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Cao Bang",
+              "konum": [106.26, 22.67]
+            },
+            {
+              "ad": "Lao Cai",
+              "konum": [103.97, 22.49]
+            }
+          ]
+        },
+        {
+          "tarih": "Şubat sonu – 6 Mart",
+          "ad": "Lang Son",
+          "metin": "Hanoi yolundaki Lang Son üç gün süren ev ev çarpışmadan sonra alındı. Vietnam genel seferberlik ilan etti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [106.95, 22.05],
+              "son": [106.77, 21.87],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [105.9, 21.1],
+              "son": [106.65, 21.75],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Lang Son",
+              "konum": [106.76, 21.85]
+            },
+            {
+              "ad": "Hanoi",
+              "konum": [105.85, 21.03]
+            }
+          ]
+        },
+        {
+          "tarih": "6–16 Mart",
+          "ad": "Çekilme",
+          "metin": "Çin birlikleri geri dönerken sınır bölgesindeki yapıları yıktı. Son birlikler 16 Mart’ta sınırı geçti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [106.7, 21.9],
+              "son": [107.1, 22.2],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [106.3, 22.75],
+              "son": [106.8, 23.1],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dostluk Geçidi",
+              "konum": [106.71, 21.98]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Birleşik Krallık-2",
+      "ad": "Falkland Savaşı",
+      "tarih": "2 Nisan – 14 Haziran 1982",
+      "yerAdi": "Falkland Adaları (Malvinas), Güney Atlantik",
+      "konum": [-59, -51.7],
+      "taraflar": {
+        "a": {
+          "ad": "Birleşik Krallık",
+          "haritadakiAdlar": ["Birleşik Krallık", "Falkland Adaları"]
+        },
+        "b": {
+          "ad": "Arjantin",
+          "haritadakiAdlar": ["Arjantin"]
+        }
+      },
+      "sonuc": "Birleşik Krallık’ın zaferi",
+      "neOldu": "Arjantin, Malvinas dediği adaların kendisine ait olduğunu savunuyordu. Ülkeyi yöneten askerî cunta, ekonomik sıkıntıları ve artan tepkiyi unutturmak için 2 Nisan 1982’de adalara asker çıkardı. İngiltere’nin savaşı göze almayacağını düşünüyordu.\n\nLondra 13 bin kilometre uzağa bir donanma gönderdi. 2 Mayıs’ta General Belgrano kruvazörü batırıldı, 323 kişi öldü. Arjantin uçakları Sheffield gemisini ve birkaç gemiyi daha yok etti. İngiliz askerleri 21 Mayıs’ta San Carlos’a çıktı ve başkent Stanley’e yürüdü.\n\nYetmiş dört günde 649 Arjantinli, 255 İngiliz asker ve 3 ada sakini öldü.",
+      "nedenOnemli": "Yenilgi Arjantin’de cuntanın çöküşünü hızlandırdı, ülke 1983’te seçimle demokrasiye döndü. İngiltere’de iktidardaki Muhafazakâr Parti aynı yıl seçimi daha büyük çoğunlukla kazandı.\n\nEgemenlik tartışması bitmedi. Arjantin adaları anayasasında kendi toprağı sayar. Birleşik Krallık ada halkının kendi geleceğini belirleme hakkına dayanır, halkın büyük çoğunluğu İngiliz yönetiminden yana.",
+      "devletler": ["Birleşik Krallık", "Arjantin"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Falklands War”",
+          "not": "Tarihler, batan gemiler, kayıplar ve iki tarafın görüşü",
+          "adres": "https://en.wikipedia.org/wiki/Falklands_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "2–3 Nisan",
+          "ad": "Arjantin adalarda",
+          "metin": "Küçük İngiliz garnizonu kısa bir çarpışmadan sonra teslim oldu. Ertesi gün Güney Georgia da işgal edildi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [-65.5, -49.5],
+              "son": [-58.1, -51.6],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Stanley",
+              "konum": [-57.85, -51.69]
+            }
+          ]
+        },
+        {
+          "tarih": "25 Nisan – 4 Mayıs",
+          "ad": "Denizde savaş",
+          "metin": "İngilizler Güney Georgia’yı geri aldı. Belgrano ve Sheffield’ın batışı savaşın geri dönüşünü zorlaştırdı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-45, -45],
+              "son": [-56, -51],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [-67.5, -53.8],
+              "son": [-58.5, -52.9],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "General Belgrano",
+              "konum": [-61.4, -55.4]
+            },
+            {
+              "ad": "Sheffield",
+              "konum": [-56.9, -53.07]
+            }
+          ]
+        },
+        {
+          "tarih": "21–28 Mayıs",
+          "ad": "San Carlos çıkarması",
+          "metin": "Askerler hava saldırıları altında karaya çıktı. 27–28 Mayıs’ta Goose Green alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-58, -50.7],
+              "son": [-58.95, -51.45],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [-59, -51.6],
+              "son": [-58.97, -51.82],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "San Carlos",
+              "konum": [-59.02, -51.57]
+            },
+            {
+              "ad": "Goose Green",
+              "konum": [-58.97, -51.83]
+            }
+          ]
+        },
+        {
+          "tarih": "11–14 Haziran",
+          "ad": "Stanley’e yürüyüş",
+          "metin": "İngiliz birlikleri gece saldırılarıyla başkenti çevreleyen tepeleri aldı. Arjantin garnizonu 14 Haziran’da teslim oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [-58.9, -51.6],
+              "son": [-57.98, -51.68],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tumbledown",
+              "konum": [-57.97, -51.7]
+            },
+            {
+              "ad": "Stanley",
+              "konum": [-57.85, -51.69]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Rusya-2",
+      "ad": "Birinci Çeçen Savaşı",
+      "tarih": "11 Aralık 1994 – 31 Ağustos 1996",
+      "yerAdi": "Çeçenistan, Kuzey Kafkasya",
+      "konum": [45.7, 43.3],
+      "taraflar": {
+        "a": {
+          "ad": "Rusya Federasyonu",
+          "haritadakiAdlar": ["Rusya"]
+        },
+        "b": {
+          "ad": "Çeçen İçkerya Cumhuriyeti",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Rus ordusu çekildi, Hasavyurt Anlaşması",
+      "neOldu": "Sovyetler Birliği dağılırken Çeçenistan 1991’de Cahar Dudayev önderliğinde bağımsızlık ilan etti. Moskova bunu tanımadı. Rusya 11 Aralık 1994’te anayasal düzeni geri getirme gerekçesiyle yaklaşık 40 bin askerle bölgeye girdi.\n\nYılbaşı gecesi başlayan ilk Grozni saldırısı Rus ordusu için ağır bir yenilgi oldu. Şehir sonraki haftalarda bombardımanla alındı ve yıkıldı. Savaş dağlarda sürdü. Çeçen gruplar Budyonnovsk’ta bir hastaneyi basıp yüzlerce kişiyi rehin aldı.\n\nAğustos 1996’da Çeçenler Grozni’ye yeniden girdi, ardından ateşkes yapıldı. Rusya resmî olarak yaklaşık 5.500 asker kaybı açıkladı, asker anneleri örgütü 14 bin der. Sivil ölümler için tahminler 20 bin ile 100 bin arasındadır.",
+      "nedenOnemli": "Eskiden süper güç olan bir ordunun küçük bir bölgede başarısız kalması Rusya’da büyük sarsıntı yarattı. Basının savaşı serbestçe göstermesi de halkın tepkisini artırdı.\n\nÇeçenistan’ın geleceği konusu ertelenmişti. 1999’da ikinci savaş başladı ve bölge yeniden Moskova’nın denetimine girdi. İnsan hakları örgütleri iki savaşta da sivillere yönelik ağır ihlaller belgeledi.",
+      "devletler": ["Rusya"],
+      "yalnizUlkede": true,
+      "kesinlik": "tartismali",
+      "not": "Çeçenistan bugünkü haritada Rusya’nın içindedir, bu yüzden ikinci taraf ayrı bir ülke olarak işaretlenmez.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “First Chechen War”",
+          "not": "Tarihler, Grozni, kayıp ve sivil ölüm tahminleri, anlaşma",
+          "adres": "https://en.wikipedia.org/wiki/First_Chechen_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "11 Aralık 1994 – Ocak 1995",
+          "ad": "Grozni saldırısı",
+          "metin": "Rus birlikleri üç yönden girdi. Yılbaşı gecesi şehre sokulan tank kolları ağır kayıp verdi. Başkanlık sarayı 19 Ocak’ta alındı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [44.7, 43.75],
+              "son": [45.6, 43.4],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [44.7, 43.2],
+              "son": [45.5, 43.28],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [46.6, 43.4],
+              "son": [45.85, 43.33],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Grozni",
+              "konum": [45.7, 43.32]
+            }
+          ]
+        },
+        {
+          "tarih": "1995",
+          "ad": "Dağlara yayılan savaş",
+          "metin": "Nisanda Samaşki köyünde çok sayıda sivil öldürüldü. Haziranda Budyonnovsk’ta 1.500’den çok kişi rehin alındı, yaklaşık 120 sivil öldü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [45.7, 43.25],
+              "son": [45.6, 42.95],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [45.5, 43.5],
+              "son": [44.2, 44.7],
+              "kavis": -0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Samaşki",
+              "konum": [45.3, 43.29]
+            },
+            {
+              "ad": "Budyonnovsk",
+              "konum": [44.15, 44.78]
+            }
+          ]
+        },
+        {
+          "tarih": "6–31 Ağustos 1996",
+          "ad": "Grozni’nin geri alınması",
+          "metin": "Çeçen savaşçılar şehre girip Rus birliklerini kuşattı. Anlaşma 31 Ağustos’ta Hasavyurt’ta imzalandı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [45.6, 43],
+              "son": [45.7, 43.27],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [45.9, 43.1],
+              "son": [45.75, 43.28],
+              "kavis": -0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Grozni",
+              "konum": [45.7, 43.32]
+            },
+            {
+              "ad": "Hasavyurt",
+              "konum": [46.59, 43.25]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Hindistan-3",
+      "ad": "Kargil Savaşı",
+      "tarih": "Mayıs – 26 Temmuz 1999",
+      "yerAdi": "Kargil ve Dras, Keşmir",
+      "konum": [75.9, 34.5],
+      "taraflar": {
+        "a": {
+          "ad": "Hindistan",
+          "haritadakiAdlar": ["Hindistan"]
+        },
+        "b": {
+          "ad": "Pakistan",
+          "haritadakiAdlar": ["Pakistan"]
+        }
+      },
+      "sonuc": "Pakistan tarafı çekildi, Hindistan mevzileri geri aldı",
+      "neOldu": "İki ülke 1998’de nükleer deneme yapmıştı. 1999 baharında Pakistan tarafından gelen silahlı birlikler, kışın boş bırakılan yüksek Hint karakollarına gizlice yerleşti. Bu tepeler Srinagar ile Ladakh’ı bağlayan tek yola bakıyordu.\n\nÇobanlar 3 Mayıs’ta yabancıları haber verdi. Hindistan asker yığdı, 26 Mayıs’ta uçaklarını da kullandı ama Kontrol Hattı’nı geçmedi. Beş bin metreye yakın tepeler gece tırmanılarak tek tek geri alındı.\n\nHindistan 527 ölü açıkladı. Pakistan’ın kaybı için kendi kaynakları 357 ile 453 arası sayı verir, eski başbakan Navaz Şerif ise 4 binden çok demiştir.",
+      "nedenOnemli": "Nükleer silahı olan iki ülkenin doğrudan çarpıştığı ender örneklerden biridir. Bu yüzden dünya savaşı kaygıyla izledi, ABD Pakistan’a çekilmesi için baskı yaptı.\n\nPakistan önce savaşanların Keşmirli gönüllüler olduğunu söyledi, sonradan kendi askerlerinin de orada olduğu ortaya çıktı. Aynı yıl ekimde ordu komutanı Müşerref darbeyle iktidarı aldı. Hindistan 26 Temmuz’u Kargil Zafer Günü olarak anar.",
+      "devletler": ["Hindistan", "Pakistan"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Kargil War”",
+          "not": "Tarihler, tepelerin alınması, iki tarafın kayıp sayıları",
+          "adres": "https://en.wikipedia.org/wiki/Kargil_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Mayıs 1999",
+          "ad": "Sızmanın ortaya çıkması",
+          "metin": "Dras, Kaksar ve Muşko kesimlerindeki tepelerin tutulduğu anlaşıldı. Hint topçusu ve uçakları karşılık verdi.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [75.655, 34.938],
+              "son": [75.76, 34.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [76.246, 35.06],
+              "son": [76.15, 34.62],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Dras",
+              "konum": [75.75, 34.43]
+            },
+            {
+              "ad": "Kargil",
+              "konum": [76.13, 34.56]
+            }
+          ]
+        },
+        {
+          "tarih": "13–20 Haziran",
+          "ad": "Tololing",
+          "metin": "Yola en çok hâkim olan Tololing haftalar süren saldırılardan sonra alındı. Savaşın gidişi burada değişti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [75.487, 34.128],
+              "son": [75.78, 34.47],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Tololing",
+              "konum": [75.79, 34.475]
+            }
+          ]
+        },
+        {
+          "tarih": "4–26 Temmuz",
+          "ad": "Kaplan Tepesi ve çekilme",
+          "metin": "Hint askerleri dik kayalıklardan tırmanıp Kaplan Tepesi’ni aldı. Pakistan başbakanı Washington’daki görüşmeden sonra çekilme kararını duyurdu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [75.592, 34.04],
+              "son": [75.66, 34.485],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [75.75, 34.35],
+              "son": [75.75, 34.8],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kaplan Tepesi",
+              "konum": [75.66, 34.49]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026|Amerika Birleşik Devletleri-2",
+      "ad": "Irak Savaşı",
+      "tarih": "20 Mart 2003 – 18 Aralık 2011",
+      "yerAdi": "Irak",
+      "konum": [44.4, 32.6],
+      "taraflar": {
+        "a": {
+          "ad": "ABD, Birleşik Krallık ve müttefikleri",
+          "haritadakiAdlar": ["Amerika Birleşik Devletleri", "Birleşik Krallık", "Avustralya", "Polonya"]
+        },
+        "b": {
+          "ad": "Irak yönetimi, sonra direnişçi ve silahlı gruplar",
+          "haritadakiAdlar": ["Irak"]
+        }
+      },
+      "sonuc": "Saddam Hüseyin yönetimi devrildi, ülke uzun bir iç çatışmaya girdi",
+      "neOldu": "ABD ve Birleşik Krallık, Irak’ta kitle imha silahı bulunduğunu ileri sürdü. Birleşmiş Milletler denetçileri böyle bir kanıt bulamamıştı ve Güvenlik Konseyi savaşa açık izin vermemişti. Saldırı 20 Mart 2003’te başladı.\n\nBirlikler Kuveyt’ten girip üç haftada Bağdat’a ulaştı. 9 Nisan’da şehir düştü, Saddam Hüseyin aralıkta yakalandı. Asıl uzun savaş bundan sonra başladı. Direniş, bombalı saldırılar ve mezhep çatışması ülkeyi sardı.\n\n2004’te Felluce’de ağır çarpışmalar oldu, 2007’de ABD asker sayısını artırdı. Son Amerikan birlikleri 18 Aralık 2011’de çekildi. ABD 4.508 asker yitirdi. Toplam ölü için tahminler 150 bin ile bir milyonun üstü arasındadır.",
+      "nedenOnemli": "İddia edilen silahlar bulunamadı. ABD’nin görevlendirdiği araştırma kurulu 2004’te Irak’ın işler durumda bir kitle imha silahı programı olmadığını yazdı. Dönemin Birleşmiş Milletler genel sekreteri savaşı yasa dışı saydı, Washington ve Londra ise eski kararların yeterli olduğunu savundu.\n\nSavaş Irak’ta devleti ve toplumu derinden sarstı, IŞİD’in doğduğu ortamı hazırladı ve ABD’nin dünyadaki saygınlığına zarar verdi.",
+      "devletler": ["Amerika Birleşik Devletleri", "Irak", "Birleşik Krallık"],
+      "yalnizUlkede": true,
+      "kesinlik": "tartismali",
+      "not": "Ölü sayıları hangi yöntemle sayıldığına göre çok değişir.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “2003 invasion of Iraq”",
+          "not": "Saldırının akışı, silah iddiası ve hukuk tartışması",
+          "adres": "https://en.wikipedia.org/wiki/2003_invasion_of_Iraq",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "İngilizce Vikipedi, “Iraq War”",
+          "not": "Felluce, asker artışı, çekilme ve ölü tahminleri",
+          "adres": "https://en.wikipedia.org/wiki/Iraq_War",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "20 Mart – 6 Nisan 2003",
+          "ad": "Kuveyt’ten kuzeye",
+          "metin": "Amerikan birlikleri çölden Bağdat’a yürüdü, İngilizler Basra’yı aldı. Nasıriye’de sert çarpışmalar oldu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [47.6, 29.6],
+              "son": [46.2, 31],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [47.8, 29.9],
+              "son": [47.8, 30.45],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [45.9, 31.2],
+              "son": [44.5, 32.6],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Basra",
+              "konum": [47.78, 30.51]
+            },
+            {
+              "ad": "Nasıriye",
+              "konum": [46.26, 31.04]
+            }
+          ]
+        },
+        {
+          "tarih": "3–15 Nisan 2003",
+          "ad": "Bağdat’ın düşüşü",
+          "metin": "Şehir 9 Nisan’da alındı. Kuzeyde Kerkük ve Tikrit izledi. Kamu binaları ve Irak Müzesi yağmalandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [44.2, 32.5],
+              "son": [44.35, 33.2],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [44.4, 33.5],
+              "son": [43.75, 34.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [44.2, 36],
+              "son": [44.38, 35.55],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Bağdat",
+              "konum": [44.37, 33.32]
+            },
+            {
+              "ad": "Tikrit",
+              "konum": [43.68, 34.6]
+            },
+            {
+              "ad": "Kerkük",
+              "konum": [44.39, 35.47]
+            }
+          ]
+        },
+        {
+          "tarih": "2004–2011",
+          "ad": "İşgal ve iç çatışma",
+          "metin": "Felluce 2004’te iki kez savaş alanı oldu. 2006’dan sonra mezhep çatışması tırmandı, 2007’deki ek birliklerle şiddet azaldı. ABD 2011’de çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [44.2, 33.35],
+              "son": [43.85, 33.36],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [45.8, 31],
+              "son": [47.4, 29.8],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Felluce",
+              "konum": [43.78, 33.35]
             }
           ]
         }

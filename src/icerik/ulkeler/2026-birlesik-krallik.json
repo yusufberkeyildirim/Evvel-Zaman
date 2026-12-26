@@ -49,6 +49,44 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "1707",
+            "metin": "Birleşme yasaları Büyük Britanya Krallığı’nı kurdu"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Wellington ve Blücher, Napolyon’u Waterloo’da yendi"
+          },
+          {
+            "tarih": "1832",
+            "metin": "Reform Yasası oy hakkını biraz genişletti, sanayi şehirlerine temsil verdi"
+          },
+          {
+            "tarih": "1833",
+            "metin": "Kölelik imparatorluğun büyük bölümünde kaldırıldı. Tazminat kölelere değil, köle sahiplerine ödendi"
+          },
+          {
+            "tarih": "1846 ve sonrası",
+            "metin": "Patates hastalığı İrlanda’da büyük kıtlığa yol açtı, yüz binlerce kişi öldü"
+          },
+          {
+            "tarih": "1916–1921",
+            "metin": "Paskalya Ayaklanması, İrlanda bağımsızlık savaşı ve adanın bölünmesi"
+          },
+          {
+            "tarih": "1945–1950",
+            "metin": "İşçi Partisi hükûmeti sosyal devleti ve Ulusal Sağlık Hizmeti’ni kurdu"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Hindistan bağımsız oldu, imparatorluk çözülmeye başladı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -282,6 +320,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Shakespeare’in oyunları doğduğu Stratford’da bugün de sahneleniyor. Defoe, Jane Austen ve Dickens’tan Tolkien ve Rowling’e uzanan roman geleneği dünyanın her yerinde okunuyor. 1960’larda Beatles ve Rolling Stones pop müziği değiştirdi.",
+          "Futbol, ragbi, kriket ve tenis bugünkü kurallarına büyük ölçüde burada kavuştu. 1947’den beri yapılan Edinburgh Fringe dünyanın en büyük sanat festivali sayılır. Karayip göçmenlerinin başlattığı Notting Hill Karnavalı her yaz yaklaşık bir milyon kişiyi Londra sokaklarında buluşturur."
+        ]
       }
     ],
     "Coğrafya": [
@@ -341,6 +387,18 @@
       "ad": "Vikipedi (İngilizce): United Kingdom, Economy of the UK, Geography of the UK",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/United_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of the United Kingdom”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_United_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of the United Kingdom”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom",
       "karsilastirildi": true
     }
   ]

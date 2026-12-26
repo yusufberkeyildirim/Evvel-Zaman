@@ -50,6 +50,48 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 58–51",
+            "metin": "Julius Caesar Galya’yı Roma’ya kattı"
+          },
+          {
+            "tarih": "486",
+            "metin": "Frank kralı Clovis son Roma valisini yendi"
+          },
+          {
+            "tarih": "800",
+            "metin": "Şarlman, Roma’da papa tarafından imparator olarak taçlandırıldı"
+          },
+          {
+            "tarih": "987",
+            "metin": "Hugues Capet kral oldu"
+          },
+          {
+            "tarih": "1337–1453",
+            "metin": "İngiltere’yle Yüz Yıl Savaşı"
+          },
+          {
+            "tarih": "1598",
+            "metin": "Nantes Fermanı Protestanlara haklar tanıdı"
+          },
+          {
+            "tarih": "1643–1715",
+            "metin": "XIV. Louis dönemi. Krallık en güçlü çağını yaşadı"
+          },
+          {
+            "tarih": "1799–1815",
+            "metin": "Napolyon iktidarı aldı, 1804’te imparator oldu, Waterloo’da yenildi"
+          },
+          {
+            "tarih": "1870",
+            "metin": "İkinci İmparatorluk çöktü, Üçüncü Cumhuriyet kuruldu"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -300,6 +342,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Fransızca devletin özenle koruduğu bir konu. 1635’te kurulan Fransız Akademisi dil üzerine görüş bildirir, yasa radyolarda belli oranda Fransızca şarkı çalınmasını ister. Bölge dilleri ise uzun süre okullarda bastırıldı. Eğitim bakanı bunu 2001’de kabul etti.",
+          "Lumière kardeşler 1895’te sinemanın doğuşuna öncülük etti, Cannes Film Festivali bugün de dünyanın en önemlilerinden. Louvre 1793’te eski kraliyet sarayında müze olarak açıldı. Peynir ve şarabın adı, üretildiği yere göre yasayla korunur. Fransa Bisiklet Turu ülkeyi her yaz yollara döker."
+        ]
       }
     ],
     "Coğrafya": [
@@ -365,6 +415,18 @@
       "ad": "Vikipedi (İngilizce): France, Parliament of France, Constitutional Council, Geography of France, 2023 pension reform",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of France”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of France”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_France",
       "karsilastirildi": true
     }
   ]

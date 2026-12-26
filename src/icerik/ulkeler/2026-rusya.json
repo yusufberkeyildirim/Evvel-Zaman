@@ -50,6 +50,52 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "862",
+            "metin": "Geleneğe göre kuzeyde ilk Rus devleti kuruldu"
+          },
+          {
+            "tarih": "988",
+            "metin": "Kiev Rus Devleti Bizans’tan Ortodoks Hristiyanlığı aldı"
+          },
+          {
+            "tarih": "1237–1240",
+            "metin": "Moğollar Rus şehirlerini aldı, Kiev Rus Devleti dağıldı"
+          },
+          {
+            "tarih": "1480",
+            "metin": "Ugra Irmağı’ndaki karşılaşma, Moğol egemenliğinin sonu sayıldı"
+          },
+          {
+            "tarih": "1547",
+            "metin": "IV. İvan ilk Rus çarı olarak taç giydi"
+          },
+          {
+            "tarih": "1613",
+            "metin": "Karışıklık döneminin ardından ilk Romanov tahta çıktı"
+          },
+          {
+            "tarih": "1762",
+            "metin": "II. Katerina iktidara geldi"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Napolyon’un istilası geri püskürtüldü"
+          },
+          {
+            "tarih": "1861",
+            "metin": "Köylüleri toprağa bağlayan serflik kaldırıldı"
+          },
+          {
+            "tarih": "1905",
+            "metin": "Kanlı Pazar ve ilk devrim. Çar meclis kurulmasını kabul etti"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -242,6 +288,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Rus edebiyatı 19. yüzyılda Gogol, Turgenyev, Dostoyevski, Tolstoy ve Çehov’la dünya çapında okundu. Müzikte Çaykovski, Rahmaninov, Stravinski ve Şostakoviç, balede Moskova’nın Bolşoy ve Petersburg’un Mariinski tiyatroları öne çıkar.",
+          "Ortodoks kiliselerinin soğan biçimli kubbeleri ve ikonaları ülkenin en tanınan görüntülerinden. Matruşka bebekler, kırmızı ve altın renkli Hohloma işleri, mavi beyaz Gjel seramikleri halk sanatının örnekleridir."
+        ]
       }
     ],
     "Coğrafya": [
@@ -308,6 +362,18 @@
       "ad": "Vikipedi (İngilizce): Russia, Demographics, Economy, Geography, Federal subjects, 2020 amendments",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Russia”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Russia”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Russia",
       "karsilastirildi": true
     }
   ]

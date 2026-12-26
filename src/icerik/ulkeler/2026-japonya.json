@@ -48,6 +48,56 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 13.000 – 1000 dolayı",
+            "metin": "Comon dönemi. Avcı toplayıcılar dünyanın en eski çömleklerinden bazılarını yaptı"
+          },
+          {
+            "tarih": "538 dolayı",
+            "metin": "Budizm Kore üzerinden Japonya’ya geldi"
+          },
+          {
+            "tarih": "710",
+            "metin": "İlk kalıcı başkent Nara’da kuruldu"
+          },
+          {
+            "tarih": "794",
+            "metin": "Başkent bugünkü Kyoto’ya taşındı, Heian dönemi başladı"
+          },
+          {
+            "tarih": "1192",
+            "metin": "Minamoto no Yoritomo şogun oldu. Ülkeyi yüzyıllarca samuray yönetimleri idare etti"
+          },
+          {
+            "tarih": "1274 ve 1281",
+            "metin": "Kubilay Han’ın iki istila girişimi püskürtüldü"
+          },
+          {
+            "tarih": "1467",
+            "metin": "Onin Savaşı’yla yüz yıldan uzun süren iç savaşlar çağı başladı"
+          },
+          {
+            "tarih": "1603",
+            "metin": "Tokugawa Ieyasu şogun oldu, uzun bir barış dönemi başladı"
+          },
+          {
+            "tarih": "1853",
+            "metin": "Amerikalı Komodor Perry’nin gemileri ülkeyi dışa açılmaya zorladı"
+          },
+          {
+            "tarih": "1889",
+            "metin": "İlk modern anayasa ilan edildi"
+          },
+          {
+            "tarih": "1923",
+            "metin": "Büyük Kanto Depremi 100 binden fazla kişiyi öldürdü"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -259,6 +309,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Japonca üç yazıyla birden yazılır: Çin’den gelen kanji ile hiragana ve katakana hece yazıları. Maskeli no oyunları, renkli kabuki ve kukla tiyatrosu bunraku yüzyıllardır sahnede. Kabuki’yi bir kadın başlattı ama kadınların sahneye çıkması 1629’da yasaklandı.",
+          "Geleneksel sofrada pirinç, deniz ürünü ve sebze var. Suşi, ramen ve Japon körisi bugün en sevilen yemeklerden. Manga ve anime eski resim ve anlatı geleneğinden beslenerek dünyaya yayıldı. Nara yakınındaki Horyu-ji, ayakta kalan en eski ahşap yapılar arasında sayılır."
+        ]
       }
     ],
     "Coğrafya": [
@@ -316,6 +374,18 @@
       "ad": "Vikipedi (İngilizce): Japan, Demographics, Economy, Geography, House of Councillors, Article 9",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/Japan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Japan”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Japan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Japan”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Japan",
       "karsilastirildi": true
     }
   ]

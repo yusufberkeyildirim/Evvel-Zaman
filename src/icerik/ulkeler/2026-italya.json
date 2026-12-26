@@ -50,6 +50,52 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 753",
+            "metin": "Efsaneye göre Roma kuruldu"
+          },
+          {
+            "tarih": "MÖ 509 dolayı",
+            "metin": "Son kral kovuldu, Roma Cumhuriyeti kuruldu"
+          },
+          {
+            "tarih": "MÖ 27",
+            "metin": "Augustus’la imparatorluk dönemi başladı"
+          },
+          {
+            "tarih": "476",
+            "metin": "Batı Roma’nın son imparatoru tahttan indirildi"
+          },
+          {
+            "tarih": "1176",
+            "metin": "Kuzey İtalya şehirlerinin birliği, İmparator Friedrich Barbarossa’yı Legnano’da yendi"
+          },
+          {
+            "tarih": "1348",
+            "metin": "Kara Ölüm nüfusun belki de üçte birini öldürdü"
+          },
+          {
+            "tarih": "14.–16. yüzyıl",
+            "metin": "Rönesans Toskana’da doğup yayıldı"
+          },
+          {
+            "tarih": "1494",
+            "metin": "Fransız işgaliyle İtalya Savaşları başladı, yarımada büyük güçlerin savaş alanı oldu"
+          },
+          {
+            "tarih": "1796–1805",
+            "metin": "Napolyon yarımadanın büyük bölümünü aldı ve bir İtalya krallığı kurdu"
+          },
+          {
+            "tarih": "1815–1861",
+            "metin": "Risorgimento denen birleşme hareketi tek bir devletle sonuçlandı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -265,6 +311,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "İtalya, 62 alanla UNESCO Dünya Mirası listesinde en çok yeri bulunan ülke. Bugünkü İtalyancanın oluşmasında Dante’nin İlahi Komedya’sının payı büyük. Opera 17. yüzyılın başında burada doğdu. Napoli’deki San Carlo, 1737’den beri açık olan dünyanın en eski opera binası.",
+          "Mutfak bölgeden bölgeye değişir, ortak yanı az malzemeyle sade yemek yapmaktır. Pizza Napoli’yle özdeşleşmiştir. Savaş sonrası yoksulluğu sokakta çeken Yeni Gerçekçilik akımı dünya sinemasını etkiledi, en bilinen örneği Bisiklet Hırsızları’dır. Sanremo Müzik Festivali her yıl milyonları ekrana toplar."
+        ]
       }
     ],
     "Coğrafya": [
@@ -341,6 +395,18 @@
       "ad": "Vikipedi (İngilizce): Italy, Italian Parliament, Geography of Italy, 1946 referendum",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Italy”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Italy”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Italy",
       "karsilastirildi": true
     }
   ]

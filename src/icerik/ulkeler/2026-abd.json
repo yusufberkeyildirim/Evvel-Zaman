@@ -48,6 +48,44 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "1607",
+            "metin": "İlk kalıcı İngiliz yerleşimi Jamestown kuruldu"
+          },
+          {
+            "tarih": "1619",
+            "metin": "İlk köleleştirilmiş Afrikalılar Virginia’ya getirildi"
+          },
+          {
+            "tarih": "1783",
+            "metin": "Britanya, Paris Antlaşması’yla bağımsızlığı tanıdı"
+          },
+          {
+            "tarih": "1803",
+            "metin": "Louisiana’nın Fransa’dan satın alınması ülkeyi yaklaşık iki katına çıkardı"
+          },
+          {
+            "tarih": "1830–1838",
+            "metin": "Yerli halkları batıya süren yasa çıktı. Çerokilerin sürgününde yaklaşık 4 bin kişi öldü"
+          },
+          {
+            "tarih": "1848",
+            "metin": "Meksika ile savaş bitti, ülke Büyük Okyanus’a uzandı. Seneca Falls’ta kadın hakları toplantısı yapıldı"
+          },
+          {
+            "tarih": "1869",
+            "metin": "Kıtayı baştan başa geçen ilk demiryolu tamamlandı"
+          },
+          {
+            "tarih": "1929",
+            "metin": "Borsa çöktü, Büyük Bunalım başladı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -279,6 +317,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Blues, caz, country, rock ve hip hop burada doğdu ya da biçimlendi. Bunların çoğunun kökünde Siyah Amerikalıların müziği var. Hollywood 20. yüzyılın başından beri dünya sinemasının en büyük merkezi.",
+          "Kasımın dördüncü perşembesi Şükran Günü’dür, aileler hindi sofrasında toplanır. 4 Temmuz bağımsızlığın bayramıdır. En sevilen dört takım sporu Amerikan futbolu, beyzbol, basketbol ve buz hokeyi. Hamburgerden pizzaya birçok “Amerikan” yemeği göçmenlerin mutfağından geldi."
+        ]
       }
     ],
     "Coğrafya": [
@@ -344,6 +390,18 @@
       "ad": "Vikipedi (İngilizce): United States, Demographics, Economy, Geography, Dobbs v. Jackson, Civil Rights Act of 1964",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/United_States",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of the United States”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_United_States",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of the United States”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_the_United_States",
       "karsilastirildi": true
     }
   ]

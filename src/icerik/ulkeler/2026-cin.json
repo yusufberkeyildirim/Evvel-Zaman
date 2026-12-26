@@ -49,6 +49,60 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 1600 – 1046 dolayı",
+            "metin": "Şang hanedanı. Bilinen en eski Çin yazısı bu dönemden"
+          },
+          {
+            "tarih": "MÖ 551–479",
+            "metin": "Konfüçyüs yaşadı"
+          },
+          {
+            "tarih": "MÖ 221",
+            "metin": "Qin hükümdarı ülkeyi birleştirip kendini ilk imparator ilan etti"
+          },
+          {
+            "tarih": "MÖ 202 – MS 220",
+            "metin": "Han hanedanı. Konfüçyüsçülük devletin resmî düşüncesi oldu"
+          },
+          {
+            "tarih": "618–907",
+            "metin": "Tang hanedanı"
+          },
+          {
+            "tarih": "960–1279",
+            "metin": "Song hanedanı"
+          },
+          {
+            "tarih": "1271–1368",
+            "metin": "Moğolların kurduğu Yuan hanedanı"
+          },
+          {
+            "tarih": "1368–1644",
+            "metin": "Ming hanedanı"
+          },
+          {
+            "tarih": "1644–1912",
+            "metin": "Mançuların kurduğu Çing hanedanı"
+          },
+          {
+            "tarih": "1840–1842",
+            "metin": "Britanya’yla Birinci Afyon Savaşı ve Nankin Antlaşması"
+          },
+          {
+            "tarih": "1851–1864",
+            "metin": "Taiping Ayaklanması, tarihin en kanlı iç savaşlarından biri"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Devrim imparatorluk yönetimini bitirdi"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -294,6 +348,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Yüzyıllar boyunca devlet görevlisi olmak isteyenler Konfüçyüs metinlerinden sınava girdi. Aileye saygı ve eğitime verilen önem bu gelenekle güçlendi. Aynı yazı farklı lehçeleri konuşanları birbirine bağladı. Güzel yazı yalnızca bir beceri değil, kişiyi olgunlaştıran bir sanat sayılır.",
+          "Tek bir Çin mutfağı yok. En bilinen dört gelenek Siçuan, Şandong, Kanton ve Huaiyang’dır. Çayın MÖ 2. yüzyılda içildiğini gösteren kalıntılar bulundu. Eski evler ve saraylar simetrik avlular çevresinde kurulur, bahçeler ise bilerek düzensiz yapılır."
+        ]
       }
     ],
     "Coğrafya": [
@@ -377,6 +439,18 @@
       "ad": "Vikipedi (İngilizce): China, History of the PRC, National People’s Congress, Taiwan, Geography of China",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/China",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of China”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_China",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Chinese culture”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Chinese_culture",
       "karsilastirildi": true
     }
   ]

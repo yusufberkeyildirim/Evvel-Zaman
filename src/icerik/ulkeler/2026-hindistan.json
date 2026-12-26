@@ -50,6 +50,48 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 2600 – 1900 dolayı",
+            "metin": "İndus Vadisi uygarlığının büyük şehirleri"
+          },
+          {
+            "tarih": "MÖ 1500 – 500 dolayı",
+            "metin": "Veda dönemi. Hinduizmin en eski metinleri oluştu"
+          },
+          {
+            "tarih": "MÖ 6.–5. yüzyıl",
+            "metin": "Buda yaşadı"
+          },
+          {
+            "tarih": "MÖ 322–185",
+            "metin": "Maurya İmparatorluğu. Aşoka kanlı Kalinga savaşından sonra Budizmi destekledi"
+          },
+          {
+            "tarih": "4.–6. yüzyıl",
+            "metin": "Gupta İmparatorluğu. Bilim ve sanatın parlak çağı sayılır"
+          },
+          {
+            "tarih": "13.–16. yüzyıl",
+            "metin": "Kuzeyde Delhi Sultanlığı"
+          },
+          {
+            "tarih": "1526",
+            "metin": "Babür, Babür İmparatorluğu’nu kurdu"
+          },
+          {
+            "tarih": "1757",
+            "metin": "Doğu Hindistan Şirketi Plassey’de Bengal hükümdarını yendi"
+          },
+          {
+            "tarih": "1857–1858",
+            "metin": "Şirket askerlerinin başlattığı büyük ayaklanma bastırıldı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -295,6 +337,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Hinduizm, Budizm, Caynizm ve Sihizm burada doğdu. Divali ve Holi’nin yanında Ramazan Bayramı ve Noel de yaygın kutlanır. Mahabharata ve Ramayana destanları dansta, tiyatroda ve sinemada yaşamayı sürdürüyor.",
+          "Mutfak bölgeye göre değişir, baharat ortak dildir ve pek çok yemek etsizdir. Klasik müzik kuzeyde Hindustani, güneyde Karnatik geleneğine ayrılır. Satılan müziğin çoğu film şarkısıdır. Ailelerin aracılık ettiği evlilikler hâlâ yaygın, ama şehirlerde severek evlenenler ve çekirdek aileler artıyor."
+        ]
       }
     ],
     "Coğrafya": [
@@ -373,6 +423,18 @@
       "ad": "Vikipedi (İngilizce): India, Demographics, Geography, Parliament, Partition, Jammu and Kashmir",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/India",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of India”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_India",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of India”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_India",
       "karsilastirildi": true
     }
   ]

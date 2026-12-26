@@ -49,6 +49,52 @@
       },
       {
         "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "1. yüzyıl başı",
+            "metin": "Arminius önderliğindeki Cermenler Teutoburg Ormanı’nda Roma ordusunu yendi"
+          },
+          {
+            "tarih": "962",
+            "metin": "I. Otto Roma’da imparator olarak taç giydi"
+          },
+          {
+            "tarih": "Orta Çağ",
+            "metin": "Hansa Birliği Baltık ve Kuzey Denizi ticaretini yönetti"
+          },
+          {
+            "tarih": "1517",
+            "metin": "Martin Luther’in tezleri Reform hareketini başlattı"
+          },
+          {
+            "tarih": "1618–1648",
+            "metin": "Otuz Yıl Savaşları ülkeyi yıktı, Vestfalya Barışı’yla bitti"
+          },
+          {
+            "tarih": "1806",
+            "metin": "Kutsal Roma İmparatorluğu sona erdi"
+          },
+          {
+            "tarih": "1834",
+            "metin": "Gümrük birliği Zollverein Alman devletlerini ekonomik olarak yaklaştırdı"
+          },
+          {
+            "tarih": "1848",
+            "metin": "Devrim ve Frankfurt’ta ilk ulusal meclis. Girişim başarısız oldu"
+          },
+          {
+            "tarih": "1923",
+            "metin": "Aşırı enflasyon parayı değersizleştirdi, yıl sonunda yeni para çıkarıldı"
+          },
+          {
+            "tarih": "1948–1949",
+            "metin": "Sovyetler Batı Berlin’in yollarını kesti, şehir hava köprüsüyle beslendi"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
         "baslik": "Bugüne nasıl gelindi?",
         "olaylar": [
           {
@@ -280,6 +326,14 @@
             "kesinlik": "kayitli"
           }
         ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Bach ve Beethoven’dan Brahms ve Wagner’e uzanan müzik geleneği, Goethe ile Schiller’in edebiyatı, Kant, Hegel, Marx ve Nietzsche’nin düşüncesi dünyayı etkiledi. Grimm Kardeşler’in derlediği masallar her dilde anlatılıyor. Bauhaus okulu bugünkü yalın tasarımın öncüsü oldu.",
+          "Fırınlarda 3 binden fazla ekmek çeşidi, ülkede 1.500’den çok bira fabrikası olduğu söylenir. Münih’teki Oktoberfest bunun en bilinen kutlaması. Futbol en sevilen spor. Millî takım 1954, 1974, 1990 ve 2014’te dünya şampiyonu oldu."
+        ]
       }
     ],
     "Coğrafya": [
@@ -346,6 +400,18 @@
       "ad": "Vikipedi (İngilizce): Germany, Bundestag, Geography of Germany, Alternative for Germany",
       "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
       "adres": "https://en.wikipedia.org/wiki/Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Germany”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Germany”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Germany",
       "karsilastirildi": true
     }
   ]
