@@ -13,6 +13,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   yayinla:
+    if: ${{ !github.event.repository.private }} # Pages ücretsiz hesapta yalnızca herkese açık depoda çalışır
     runs-on: ubuntu-latest
     environment:
       name: github-pages

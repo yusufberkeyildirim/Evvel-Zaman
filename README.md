@@ -9,7 +9,7 @@
 
 ![Evvel Zaman açılış ekranı](ekran-goruntuleri/dunya.jpg)
 
-> 🚧 Proje geliştirme aşamasında.
+> 🚧 Proje geliştirme aşamasında. Yazılar kaynaklarla karşılaştırılmaya devam ediyor.
 
 ## 🎯 Projenin Amacı
 
@@ -124,7 +124,7 @@ Bir yanlış görürsen GitHub'da **Issues** bölümünden kaynağıyla birlikte
 
 ## 📚 Veri Kaynakları
 
-- **Tarihsel sınırlar:** [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0)
+- **Tarihsel sınırlar:** [historical-basemaps](https://github.com/aourednik/historical-basemaps). Bu veri [GPL-3.0](public/veri/LISANS-GPL-3.0.txt) lisanslıdır, `public/veri` içindeki tarihî haritalar ondan sadeleştirilip yer yer düzeltilerek üretildi ve aynı lisansla paylaşılır.
 - **Bugünkü sınırlar, kıyılar, nehirler ve şehirler:** [Natural Earth](https://www.naturalearthdata.com/) (kamu malı)
 - **Savaş haritalarındaki kabartma:** [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)
 
