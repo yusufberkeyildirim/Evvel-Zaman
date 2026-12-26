@@ -1,0 +1,303 @@
+{
+  "yil": 1914,
+  "ad": "Birleşik Krallık",
+  "altBaslik": "Dünya savaşına giren imparatorluk, 1901–1922",
+  "konum": [-2, 54],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.13, 51.51]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914’te Birleşik Krallık tarihin en geniş imparatorluklarından birinin merkezi. Donanması denizlere, bankaları dünya ticaretine yön veriyor. Yine de ABD ve Almanya sanayide onu yakaladı ya da geçti.",
+          "İçeride büyük gerilimler var. İşçiler grevde, kadınlar oy hakkı için sokakta, İrlanda özerklik tartışması yüzünden iç savaşın eşiğinde.",
+          "Almanya Belçika’ya girince Britanya 4 Ağustos’ta savaşa katıldı. İmparatorluğun her yerinden asker geldi. Dört yıl sonra zafer kazanıldı, ama yüz binlerce genç ölmüş ve eski toplum düzeni sarsılmıştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1911",
+            "deger": "Yaklaşık 42,1 milyon",
+            "not": "Bugünkü Kuzey İrlanda dahil, adanın geri kalanı hariç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İmparatorluğun nüfusu, 1913",
+            "deger": "Yaklaşık 412 milyon",
+            "not": "Dünya nüfusunun yaklaşık %23’ü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral, 1910–1936",
+            "deger": "V. George",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1902",
+            "metin": "Güney Afrika’daki Boer Savaşı bitti"
+          },
+          {
+            "tarih": "1903",
+            "metin": "Kadınlara oy hakkı isteyen WSPU kuruldu"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Lordlar Kamarası’nın yetkisi kısıldı"
+          },
+          {
+            "tarih": "1912",
+            "metin": "Büyük kömür grevi yapıldı, Titanic battı"
+          },
+          {
+            "tarih": "4 Ağustos 1914",
+            "metin": "Almanya’ya savaş ilan edildi"
+          },
+          {
+            "tarih": "Ocak 1916",
+            "metin": "Zorunlu askerlik başladı"
+          },
+          {
+            "tarih": "Nisan 1916",
+            "metin": "Dublin’de Paskalya Ayaklanması"
+          },
+          {
+            "tarih": "Temmuz 1916",
+            "metin": "Somme Savaşı"
+          },
+          {
+            "tarih": "1918",
+            "metin": "Erkeklere ve 30 yaşını geçen birçok kadına oy hakkı"
+          },
+          {
+            "tarih": "11 Kasım 1918",
+            "metin": "Ateşkes"
+          },
+          {
+            "tarih": "1921",
+            "metin": "İrlanda Antlaşması"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkeyi Avam Kamarası’nda çoğunluğu olan hükümet yönetiyordu. Liberaller emeklilik aylığı ve sigorta getirdi. Bütçeyi engelleyen Lordlar Kamarası’nın yetkisi 1911’de kısıldı.",
+          "İrlanda’ya özerklik veren yasa 1914’te kabul edildi, ama savaş nedeniyle ertelendi. Kuzeydeki birlik yanlıları da, bağımsızlık isteyenler de silahlanmıştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Devlet başkanı",
+            "deger": "Kral",
+            "not": "Yetkilerinin çoğunu hükümet kullanır"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan Asquith, 1916’dan sonra Lloyd George",
+            "not": "Çoğunluğunu mecliste bulur"
+          },
+          {
+            "ad": "Denizaşırı",
+            "deger": "Dominyonlar ve sömürgeler",
+            "not": "Kanada ve Avustralya kendi içinde yönetilir, Hindistan yönetilmez"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Savaşa girmek gerekli miydi?",
+            "deger": "Belçika ve güç dengesi mi, önlenebilir bir karar mı?",
+            "not": "Çoğunluk Almanya’nın üstünlüğünü tehlike sayar. Bazı tarihçiler Britanya’nın dışarıda kalabileceğini savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Generaller",
+            "deger": "Beceriksiz mi, yeni bir savaşı öğrenen insanlar mı?",
+            "not": "“Eşeklerin yönettiği aslanlar” sözü artık tartışmalı bulunuyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke kömür, kumaş, gemi ve finans satıyor, yiyeceğinin büyük bölümünü dışarıdan alıyordu. Bu yüzden Alman denizaltıları büyük tehdit oluşturdu.",
+          "Savaşta devlet fabrikaları, demir yollarını ve yiyeceği daha önce görülmemiş ölçüde denetledi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Çalışan kadınlar",
+            "deger": "Savaşta 5,9 milyondan 7,3 milyona çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Sendikalı kadınlar",
+            "deger": "1914’te 357 bin, 1918’de 1 milyondan fazla",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Karne",
+            "deger": "1917 sonu ile 1918 arasında aşamalı olarak başladı",
+            "not": "Et, şeker, yağ",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zengin ile yoksul arasındaki fark evlere, okullara ve hatta boya yansıyordu. Çok sayıda genç kadın hizmetçi olarak çalışıyordu. Savaşta birçoğu fabrikaya geçti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Gönüllüler",
+            "deger": "Kitchener’in ordusunda 2 milyondan fazla",
+            "not": "Arkadaşlar aynı birliğe yazılır, bazen aynı gün ölürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Asker kaybı",
+            "deger": "Yaklaşık 850–900 bin",
+            "not": "Kaynaklar imparatorluk askerlerini farklı sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Vicdani retçiler",
+            "deger": "Yaklaşık 16.500 kayıt",
+            "not": "Bir bölümü hapsedildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dominyon askerleri",
+            "deger": "2,5 milyondan fazla",
+            "not": "Hindistan’dan gelenler ayrıca sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Cumartesi öğleden sonra futbol maçına gidilir, akşam müzikhol ya da yeni açılan sinema doldurulurdu. İşçi ailesinin sofrasında ekmek, margarin, çay ve haftada bir et vardı.",
+          "Savaşta posta her şeydi. Cepheye mektup ve kek gönderilir, kapıya gelen telgraftan korkulurdu. 1918’de grip salgını yaralı ülkeyi bir kez daha vurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914’te İrlanda’nın tamamı Birleşik Krallık’ın parçasıydı. Denizaşırı topraklar Kanada’dan Hindistan’a, Güney Afrika’dan Yeni Zelanda’ya uzanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "İrlanda",
+            "deger": "1921 antlaşmasıyla büyük bölümü ayrıldı",
+            "not": "Altı kuzey ili Birleşik Krallık’ta kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hindistan",
+            "deger": "İmparatorluğun en kalabalık parçası",
+            "not": "Savaşa çok sayıda asker verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En geniş dönem, 1920",
+            "deger": "Yaklaşık 35,5 milyon km²",
+            "not": "Dünya karalarının yaklaşık %24’ü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), British Empire",
+      "not": "Nüfus, alan, dominyonlar ve İrlanda",
+      "adres": "https://en.wikipedia.org/wiki/British_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), History of the United Kingdom during the First World War",
+      "not": "Asker, kadın emeği, karne ve oy hakkı",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_United_Kingdom_during_the_First_World_War",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Edwardian era",
+      "not": "Siyaset, sınıflar ve grevler",
+      "adres": "https://en.wikipedia.org/wiki/Edwardian_era",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demography of the United Kingdom",
+      "not": "1911 nüfusu",
+      "adres": "https://en.wikipedia.org/wiki/Demography_of_the_United_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Titanic, Somme, futbol, sofra, mektuplar ve savaşa girme tartışması tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

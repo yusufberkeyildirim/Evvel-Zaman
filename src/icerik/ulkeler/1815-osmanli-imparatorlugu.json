@@ -1,0 +1,302 @@
+{
+  "yil": 1815,
+  "ad": "Osmanlı İmparatorluğu",
+  "altBaslik": "II. Mahmud’un ilk yılları, 1808–1839",
+  "konum": [32.85, 39.93],
+  "baskent": {
+    "ad": "İstanbul",
+    "konum": [28.98, 41.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1815’te Osmanlı tahtında II. Mahmud var. 1808’de, iki padişahın indirildiği kanlı bir yılın ardından tahta çıktı. Reform istiyor, ama yeniçerilerden çekindiği için ağır ilerliyor.",
+          "Devletin sözü birçok yerde ayanlara ve valilere bağlı. Mısır’da Kavalalı Mehmed Ali Paşa kendi ordusunu ve ekonomisini kuruyor. Sırbistan’da ikinci ayaklanma bu yıl başladı.",
+          "Napolyon savaşlarını bitiren Viyana Kongresi’nde Osmanlılar yer almadı. Avrupa devletleri ise imparatorluğun geleceğini giderek daha çok konuşuyordu. Buna sonradan “Doğu Sorunu” denecek."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1831",
+            "deger": "Yaklaşık 27,2 milyon",
+            "not": "1815 için sayım yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Padişah, 1808–1839",
+            "deger": "II. Mahmud",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeniçeri Ocağı’nın kaldırılması",
+            "deger": "Haziran 1826",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "İstanbul",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1804",
+            "metin": "Birinci Sırp Ayaklanması başladı"
+          },
+          {
+            "tarih": "1807",
+            "metin": "III. Selim tahttan indirildi"
+          },
+          {
+            "tarih": "28 Temmuz 1808",
+            "metin": "II. Mahmud tahta çıktı"
+          },
+          {
+            "tarih": "1808",
+            "metin": "Ayanlarla Sened-i İttifak imzalandı"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Bükreş Antlaşması, Besarabya Rusya’ya bırakıldı"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Mekke Vehhâbîlerden geri alındı"
+          },
+          {
+            "tarih": "Nisan 1815",
+            "metin": "İkinci Sırp Ayaklanması başladı"
+          },
+          {
+            "tarih": "1821",
+            "metin": "Yunan ayaklanması başladı"
+          },
+          {
+            "tarih": "Haziran 1826",
+            "metin": "Yeniçeri Ocağı kaldırıldı"
+          },
+          {
+            "tarih": "1830",
+            "metin": "Sırbistan’ın özerkliği tanındı"
+          },
+          {
+            "tarih": "1831",
+            "metin": "İlk Türkçe resmî gazete Takvim-i Vekayi çıktı"
+          },
+          {
+            "tarih": "1832",
+            "metin": "Yunanistan’ın bağımsızlığı kabul edildi"
+          },
+          {
+            "tarih": "1839",
+            "metin": "II. Mahmud öldü, aynı yıl Tanzimat ilan edildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mahmud önce güçlü ayanları tek tek etkisizleştirdi. 1826’da ayaklanan yeniçerilerin kışlalarını topa tuttu, binlercesi öldürüldü ya da sürüldü. Osmanlı tarihleri bu olaya “Vaka-i Hayriye” adını verdi.",
+          "Ardından yeni bir ordu, bakanlıklar ve sürekli elçilikler kuruldu. Merkez güçlendi, ama aynı yıllarda Yunanistan kaybedildi ve Mehmed Ali Paşa’nın ordusu Anadolu’ya kadar geldi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Padişah",
+            "not": "Yetkiyi yeniden merkezde toplamaya çalışır"
+          },
+          {
+            "ad": "Taşra",
+            "deger": "Ayanlar ve valiler",
+            "not": "Vergi ve asker onların elinden geçer"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Yeniçeriler",
+            "not": "1826’ya kadar reformun önündeki en büyük engel"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Sened-i İttifak",
+            "deger": "Anayasal bir adım mı, geçici bir uzlaşma mı?",
+            "not": "Bazıları padişahın yetkisini sınırlayan ilk belge sayar. Bazıları ise kısa sürede etkisiz kaldığını vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yeniçerilerin kaldırılması",
+            "deger": "Gerekli bir reform mu?",
+            "not": "Orduyu yenilemenin yolunu açtı, ama padişahı dengeleyen bir gücü de şiddetle yok etti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu çiftçiydi. Pamuk, tahıl, tütün ve kuru meyve dışarı satılıyordu. Napolyon savaşları bitince ucuz İngiliz kumaşı limanlara daha çok gelmeye başladı ve yerli dokumacıları zorladı.",
+          "Mısır’da Mehmed Ali Paşa uzun lifli pamuk ektirdi ve fabrikalar kurdu. Bunu zorla çalıştırma ve devlet tekeliyle yaptı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Mısır’daki pamuk fabrikaları",
+            "deger": "1830’ların başında 30 fabrika, yaklaşık 30 bin işçi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Loncalar",
+            "deger": "Mal ve fiyat düzenini korurdu",
+            "not": "Yeniçerilerin kaldırılması onları da koruyucusuz bıraktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Baltalimanı Antlaşması, 1838",
+            "deger": "Britanya’yla ticaret serbestleşti",
+            "not": "Yerli sanayiye etkisi tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirler dinlere ve dillere göre adlandırılan, ama birbirine karışmış mahallelerden oluşuyordu. Balkanlarda milliyetçilik düşüncesi okullar, tüccarlar ve kiliseler yoluyla yayılıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kıyafet",
+            "deger": "1829’da memurlar için fes",
+            "not": "Kavuk yerine tek tip başlık, din ve rütbe farkını daha az gösterirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yunan ayaklanması",
+            "deger": "İki tarafta da siviller öldürüldü",
+            "not": "Mora’da Müslümanlar, Sakız’da Rumlar katliama uğradı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Yasaldı",
+            "not": "Kafkasya ve Afrika’dan getirilen insanlar evlerde ve işlerde çalıştırılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "İstanbul’da ahşap evler sıkça yanar, tulumbacılar yangına koşardı. Veba da şehre yıllar arayla geri dönerdi. Salgına karşı karantina ancak 1830’ların sonunda kuruldu.",
+          "Akşamları kahvede meddah, ramazanda Karagöz izlenirdi. Zenginler yazı Boğaz’daki yalılarda geçirir, kayık en sık kullanılan taşıttı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Haritadaki geniş sınırın içinde her yer aynı ölçüde İstanbul’a bağlı değildi."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Balkanlar",
+            "deger": "Sırbistan, Bosna, Eflak, Boğdan, Bulgaristan ve Yunanistan",
+            "not": "Eflak ile Boğdan’ın ayrı bir statüsü vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mısır",
+            "deger": "Mehmed Ali Paşa yönetiminde",
+            "not": "1811’de Memlûk beylerini öldürterek rakipsiz kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hicaz",
+            "deger": "Mehmed Ali’nin askerleri geri aldı",
+            "not": "Medine 1812’de, Mekke 1813’te",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Mahmud II",
+      "not": "Tahta çıkış, yeniçeriler, fes ve reformlar",
+      "adres": "https://en.wikipedia.org/wiki/Mahmud_II",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Serbian Revolution",
+      "not": "1804–1830 ayaklanmaları ve özerklik",
+      "adres": "https://en.wikipedia.org/wiki/Serbian_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of the Ottoman Empire",
+      "not": "1831 nüfusu",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of the Ottoman Empire",
+      "not": "Mısır fabrikaları ve loncalar",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sened-i İttifak, Yunan ayaklanmasındaki katliamlar, kölelik, karantina, 1811 Kahire olayı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

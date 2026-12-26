@@ -1,0 +1,285 @@
+{
+  "yil": 1938,
+  "ad": "Amerika Birleşik Devletleri",
+  "altBaslik": "Büyük Bunalım ve Yeni Düzen, 1929–1941",
+  "konum": [-98, 39],
+  "baskent": {
+    "ad": "Washington",
+    "konum": [-77.04, 38.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "ABD 1938’de Büyük Bunalım’dan hâlâ çıkmaya çalışıyor. 1929’da borsanın çökmesinin ardından binlerce banka batmış, her dört ya da beş işçiden biri işsiz kalmıştı.",
+          "Başkan Franklin D. Roosevelt “Yeni Düzen” dediği programla bankaları denetledi, milyonlarca kişiye kamu işi verdi, emeklilik ve işsizlik sigortasını başlattı. Ekonomi toparlandı, ama 1937’de yeniden düştü.",
+          "Avrupa’da savaş yaklaşırken Amerikalıların çoğu dışarıda kalmak istiyordu. Bu istek 1941’de Pearl Harbor saldırısıyla son buldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1940",
+            "deger": "Yaklaşık 132,2 milyon",
+            "not": "1930’da 122,8 milyondu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkan, 1933–1945",
+            "deger": "Franklin D. Roosevelt",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, Haziran 1938",
+            "deger": "%19",
+            "not": "Mayıs 1937’de %14,3’tü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Washington",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "Ekim 1929",
+            "metin": "New York borsası çöktü"
+          },
+          {
+            "tarih": "1933",
+            "metin": "Roosevelt başkan oldu, Yeni Düzen başladı"
+          },
+          {
+            "tarih": "1935",
+            "metin": "Sosyal Güvenlik Yasası ve sendika hakkını koruyan Wagner Yasası"
+          },
+          {
+            "tarih": "1930’lar",
+            "metin": "Kuraklık ve toz fırtınaları Büyük Ovalar’ı boşalttı"
+          },
+          {
+            "tarih": "1936",
+            "metin": "Roosevelt büyük farkla yeniden seçildi"
+          },
+          {
+            "tarih": "1937–1938",
+            "metin": "Ekonomi yeniden daraldı"
+          },
+          {
+            "tarih": "Haziran 1938",
+            "metin": "Ülke çapında asgari ücret yasalaştı"
+          },
+          {
+            "tarih": "30 Ekim 1938",
+            "metin": "“Dünyalar Savaşı” radyo oyunu yayınlandı"
+          },
+          {
+            "tarih": "1939",
+            "metin": "New York Dünya Fuarı açıldı"
+          },
+          {
+            "tarih": "7 Aralık 1941",
+            "metin": "Pearl Harbor, ABD savaşa girdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeni Düzen, Washington’daki hükümetin gücünü çok artırdı. Yüksek Mahkeme bazı programları iptal etti. Roosevelt’in mahkemeye yeni yargıç ekleme planı 1937’de tepkiyle karşılaştı ve gerçekleşmedi.",
+          "1938’de Cumhuriyetçiler ile tutucu Demokratlar birleşerek yeni reformları durdurdu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Roosevelt",
+            "not": "Radyodan doğrudan halka seslenir"
+          },
+          {
+            "ad": "Kongre",
+            "deger": "Senato ve Temsilciler Meclisi",
+            "not": "Güneyli Demokratların ağırlığı büyüktür"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Yüksek Mahkeme",
+            "not": "Yasaları iptal edebilir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yeni Düzen işe yaradı mı?",
+            "deger": "Kurtardı mı, toparlanmayı yavaşlattı mı?",
+            "not": "Destekleyenler güvence ve umut getirdiğini söyler. Eleştirenler borcu ve bürokrasiyi büyüttüğünü, başka eleştirenler ise azınlıklar için çok az şey yaptığını savunur. Tam istihdam savaşla geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Millî gelir 1929–1933 arasında yaklaşık %30 düşmüştü. 1938’de fabrikalar yeniden çalışıyordu, ama milyonlarca kişi hâlâ iş arıyordu.",
+          "Kamu işleriyle yollar, okullar, köprüler ve parklar yapıldı. Sendikalar otomobil ve çelik fabrikalarında büyük grevlerle güçlendi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Asgari ücret, 1938",
+            "deger": "Saatte 25 sent",
+            "not": "Haftalık çalışma 44 saatle sınırlandı. Tarım ve ev işçilerinin çoğu dışarıda kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "WPA kamu işleri",
+            "deger": "Toplam 8,5 milyondan fazla kişi",
+            "not": "Yaklaşık 1 milyon km yol ve 125 bin kamu binası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Gençlerin orman ve park işi",
+            "deger": "Yaklaşık 3 milyon kişi",
+            "not": "CCC adlı program",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Batan bankalar, 1933’e kadar",
+            "deger": "25 bin bankanın yaklaşık 11 bini",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bunalım herkesi aynı ölçüde vurmadı. Siyah Amerikalılar işten ilk çıkarılan, yardımdan son yararlananlar arasındaydı. Güneyde okullar, trenler ve lokantalar yasayla ayrılmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Ayrımcılık",
+            "deger": "Konut kredileri mahallenin ırkına göre verildi",
+            "not": "Siyah aileler desteğin büyük ölçüde dışında kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göç",
+            "deger": "Kuraklık ve borç çiftçileri batıya sürdü",
+            "not": "1930–1934 arasında bir milyondan çok aile çiftliğini yitirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "En büyük şehirler, 1940",
+            "deger": "New York 7,45, Chicago 3,40 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Aileler akşam radyonun başında toplanır, dizi, müzik ve beyzbol dinlerdi. Sinema ucuz bir kaçıştı. Süpermen 1938’de ilk kez bir çizgi romanda göründü.",
+          "Yamalı giysi ve un çuvalından dikilmiş elbise sıradandı. Şehirlerde çorba kuyrukları görülmüş, evini yitirenler teneke mahallelerde yaşamıştı. Köylerin çoğuna elektrik yeni geliyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke 48 eyaletten oluşuyordu. Alaska ve Hawaii henüz eyalet değildi, Filipinler bağımsızlığa hazırlanan bir sömürgeydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Büyük Ovalar",
+            "deger": "Kuraklık ve toz fırtınaları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Pamuk, yoksulluk ve ırk ayrımı",
+            "not": "Birçok siyah aile kuzey şehirlerine göçtü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kaliforniya",
+            "deger": "Ovalardan gelen çiftçilerin umudu",
+            "not": "Çoğu düşük ücretle meyve topladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), New Deal",
+      "not": "Programlar, işsizlik, ayrımcılık ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/New_Deal",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Great Depression in the United States",
+      "not": "Gelir, bankalar, göç ve 1937–1938",
+      "adres": "https://en.wikipedia.org/wiki/Great_Depression_in_the_United_States",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 1940 United States census",
+      "not": "Nüfus ve şehirler",
+      "adres": "https://en.wikipedia.org/wiki/1940_United_States_census",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Mahkeme planı, radyo oyunu, Süpermen, giysiler, tarım işçilerinin yasa dışında kalması ve eyaletler tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

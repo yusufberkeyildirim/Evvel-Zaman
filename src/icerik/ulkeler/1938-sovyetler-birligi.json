@@ -1,0 +1,303 @@
+{
+  "yil": 1938,
+  "ad": "Sovyetler Birliği",
+  "altBaslik": "Stalin dönemi, 1928–1941",
+  "konum": [90, 60],
+  "baskent": {
+    "ad": "Moskova",
+    "konum": [37.62, 55.75]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sovyetler Birliği 1938’de on yıl içinde köylü ülkesinden sanayi devine dönüşmüş durumda. Yeni şehirler, barajlar ve çelik fabrikaları kuruldu, milyonlarca çocuk okula başladı.",
+          "Bunun bedeli çok ağır oldu. Köylülerin toprağı ve hayvanı ortak çiftliklere alındı. 1930–1933 kıtlığında milyonlarca insan öldü.",
+          "1937 ve 1938’de Büyük Terör yaşandı. Stalin’in yönetimi yaklaşık 700 bin kişiyi kurşuna dizdirdi, çok daha fazlasını kamplara gönderdi. Kurbanlar arasında köylüler, azınlıklar, parti yöneticileri ve generaller vardı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1937 sayımı",
+            "deger": "Yaklaşık 162 milyon",
+            "not": "Yönetim sonucu beğenmedi ve sayımı iptal etti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yönetici, 1920’lerin sonu–1953",
+            "deger": "Josef Stalin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kurşuna dizilenler, 1937–1938",
+            "deger": "681.692",
+            "not": "Resmî kayıt. Toplam ölüm tahminleri 700 bin ile 1,2 milyon arasında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Moskova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1928",
+            "metin": "İlk beş yıllık plan başladı"
+          },
+          {
+            "tarih": "1929–1930",
+            "metin": "Köylüler topluca ortak çiftliklere zorlandı"
+          },
+          {
+            "tarih": "1930–1933",
+            "metin": "Büyük kıtlık"
+          },
+          {
+            "tarih": "1935",
+            "metin": "Moskova metrosu açıldı"
+          },
+          {
+            "tarih": "Ağustos 1936",
+            "metin": "İlk büyük gösteri davası"
+          },
+          {
+            "tarih": "30 Temmuz 1937",
+            "metin": "Toplu tutuklama ve idamları başlatan 00447 sayılı emir"
+          },
+          {
+            "tarih": "Mart 1938",
+            "metin": "Buharin yargılandı ve idam edildi"
+          },
+          {
+            "tarih": "Kasım 1938",
+            "metin": "Kitlesel operasyonlar durduruldu"
+          },
+          {
+            "tarih": "23 Ağustos 1939",
+            "metin": "Almanya ile saldırmazlık anlaşması"
+          },
+          {
+            "tarih": "1939–1940",
+            "metin": "Doğu Polonya ve Baltık ülkeleri alındı, Finlandiya’yla savaşıldı"
+          },
+          {
+            "tarih": "22 Haziran 1941",
+            "metin": "Almanya saldırdı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1936 Anayasası kâğıt üzerinde geniş haklar tanıyordu. Gerçekte tek parti vardı ve son sözü Stalin söylüyordu. Gizli polis NKVD, üç kişilik kurullarla insanları birkaç dakikada ölüme gönderebiliyordu.",
+          "Moskova davalarında eski devrimciler uydurma suçları kabul etti. İtirafların çoğu işkence ve tehditle alınmıştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yönetici",
+            "deger": "Stalin",
+            "not": "Partiyi ve atamaları denetler"
+          },
+          {
+            "ad": "Parti",
+            "deger": "Komünist Parti",
+            "not": "Başka partiye izin yoktur"
+          },
+          {
+            "ad": "Baskı",
+            "deger": "NKVD",
+            "not": "Tutuklar, yargılar, kampları yönetir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kıtlık soykırım mıydı?",
+            "deger": "Tarihçiler bölünmüş durumda",
+            "not": "Bazıları Ukrayna’daki ölümleri, Ukraynaca adıyla Holodomor’u, soykırım sayar. Bazıları acımasız ve yanlış siyasetin sonucu olduğunu, bir halkı yok etme amacının kanıtlanmadığını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Terörü kim yönetti?",
+            "deger": "Stalin’in ağırlığı",
+            "not": "Belgeler onun emirleri ve listeleri onayladığını gösterir. Yerel yöneticilerin payı tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Her şey plana bağlıydı. Devlet neyin ne kadar üretileceğine karar veriyor, çelik ve makineye öncelik tanıyordu. Ayakkabı, kumaş ve konut ise hep eksikti.",
+          "Köylü, ürününün büyük bölümünü düşük fiyatla devlete vermek zorundaydı. Zorla çalıştırılan mahkûmlar kanal kazdı, maden çıkardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kömür",
+            "deger": "1928’de 35,4, 1937’de 127 milyon ton",
+            "not": "Resmî Sovyet sayıları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Pik demir",
+            "deger": "1928’de 3,3, 1937’de 14,5 milyon ton",
+            "not": "Resmî Sovyet sayıları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ortak çiftlikler, 1936",
+            "deger": "Tarımın yaklaşık %90’ı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hayvan kaybı, 1930",
+            "deger": "Sığır ve koyunların yaklaşık dörtte biri",
+            "not": "Köylüler vermemek için kesti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetim eşitlik vaat ediyordu ve bazı insanlar için kapılar gerçekten açıldı. İşçi çocukları mühendis oldu, kadınlar her işe girdi. Ama yanlış bir söz ya da bir komşunun ihbarı her şeyi bitirebilirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kıtlıkta ölenler, 1930–1933",
+            "deger": "Yaklaşık 5,7–8,7 milyon",
+            "not": "Ukrayna’da 3,3–3,9 milyon, Kazakistan’da 1,5–2 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Din, 1937",
+            "deger": "Yanıt verenlerin %56,7’si inandığını söyledi",
+            "not": "Sayım bu yüzden de rahatsızlık yarattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Çalışma hayatında yaygındı",
+            "not": "Kürtaj 1936’da yeniden yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Şehirde birkaç aile bir daireyi paylaşır, mutfakta her ailenin kendi gazocağı olurdu. İnsanlar mal gelir umuduyla yanında file taşırdı. Uzun kuyruklar günün parçasıydı.",
+          "Aynı yıllarda parklarda dans edilir, sinemada müzikli komediler izlenirdi. Geceleri ise merdivende duyulan ayak sesi korku verirdi. Bazıları tutuklanır diye küçük bir çantayı hazır tutuyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Birlik 1936’dan sonra on bir cumhuriyetten oluşuyordu. Batı sınırı 1939 ve 1940’ta zorla alınan topraklarla genişleyecekti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ukrayna",
+            "deger": "Tahıl ambarı",
+            "not": "Kıtlıktan en ağır etkilenen yerlerden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kazakistan",
+            "deger": "Göçebeler yerleşmeye zorlandı",
+            "not": "Kazakların cumhuriyetteki payı yaklaşık %60’tan %38’e indi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ural ve Sibirya",
+            "deger": "Yeni sanayi şehirleri ve kamplar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Great Purge",
+      "not": "Emirler, davalar, idamlar ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/Great_Purge",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), History of the Soviet Union (1927–1953)",
+      "not": "Planlar, üretim, ortak çiftlikler ve hayat",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_Soviet_Union_(1927%E2%80%931953)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Soviet famine of 1930–1933",
+      "not": "Ölüm tahminleri ve soykırım tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Soviet Census (1937)",
+      "not": "Nüfus, din ve sayımın iptali",
+      "adres": "https://en.wikipedia.org/wiki/Soviet_Census_(1937)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ortak daireler, eğlence, metro, 1939–1941 olayları ve cumhuriyet sayısı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
