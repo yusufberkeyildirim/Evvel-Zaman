@@ -12,17 +12,26 @@
     {
       "tarih": "988",
       "metin": "Kiev Knezi Vladimir Hristiyanlığı kabul etti",
-      "yer": { "ad": "Kiev", "konum": [30.52, 50.45] }
+      "yer": {
+        "ad": "Kiev",
+        "konum": [30.52, 50.45]
+      }
     },
     {
       "tarih": "1000 dolayı",
       "metin": "İskandinavlar Kuzey Amerika kıyılarına ulaştı",
-      "yer": { "ad": "L’Anse aux Meadows", "konum": [-55.53, 51.6] }
+      "yer": {
+        "ad": "L’Anse aux Meadows",
+        "konum": [-55.53, 51.6]
+      }
     },
     {
       "tarih": "1000 dolayı",
       "metin": "Macar hükümdarı István kral olarak taç giydi",
-      "yer": { "ad": "Esztergom", "konum": [18.74, 47.79] }
+      "yer": {
+        "ad": "Esztergom",
+        "konum": [18.74, 47.79]
+      }
     },
     {
       "tarih": "1025 dolayı",
@@ -33,6 +42,57 @@
       "metin": "Çin’de Bi Sheng hareketli harflerle baskıyı geliştirdi"
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Şehirler",
+        "metin": "Dünyanın en canlı şehirleri Avrupa’nın kuzeyinde değildi. Kaifeng, Bağdat, Kahire, Konstantinopolis ve Kurtuba kalabalık çarşılarıyla öne çıkıyordu. Song döneminde Kaifeng’in lokantaları gece geç saatlere kadar açık kalacaktı.\n\nBağdat’ta 10. yüzyılda birkaç hastane çalışıyordu. Bu hastaneler parası olmayan hastayı geri çeviremezdi, hekimler de sınavdan geçerdi."
+      },
+      {
+        "baslik": "Ne yenirdi?",
+        "metin": "Avrupa köylüsü arpa, yulaf ve çavdardan yapılan ekmek ve lapayla, lahana ve baklagillerle beslenirdi. Günde iki ana öğün vardı. Kilise yılın yaklaşık üçte birinde et yemeyi yasaklardı.\n\nÇin’in güneyinde pirinç çoğalıyordu. 1011’de hızlı büyüyen bir pirinç türü getirilince bazı tarlalardan yılda iki ürün alınmaya başlandı. Çatal Avrupa’nın çoğunda bilinmiyordu, Çin’de ise yemek çubuğu çoktan yaygındı."
+      },
+      {
+        "baslik": "Okuma yazma",
+        "metin": "İslam dünyasında kâğıt, kitabı ucuzlatmıştı. Yazı yazarak ve kitap satarak geçinmek mümkündü. Çocuklar okumaya camiye bağlı okullarda ya da evde Kur’an’la başlardı.\n\nÇin’de sınava hazırlanan gençlerin sayısı on binleri buluyordu. Batı Avrupa’da okuma yazma çoğunlukla din adamlarının işiydi."
+      },
+      {
+        "baslik": "Kadınlar",
+        "metin": "Song şehirlerinde han ve lokanta işleten, ebelik yapan kadınlar vardı. İslam şehirlerinde ileri gelen ailelerin kızları özel öğretmenlerden ders alabiliyordu. Avrupa köylerinde kadınlar hem tarlada hem evde çalışıyordu."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Society of the Song dynasty",
+        "not": "Şehir hayatı, kadınlar ve sınavlar",
+        "adres": "https://en.wikipedia.org/wiki/Society_of_the_Song_dynasty",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Song dynasty",
+        "not": "Çampa pirinci ve sınava girenler",
+        "adres": "https://en.wikipedia.org/wiki/Song_dynasty",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Islamic Golden Age",
+        "not": "Kâğıt, okullar ve hastaneler",
+        "adres": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Medieval cuisine",
+        "not": "Avrupa’da yemek ve oruç",
+        "adres": "https://en.wikipedia.org/wiki/Medieval_cuisine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Çubuk kullanımı ve Avrupa köylerinde kadın emeği tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1000-0",

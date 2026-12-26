@@ -12,7 +12,10 @@
     {
       "tarih": "79",
       "metin": "Vezüv Yanardağı patladı, Pompeii ve Herculaneum gömüldü",
-      "yer": { "ad": "Pompeii", "konum": [14.49, 40.75] }
+      "yer": {
+        "ad": "Pompeii",
+        "konum": [14.49, 40.75]
+      }
     },
     {
       "tarih": "97",
@@ -21,13 +24,50 @@
     {
       "tarih": "105",
       "metin": "Çin’de Cai Lun, geliştirdiği kâğıt yapım yöntemini saraya sundu",
-      "yer": { "ad": "Luoyang", "konum": [112.45, 34.62] }
+      "yer": {
+        "ad": "Luoyang",
+        "konum": [112.45, 34.62]
+      }
     },
     {
       "tarih": "117",
       "metin": "Roma İmparatorluğu en geniş sınırlarına ulaştı"
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Ev ve mahalle",
+        "metin": "Roma şehri belki bir milyon kişiyi barındırıyordu ve çoğu “insula” denen çok katlı kira evlerinde yaşıyordu. Hamama gitmek günlük bir alışkanlıktı. Hamam yıkanma yeri olduğu kadar buluşma yeriydi.\n\nHan ülkesinde tipik bir ev halkı dört beş kişiydi. Üç kuşağın aynı çatı altında yaşaması sanıldığından azdı."
+      },
+      {
+        "baslik": "Ne yenirdi?",
+        "metin": "Roma’da sıradan insanlar lapa ve ekmekle doyar, balığı ve eti ara sıra yerdi. Zeytin, peynir, meyve ve suyla karıştırılmış şarap sofrayı tamamlardı. Asıl öğün akşam yemeğiydi.\n\nÇin’de ise köylünün hasadı çoğu zaman tümüyle kendisine kalmazdı. Toprağı kiralayanlar ürünün yaklaşık yarısını toprak sahibine verirdi."
+      },
+      {
+        "baslik": "Kim ne giyerdi?",
+        "metin": "Roma’da giysi mevkiyi anlatırdı. Halk koyu ve kaba tunik, yurttaş erkekler özel günlerde beyaz toga giyerdi. Evli kadınların uzun elbisesine “stola” denirdi.\n\nHan kayıtlarına göre kayıtlı tüccarlar beyaz giymek zorundaydı. Bilginler başlıklarından tanınırdı."
+      },
+      {
+        "baslik": "Çocuklar, okul ve kölelik",
+        "metin": "Roma’da okula altı yaş dolayında başlanırdı, ama yoksul çocukların çoğu gidemezdi. Han başkentindeki İmparatorluk Akademisi 50 öğrenciyle açılmış, 2. yüzyılda yaklaşık 30 bin öğrenciye ulaşmıştı. Buradan memur yetişirdi.\n\nRoma’da köleler yasada mal sayılıyordu. Bir bölümü sonradan özgür bırakılırdı. Tarlalarda çalışanların hayatı evdekilerden genellikle daha ağırdı. Han nüfusunda kölelerin payının %1 dolayında olduğu tahmin edilir."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Culture of ancient Rome",
+        "not": "Konut, hamam, yemek, giysi, okul ve kölelik",
+        "adres": "https://en.wikipedia.org/wiki/Culture_of_ancient_Rome",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Society and culture of the Han dynasty",
+        "not": "Aile, kiracı köylüler, giysi kuralları ve akademi",
+        "adres": "https://en.wikipedia.org/wiki/Society_and_culture_of_the_Han_dynasty",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "100-0",

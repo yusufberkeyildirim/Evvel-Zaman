@@ -12,29 +12,89 @@
     {
       "tarih": "1936",
       "metin": "Montrö Sözleşmesi, Boğazlar’ın denetimini Türkiye’ye verdi",
-      "yer": { "ad": "Montrö", "konum": [6.91, 46.43] }
+      "yer": {
+        "ad": "Montrö",
+        "konum": [6.91, 46.43]
+      }
     },
     {
       "tarih": "Eylül 1938",
       "metin": "Münih Antlaşması imzalandı",
-      "yer": { "ad": "Münih", "konum": [11.58, 48.14] }
+      "yer": {
+        "ad": "Münih",
+        "konum": [11.58, 48.14]
+      }
     },
     {
       "tarih": "10 Kasım 1938",
       "metin": "Mustafa Kemal Atatürk öldü, İsmet İnönü cumhurbaşkanı oldu",
-      "yer": { "ad": "İstanbul", "konum": [28.97, 41.01] }
+      "yer": {
+        "ad": "İstanbul",
+        "konum": [28.97, 41.01]
+      }
     },
     {
       "tarih": "1 Eylül 1939",
       "metin": "Almanya Polonya’ya saldırdı, Avrupa’da savaş başladı",
-      "yer": { "ad": "Danzig", "konum": [18.67, 54.41] }
+      "yer": {
+        "ad": "Danzig",
+        "konum": [18.67, 54.41]
+      }
     },
     {
       "tarih": "1945",
       "metin": "Hiroşima ve Nagazaki’ye atom bombası atıldı, savaş sona erdi. Birleşmiş Milletler kuruldu",
-      "yer": { "ad": "Hiroşima", "konum": [132.45, 34.39] }
+      "yer": {
+        "ad": "Hiroşima",
+        "konum": [132.45, 34.39]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Bunalımın gölgesi",
+        "metin": "1929’da başlayan ekonomik bunalım evlerin içine girmişti. ABD’de 1933’te her dört işçiden biri işsizdi, 1937’de toparlanma yeniden duraksadı. Almanya’da işsizlik 1932’de %30’a yaklaşmış, sonra silahlanma ve kamu işleriyle düşmüştü.\n\nEv kadınları ucuz çorba, fasulye ve makarnayla sofra kurar, giysileri yamardı. Kırsalda yem çuvallarının kumaşından elbise dikilirdi. Bazı aileler evlerine kiracı alarak geçinirdi."
+      },
+      {
+        "baslik": "Radyo başında",
+        "metin": "Akşamları aileler radyonun çevresinde toplanıyordu. ABD’de 1931’de evlerin yarısından çoğunda radyo vardı. Müzik, tiyatro ve haber aynı kutudan çıkıyordu.\n\nYönetimler de bu gücü fark etmişti. Radyo, dans müziği kadar propaganda da taşıyordu. Sinema, birçok şehirde ucuz bir kaçış yeriydi."
+      },
+      {
+        "baslik": "Türkiye’de köy ve okul",
+        "metin": "Nüfusun yaklaşık %80’i köyde yaşıyordu ve köylerin çoğunda okul yoktu. 1936’da Eskişehir’in Çifteler ilçesinde, köye öğretmen yetiştiren ilk eğitmen kursu açıldı. Bu deneme 1940’ta Köy Enstitülerine dönüşecekti.\n\n1928’de kabul edilen yeni alfabe, okumayı baştan öğrenen yetişkinleri de sınıflara çağırmıştı."
+      },
+      {
+        "baslik": "Savaşın içindeki hayatlar",
+        "metin": "Çin’de Japon işgalinden kaçan milyonlarca insan batıya göç ediyordu. İspanya’da şehirler bombalanıyor, ekmek kuyrukları uzuyordu.\n\nAlmanya’da Yahudilerin meslekleri, dükkânları ve yurttaşlık hakları ellerinden alınmıştı. Kasım 1938’de sinagoglar yakıldı, binlerce iş yeri yağmalandı. Kaçmak isteyenlerin çoğuna başka ülkeler kapılarını açmadı."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Great Depression",
+        "not": "İşsizlik oranları ve ev hayatı",
+        "adres": "https://en.wikipedia.org/wiki/Great_Depression",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Radio broadcasting",
+        "not": "Radyosu olan evler",
+        "adres": "https://en.wikipedia.org/wiki/Radio_broadcasting",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Village Institutes",
+        "not": "Köy nüfusu, eğitmen kursu ve enstitüler",
+        "adres": "https://en.wikipedia.org/wiki/Village_Institutes",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Çin, İspanya ve Almanya’daki gündelik hayat tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1938-0",

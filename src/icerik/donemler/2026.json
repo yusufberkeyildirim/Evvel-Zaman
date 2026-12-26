@@ -42,6 +42,58 @@
       }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Şehirde yaşamak",
+        "metin": "İnsanlık tarihinin çoğunda insanlar köyde yaşadı. 1900 dolayında dünyanın yalnızca %15’i şehirdeydi. 2007’de ilk kez yarıyı geçti, 2020’de oran %56 oldu.\n\nŞehir herkes için aynı değil. Kimi yüksek katlı bir sitede, kimi suyu ve kanalizasyonu olmayan bir mahallede yaşıyor."
+      },
+      {
+        "baslik": "Bağlantı",
+        "metin": "2025’te yaklaşık altı milyar insan, yani dünyanın %74’ü internet kullanıyordu. Haber, alışveriş, ders ve sohbet çoğu kişi için cebindeki telefondan geçiyor.\n\nFark hâlâ büyük. 2023’te Avrupa’da insanların %91’i, Afrika’da %37’si çevrim içiydi."
+      },
+      {
+        "baslik": "Sağlık ve sofra",
+        "metin": "Dünyada doğuşta beklenen ömür 2023’te 73,3 yıldı. 1900’de 31–32 yıl olduğu tahmin edilir. Aşı, temiz su ve ilaç bu farkın başlıca nedenleri arasında.\n\nYeterince yiyecek üretilmesine karşın Birleşmiş Milletler 2025’te 645 milyon insanın açlık çektiğini tahmin ediyor. Yoksulluk, savaş ve iklim olayları yiyeceğe ulaşmayı zorlaştırıyor."
+      },
+      {
+        "baslik": "Geçmişle karşılaştır",
+        "metin": "Yılı değiştirip başka bir dönemin gündelik hayatına bak. 1530’da yemeğini tek bir tahılın belirlediği, 1815’te haberin gemiyle geldiği, 1914’te on yaşında çalışan çocukların olduğu bir dünya göreceksin."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Urbanization",
+        "not": "Şehirde yaşayanların payı",
+        "adres": "https://en.wikipedia.org/wiki/Urbanization",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Global Internet usage",
+        "not": "İnternet kullananların sayısı ve oranı",
+        "adres": "https://en.wikipedia.org/wiki/Global_Internet_usage",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Dünya Sağlık Örgütü, beklenen ömür",
+        "not": "2023 değeri",
+        "adres": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-life-expectancy-and-healthy-life-expectancy",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "FAO, Dünyada Gıda Güvenliği ve Beslenme Durumu",
+        "not": "2025 için açlık tahmini",
+        "adres": "https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world/en",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Life expectancy",
+        "not": "1900 dolayında beklenen ömür",
+        "adres": "https://en.wikipedia.org/wiki/Life_expectancy",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savasNotu": "Güncel savaş bilgileri 22 Aralık 2026’da taranan haberlerden ve conflicttoday.com özetinden alındı.",
   "savaslar": [
     {

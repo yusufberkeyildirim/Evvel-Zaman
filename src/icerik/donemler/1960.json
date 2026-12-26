@@ -58,6 +58,63 @@
       "metin": "Apollo 11 ile iki Amerikalı astronot Ay’a indi"
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Yeni evler, yeni eşyalar",
+        "metin": "Batı Avrupa ve ABD’de genişleyen orta sınıf ilk kez buzdolabı, televizyon ve otomobil alabiliyordu. Çamaşır makinesi, evde saatler süren bir işi kısaltıyordu.\n\nSovyetler Birliği’nde milyonlarca aile, mutfağını başkalarıyla paylaştığı kalabalık evlerden küçük ama kendine ait dairelere taşındı. Dört beş katlı bu bloklar Kruşçev’in adıyla anıldı. Yapımın en hızlı yılı 1960’tı."
+      },
+      {
+        "baslik": "Açlık",
+        "metin": "Aynı yıl Çin’de tarihin en büyük kıtlıklarından biri yaşanıyordu. Büyük İleri Atılım sırasında köylülerden çok yüksek miktarda tahıl alındı, yerel yöneticiler hasadı olduğundan büyük gösterdi. Ölenler için tahminler 15 milyondan 50 milyonun üstüne kadar değişir.\n\nHaber dünyaya çok az sızdı. Bir ülkede sofralar dolarken ötekinde ne olduğunu çoğu insan bilmiyordu."
+      },
+      {
+        "baslik": "Ekran ve müzik",
+        "metin": "1960’ta ABD başkan adayları ilk kez televizyonda tartıştı. Ekran, siyasetin de yolunu değiştiriyordu. Türkiye’de düzenli devlet yayını için 1968’i beklemek gerekecekti. Evlerde ve kahvelerde radyo dinleniyordu.\n\nTransistörlü küçük radyolar müziği sokağa taşıdı. Gençler, büyüklerinden farklı bir müziği ve giyimi benimsiyordu."
+      },
+      {
+        "baslik": "Değişen haklar",
+        "metin": "ABD’nin Greensboro kentinde dört siyah öğrenci, yalnız beyazlara hizmet eden bir lokanta tezgâhına oturup kalkmadı. Eylem birçok şehre yayıldı. Aynı yıl doğum kontrol hapı ABD’de satışa çıktı ve kadınların hayatını planlamasını değiştirdi.\n\nAfrika’da yeni ülkeler ilk bayraklarını çekerken okul ve hastane yapmak için de yarışa girdi. Dünya nüfusu bu yıllarda üç milyara ulaştı."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), 1960s",
+        "not": "Refah, televizyon, hap ve sivil haklar",
+        "adres": "https://en.wikipedia.org/wiki/1960s",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Khrushchevka",
+        "not": "Sovyet konutları",
+        "adres": "https://en.wikipedia.org/wiki/Khrushchevka",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Great Chinese Famine",
+        "not": "Kıtlığın nedenleri ve ölü tahminleri",
+        "adres": "https://en.wikipedia.org/wiki/Great_Chinese_Famine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), History of television",
+        "not": "Türkiye’de televizyonun başlangıcı",
+        "adres": "https://en.wikipedia.org/wiki/History_of_television",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), World population milestones",
+        "not": "Dünya nüfusu",
+        "adres": "https://en.wikipedia.org/wiki/World_population_milestones",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Transistörlü radyo, ev aletleri ve yeni Afrika ülkelerinin okul çabası tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
   "kaynaklar": [
     {
       "ad": "Vikipedi (İngilizce), “Year of Africa”",
