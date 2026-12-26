@@ -115,6 +115,137 @@
       ]
     },
     {
+      "id": "100-5",
+      "ad": "Ban Chao’nun Batı Bölgeleri seferleri",
+      "tarih": "MS 73–94",
+      "yerAdi": "Tarım Havzası, bugünkü Sincan",
+      "konum": [80, 40],
+      "taraflar": {
+        "a": {
+          "ad": "Han, Ban Chao ve bağlaşık vaha krallıkları",
+          "haritadakiAdlar": ["Han İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Rakip vaha krallıkları, Kuzey Hiung-nuları ve Kuşanlar",
+          "haritadakiAdlar": ["Kushan Empire"]
+        }
+      },
+      "sonuc": "Vaha krallıkları Han’a bağlandı",
+      "neOldu": "İpek Yolu, Taklamakan Çölü’nün iki yanındaki küçük vaha krallıklarından geçiyordu. Bu şehirleri bazen Han, bazen Hiung-nular denetliyordu. Subay Ban Chao MS 73’te küçük bir elçilik heyetiyle batıya gönderildi.\n\nShanshan’da gizlice gelen Hiung-nu elçilerini gece baskınıyla öldürüp kralı Han’dan yana olmaya zorladı. Otuz yıla yakın bölgede kaldı. Az sayıda Çinli askerle, yerel krallıkların ordularını bir araya getirerek ve birbirine karşı kullanarak savaştı.",
+      "nedenOnemli": "MS 94’te Karaşar da alınınca elliden fazla küçük devlet Han’a rehine gönderdi. Yol güvene kavuşunca ipek, cam, baharat ve düşünceler daha kolay dolaştı. Budizm de Çin’e bu yollardan yayıldı.\n\nBan Chao MS 97’de yardımcısı Gan Ying’i Roma’yı bulması için batıya yolladı. Gan Ying bir denize kadar gitti ama Roma’ya ulaşamadı. Böylece dönemin iki büyük imparatorluğu birbirini hiç tanımadan kaldı.",
+      "devletler": ["Han İmparatorluğu"],
+      "kesinlik": "tahmin",
+      "not": "Bilgiler Çin yıllıklarına dayanır. Kuşan ordusu için verilen 70 bin sayısı abartılı olabilir.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Ban Chao”",
+          "not": "Seferlerin yılları, Kuşan saldırısı ve Gan Ying’in yolculuğu",
+          "adres": "https://en.wikipedia.org/wiki/Ban_Chao",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Hou Hanshu, 47. bölüm (Ban Chao)",
+          "not": "Asıl Çin yıllığı. Metin henüz doğrudan okunmadı",
+          "karsilastirildi": false
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "MS 73–74",
+          "ad": "Güney yolu",
+          "metin": "Ban Chao Shanshan’dan başlayıp Hotan ve Kaşgar’ı Han’dan yana çekti.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [94.5, 40.1],
+              "son": [88.5, 39.1],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [88, 38.9],
+              "son": [80, 37.2],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [79.7, 37.2],
+              "son": [76.1, 39.3],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Shanshan",
+              "konum": [88.2, 39]
+            },
+            {
+              "ad": "Hotan",
+              "konum": [79.92, 37.11]
+            },
+            {
+              "ad": "Kaşgar",
+              "konum": [75.99, 39.47]
+            }
+          ]
+        },
+        {
+          "tarih": "MS 84–90",
+          "ad": "Yarkent ve Kuşanlar",
+          "metin": "Kaşgar ve Yarkent’teki ayaklanmalar bastırıldı. MS 90’da dağları aşan Kuşan ordusu yiyeceksiz bırakılıp geri dönmek zorunda kaldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [76.2, 39.3],
+              "son": [77.2, 38.5],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [71, 36.8],
+              "son": [76.3, 38.2],
+              "kavis": 0.15
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yarkent",
+              "konum": [77.24, 38.41]
+            }
+          ]
+        },
+        {
+          "tarih": "MS 91–94",
+          "ad": "Kuzey yolu",
+          "metin": "Kuça alındı ve Ban Chao Batı Bölgeleri genel valisi oldu. MS 94’te Karaşar’ın düşmesiyle havzanın tümü Han’a bağlandı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [77.5, 39],
+              "son": [82.7, 41.6],
+              "kavis": 0.15
+            },
+            {
+              "taraf": "a",
+              "bas": [83.2, 41.7],
+              "son": [86.3, 42],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Kuça",
+              "konum": [82.96, 41.72]
+            },
+            {
+              "ad": "Karaşar",
+              "konum": [86.57, 42.06]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "100-1",
       "ad": "Mons Graupius Savaşı",
       "tarih": "83 ya da 84",
@@ -177,6 +308,129 @@
             {
               "ad": "Olası savaş yeri",
               "konum": [-2.6, 57.3]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "100-6",
+      "ad": "Altay Dağları Savaşı",
+      "tarih": "MS 89 yazı",
+      "yerAdi": "Moğolistan bozkırı",
+      "konum": [101, 46],
+      "taraflar": {
+        "a": {
+          "ad": "Han ordusu ve Güney Hiung-nuları, Dou Xian",
+          "haritadakiAdlar": ["Han İmparatorluğu", "Southern Xiongnu"]
+        },
+        "b": {
+          "ad": "Kuzey Hiung-nuları",
+          "haritadakiAdlar": []
+        }
+      },
+      "sonuc": "Han zaferi, kuzeydeki bozkır devleti çöktü",
+      "neOldu": "Hiung-nular (Xiongnu) iki yüzyıldan uzun süre Çin’in kuzeyindeki bozkırların en güçlü devletiydi. Birinci yüzyılın ortasında ikiye ayrıldılar. Güneydekiler Han’a bağlandı, kuzeydekiler bağımsız kaldı.\n\nHan generali Dou Xian, Güney Hiung-nularının süvarileriyle birlikte üç koldan kuzeye yürüdü ve kuzeydeki hükümdarın ordusunu Altay Dağları’na doğru sürdü. Çin kaynakları 13 bin kişinin öldürüldüğünü, 81 boydan 200 bin kişinin teslim olduğunu yazar.",
+      "nedenOnemli": "Kuzey hükümdarı MS 91’deki ikinci yenilgiden sonra batıya çekildi ve bir daha adı duyulmadı. İpek Yolu üzerindeki Han etkisi güçlendi. Batıya giden boyların Avrupa’daki Hunlarla bağı olup olmadığı bugün de tartışılır.\n\nDou Xian zaferini anlatan bir yazıtı kayaya kazdırdı, metni tarihçi Ban Gu yazdı. Yazıt 2017’de Moğolistan’da bulundu ve kimliği doğrulandı. Böylece bir yıllık kaydı taş üzerinde de görüldü.",
+      "devletler": ["Han İmparatorluğu"],
+      "kesinlik": "tahmin",
+      "not": "Sayılar yalnızca kazanan tarafın kayıtlarından bilinir ve abartılı olabilir. Ordunun izlediği yol yaklaşıktır.",
+      "kaynaklar": [
+        {
+          "ad": "İngilizce Vikipedi, “Battle of the Altai Mountains”",
+          "not": "Sefer, sayılar, yazıt ve sonuçları",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_the_Altai_Mountains",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Hou Hanshu, 23. bölüm (Dou Xian)",
+          "not": "Asıl Çin yıllığı. Metin henüz doğrudan okunmadı",
+          "karsilastirildi": false
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "MS 89 yazı",
+          "ad": "Üç koldan bozkıra",
+          "metin": "Ordular Çin sınırındaki üç kaleden çıkıp Gobi Çölü’nü aştı ve bozkırda buluştu.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [106.5, 41],
+              "son": [103, 45],
+              "kavis": 0.1
+            },
+            {
+              "taraf": "a",
+              "bas": [110, 41],
+              "son": [105, 45.5],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "a",
+              "bas": [108.5, 40.6],
+              "son": [103.8, 44.4],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Gobi Çölü",
+              "konum": [105.5, 43.2]
+            }
+          ]
+        },
+        {
+          "tarih": "MS 89 yazı",
+          "ad": "Hükümdarın kaçışı",
+          "metin": "Kuzey ordusu dağıldı. Dou Xian’ın yazıtı bu sefer sırasında kayaya kazıldı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [104, 45.8],
+              "son": [98, 47],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [101, 47],
+              "son": [93, 48],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Yazıt (Dundgovi)",
+              "konum": [104.6, 45.2]
+            },
+            {
+              "ad": "Altay Dağları",
+              "konum": [94, 47.5]
+            }
+          ]
+        },
+        {
+          "tarih": "MS 90–91",
+          "ad": "Son seferler",
+          "metin": "Han birlikleri iki yıl üst üste yeniden saldırdı. Kuzey hükümdarı batıya çekildi.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [100.5, 41.9],
+              "son": [95, 46],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [93, 46.8],
+              "son": [85, 46],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Juyan",
+              "konum": [101, 41.9]
             }
           ]
         }

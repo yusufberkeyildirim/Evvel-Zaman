@@ -1,0 +1,260 @@
+{
+  "yil": 100,
+  "ad": "Han İmparatorluğu",
+  "altBaslik": "Doğu Han dönemi, 25–220",
+  "konum": [112.45, 34.62],
+  "baskent": {
+    "ad": "Luoyang",
+    "konum": [112.45, 34.62]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Han hanedanı Çin’i, 9–23 arasındaki kesinti dışında, MÖ 202’den beri yönetiyor. Memurlara dayanan merkezî düzeni sonraki hanedanlara örnek olacak. Bugün Çin’in en büyük halkı adını bu hanedandan alıyor.",
+          "MS 100’de tahtta genç İmparator He var. Çocukken tahta çıktığı için ülkeyi önce üvey annesi Dou ile kardeşleri yönetti. İmparator 92’de saraydaki hadımların yardımıyla bu aileyi devirdi.",
+          "Kuzeydeki Hiung-nu gücü kırıldı. General Ban Chao, İpek Yolu üzerindeki şehirleri Han’a bağlı tutuyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, MS 2 sayımı",
+            "deger": "57,7 milyon",
+            "not": "Çin’in bilinen ilk ülke çapındaki sayımı. Sayıma girmeyenler olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hükümdar, 88–106",
+            "deger": "İmparator He",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yüz ölçümü, 100 dolayı",
+            "deger": "Yaklaşık 6,5 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Luoyang",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "25",
+            "metin": "Hanedan yeniden kuruldu, başkent Luoyang’a taşındı"
+          },
+          {
+            "tarih": "89–91",
+            "metin": "Han orduları kuzeydeki Hiung-nuları yendi"
+          },
+          {
+            "tarih": "92",
+            "metin": "İmparator He, Dou ailesini yönetimden uzaklaştırdı"
+          },
+          {
+            "tarih": "97",
+            "metin": "Elçi Gan Ying Roma’ya doğru yola çıktı, Part topraklarından geri döndü"
+          },
+          {
+            "tarih": "102",
+            "metin": "Ban Chao öldü, batıdaki şehirler kısa süre sonra ayaklandı"
+          },
+          {
+            "tarih": "105",
+            "metin": "Cai Lun kâğıt yapım yöntemini saraya sundu"
+          },
+          {
+            "tarih": "220",
+            "metin": "Son imparator tahttan indirildi, Çin üçe bölündü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparator her şeyin üstündeydi, ama işleri eğitimli memurlar yürütüyordu. Memurlar Konfüçyüsçü metinlerle yetişiyordu. MÖ 124’te bunun için bir imparatorluk okulu kurulmuştu.",
+          "Çocuk yaşta imparatorlar tahta çıktıkça sarayda iki güç yarıştı: imparatoriçelerin aileleri ve hadımlar. Bu çekişme hanedanı zamanla zayıflattı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Yetkisini göğün verdiğine inanılır"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Bakanlar ve memurlar",
+            "not": "Vergi, yargı ve sayım işlerini yürütür"
+          },
+          {
+            "ad": "Saray",
+            "deger": "İmparatoriçe aileleri ve hadımlar",
+            "not": "Resmî yetkileri azdır, etkileri büyüktür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Taşra",
+            "deger": "Komutanlıklar ve bağlı beylikler",
+            "not": "Komutanlıkları merkezden atanan görevliler yönetir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı bölgeleri",
+            "deger": "Koruyucu general",
+            "not": "Ban Chao bu göreve 91’de yeniden getirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın büyük çoğunluğu çiftçiydi ve vergi yükünün çoğunu onlar taşıyordu. MÖ 117’de kurulan tuz ve demir tekeli Doğu Han döneminin başında kaldırılmıştı. İpek, kervanlarla batıya elden ele satılıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Devletin bastığı bronz sikke",
+            "not": "MÖ 119’daki ölçü yüzyıllarca kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İpek Yolu",
+            "deger": "Orta Asya üzerinden batıya",
+            "not": "Han ile Roma arasında düzenli, doğrudan ilişki kurulamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Buluşlar",
+            "deger": "Kâğıt",
+            "not": "Yazı için ağır bambu şeritlerin ve pahalı ipeğin yerini zamanla aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Toplumda saygınlık yalnız paraya bağlı değildi. Bilgin memurlar en üstte sayılıyor, onların ardından çiftçiler, zanaatkârlar ve tüccarlar geliyordu. Bir tüccar çok zengin olsa bile düşük konumda görülebiliyordu.",
+          "Kadınlardan önce babalarına, sonra kocalarına, dul kalınca da oğullarına uymaları bekleniyordu. Gerçek hayat bu kuraldan sık sık ayrıldı: dokumacı, hekim ve tüccar kadınlar vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Gündelik hayat",
+        "satirlar": [
+          {
+            "ad": "Bir bilgin kadın",
+            "deger": "Ban Zhao, 45–116",
+            "not": "Babasının ve ağabeyinin başladığı Han Tarihi’nin tamamlanmasına katkıda bulundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Düşünce",
+            "deger": "Konfüçyüsçülük",
+            "not": "Devlet destekler, aileye saygıyı ve görevi öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Vardı",
+            "not": "Köleler toplumun en altındaydı. Oranları kesin bilinmiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kâğıdı kim buldu?",
+            "deger": "Cai Lun mu, öncekiler mi?",
+            "not": "Gelenek 105 yılını ve Cai Lun’u gösterir. Daha eski kâğıt parçaları bulunduğu için, Cai Lun’un yöntemi geliştirdiği düşünülüyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin kalbi Sarı Irmak çevresindeki ovalardı. Güneyde Yangtze boyu ve bugünkü Vietnam’ın kuzeyi, batıda Gansu geçidi üzerinden çöl vahaları Han yönetimine bağlıydı. Kuzeyi bozkır halklarına karşı duvarlar ve karakollar koruyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Batı sınırı",
+            "deger": "Sık sık değişti",
+            "not": "Vaha şehirleri bazen Han’a bağlandı, bazen ayrıldı",
+            "kaynak": "Harita verisi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Han dynasty",
+      "not": "Devlet, nüfus, ekonomi ve toplum",
+      "adres": "https://en.wikipedia.org/wiki/Han_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Emperor He of Han",
+      "not": "88–106 arasındaki olaylar",
+      "adres": "https://en.wikipedia.org/wiki/Emperor_He_of_Han",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Sonraki Han Tarihi (Hou Hanshu)",
+      "not": "Dönemin ana kaynağı. Doğrudan karşılaştırma yapılacak",
+      "karsilastirildi": false
+    }
+  ]
+}
