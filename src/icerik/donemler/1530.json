@@ -878,6 +878,113 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1530-pavia",
+      "ad": "Pavia Savaşı",
+      "tarih": "1525",
+      "yerAdi": "Pavia, Kuzey İtalya",
+      "konum": [9.16, 45.2],
+      "taraflar": {
+        "a": {
+          "ad": "V. Karl’ın İspanyol, Alman ve İtalyan birlikleri",
+          "haritadakiAdlar": ["İspanya", "Kutsal Roma İmparatorluğu"]
+        },
+        "b": {
+          "ad": "Fransa, I. François",
+          "haritadakiAdlar": ["Fransa"]
+        }
+      },
+      "sonuc": "V. Karl’ın zaferi, Fransa kralı esir alındı",
+      "neOldu": "Fransa kralı I. François, Milano’yu geri almak için 1524 sonbaharında Alpleri aştı ve Pavia’yı kuşattı. Şehirdeki garnizon kış boyunca dayandı. Ocakta Alman paralı askerleri imparatorluk ordusunu güçlendirdi.\n\n24 Şubat 1525 gecesi imparatorluk askerleri Fransızların kaldığı av parkının duvarını deldi. Sabah François süvarileriyle hücuma kalktı, ama kendi toplarının önünü kapattı ve piyadesinden uzaklaştı. İspanyol tüfekçileri ile mızraklılar ağır zırhlı şövalyeleri sardı. Savaş birkaç saatte bitti.",
+      "nedenOnemli": "Kral Madrid’e götürüldü ve ancak 1526’da, Milano ile Burgonya’dan vazgeçen bir antlaşma imzalayınca bırakıldı. Ülkesine dönünce antlaşmayı tanımadı ve savaş yeniden başladı.\n\nPavia, tüfekli piyadenin zırhlı süvariye üstünlüğünü gösteren savaşlardan sayılır. Fransa’nın Karl’a karşı Osmanlılarla yakınlaşması da bu yenilgiden sonra başladı.",
+      "devletler": ["İspanya", "Fransa", "Kutsal Roma İmparatorluğu"],
+      "yalnizUlkede": true,
+      "kesinlik": "kayitli",
+      "not": "Fransız kaybı için 8–15 bin, imparatorluk kaybı için 1.000–1.500 kişi tahmin edilir. Kralı kimin esir aldığı kesin değildir. Savaş alanı küçük olduğu için oklar gerçekte olduğundan uzun çizildi.",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Pavia",
+          "not": "Kuşatma, savaşın saat saat akışı ve kayıplar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Pavia",
+          "karsilastirildi": true
+        }
+      ],
+      "evreler": [
+        {
+          "tarih": "Ekim 1524",
+          "ad": "Fransızlar İtalya’da",
+          "metin": "François Alpleri aştı, Milano’ya ilerledi ve Pavia’yı kuşattı.",
+          "oklar": [
+            {
+              "taraf": "b",
+              "bas": [6.6, 45],
+              "son": [9, 45.42],
+              "kavis": -0.1
+            },
+            {
+              "taraf": "b",
+              "bas": [9.15, 45.44],
+              "son": [9.16, 45.24],
+              "kavis": 0.1
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Milano",
+              "konum": [9.19, 45.46]
+            },
+            {
+              "ad": "Pavia",
+              "konum": [9.16, 45.19]
+            }
+          ]
+        },
+        {
+          "tarih": "Ocak – Şubat 1525",
+          "ad": "Yardım ordusu",
+          "metin": "Frundsberg’in Alman askerleri Alpler’den indi ve imparatorluk ordusuyla birlikte Pavia’ya yaklaştı.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [11, 46.3],
+              "son": [9.55, 45.32],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pavia",
+              "konum": [9.16, 45.19]
+            }
+          ]
+        },
+        {
+          "tarih": "24 Şubat 1525",
+          "ad": "Parktaki savaş",
+          "metin": "İmparatorluk askerleri park duvarını geçti. Fransız süvarileri kuşatıldı, kral esir düştü.",
+          "oklar": [
+            {
+              "taraf": "a",
+              "bas": [9.6, 45.38],
+              "son": [9.2, 45.24],
+              "kavis": 0.12
+            },
+            {
+              "taraf": "b",
+              "bas": [8.75, 45.3],
+              "son": [9.12, 45.22],
+              "kavis": 0.12
+            }
+          ],
+          "yerler": [
+            {
+              "ad": "Pavia",
+              "konum": [9.16, 45.19]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
