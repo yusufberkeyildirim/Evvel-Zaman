@@ -1,0 +1,17 @@
+{
+  "name": "Evvel Zaman",
+  "short_name": "Evvel Zaman",
+  "description": "Döndürülebilen dünya küresi ve tarih atlası",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b1f18",
+  "theme_color": "#211711",
+  "icons": [
+    { "src": "simge/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "simge/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "simge/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
