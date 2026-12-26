@@ -1,0 +1,244 @@
+{
+  "yil": 1300,
+  "ad": "Memlûkler",
+  "altBaslik": "Mısır ve Suriye’de asker sultanlığı, 1250–1517",
+  "konum": [31.24, 30.04],
+  "baskent": {
+    "ad": "Kahire",
+    "konum": [31.26, 30.05]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Memlûk, köle asker demek. Bozkırlardan küçük yaşta satın alınan çoğu Kıpçak Türkü çocuklar Mısır’da asker olarak yetiştiriliyor, sonra azat ediliyordu. 1250’de bu askerler Eyyubî hanedanını devirip yönetimi kendileri aldı.",
+          "1260’ta Ayn Calut’ta Moğolları durdurdular. Sultan Baybars devleti sağlamlaştırdı. 1291’de Akka’nın alınmasıyla Haçlıların bölgedeki son büyük kalesi de düştü.",
+          "1300’de tahtta genç Nâsır Muhammed var, ama gücü büyük emirler paylaşıyor. İlhanlılar daha geçen yıl Suriye’ye girdi. Tehlike 1303’teki zaferle geriletilecek."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kuruluş",
+            "deger": "1250",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hükümdar",
+            "deger": "Nâsır Muhammed",
+            "not": "1293 ile 1341 arasında üç ayrı kez tahta çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Baybars döneminde süvari",
+            "deger": "40 bin",
+            "not": "Önceki 10 binden bu sayıya çıkarıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kahire",
+            "not": "O çağda dünyanın en büyük şehirlerinden biri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1250",
+            "metin": "Memlûkler yönetimi aldı. Kısa süre Şecerüddür adlı bir kadın sultanlık yaptı"
+          },
+          {
+            "tarih": "1260",
+            "metin": "Moğol ordusu Ayn Calut’ta yenildi, Baybars sultan oldu"
+          },
+          {
+            "tarih": "1268",
+            "metin": "Antakya Haçlılardan alındı"
+          },
+          {
+            "tarih": "1291",
+            "metin": "Akka düştü, Haçlı devletleri sona erdi"
+          },
+          {
+            "tarih": "1299",
+            "metin": "İlhanlılar Vadi’l-Hazindar’da kazanıp Suriye’ye girdi"
+          },
+          {
+            "tarih": "1303",
+            "metin": "Memlûkler Şam yakınındaki Merc es-Suffer’de İlhanlıları yendi"
+          },
+          {
+            "tarih": "1322",
+            "metin": "İlhanlılarla barış yapıldı"
+          },
+          {
+            "tarih": "1347–1348",
+            "metin": "Kara Ölüm Mısır’a ulaştı, çok sayıda insan öldü"
+          },
+          {
+            "tarih": "1517",
+            "metin": "Osmanlılar Kahire’yi alıp devlete son verdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sultan olmak için soylu doğmak değil, güçlü bir emir olmak gerekiyordu. Memlûklerin oğulları genellikle babalarının yerine geçemez, memurluk ya da din görevi alırdı. Yeni askerler hep dışarıdan gelirdi.",
+          "Bu düzen yetenekli komutanlar çıkardı, ama tahta kimin geçeceği sık sık kanlı çekişmelerle belli oldu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Sultan",
+            "not": "Büyük emirlerin desteği olmadan tutunamaz"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Emirler ve memlûk askerleri",
+            "not": "Hem savaşır hem eyaletleri yönetir"
+          },
+          {
+            "ad": "Din ve yargı",
+            "deger": "Kadılar",
+            "not": "Dört Sünni mezhebin yargıçları görev yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Toprak düzeni",
+            "deger": "İkta",
+            "not": "Bir toprağın vergisi asker beslemesi karşılığında emire bırakılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Haberleşme",
+            "deger": "Berid",
+            "not": "Baybars atlı postayı bütün Mısır ve Suriye’ye yaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonominin temeli Nil’in suladığı tarlalardı. Mısır aynı zamanda Hint Okyanusu ile Akdeniz arasındaki ticaretin ortasındaydı. Baharat ve kumaş Kızıldeniz’den gelir, İskenderiye’den Venedik ve Ceneviz gemilerine yüklenirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Başlıca gelir",
+            "deger": "Toprak vergisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Transit ticaret",
+            "deger": "Baharat, kumaş, köle",
+            "not": "Baharat 15. yüzyılda sultanın tekeline girdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetenlerle yönetilenler farklı diller konuşuyordu. Memlûkler kendi aralarında Kıpçak Türkçesi, halk ise Arapça konuşurdu. Çoğunluk Sünni Müslümandı. Mısır’da kalabalık bir Kıptî Hristiyan topluluk da yaşıyordu.",
+          "Hristiyanlar ve Yahudiler cizye ödeyerek dinlerini sürdürebiliyordu. Yine de bu dönemde Kıptîler üzerindeki baskı arttı ve din değiştirenler çoğaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Diller",
+            "deger": "Arapça ve Kıpçak Türkçesi",
+            "not": "Yönetim dili Arapçaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Sünni İslam",
+            "not": "Tasavvuf tarikatları halk arasında çok yaygındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sultanlar ve emirler adlarını yaşatmak için cami, medrese, çeşme ve hastane yaptırıyordu. Sultan Kalavun’un Kahire’deki büyük hastanesi bunların en ünlülerindendi. Bugünkü tarihî Kahire’nin görünüşü büyük ölçüde bu dönemden kaldı.",
+          "Mekke ve Medine de Memlûklerin koruması altındaydı. Hac kervanlarını güvenle ulaştırmak sultanın en saygın görevlerinden sayılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet Nil Vadisi’nden Fırat’a kadar uzanıyordu. Mısır’ı Sina Çölü üzerinden Suriye’ye bağlayan yol, hem ticaretin hem savunmanın can damarıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "İki ana parça",
+            "deger": "Mısır ve Suriye",
+            "not": "Suriye, Moğollara karşı savunma hattıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Mamluk Sultanate",
+      "not": "Kuruluş, savaşlar, yönetim, din ve toplum",
+      "adres": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İbn Haldun ve Makrizî",
+      "not": "Mısır’ı anlatan başlıca Arap tarihçiler. Henüz doğrudan okunmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

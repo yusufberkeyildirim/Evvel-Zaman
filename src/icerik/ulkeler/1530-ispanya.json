@@ -1,0 +1,290 @@
+{
+  "yil": 1530,
+  "ad": "İspanya",
+  "altBaslik": "V. Karl’ın krallıkları, 16. yüzyıl",
+  "konum": [-4, 40],
+  "baskent": {
+    "ad": "Toledo",
+    "konum": [-4.02, 39.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1530’da İspanya tek bir devlet değil, aynı krala bağlı Kastilya ve Aragon krallıklarıydı. Her birinin kendi yasası ve meclisi vardı. Kral I. Carlos, Avrupa’da V. Karl adıyla Kutsal Roma imparatoruydu.",
+          "Karl ülkeye geldiğinde İspanyolca bilmeyen bir gençti ve Flaman danışmanları tepki çekti. 1520’deki Comuneros ayaklanmasından sonra İspanyol danışmanlara daha çok yer verdi.",
+          "Bu yıllarda okyanusun öbür yanında Aztek Devleti yıkılmış, Pizarro Peru’ya yönelmişti. Amerika’nın gümüşü İspanya’yı Avrupa’nın en güçlü devleti yaptı. Bedelini ise en çok yerli halklar ödedi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1500",
+            "deger": "Yaklaşık 7,3 milyon",
+            "not": "Kastilya 6 milyon, Aragon 1,25 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral, 1516–1556",
+            "deger": "I. Carlos (V. Karl)",
+            "not": "Tahtı kâğıt üzerinde annesi Juana ile paylaşıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Avrupa’daki yıllık gelir, 1520’ler",
+            "deger": "Yaklaşık 2,8 milyon duka",
+            "not": "Kastilya, Napoli ve Aşağı Ülkeler birlikte",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Sabit başkent yoktu",
+            "not": "Saray şehirden şehre gezerdi, Toledo başlıca duraklardandı. Madrid 1561’de seçildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1492",
+            "metin": "Granada alındı, Yahudiler sürüldü, Kolomb Amerika’ya ulaştı"
+          },
+          {
+            "tarih": "1516",
+            "metin": "Karl İspanya kralı oldu"
+          },
+          {
+            "tarih": "1520–1521",
+            "metin": "Comuneros ayaklanması bastırıldı"
+          },
+          {
+            "tarih": "1521",
+            "metin": "Cortés Tenochtitlan’ı aldı"
+          },
+          {
+            "tarih": "1524",
+            "metin": "Amerika işlerine bakan Hint Konseyi kuruldu"
+          },
+          {
+            "tarih": "1525",
+            "metin": "Fransa kralı Pavia’da esir alındı"
+          },
+          {
+            "tarih": "1527",
+            "metin": "Parasız kalan imparatorluk askerleri Roma’yı yağmaladı"
+          },
+          {
+            "tarih": "1530",
+            "metin": "Karl, Bologna’da papanın elinden taç giydi"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Pizarro İnka hükümdarı Atahualpa’yı ele geçirdi"
+          },
+          {
+            "tarih": "1556",
+            "metin": "Karl İspanya tahtını oğlu II. Felipe’ye bıraktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Karl hayatının büyük bölümünü yollarda geçirdi. O yokken İspanya’yı vekiller ve uzman konseyler yönetti. Vergi için “Cortes” denen meclislerin onayı gerekiyordu.",
+          "Amerika’daki topraklar Kastilya’ya bağlıydı. Uzaktaki yöneticilere söz geçirmek zordu, emirlerin ulaşması aylar sürüyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kral",
+            "not": "Aynı anda birçok ülkenin hükümdarıdır"
+          },
+          {
+            "ad": "Meclisler",
+            "deger": "Cortes",
+            "not": "Her krallığın kendi meclisi vergi için pazarlık eder"
+          },
+          {
+            "ad": "Din",
+            "deger": "Kilise ve Engizisyon",
+            "not": "Engizisyon krala bağlı çalışır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Engizisyonda idam",
+            "deger": "Yaklaşık 3–5 bin kişi",
+            "not": "Bütün tarihi için bir tahmin. Yaklaşık 150 bin kişi yargılandı, idamların çoğu ilk elli yıldadır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1492’de sürülen Yahudiler",
+            "deger": "40 bin ile 100 bin arası",
+            "not": "Eski yazarlar 800 bine varan sayılar verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kastilya’nın en önemli dış satımı merinos yünüydü. Sürü sahiplerinin birliği Mesta, devletten büyük ayrıcalıklar almıştı.",
+          "Amerika’dan gelen değerli madenin beşte biri kralın payıydı. Yine de savaşların masrafı gelirden hızlı büyüdü. Karl, Fugger ve Welser gibi Alman bankerlere büyük borçlar bıraktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Amerika ticareti",
+            "deger": "Sevilla üzerinden",
+            "not": "Bütün mallar tek limanda kayda geçerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kraliyet payı",
+            "deger": "Değerli madenin beşte biri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Karl’ın toplam borçlanması",
+            "deger": "Yaklaşık 28 milyon duka",
+            "not": "Saltanatı boyunca",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Fiyatlar",
+            "deger": "Yüzyıl boyunca yükseldi",
+            "not": "Gümüş akışı ve nüfus artışı en çok yoksulu zorladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yüzyıllarca Müslümanların, Hristiyanların ve Yahudilerin bir arada yaşadığı ülkede artık tek dine izin vardı. Din değiştirenler ve çocukları gizlice eski inançlarını sürdürmekle suçlanabiliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Moriskolar",
+            "deger": "Hristiyan olmaya zorlanan Müslümanlar",
+            "not": "1526’da Aragon topraklarında da din değiştirmeleri istendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köken belgesi",
+            "deger": "“Kan temizliği” kuralları",
+            "not": "Yahudi ya da Müslüman soyundan gelenlere bazı kapılar kapatıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amerika’nın yerlileri",
+            "deger": "Hastalık ve zorla çalıştırma",
+            "not": "Din adamı Las Casas bu düzene karşı çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Halkın çoğu köyde yaşıyor, ekmek, zeytinyağı, soğan ve şarapla besleniyordu. Sevilla ise Amerika’ya gitmek isteyen gençlerle, denizcilerle ve tüccarlarla dolup taşıyordu.",
+          "Domates, mısır ve biber gibi Amerika bitkileri bahçelere yeni yeni giriyordu. Şehirlerde şövalye romanları elden ele dolaşıyordu. Cervantes yıllar sonra Don Kişot’ta bu romanlarla eğlenecekti."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin ortasını yüksek ve kurak Meseta kaplar. Dağlar bölgeleri birbirinden ayırdığı için yerel dil ve gelenekler güçlü kaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Avrupa’daki öteki topraklar",
+            "deger": "Napoli, Sicilya, Sardinya ve Aşağı Ülkeler",
+            "not": "Haritada kendi adlarıyla ayrı görünebilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amerika",
+            "deger": "Karayipler ve Yeni İspanya",
+            "not": "Peru birkaç yıl sonra eklendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Charles V, Holy Roman Emperor",
+      "not": "1516–1556 arasındaki olaylar, gelir ve borçlar",
+      "adres": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Habsburg Spain",
+      "not": "Konseyler, Amerika gümüşü ve başkent",
+      "adres": "https://en.wikipedia.org/wiki/Habsburg_Spain",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Economic history of Spain",
+      "not": "1500 dolayındaki nüfus, yün ve fiyatlar",
+      "adres": "https://en.wikipedia.org/wiki/Economic_history_of_Spain",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Spanish Inquisition",
+      "not": "Yargılama ve sürgün tahminleri",
+      "adres": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
+      "karsilastirildi": true
+    }
+  ]
+}
