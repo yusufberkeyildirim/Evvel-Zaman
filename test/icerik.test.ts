@@ -2,9 +2,9 @@
 // Yeni bir savaş ya da ülke yazısı ekleyince "npm test" çalıştır.
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { donemler, gorseller, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
+import { adsizYerBul, adsizYerler, donemler, gorseller, tarihiYerler, ulkeYazilari, YILLAR } from '../src/model/depo';
 import { GAZETE_GUNLERI, gazeteAl, gunAdi } from '../src/model/gazete';
-import type { Konum } from '../src/model/turler';
+import type { AdsizYer, Konum } from '../src/model/turler';
 import { paragraflaraAyir } from '../src/arayuz/html';
 import { yilAdi } from '../src/model/yil';
 
@@ -153,4 +153,39 @@ it('her görselin dosyası, açıklaması, sahibi ve lisansı var', () => {
   }
   const sayfalar = gorseller.map((g) => `${g.yil} ${g.ulke ?? ''}`);
   expect(new Set(sayfalar).size).toBe(sayfalar.length);
+});
+
+it('devleti olmayan yerlerin yazısı, sınırı ve kaynağı var', () => {
+  for (const y of adsizYerler) {
+    expect(y.ad.trim() && y.metin.length, y.ad).toBeTruthy();
+    expect(
+      y.yillar.filter((yil) => !YILLAR.includes(yil)),
+      y.ad
+    ).toEqual([]);
+    expect(y.yillar.length, y.ad).toBeGreaterThan(0);
+    expect(y.sinir.length, y.ad).toBeGreaterThan(2);
+    expect(y.sinir.every(dogruMu), y.ad).toBe(true);
+    expect(y.kaynaklar.length, y.ad).toBeGreaterThan(0);
+    expect(y.kaynaklar.filter((k) => k.adres && !k.adres.startsWith('https://'))).toEqual([]);
+  }
+});
+
+it('devleti olmayan yer, yıla ve noktaya göre bulunur', () => {
+  const kare = (ad: string, yillar: number[], boy: number): AdsizYer => ({
+    ad,
+    yillar,
+    sinir: [
+      [0, 0],
+      [boy, 0],
+      [boy, boy],
+      [0, boy]
+    ],
+    metin: [''],
+    kaynaklar: []
+  });
+  const liste = [kare('küçük', [1530], 10), kare('büyük', [1530, 1700], 20)];
+  expect(adsizYerBul(1530, [5, 5], liste)?.ad).toBe('küçük');
+  expect(adsizYerBul(1530, [15, 5], liste)?.ad).toBe('büyük');
+  expect(adsizYerBul(1700, [5, 5], liste)?.ad).toBe('büyük');
+  expect(adsizYerBul(1815, [5, 5], liste)).toBeUndefined();
 });

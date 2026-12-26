@@ -82,6 +82,8 @@ export interface Donem {
   gundelikHayat?: { bolumler: { baslik: string; metin: string }[]; kaynaklar: Kaynak[] };
   /** Dönem yazısının kaynakları, sayfanın sonunda listelenir. */
   kaynaklar?: Kaynak[];
+  /** Bu yılın haritasında kaynak haritadan ayrılan sınırlar ve dayanakları. */
+  haritaNotu?: { metin: string; kaynaklar: Kaynak[] };
   savasNotu?: string;
   savaslar: Savas[];
 }
@@ -106,6 +108,18 @@ export interface Gorsel {
   lisansAdresi?: string;
   /** Resmin sahibinin ve lisansının yazdığı sayfa. */
   adres: string;
+}
+
+// ---------- Haritada devleti olmayan yerler ----------
+/** Haritada sınır çizilmeyen bir bölge. Oraya tıklanınca kimlerin yaşadığını anlatan bu yazı açılır. */
+export interface AdsizYer {
+  ad: string;
+  /** Yazının geçerli olduğu dönemler. */
+  yillar: number[];
+  /** Bölgeyi kabaca çevreleyen köşeler. 180. boylamı geçmez, gerekirse bölge iki kayıt olur. */
+  sinir: Konum[];
+  metin: string[];
+  kaynaklar: Kaynak[];
 }
 
 // ---------- Ülke yazıları ----------

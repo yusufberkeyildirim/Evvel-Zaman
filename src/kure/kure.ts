@@ -3,6 +3,7 @@
 //   harita tuvali: resim giydirilmiş küre
 //   sinir tuvali : küre dururken sınırlar ve nehirler
 //   yazi tuvali  : adlar ve savaş okları
+import { BUGUN } from '../model/depo';
 import type { Konum, Savas } from '../model/turler';
 import { maskeHazirla, type Boya } from './boya';
 import { cizgileriCiz, type CizgiSahnesi } from './cizgiler';
@@ -120,13 +121,16 @@ export class Kure {
   private kaliteSabit = false;
   /** Bu küre yandaki küreyle birlikte mi dönüyor? */
   private birlikteDonuyor = false;
+  /** Bugünkü haritanın kimlikleri, 0 denizdir. */
+  private kara: Awaited<ReturnType<typeof kimlikAl>> | null = null;
 
   constructor(
     private haritaT: HTMLCanvasElement,
     private sinirT: HTMLCanvasElement,
     private yaziT: HTMLCanvasElement,
     ulkeTiklandi: (ulke: HaritaUlkesi, nokta: Konum, yandaki: boolean) => void = () => {},
-    olayTiklandi: (sira: number) => void = () => {}
+    olayTiklandi: (sira: number) => void = () => {},
+    adsizYerTiklandi: (nokta: Konum, yandaki: boolean) => void = () => {}
   ) {
     this.sinirC = sinirT.getContext('2d')!;
     this.yaziC = yaziT.getContext('2d')!;
@@ -141,9 +145,15 @@ export class Kure {
       const olay = this.olayBul(nokta);
       if (olay) return olayTiklandi(olay.sira);
       const yandaki = !!this.yandaki && this.iz.ekran(...nokta)[0] > this.yandaki.sol;
-      const ulke = (yandaki ? this.yandaki!.kure : this).bul(nokta);
+      const kure = yandaki ? this.yandaki!.kure : this;
+      const ulke = kure.bul(nokta);
       if (ulke) ulkeTiklandi(ulke, nokta, yandaki);
+      else if (kure.adsizMi(nokta)) adsizYerTiklandi(nokta, yandaki);
     });
+    // Bugün her karanın bir sahibi var, bu yüzden bugünkü harita denizi karadan ayırır
+    kimlikAl(BUGUN)
+      .then((kimlik) => (this.kara = kimlik))
+      .catch(() => {});
     // İl sınırları önceden iner, böylece ilk ülke açılınca sonradan belirmez
     setTimeout(() => void ilAl('').catch(() => {}), 2500);
     new ResizeObserver(() => this.boyutla()).observe(haritaT.parentElement!);
@@ -269,6 +279,11 @@ export class Kure {
     return this.harita?.ulkeler[this.kimlik[kimlikYeri(lon, lat)] - 1] ?? null;
   }
 
+  /** Kara olduğu hâlde bu yılın haritasında hiçbir devlete ait değil mi? */
+  adsizMi(nokta: Konum): boolean {
+    return !!this.kara?.[kimlikYeri(...nokta)] && !this.bul(nokta);
+  }
+
   uc(hedef: Bakis, sure?: number): void {
     this.hareketiDurdur();
     const bas = { ...this.iz.bakis };
@@ -345,7 +360,7 @@ export class Kure {
     const nokta = p && this.iz.konum(...p);
     this.fare = p;
     this.ustunde = nokta && this.bul(nokta);
-    this.yaziT.style.cursor = this.ustunde || (nokta && this.olayBul(nokta)) ? 'pointer' : '';
+    this.yaziT.style.cursor = this.ustunde || (nokta && (this.olayBul(nokta) || this.adsizMi(nokta))) ? 'pointer' : '';
     this.iste();
   }
 

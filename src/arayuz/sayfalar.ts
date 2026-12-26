@@ -1,7 +1,7 @@
 // Sağdaki sayfanın içeriği. Her fonksiyon bir sayfayı HTML yazısı olarak verir.
-import { donemBul, gorselBul, savasBul, savasListesi, ulkeYazilari, ulkeYazisiBul, YILLAR, BUGUN } from '../model/depo';
+import { adsizYerBul, donemBul, gorselBul, savasBul, savasListesi, ulkeYazilari, ulkeYazisiBul, YILLAR, BUGUN } from '../model/depo';
 import { DonemOzeti } from '../model/donemOzeti';
-import type { Evre, Kaynak, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
+import type { AdsizYer, Evre, Kaynak, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
 import { yilAdi } from '../model/yil';
 import { haritaAl, ulkeBul, type YilHaritasi } from '../kure/veri';
 import type { Durum } from './durum';
@@ -27,6 +27,11 @@ const KESINLIK_NOTU: Record<Kesinlik, string> = {
 };
 const KONTROL_NOTU =
   '<section class="dip">Yazılar kaynaklarla karşılaştırılmaya devam ediyor. Eski sınırlar yaklaşıktır, <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> verisine (GPL-3.0) dayanır.</section>';
+/** Sınırların dayanağı. Elle düzeltilen dönemlerde neyin değiştiği ve kaynakları da yazar. */
+function haritaNotu(yil: number): string {
+  const not = donemBul(yil).haritaNotu;
+  return (not ? paragraflar([not.metin], 'Haritanın sınırları') + kaynakListesi(not.kaynaklar, '') : '') + KONTROL_NOTU;
+}
 /** Devlet olmayan toplulukları "bir yer seç" önerilerinden ayıklar. */
 const TOPLULUK = /avcı|halk|Antarktika|çiftçi|topluluk|göçebe|toplayıcı|kültür|kıyısı|Aynular|Polinezya|Grönland|Khoisan/;
 
@@ -48,6 +53,11 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
     baslik = durum.ulke;
     altBaslik = yazi?.altBaslik ?? (durum.yil === BUGUN ? 'Bugünkü sınırlar' : `${yilAdi(durum.yil)} haritasına göre`);
     govde = ulkeSayfasi(durum, sekme, yazi, harita);
+  } else if (durum.adsizYer && durum.nokta) {
+    const yer = adsizYerBul(durum.yil, durum.nokta);
+    baslik = yer?.ad ?? 'Sınırı çizilmemiş topraklar';
+    altBaslik = `${yilAdi(durum.yil)} haritasında burada devlet yok`;
+    govde = adsizYerSayfasi(durum.yil, yer);
   } else govde = donemSayfasi(durum.yil, sekme, harita);
 
   const sekmeDugmeleri = sekmeler
@@ -61,7 +71,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
 }
 
 function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefined): string[] {
-  if (savasAcik) return [];
+  if (savasAcik || durum.adsizYer) return [];
   if (!durum.ulke) {
     const gundelik = donemBul(durum.yil).gundelikHayat ? ['Gündelik hayat'] : [];
     return ['Dönem', ...gundelik, 'Savaşlar', ...(durum.yil === BUGUN ? ['Gazete'] : [])];
@@ -107,7 +117,7 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
     savasListesiCiz(savasListesi(yil, null), '', 'Dönemin savaşları', 4) +
     ulkeDugmeleri('Haritada bir yer seç', [...onerilen]) +
     (donem.kaynaklar ? kaynakListesi(donem.kaynaklar, 'Kaynaklar') : '') +
-    KONTROL_NOTU
+    haritaNotu(yil)
   );
 }
 
@@ -149,9 +159,25 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
     html += savasListesiCiz(savaslar, '', yazi ? 'Savaşları' : 'Bu dönemdeki savaşları', 3);
     html += '<section id="gecmis"></section>'; // gecmisCiz doldurur
     if (!yazi) html += blokCiz({ tur: 'olay', baslik: gelismeBasligi(durum.yil), olaylar: donemBul(durum.yil).gelismeler });
+    if (!yazi) html += haritaNotu(durum.yil);
     if (yazi) html += '<section class="dip"><button type="button" data-sekme="Kaynaklar">Kaynakları gör</button></section>';
   }
   return html;
+}
+
+/** Haritada devleti olmayan yer. Bölgenin kendi yazısı henüz yoksa bunun ne anlama geldiği anlatılır. */
+function adsizYerSayfasi(yil: number, yer: AdsizYer | undefined): string {
+  const metin = yer?.metin ?? [
+    'Haritada burada bir devletin sınırı görünmüyor. Bu, buranın boş olduğu anlamına gelmez.',
+    'Dünyanın pek çok yerinde insanlar göçebe topluluklar, kabileler, köyler ya da küçük beylikler hâlinde yaşıyordu. Bazılarının nereye kadar uzandığını gösteren bir kayıt kalmadı, bazılarını da kullandığımız harita çizmiyor.',
+    'Antarktika gibi birkaç yer ise gerçekten ıssızdı. Bu bölgenin kendi yazısı henüz eklenmedi.'
+  ];
+  return (
+    paragraflar(metin, 'Burası boş muydu?') +
+    (yer ? kaynakListesi(yer.kaynaklar, 'Kaynaklar') : '') +
+    '<section id="gecmis"></section>' + // gecmisCiz doldurur
+    haritaNotu(yil)
+  );
 }
 
 function komsuAdlari(ulke: string, harita: YilHaritasi): string[] {
