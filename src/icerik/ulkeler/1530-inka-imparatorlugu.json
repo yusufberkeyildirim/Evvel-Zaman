@@ -1,0 +1,267 @@
+{
+  "yil": 1530,
+  "ad": "İnka İmparatorluğu",
+  "altBaslik": "And Dağları’nın dört bölgeli ülkesi, 1438–1533",
+  "konum": [-73.5, -13],
+  "baskent": {
+    "ad": "Cusco",
+    "konum": [-71.98, -13.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1530’da Amerika kıtasının en büyük devleti And Dağları boyunca uzanıyordu. İnkalar ona Tawantinsuyu, yani “dört bölge” diyordu. Başkenti 3.400 metre yükseklikteki Cusco’ydu.",
+          "Demir, yazı ve yük arabası kullanmadan binlerce kilometre yol yaptılar. Hesaplarını düğümlü iplerle tuttular, dik yamaçları taraçalarla tarlaya çevirdiler.",
+          "Bu yıl ülke, iki kardeş Huáscar ile Atahualpa’nın taht savaşıyla sarsılıyordu. Savaş bittiğinde kıyıya çıkan küçük bir İspanyol birliği imparatorluğun sonunu başlatacaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "Çoğu tahmin 6–14 milyon",
+            "not": "4’ten 37 milyona kadar tahminler var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yüz ölçümü, 1527",
+            "deger": "Yaklaşık 2 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kardeşler savaşı",
+            "deger": "1529–1532",
+            "not": "Huáscar’a karşı Atahualpa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Cusco",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1438",
+            "metin": "Pachacuti’nin büyük genişlemesi başladı"
+          },
+          {
+            "tarih": "1520’ler",
+            "metin": "İmparator Huayna Capac öldü, belki çiçek hastalığından"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Kardeşler savaşı başladı"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Atahualpa savaşı kazandı"
+          },
+          {
+            "tarih": "Kasım 1532",
+            "metin": "Pizarro onu Cajamarca’da esir aldı"
+          },
+          {
+            "tarih": "1533",
+            "metin": "Atahualpa öldürüldü, İspanyollar Cusco’ya girdi"
+          },
+          {
+            "tarih": "1536",
+            "metin": "Manco İnka büyük bir ayaklanma başlattı"
+          },
+          {
+            "tarih": "1572",
+            "metin": "Son sığınak Vilcabamba düştü, Topa Amaru öldürüldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hükümdara Sapa İnka denirdi ve güneşin oğlu sayılırdı. Yeni alınan bölgelerin beyleri çoğu zaman yerinde bırakılır, çocukları Cusco’da eğitilirdi. Karşı çıkan topluluklar ise uzak bölgelere taşınabilirdi.",
+          "Bu düzen barış ve erzak sağlıyordu, ama zora da dayanıyordu. Bazı halklar İspanyolları İnkalara karşı bir fırsat olarak gördü ve onlarla birlikte savaştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Sapa İnka",
+            "not": "Güneşin oğlu sayılır"
+          },
+          {
+            "ad": "Bölgeler",
+            "deger": "Dört suyu",
+            "not": "Her birinin başında bir yönetici"
+          },
+          {
+            "ad": "Yerel beyler",
+            "deger": "Curacalar",
+            "not": "Halkın emeğini düzenler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Nasıl bu kadar çabuk yıkıldı?",
+            "deger": "Tek bir nedeni yok",
+            "not": "İç savaş, salgınlar, İspanyolların atları ve çeliği, en çok da on binlerce yerli müttefik birlikte rol oynadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "“Sosyalist” bir devlet miydi?",
+            "deger": "Ambarlar halkı doyurdu mu, orduyu mu?",
+            "not": "Eski yazarlar eşitlikçi bir düzen anlatır. Yeni araştırmalar seçkinlerin ayrıcalığını ve zorla çalışmayı hatırlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Para yoktu ve pazarlar sınırlıydı. Herkes yılın bir bölümünde devlete emek verirdi. Mit’a denen bu hizmette yol yapılır, tarla sürülür, orduya gidilirdi. Karşılığında devlet yiyecek, içki ve kumaş dağıtırdı.",
+          "Yol boyundaki ambarlarda dondurulup kurutulmuş patates, mısır ve giysi saklanırdı. İyi dokunmuş kumaş altından daha değerli bir armağandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kipu",
+            "deger": "Düğümlü iplerle onluk hesap",
+            "not": "Sayım ve vergi kaydı. Öykü de saklayıp saklamadığı bilinmiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yük taşıma",
+            "deger": "Lama ve insan sırtı",
+            "not": "Lama yaklaşık 25–30 kilo taşırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Haberciler",
+            "deger": "Chasqui koşucuları",
+            "not": "Haberi yol boyunca birbirine devrederlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hayatın temeli, ayllu denen akraba topluluğuydu. Toprak onun üyelerine dağıtılır, işler birlikte yapılırdı. Resmî dil Keçuvaydı, ama ülkede birçok dil konuşulurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar ve erkekler",
+            "deger": "İşleri birbirini tamamlardı",
+            "not": "Kadınlar annelerinden toprak kullanma hakkı alabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Güneş, dağlar ve atalar",
+            "not": "Ölen hükümdarların mumyaları törenlere çıkarılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çocuk kurbanı",
+            "deger": "Olağanüstü olaylarda yapılırdı",
+            "not": "Dağ zirvelerinde bulunan mumyalar bunu doğruluyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sofrada patates, kinoa ve mısır vardı. Yüzlerce patates çeşidi yetiştirilirdi. Bayramlarda mısırdan yapılan chicha içilir, kobay eti yenirdi.",
+          "Taş evler genellikle tek odalı ve penceresizdi. Aile yerde, postların üzerinde uyurdu. Gün doğarken tarlaya çıkılır, yürürken bile iplik eğrilirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke çöl kıyısından karlı dağlara, oradan Amazon ormanının kenarına iniyordu. Aynı topluluk farklı yüksekliklerde farklı ürün yetiştirerek kuraklığa ve dona karşı korunurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey",
+            "deger": "Bugünkü Ekvador, Quito çevresi",
+            "not": "Atahualpa’nın dayanağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Merkez",
+            "deger": "Cusco ve Kutsal Vadi",
+            "not": "Machu Picchu buraya yakındır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Titikaka Gölü, Bolivya, Şili ve Arjantin’in kuzeyi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Inca Empire",
+      "not": "Tarihler, nüfus, mit’a, kipu, din, yiyecek ve yıkılış",
+      "adres": "https://en.wikipedia.org/wiki/Inca_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Cusco’nun yüksekliği, ambarlar, habercilerin düzeni, evler, 1536 ayaklanması ve lamanın yükü tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "yil": 1914,
+  "ad": "Britanya Hindistanı",
+  "altBaslik": "Sömürge yönetimi ve uyanan milliyetçilik, 1858–1947",
+  "konum": [79, 22],
+  "baskent": {
+    "ad": "Delhi",
+    "konum": [77.21, 28.65]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914’te bugünkü Hindistan, Pakistan, Bangladeş ve Myanmar’ın büyük bölümü Britanya’nın yönetimindeydi. Üç yüz milyondan fazla insanı, sayısı çok az olan Britanyalı görevliler Hintli memur ve askerlerle birlikte yönetiyordu.",
+          "Demir yolları, mahkemeler ve üniversiteler kuruldu. Ama önemli kararları Hintliler vermiyor, vergilerin bir bölümü sömürge yönetimi ve ordusu için kullanılıyordu. Kıtlık ve yoksulluk milyonlarca kişiyi vurmuştu.",
+          "Birinci Dünya Savaşı’nda bir milyondan fazla Hintli asker Avrupa’da, Irak’ta ve Afrika’da görev yaptı. Karşılığında özyönetim bekleyenler 1919’da baskı yasaları ve Amritsar katliamıyla karşılaştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1911",
+            "deger": "Yaklaşık 315 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Genel vali, 1910–1916",
+            "deger": "Lord Hardinge",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkentin taşınması",
+            "deger": "1911’de duyuruldu",
+            "not": "Kalküta’dan Delhi’ye. Yeni Delhi 1931’de açıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hükümdar",
+            "deger": "V. George",
+            "not": "Hindistan imparatoru unvanıyla",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1857–1858",
+            "metin": "Büyük ayaklanma, yönetim şirketten krallığa geçti"
+          },
+          {
+            "tarih": "1885",
+            "metin": "Hindistan Ulusal Kongresi kuruldu"
+          },
+          {
+            "tarih": "1905",
+            "metin": "Bengal ikiye bölündü, boykotlar başladı"
+          },
+          {
+            "tarih": "1906",
+            "metin": "Müslüman Birliği kuruldu"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Bengal yeniden birleştirildi, Delhi başkent ilan edildi"
+          },
+          {
+            "tarih": "1914",
+            "metin": "Hintli birlikler Batı Cephesi’ne gönderildi"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Gandhi Güney Afrika’dan döndü"
+          },
+          {
+            "tarih": "Nisan 1919",
+            "metin": "Amritsar’da silahsız kalabalığa ateş açıldı"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Hindistan ve Pakistan bağımsız oldu, ülke bölündü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Londra’ya bağlı genel vali ülkeyi yönetiyordu. Yüksek memurluk sınavları Hintlilere açıktı, ama uygulamada çok azı girebiliyordu. Toprakların bir bölümü ise Britanya’ya bağlı mihracelerin ve nizamların elindeydi.",
+          "Ulusal Kongre önce daha çok temsil istedi. Bengal’in bölünmesi ve savaş, isteği adım adım bağımsızlığa taşıdı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Genel vali",
+            "deger": "Kralın temsilcisi",
+            "not": "Londra’ya karşı sorumludur"
+          },
+          {
+            "ad": "Prenslikler",
+            "deger": "Yüzlerce yerli hükümdar",
+            "not": "İç işlerinde sınırlı ölçüde serbesttir"
+          },
+          {
+            "ad": "Muhalefet",
+            "deger": "Ulusal Kongre ve Müslüman Birliği",
+            "not": "1916’da ortak isteklerde anlaştılar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Sömürge ekonomisi",
+            "deger": "Kalkınma mı, sömürü mü?",
+            "not": "Savunanlar demir yolu, sulama ve hukuku gösterir. Eleştirenler zenginliğin dışarı aktığını, yerli sanayinin engellendiğini ve gelirin yerinde saydığını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Amritsar’da ölenler, 1919",
+            "deger": "Resmî sayı 379",
+            "not": "Ulusal Kongre bunun yaklaşık üç katını bildirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan jüt, pamuk, çay, buğday ve afyon satıyor, Britanya’dan kumaş ve makine alıyordu. Demir yolu limanları iç bölgelere bağladı. Bombay’da Hintli sanayiciler dokuma fabrikaları, Jamshedpur’da Tata ailesi çelik fabrikası kurdu.",
+          "Köylü ise yağmura, tefeciye ve toprak vergisine bağlıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Demir yolları, 1920",
+            "deger": "Dünyanın dördüncü büyük ağı",
+            "not": "Yapımı 1853’te başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyük Kıtlık, 1876–1878",
+            "deger": "Yaklaşık 5,25 milyon ölü",
+            "not": "Tahıl dışsatımının sürmesi bugün de eleştirilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede yüzlerce dil ve birçok din vardı. Kast, evliliği ve mesleği güçlü biçimde etkiliyordu. Sömürge sayımları insanları kesin gruplara ayırdı, bu da kimlikleri siyasette daha belirgin kıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuryazarlık, 1901",
+            "deger": "Yaklaşık 15 milyon erkek ve 1 milyon kadın",
+            "not": "294 milyon kişi içinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dinler",
+            "deger": "Hindular çoğunlukta, Müslümanlar en büyük ikinci topluluk",
+            "not": "1931 sayımında %68 ve %22",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaş",
+            "deger": "Yaklaşık 1,4 milyon asker",
+            "not": "Kaynak Hintli ve Britanyalı askerleri birlikte sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde gün, kuyudan su çekmekle başlardı. Yemek bölgeye göre pirinç ya da yassı ekmekti, yanında mercimek ve sebze olurdu. Yılın akışını muson yağmurları belirlerdi.",
+          "Trenin üçüncü mevkisi herkesi yan yana getirirdi. Tagore 1913’te Nobel Edebiyat Ödülü’nü aldı. Kriket, gazete ve ilk Hint filmleri şehirlerde yeni bir kamusal hayat kuruyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Ülke Himalayalardan Hint Okyanusu’na, Belucistan’dan Burma’ya uzanıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Doğrudan yönetilen eyaletler",
+            "deger": "Bengal, Madras, Bombay, Pencap ve ötekiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Prenslikler",
+            "deger": "Haydarâbâd, Keşmir, Meysûr ve yüzlercesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Burma",
+            "deger": "1937’ye kadar Hindistan’a bağlıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), British Raj",
+      "not": "Yönetim, Bengal, savaş, demir yolları ve kıtlık",
+      "adres": "https://en.wikipedia.org/wiki/British_Raj",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 1911 census of India",
+      "not": "Sayım toplamları ve dinler",
+      "adres": "https://en.wikipedia.org/wiki/1911_census_of_India",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Prenslikler, Tata, Tagore, 1916 anlaşması, köy hayatı ve Burma tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

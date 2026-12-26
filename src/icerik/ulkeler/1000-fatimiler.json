@@ -1,0 +1,278 @@
+{
+  "yil": 1000,
+  "ad": "Fâtımîler",
+  "altBaslik": "Kahire’nin Şii halifeleri, 909–1171",
+  "konum": [29, 28],
+  "baskent": {
+    "ad": "Kahire",
+    "konum": [31.26, 30.05]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1000 yılında İslam dünyasında tek halife yoktu. Bağdat’ta Abbâsîler, Kurtuba’da Emevîler, Kahire’de ise Fâtımîler halife olduklarını söylüyordu. Fâtımîler, Hz. Muhammed’in kızı Fâtıma’nın soyundan geldiklerini savunan İsmâilî Şiilerdi.",
+          "Devlet Kuzey Afrika’da doğdu, 969’da Mısır’ı aldı ve yanına yeni bir şehir kurdu. Bu şehir bugünkü Kahire’dir.",
+          "Tahtta genç halife Hâkim vardı. Bilim evi kurdurdu, sert ve değişken yasaklar koydu, bir gece ortadan kayboldu. Hakkındaki anlatılar bugün de tartışılıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kahire’nin kuruluşu",
+            "deger": "969",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Halife, 996–1021",
+            "deger": "Hâkim",
+            "not": "Tahta yaklaşık on bir yaşında çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim Evi’nin açılışı",
+            "deger": "1005",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kahire",
+            "not": "Halkın çoğu yanındaki Fustat’ta yaşardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "909",
+            "metin": "Fâtımî halifeliği bugünkü Tunus’ta kuruldu"
+          },
+          {
+            "tarih": "969",
+            "metin": "Cevher komutasındaki ordu Mısır’ı aldı"
+          },
+          {
+            "tarih": "973",
+            "metin": "Halife Kahire’ye taşındı"
+          },
+          {
+            "tarih": "996",
+            "metin": "Hâkim halife oldu"
+          },
+          {
+            "tarih": "1005",
+            "metin": "Bilim Evi açıldı"
+          },
+          {
+            "tarih": "1009",
+            "metin": "Kudüs’teki Kutsal Kabir Kilisesi yıktırıldı"
+          },
+          {
+            "tarih": "1021",
+            "metin": "Hâkim ortadan kayboldu"
+          },
+          {
+            "tarih": "1042",
+            "metin": "Bizans’ın kiliseyi yeniden yaptırmasına izin verildi"
+          },
+          {
+            "tarih": "1099",
+            "metin": "Haçlılar Kudüs’ü aldı"
+          },
+          {
+            "tarih": "1171",
+            "metin": "Selahaddin Eyyûbî son halifeyi indirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halife hem hükümdar hem dinî önderdi. Günlük yönetim vezirlerin ve büyük bir yazı işleri örgütünün elindeydi. İlk vezir Yâkub bin Killis, Yahudilikten İslam’a geçmişti.",
+          "Mısır halkının çoğu Sünni ve Hristiyan’dı. Devlet İsmâilîliği yaydı, ama halkı topluca din değiştirmeye zorlamadı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Halife-imam",
+            "not": "Kararlarının dinî ağırlığı vardır"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Vezir ve kâtipler",
+            "not": "Vergi, yazışma ve atamalar"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Berberî, Türk, Deylemli ve Afrikalı birlikler",
+            "not": "Aralarındaki çekişme devleti sarsar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hâkim",
+            "deger": "“Deli halife” mi, düşmanlarının kurbanı mı?",
+            "not": "Kaynakların çoğu ona karşıdır. Hristiyan ve Yahudilere baskısı ve kiliseleri yıktırması bilinir. Nedenleri ve kişiliği ise tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ortadan kayboluşu",
+            "deger": "Çözülmedi",
+            "not": "Kız kardeşi Sittülmülk suçlandı, ama kanıt bulunmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nil’in taşkını bol buğday ve keten veriyordu. Kahire ve Fustat, Akdeniz ile Hint Okyanusu arasındaki ticaretin düğümü oldu. Baharat Aden ve Kızıldeniz yoluyla gelir, İtalyan tüccarlara satılırdı.",
+          "Fustat’taki sinagogda saklanan yüz binlerce belge, o günkü tüccarların mektuplarını, borçlarını ve hatta alışveriş listelerini bugüne taşıdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Vergi",
+            "deger": "Toprak, gümrük ve cizye",
+            "not": "Cizyeyi Müslüman olmayanlar öderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ticaret ağı",
+            "deger": "Akdeniz’den Hint Okyanusu’na",
+            "not": "Song Çini’ne kadar uzanan bağlar vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kıptîler, Yahudiler, Sünniler ve Şiiler aynı şehirde çalışır, birçok Hristiyan ve Yahudi devlette yüksek görev alırdı. Hâkim’in baskı yılları bu genel hoşgörünün önemli bir istisnasıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Bilim Evi",
+            "deger": "Öğrenciye kâğıt ve mürekkep parasızdı",
+            "not": "Din, felsefe ve gökbilim okutulurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hâkim’in yasakları",
+            "deger": "Şarap ve bazı bayramlar",
+            "not": "Hristiyan ve Yahudiler ayırt edici işaret taşımak zorundaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ezher",
+            "deger": "970’lerde açılan cami",
+            "not": "Sonradan dünyanın en tanınmış medreselerinden biri oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Fustat’ta birkaç katlı evler vardı. Birçok aile yemeği evde pişirmez, sokaktaki aşçıdan alırdı. Bakla, ekmek, soğan ve Nil balığı en sık yenenlerdi.",
+          "Nil’in yükselmesi her yıl törenle kutlanırdı. Su az gelirse fiyatlar artar, çok gelirse köyler su altında kalırdı. Herkes nehrin ölçüldüğü taş sütundan gelecek habere kulak verirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Devlet Kuzey Afrika’dan Suriye’ye ve Hicaz’a uzanıyordu. Uzak bölgeler çoğunlukla bağlı hanedanlarca yönetilirdi."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Mısır",
+            "deger": "Devletin kalbi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Afrika",
+            "deger": "Zîrî emîrleri yönetirdi",
+            "not": "11. yüzyılda ayrıldılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Suriye ve Filistin",
+            "deger": "Bizans ve yerel güçlerle çekişme",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mekke ve Medine",
+            "deger": "Hutbede Fâtımî halifesi anılırdı",
+            "not": "Bağlılık dönem dönem değişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Fatimid Caliphate",
+      "not": "Kuruluş, Kahire, ordu, ticaret ve yıkılış",
+      "adres": "https://en.wikipedia.org/wiki/Fatimid_Caliphate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Al-Hakim bi-Amr Allah",
+      "not": "Bilim Evi, yasaklar, 1009 ve kayboluş",
+      "adres": "https://en.wikipedia.org/wiki/Al-Hakim_bi-Amr_Allah",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Fustat belgeleri, Ezher, sofra, Nil törenleri ve bağlı hanedanlar tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
