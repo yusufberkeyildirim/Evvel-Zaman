@@ -1,5 +1,5 @@
 // Sayfa parçalarını yazıya (HTML) çeviren küçük yardımcılar.
-import type { Blok, Kesinlik, Satir, Savas } from '../model/turler';
+import type { Blok, Gorsel, Kesinlik, Satir, Savas } from '../model/turler';
 
 export const OK_SIMGESI = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg>';
 export const KESINLIK_ADI: Record<Kesinlik, string> = {
@@ -26,6 +26,16 @@ export function paragraflar(yazilar: string[], baslik?: string): string {
 /** Tek yazının içindeki boş satırlar paragrafları ayırır. */
 export function paragraflaraAyir(yazi: string): string[] {
   return yazi.split(/\n\s*\n/).filter((p) => p.trim());
+}
+
+/** Resim, altında açıklaması ve sahibi. Dik resimler dar durur, açıklama yanına geçer. */
+export function gorselCiz(g: Gorsel | undefined): string {
+  if (!g) return '';
+  const baglanti = (adres: string, yazi: string) => `<a href="${temiz(adres)}" target="_blank" rel="noopener">${temiz(yazi)}</a>`;
+  const lisans = g.lisansAdresi ? baglanti(g.lisansAdresi, g.lisans) : temiz(g.lisans);
+  return `<figure class="gorsel${g.boy > g.en ? ' dik' : ''}">
+    <img src="./gorsel/${temiz(g.dosya)}" width="${g.en}" height="${g.boy}" alt="${temiz(g.alt)}" decoding="async">
+    <figcaption>${temiz(g.aciklama)}<small>${baglanti(g.adres, g.yapan)}, ${lisans}</small></figcaption></figure>`;
 }
 
 /** Yan yana duran büyük rakamlar. */

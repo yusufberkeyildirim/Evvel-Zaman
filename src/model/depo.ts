@@ -1,7 +1,8 @@
 // İçerik deposu: src/icerik klasöründeki bütün JSON dosyalarını okur.
 // Klasöre yeni bir dosya koyman yeterli, burada bir şey değiştirmen gerekmez.
-import type { Donem, HaritaYeri, Savas, UlkeYazisi } from './turler';
+import type { Donem, Gorsel, HaritaYeri, Savas, UlkeYazisi } from './turler';
 import yerler from '../icerik/yerler.json';
+import gorselListesi from '../icerik/gorseller.json';
 
 const donemDosyalari = import.meta.glob<Donem>('../icerik/donemler/*.json', { eager: true, import: 'default' });
 const ulkeDosyalari = import.meta.glob<UlkeYazisi>('../icerik/ulkeler/*.json', { eager: true, import: 'default' });
@@ -14,6 +15,13 @@ export const YILLAR: number[] = donemler.map((d) => d.yil);
 export const BUGUN: number = YILLAR[YILLAR.length - 1];
 
 export const tarihiYerler = yerler as unknown as { sehirler: HaritaYeri[]; bolgeler: HaritaYeri[] };
+
+export const gorseller = gorselListesi as Gorsel[];
+
+/** Ülke verilmezse dönemin resmi, verilirse o ülkenin o yıldaki resmi. */
+export function gorselBul(yil: number, ulke: string | null): Gorsel | undefined {
+  return gorseller.find((g) => g.yil === yil && (g.ulke ?? null) === ulke);
+}
 
 export function donemBul(yil: number): Donem {
   const donem = donemler.find((d) => d.yil === yil);

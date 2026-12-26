@@ -1,5 +1,5 @@
 // Sağdaki sayfanın içeriği. Her fonksiyon bir sayfayı HTML yazısı olarak verir.
-import { donemBul, savasBul, savasListesi, ulkeYazilari, ulkeYazisiBul, YILLAR, BUGUN } from '../model/depo';
+import { donemBul, gorselBul, savasBul, savasListesi, ulkeYazilari, ulkeYazisiBul, YILLAR, BUGUN } from '../model/depo';
 import { DonemOzeti } from '../model/donemOzeti';
 import type { Evre, Kaynak, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
 import { yilAdi } from '../model/yil';
@@ -8,6 +8,7 @@ import type { Durum } from './durum';
 import {
   blokCiz,
   bolum,
+  gorselCiz,
   KESINLIK_ADI,
   paragraflar,
   paragraflaraAyir,
@@ -99,6 +100,7 @@ function donemSayfasi(yil: number, sekme: string, harita: YilHaritasi): string {
     if (!u.topluluk && !TOPLULUK.test(u.ad)) onerilen.add(u.ad);
   }
   return (
+    gorselCiz(gorselBul(yil, null)) +
     paragraflar(donem.metin) +
     donemOzeti(yil) +
     blokCiz({ tur: 'olay', baslik: gelismeBasligi(yil), olaylar: donem.gelismeler, haritada: true }) +
@@ -130,12 +132,12 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
   if (sekme === 'Savaşlar') return savasListesiCiz(savaslar, 'Bu dönemde bu ülke için henüz savaş eklenmedi.');
   if (sekme === 'Kaynaklar' && yazi) return kaynaklar(yazi);
 
-  let html = '';
+  let html = sekme === 'Özet' ? gorselCiz(gorselBul(durum.yil, durum.ulke)) : '';
   if (yazi) {
     const bloklar = [...(yazi.sekmeler[sekme] ?? [])].sort((a, b) => Number(b.tur === 'rakam') - Number(a.tur === 'rakam')); // rakamlar üstte
-    html = bloklar.map(blokCiz).join('');
+    html += bloklar.map(blokCiz).join('');
   } else if (sekme === 'Özet') {
-    html = paragraflar(['Bu ülkenin ayrıntılı yazısı henüz eklenmedi. Geçmişini, savaşlarını ve komşularını şimdiden görebilirsin.']);
+    html += paragraflar(['Bu ülkenin ayrıntılı yazısı henüz eklenmedi. Geçmişini, savaşlarını ve komşularını şimdiden görebilirsin.']);
     const komsular = komsuAdlari(durum.ulke!, harita);
     if (komsular.length) html += ulkeDugmeleri('Kara komşuları', komsular);
   }
