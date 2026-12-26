@@ -312,6 +312,9 @@ svg {
   .simdikiYil {
     flex: 1;
   }
+  .simdikiYil svg {
+    display: none;
+  }
 }
 @container (max-width: 640px) {
   .cag span {
@@ -945,6 +948,9 @@ body:has(main.acik) {
     justify-content: flex-start;
     height: 50px;
     padding: 0 0 0 4px;
+  }
+  .simdikiYil svg {
+    display: block;
   }
   .simdikiYil > span {
     display: flex;
