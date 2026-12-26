@@ -12,29 +12,96 @@
     {
       "tarih": "1687",
       "metin": "Isaac Newton, hareket ve kütleçekim yasalarını yayımladı",
-      "yer": { "ad": "Londra", "konum": [-0.12, 51.5] }
+      "yer": {
+        "ad": "Londra",
+        "konum": [-0.12, 51.5]
+      }
     },
     {
       "tarih": "1699",
       "metin": "Karlofça Antlaşması imzalandı",
-      "yer": { "ad": "Karlofça", "konum": [19.93, 45.2] }
+      "yer": {
+        "ad": "Karlofça",
+        "konum": [19.93, 45.2]
+      }
     },
     {
       "tarih": "1703",
       "metin": "Çar Petro, St. Petersburg’u kurdu",
-      "yer": { "ad": "St. Petersburg", "konum": [30.31, 59.94] }
+      "yer": {
+        "ad": "St. Petersburg",
+        "konum": [30.31, 59.94]
+      }
     },
     {
       "tarih": "1707",
       "metin": "Evrengzib öldü, Babür İmparatorluğu parçalanmaya başladı",
-      "yer": { "ad": "Ahmednagar", "konum": [74.74, 19.09] }
+      "yer": {
+        "ad": "Ahmednagar",
+        "konum": [74.74, 19.09]
+      }
     },
     {
       "tarih": "1718",
       "metin": "Pasarofça Antlaşması imzalandı. Ardından gelen yıllar sonradan Lale Devri diye anıldı",
-      "yer": { "ad": "Pasarofça", "konum": [21.19, 44.62] }
+      "yer": {
+        "ad": "Pasarofça",
+        "konum": [21.19, 44.62]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Kahvenin çağı",
+        "metin": "İstanbul’da 1550’lerde açılan kahvehaneler bir buçuk yüzyılda Avrupa’ya yayıldı. İngiltere’de 1675’te üç binden çok kahvehane vardı. Bir peni ödeyen içeri girer, haber dinler, iş konuşur, tartışırdı.\n\nİstanbul’da da insanlar satranç ve tavla oynar, hikâye anlatanları dinlerdi. Yönetenler bu yerlerde kendileri hakkında konuşulmasından hoşlanmaz, ara sıra yasaklardı. Yasaklar uzun sürmezdi. Her iki dünyada da kahvehane erkeklere aitti."
+      },
+      {
+        "baslik": "Şekerin bedeli",
+        "metin": "Avrupa’da çay ve kahveyle birlikte şeker de yayılıyordu. Bu şekeri Karayipler’de köleleştirilmiş Afrikalılar üretiyordu. Dört yüzyıla yakın sürede yaklaşık 12–13 milyon kişi gemilere bindirildi, yaklaşık iki milyonu yolda öldü.\n\nTarihçi Gabriel Debien’e göre plantasyona yeni getirilenlerin yaklaşık yarısı üç ile sekiz yıl içinde ölüyordu. Avrupa’da tatlanan bir fincan ile bu ölümler aynı düzenin parçasıydı."
+      },
+      {
+        "baslik": "Edo’da bir mahalle",
+        "metin": "Bugünkü Tokyo olan Edo, bu yıllarda belki de dünyanın en kalabalık şehriydi. Esnaf ve işçiler arka sokaklardaki uzun, tek katlı ahşap sıra evlerde otururdu. Mahalle kapıları geceleri kapanırdı.\n\nİçme suyu nehirden kanallarla ve yer altındaki tahta borularla gelirdi. Balık her gün körfezden çıkar, satıcılar sokak sokak dolaşırdı. Yangın o kadar sıktı ki insanlar fazla eşya edinmekten kaçınırdı."
+      },
+      {
+        "baslik": "Çocuklar ve okul",
+        "metin": "Japonya’da tapınaklardan doğan “terakoya” okullarında halk çocukları yazı ve hesap öğrenmeye başlıyordu. Osmanlı’da mahalle mektebi, Çin’de sınava hazırlayan özel dersler vardı. Avrupa’da okuryazarlık artıyordu, ama köylerin çoğunda okul yoktu."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Coffeehouse",
+        "not": "Kahvehanelerin yayılışı, sayıları ve yasaklar",
+        "adres": "https://en.wikipedia.org/wiki/Coffeehouse",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Ottoman coffeehouse",
+        "not": "İstanbul kahvehaneleri",
+        "adres": "https://en.wikipedia.org/wiki/Ottoman_coffeehouse",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Atlantic slave trade",
+        "not": "Taşınan ve ölen insanların sayısı, plantasyonlar",
+        "adres": "https://en.wikipedia.org/wiki/Atlantic_slave_trade",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Edo",
+        "not": "Şehrin nüfusu, evleri, suyu ve yangınları",
+        "adres": "https://en.wikipedia.org/wiki/Edo",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Terakoya",
+        "not": "Japonya’da halk okulları",
+        "adres": "https://en.wikipedia.org/wiki/Terakoya",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1700-0",

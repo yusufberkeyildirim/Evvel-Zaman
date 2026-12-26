@@ -12,29 +12,108 @@
     {
       "tarih": "1804",
       "metin": "Haiti, köleleştirilmiş insanların ayaklanmasının ardından bağımsız oldu",
-      "yer": { "ad": "Gonaïves", "konum": [-72.69, 19.45] }
+      "yer": {
+        "ad": "Gonaïves",
+        "konum": [-72.69, 19.45]
+      }
     },
     {
       "tarih": "1807",
       "metin": "Britanya köle ticaretini yasakladı",
-      "yer": { "ad": "Londra", "konum": [-0.12, 51.5] }
+      "yer": {
+        "ad": "Londra",
+        "konum": [-0.12, 51.5]
+      }
     },
     {
       "tarih": "1815",
       "metin": "Endonezya’daki Tambora Yanardağı patladı, ertesi yıl birçok yerde yaz gelmedi",
-      "yer": { "ad": "Tambora", "konum": [118.0, -8.25] }
+      "yer": {
+        "ad": "Tambora",
+        "konum": [118, -8.25]
+      }
     },
     {
       "tarih": "1821",
       "metin": "Yunan ayaklanması başladı, Meksika bağımsızlığını kazandı",
-      "yer": { "ad": "Mora", "konum": [22.2, 37.5] }
+      "yer": {
+        "ad": "Mora",
+        "konum": [22.2, 37.5]
+      }
     },
     {
       "tarih": "1826",
       "metin": "II. Mahmud Yeniçeri Ocağı’nı kaldırdı",
-      "yer": { "ad": "İstanbul", "konum": [28.97, 41.01] }
+      "yer": {
+        "ad": "İstanbul",
+        "konum": [28.97, 41.01]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Fabrika ve tarla",
+        "metin": "Britanya’da pamuk fabrikalarında günde 12–14 saat çalışılıyordu. İşçilerin çoğu genç kadınlar ve çocuklardı, yalnızca pazar günü tatildi. Dünyanın geri kalanında ise insanların çok büyük bölümü hâlâ köydeydi.\n\nRusya’da milyonlarca köylü toprağa bağlıydı. Amerika kıtasında pamuk, şeker ve kahveyi köleler yetiştiriyordu. Britanya köle ticaretini 1807’de yasaklamıştı, ama köleliğin kendisi sürüyordu."
+      },
+      {
+        "baslik": "Yazı olmayan yıl",
+        "metin": "Nisan 1815’te bugünkü Endonezya’daki Tambora Yanardağı patladı. Göğe yayılan kül ertesi yıl kuzey yarımkürenin havasını soğuttu. Yazın don oldu, hasat bozuldu.\n\nAvrupa’da ekmek pahalandı, aç insanlar fırınların önünde toplandı. ABD’de yulafın fiyatı 12 sentten 92 sente çıktı. Çin’in Yunnan bölgesinde de kıtlık yaşandı. İnsanlar nedenini bilmiyordu. Yanardağla bağı çok sonra kuruldu."
+      },
+      {
+        "baslik": "Hastalık ve aşı",
+        "metin": "Çiçek hastalığı yüzyıllardır çocukları öldürüyordu. Jenner’in 1796’da denediği aşı yirmi yılda dünyaya yayıldı. 1815’te Fransa’daki çocukların yaklaşık yarısı aşılanmıştı.\n\nİspanya, aşıyı Amerika’ya ulaştırmak için 22 yetim çocuğu gemiye bindirdi. Aşı, çocuktan çocuğa geçirilerek canlı tutuldu. Bugün kabul edilemeyecek bir yöntemdi, ama çok sayıda insanın aşılanmasını sağladı."
+      },
+      {
+        "baslik": "Okuma, haber ve eğlence",
+        "metin": "The Times 1814’te buharlı baskıya geçti ve gazete hızla çoğaldı. Haber yine de at ve gemi hızında yol alıyordu. Londra’nın bazı sokakları gazla aydınlanmaya başladı.\n\nJaponya’nın Edo şehrinde çocukların belki %70’i mahalle okuluna gidiyordu. Birçok Avrupa ülkesinde ise yetişkinlerin yarısından azı okuyabiliyordu."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Industrial Revolution",
+        "not": "Fabrikada çalışma saatleri ve çocuk işçiler",
+        "adres": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Year Without a Summer",
+        "not": "Tambora, fiyatlar ve kıtlık",
+        "adres": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Smallpox vaccine",
+        "not": "Aşının yayılışı ve Balmis seferi",
+        "adres": "https://en.wikipedia.org/wiki/Smallpox_vaccine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Regency era",
+        "not": "Buharlı baskı ve gaz lambaları",
+        "adres": "https://en.wikipedia.org/wiki/Regency_era",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Slave Trade Act 1807",
+        "not": "Köle ticaretinin yasaklanması",
+        "adres": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Terakoya",
+        "not": "Edo’da okula gidenler",
+        "adres": "https://en.wikipedia.org/wiki/Terakoya",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Literacy",
+        "not": "1800 dolayında Avrupa’da okuryazarlık",
+        "adres": "https://en.wikipedia.org/wiki/Literacy",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1815-0",

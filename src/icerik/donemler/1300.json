@@ -12,7 +12,10 @@
     {
       "tarih": "1279",
       "metin": "Kubilay Han bütün Çin’i yönetimi altında birleştirdi",
-      "yer": { "ad": "Yamen", "konum": [113.08, 22.3] }
+      "yer": {
+        "ad": "Yamen",
+        "konum": [113.08, 22.3]
+      }
     },
     {
       "tarih": "1295",
@@ -21,19 +24,73 @@
     {
       "tarih": "1299",
       "metin": "Osmanlı Beyliği’nin kuruluşu için geleneksel olarak kabul edilen yıl",
-      "yer": { "ad": "Söğüt", "konum": [30.18, 40.02] }
+      "yer": {
+        "ad": "Söğüt",
+        "konum": [30.18, 40.02]
+      }
     },
     {
       "tarih": "1324",
       "metin": "Mali hükümdarı Mansa Musa Mekke’ye büyük bir hac yolculuğu yaptı",
-      "yer": { "ad": "Mekke", "konum": [39.83, 21.42] }
+      "yer": {
+        "ad": "Mekke",
+        "konum": [39.83, 21.42]
+      }
     },
     {
       "tarih": "1347",
       "metin": "Kara Ölüm denen veba salgını Avrupa’ya ulaştı",
-      "yer": { "ad": "Messina", "konum": [15.55, 38.19] }
+      "yer": {
+        "ad": "Messina",
+        "konum": [15.55, 38.19]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Bozkırda",
+        "metin": "Moğol ailesi keçeden yapılmış çadırda yaşardı. Kapısı güneye bakan bu çadır yaklaşık bir saatte sökülür, sürünün arkasından yeni otlağa taşınırdı.\n\nYazın peynir, yoğurt ve kımız, kışın daha çok koyun eti yenirdi. Kadınlar hayvanları sağar, keçe yapar, ata biner, gerektiğinde savaşırdı. Birçok komşu topluma göre daha serbesttiler."
+      },
+      {
+        "baslik": "Mali’de",
+        "metin": "Batı Afrika’daki Mali İmparatorluğu’nda insanların çoğu çiftçiydi. Nijer boyunda balıkçılar, otlaklarda sığır çobanları yaşardı. Büyük yapılar kerpiçten yapılır, duvarlarından ahşap kirişler çıkardı.\n\nAlışverişte altın tozu, tuz, bakır ve deniz kabuğu kullanılıyordu. Sahra’dan gelen tuz çok değerliydi. Yarım yüzyıl sonra gelen gezgin İbn Battuta yolların güvenli olduğunu yazacak, kervanlardaki köleleri de anlatacaktı."
+      },
+      {
+        "baslik": "Avrupa’da",
+        "metin": "Köylüler yılın büyük bölümünü efendilerinin ve kendilerinin tarlasında geçiriyordu. Kuzeyde bira, güneyde şarap içilirdi. Biber ve tarçın gibi baharatlar uzak yoldan geldiği için zengin sofralarının süsüydü.\n\n1315’te başlayan yağışlı yıllar hasadı bozacak ve büyük bir kıtlık getirecekti. Otuz yıl sonra da veba gelecekti."
+      },
+      {
+        "baslik": "Çocuklar ve okul",
+        "metin": "Çocuklar işe erken başlardı. Bozkırda hayvan güder, şehirde ustanın yanında çırak olurlardı. Kahire’de ve Timbuktu’da medreseler ve camiler ders verilen yerlerdi. Avrupa’da ilk üniversitelerin açılmasının üzerinden bir iki yüzyıl geçmişti."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Society of the Mongol Empire",
+        "not": "Çadır, yemek, giysi ve kadınların işleri",
+        "adres": "https://en.wikipedia.org/wiki/Society_of_the_Mongol_Empire",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Mali Empire",
+        "not": "Tarım, para, tuz ticareti ve İbn Battuta",
+        "adres": "https://en.wikipedia.org/wiki/Mali_Empire",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Medieval cuisine",
+        "not": "Avrupa’da yemek, içecek ve baharat",
+        "adres": "https://en.wikipedia.org/wiki/Medieval_cuisine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "1315 kıtlığı, çıraklık ve üniversiteler tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1300-0",

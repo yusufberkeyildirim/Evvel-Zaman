@@ -12,24 +12,76 @@
     {
       "tarih": "MÖ 509",
       "metin": "Roma’da krallık sona erdi ve cumhuriyet kuruldu. Tarih, Roma geleneğine dayanır",
-      "yer": { "ad": "Roma", "konum": [12.48, 41.89] }
+      "yer": {
+        "ad": "Roma",
+        "konum": [12.48, 41.89]
+      }
     },
     {
       "tarih": "MÖ 508",
       "metin": "Atina’da Kleisthenes’in reformları yurttaş meclisini güçlendirdi",
-      "yer": { "ad": "Atina", "konum": [23.73, 37.97] }
+      "yer": {
+        "ad": "Atina",
+        "konum": [23.73, 37.97]
+      }
     },
     {
       "tarih": "MÖ 500 dolayı",
       "metin": "Kral Yolu, Sardes ile Susa’yı birbirine bağlıyordu",
-      "yer": { "ad": "Sardes", "konum": [28.04, 38.49] }
+      "yer": {
+        "ad": "Sardes",
+        "konum": [28.04, 38.49]
+      }
     },
     {
       "tarih": "MÖ 479",
       "metin": "Konfüçyüs öldü, öğrencileri düşüncelerini yaydı",
-      "yer": { "ad": "Qufu", "konum": [116.99, 35.6] }
+      "yer": {
+        "ad": "Qufu",
+        "konum": [116.99, 35.6]
+      }
     }
   ],
+  "gundelikHayat": {
+    "bolumler": [
+      {
+        "baslik": "Ne yenirdi?",
+        "metin": "Yunan şehirlerinde günün ilk yemeği şaraba batırılmış arpa ekmeğiydi. Asıl yemek akşam yenirdi. Yoksulun sofrasında mercimek çorbası, kuru sebze ve tuzlu balık vardı. Et çoğunlukla kurban törenlerinde görülürdü. Beyaz buğday ekmeği zenginlerindi.\n\nÇatal bilinmezdi. İnsanlar elleriyle yer, çorba için kaşık kullanır, ekmekle sıyırırdı. Şarap suyla karıştırılırdı, sek içmek kötü karşılanırdı."
+      },
+      {
+        "baslik": "İş ve kazanç",
+        "metin": "Dünyanın hemen her yerinde insanların çoğu çiftçiydi. Pers İmparatorluğu’nun Persepolis’teki kil tabletleri, sarayın çalıştırdığı işçileri tek tek kaydeder. Ücret tahıl ve içki gibi erzakla ödenirdi.\n\nBu kayıtlarda kadın işçiler erkekler kadar çoktur ve ustalığıyla öne çıkan bazı kadınlar grubundaki erkeklerden fazla erzak alırdı. Yeni doğum yapan annelere de ek pay verilirdi. Oğlan annesine düşen pay kız annesine düşenin iki katıydı."
+      },
+      {
+        "baslik": "Çocuklar ve okul",
+        "metin": "Atina’da okul zorunlu ya da parasız değildi. Oğlanlar okuma yazma, müzik ve spor öğrenir, balmumu kaplı tahtalara yazardı. Kızlar evde dokuma ve ev işlerini öğrenirdi.\n\nSparta’da ise devlet oğlanları yedi yaşında ailelerinden alıp kışlada yetiştirirdi. Kızlar da koşar, güreşir ve cirit atardı. Amaç, güçlü askerler doğuracak anneler yetiştirmekti."
+      },
+      {
+        "baslik": "Özgür olanlar ve olmayanlar",
+        "metin": "Atina’da yurttaşların karar aldığı düzen doğarken kadınlar, yabancılar ve köleler bu kararların dışındaydı. Birçok evde ve atölyede köleler çalışıyordu."
+      }
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Ancient Greek cuisine",
+        "not": "Öğünler, arpa, balık, et ve şarap",
+        "adres": "https://en.wikipedia.org/wiki/Ancient_Greek_cuisine",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Persepolis Administrative Archives",
+        "not": "İşçilerin ve annelerin erzak payları",
+        "adres": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Education in ancient Greece",
+        "not": "Atina ve Sparta’da çocukların eğitimi",
+        "adres": "https://en.wikipedia.org/wiki/Education_in_ancient_Greece",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "-500-0",
