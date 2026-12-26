@@ -1,0 +1,269 @@
+{
+  "yil": 1815,
+  "ad": "Prusya",
+  "altBaslik": "Yenilgiden büyük güce, 1806–1834",
+  "konum": [14, 52.5],
+  "baskent": {
+    "ad": "Berlin",
+    "konum": [13.4, 52.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Prusya 1806’da Napolyon’a karşı birkaç haftada çökmüş, topraklarının yaklaşık yarısını yitirmişti. 1815’te ise kazananların masasındaydı. Blücher’in ordusu Waterloo’ya yetişmiş ve savaşın sonucunu belirlemeye yardım etmişti.",
+          "Aradaki dokuz yılda devlet kendini yeniledi. Köylünün kişisel bağımlılığı kaldırıldı, şehirlere özyönetim verildi, ordu ve okullar yeniden düzenlendi.",
+          "Viyana Kongresi ona Ren boyunu ve Saksonya’nın büyük bir parçasını verdi. O yıllarda kimse bilmiyordu, ama Ren boyundaki kömür Prusya’yı Almanya’nın sanayi merkezine çevirecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1797–1840",
+            "deger": "III. Friedrich Wilhelm",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1797",
+            "deger": "Yaklaşık 8,7 milyon",
+            "not": "1815 için karşılaştırılmış bir sayı bulunamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yönetim bölgeleri, 1815",
+            "deger": "10 eyalet",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Berlin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "14 Ekim 1806",
+            "metin": "Jena ve Auerstedt’te ağır yenilgi"
+          },
+          {
+            "tarih": "1807",
+            "metin": "Tilsit Antlaşması, toprakların yarısı yitirildi"
+          },
+          {
+            "tarih": "1807",
+            "metin": "Köylülerin kişisel bağımlılığını kaldıran ferman"
+          },
+          {
+            "tarih": "1810",
+            "metin": "Berlin Üniversitesi açıldı"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Yahudilere yurttaşlık hakları tanındı"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Napolyon’a karşı savaş ve Leipzig zaferi"
+          },
+          {
+            "tarih": "18 Haziran 1815",
+            "metin": "Waterloo"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Viyana Kongresi’nde yeni topraklar"
+          },
+          {
+            "tarih": "1819",
+            "metin": "Karlsbad Kararları, basın ve üniversitelere baskı"
+          },
+          {
+            "tarih": "1834",
+            "metin": "Alman Gümrük Birliği kuruldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Stein ve Hardenberg adlı bakanlar “yukarıdan devrim” sayılan reformları yürüttü. Kral halka anayasa sözü verdi, ama tutmadı.",
+          "1815’ten sonra korku ağır bastı. Üniversiteler gözetlendi, gazeteler sansürlendi. Öğrenciler ise birleşmiş ve özgür bir Almanya istiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kral",
+            "not": "Anayasa sözünü yerine getirmez"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Eğitimli memurlar",
+            "not": "Reformların asıl yürütücüsüdür"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Doğudaki Junkerler",
+            "not": "Toprağı ve subaylığı elinde tutar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Reformlar kime yaradı?",
+            "deger": "Özgürlük mü, yeni eşitsizlik mi?",
+            "not": "Köylü kişisel olarak özgürleşti. Ama çoğu, toprağının bir bölümünü beye bırakmak zorunda kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Prusya yolu",
+            "deger": "Militarizm mi, eğitim ve hukuk devleti mi?",
+            "not": "İki yön de vardı. Sonraki Alman tarihini doğrudan buna bağlamak tartışmalıdır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Doğuda büyük çiftlikler tahıl satıyor, batıda dokuma ve maden işleri gelişiyordu. Topraklar birbirinden ayrı olduğu için mallar sınırdan sınıra vergi ödüyordu.",
+          "Bu sorunu çözmek için ortak gümrük düzeni kuruldu ve 1834’te Alman Gümrük Birliği’ne dönüştü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Gümrük Birliği",
+            "deger": "1834",
+            "not": "Birçok Alman devletini Prusya çevresinde ekonomik olarak birleştirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeni batı toprakları",
+            "deger": "Ren boyu ve Vestfalya",
+            "not": "Napolyon yasalarının bir bölümü burada yürürlükte kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Ren boyundaki Katolikler birdenbire Protestan bir krala bağlandı. Doğuda ise kalabalık bir Polonyalı nüfus vardı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Luthercilerle Kalvinciler 1817’de tek kilisede birleştirildi",
+            "not": "Kralın isteğiyle",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okul",
+            "deger": "İlköğretim yaygınlaştırıldı",
+            "not": "Humboldt’un üniversite anlayışı araştırma ile öğretimi birleştirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Genel askerlik 1814’te yasalaştı",
+            "not": "Subayların çoğu yine soyluydu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Berlin’de Rahel Varnhagen gibi Yahudi kadınların salonlarında yazarlar ve subaylar bir araya geliyordu. Grimm Kardeşlerin masal kitabının ilk cildi 1812’de Berlin’de basılmıştı.",
+          "Köylünün günü çavdar ekmeği ve artık iyice yaygınlaşan patatesle geçiyordu. 1816’nın soğuk yazı ürünü yok etti ve ertesi yıl birçok aile açlıktan göç etti."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Prusya birbirinden kopuk iki parçaydı. Doğudaki eski topraklar ile Ren boyu arasında başka devletler vardı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Doğu",
+            "deger": "Brandenburg, Pomeranya, Silezya, Doğu Prusya, Posen",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı",
+            "deger": "Ren boyu ve Vestfalya",
+            "not": "1815’te eklendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Saksonya’dan alınan toprak",
+            "deger": "Krallığın %40’ı ya da biraz fazlası",
+            "not": "Kaynaklar farklı ölçüyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Prussia",
+      "not": "1806 yenilgisi, reformlar, eyaletler ve kilise",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Prussia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Congress of Vienna",
+      "not": "Yeni topraklar",
+      "adres": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Köylü fermanı, üniversite, 1812 yurttaşlığı, askerlik yasası, salonlar, Grimm Kardeşler ve 1816 kıtlığı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "yil": 1815,
+  "ad": "Avusturya İmparatorluğu",
+  "altBaslik": "Metternich çağı, 1804–1848",
+  "konum": [17, 47.5],
+  "baskent": {
+    "ad": "Viyana",
+    "konum": [16.37, 48.21]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1814 sonbaharında Avrupa’nın kralları, bakanları ve casusları Viyana’da toplandı. Napolyon’un altüst ettiği kıtanın sınırları dokuz ay boyunca toplantılarda, yemeklerde ve balolarda çizildi.",
+          "Ev sahibi, dışişleri bakanı Metternich’ti. Dört kez Napolyon’a yenilen Avusturya, kongreden Alman Konfederasyonu’nun başkanı ve Kuzey İtalya’nın hâkimi olarak çıktı.",
+          "Bu düzen büyük devletler arasında uzun bir barış sağladı. Ama özgürlük ve ulusal birlik isteyenleri polis ve sansürle susturdu. Bastırılan istekler 1848’de patlayacaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1840",
+            "deger": "Yaklaşık 37 milyon",
+            "not": "1815 için karşılaştırılmış bir sayı bulunamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1804–1835",
+            "deger": "I. Franz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Viyana Kongresi",
+            "deger": "Eylül 1814–Haziran 1815",
+            "not": "200’den çok devlet ve hanedan temsil edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Viyana",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1804",
+            "metin": "I. Franz Avusturya imparatoru unvanını aldı"
+          },
+          {
+            "tarih": "1805",
+            "metin": "Austerlitz yenilgisi"
+          },
+          {
+            "tarih": "1806",
+            "metin": "Kutsal Roma İmparatorluğu sona erdi"
+          },
+          {
+            "tarih": "1809",
+            "metin": "Metternich dışişleri bakanı oldu"
+          },
+          {
+            "tarih": "Eylül 1814",
+            "metin": "Viyana Kongresi başladı"
+          },
+          {
+            "tarih": "9 Haziran 1815",
+            "metin": "Sonuç belgesi imzalandı"
+          },
+          {
+            "tarih": "1819",
+            "metin": "Karlsbad Kararları sansürü ağırlaştırdı"
+          },
+          {
+            "tarih": "1821",
+            "metin": "Metternich şansölye oldu"
+          },
+          {
+            "tarih": "1824",
+            "metin": "Beethoven’in 9. Senfonisi ilk kez çalındı"
+          },
+          {
+            "tarih": "1848",
+            "metin": "Devrim, Metternich kaçtı ve serflik kaldırıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Franz her ayrıntıya karışan, yeniliğe kuşkuyla bakan bir hükümdardı. Metternich ise imparatorluğun ancak Avrupa’da devrim çıkmazsa yaşayacağını düşünüyordu.",
+          "Mektuplar açılıyor, kitaplar denetleniyor, öğrenciler izleniyordu. Macaristan’ın ise kendi soylular meclisi ve hakları vardı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Son kararı kendisi verir"
+          },
+          {
+            "ad": "Siyaset",
+            "deger": "Metternich",
+            "not": "Dış işlerinde belirleyicidir"
+          },
+          {
+            "ad": "Ülkeler",
+            "deger": "Macaristan, Bohemya, Lombardiya-Venedik ve ötekiler",
+            "not": "Farklı hakları ve dilleri vardır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Viyana düzeni",
+            "deger": "Barışın mimarı mı, özgürlüğün düşmanı mı?",
+            "not": "Büyük devletler arasında genel savaşı uzun süre önledi. Halkların isteklerini ise yok saydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yirmi yılı aşan savaş hazineyi tüketmiş, 1811’de kâğıt paranın değeri resmen düşürülmüştü. Barışla birlikte dokuma, cam ve demir üretimi özellikle Bohemya’da büyüdü.",
+          "Köylülerin büyük bölümü beye çalışma borcu ödemeyi 1848’e kadar sürdürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Barış yılları",
+            "deger": "Yavaş büyüme ve dengeye yaklaşan bütçe",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Irmak yolları",
+            "deger": "Ren ve Tuna’da gemi geçişinin serbest olması kararlaştırıldı",
+            "not": "Uygulama uzun sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Almanca, Macarca, Çekçe, Lehçe, İtalyanca, Rumence ve birçok Slav dili konuşuluyordu. Bu yıllarda dilciler ve şairler halkların kendi dilinde okuyup yazmasını savunmaya başladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Sansür",
+            "deger": "Kitap, gazete ve tiyatro denetlenirdi",
+            "not": "1819’dan sonra ağırlaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kongredeki eğlence",
+            "deger": "“Kongre dans ediyor, ama ilerlemiyor”",
+            "not": "Prens de Ligne’e bağlanan söz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Çoğunluk Katolikti",
+            "not": "Protestan, Ortodoks ve Yahudi toplulukları da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Siyaset konuşmak tehlikeli olunca orta sınıf eve ve dostlara çekildi. Sade mobilyalı evler, ev konserleri ve kır gezileri bu “Biedermeier” hayatının simgesi oldu. Schubert’in şarkıları böyle toplantılarda söylenirdi.",
+          "Vals bütün şehri sarmıştı. Eskiden ayıp sayılan bu yakın dans artık kongre balolarında da ediliyordu. Yoksul mahallelerde ise birkaç işçi aynı yatağı sırayla kiralardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["İmparatorluk Milano’dan bugünkü Ukrayna’ya uzanıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Yeni kazanımlar, 1815",
+            "deger": "Lombardiya ve Venedik, Tirol, Salzburg",
+            "not": "Belçika’dan vazgeçildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bohemya ve Moravya",
+            "deger": "Sanayinin en gelişmiş olduğu ülkeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Macaristan",
+            "deger": "Geniş tarım ovaları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Galiçya",
+            "deger": "Polonyalılar, Ukraynalılar ve Yahudiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Austrian Empire",
+      "not": "İmparatorlar, Metternich, sansür, nüfus ve 1848",
+      "adres": "https://en.wikipedia.org/wiki/Austrian_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Congress of Vienna",
+      "not": "Kongrenin süresi, katılanlar ve kararlar",
+      "adres": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1811 para düzenlemesi, dokuma, Biedermeier, Schubert, vals ve işçi evleri tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
