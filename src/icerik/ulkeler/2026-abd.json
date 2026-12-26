@@ -1,0 +1,408 @@
+{
+  "yil": 2026,
+  "ad": "Amerika Birleşik Devletleri",
+  "altBaslik": "Federal cumhuriyet, 1776’dan bugüne",
+  "konum": [-77.04, 38.91],
+  "baskent": {
+    "ad": "Washington",
+    "konum": [-77.04, 38.91]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Amerika Birleşik Devletleri, 50 eyaletten oluşan federal bir cumhuriyet. On üç İngiliz kolonisi 1776’da bağımsızlığını ilan etti. 1789’da yürürlüğe giren anayasa bugün de geçerli.",
+          "Avrupalılardan çok önce burada yerli halklar yaşıyordu. Ülke batıya doğru büyürken bu halklar topraklarının çoğunu kaybetti. Güney eyaletlerinin ekonomisi köle emeğine dayanıyordu. Kölelik, 1861–1865 iç savaşının sonunda kaldırıldı.",
+          "İkinci Dünya Savaşı’ndan sonra ABD ile Sovyetler Birliği iki süper güç olarak karşı karşıya geldi. Sovyetler 1991’de dağılınca ABD tek süper güç olarak kaldı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1 Temmuz 2025",
+            "deger": "341,8 milyon",
+            "kaynak": "ABD Nüfus İdaresi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Millî gelir, 2025",
+            "deger": "Yaklaşık 30,9 trilyon $",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%2,1",
+            "kaynak": "BEA",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Washington",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "1607",
+            "metin": "İlk kalıcı İngiliz yerleşimi Jamestown kuruldu"
+          },
+          {
+            "tarih": "1619",
+            "metin": "İlk köleleştirilmiş Afrikalılar Virginia’ya getirildi"
+          },
+          {
+            "tarih": "1783",
+            "metin": "Britanya, Paris Antlaşması’yla bağımsızlığı tanıdı"
+          },
+          {
+            "tarih": "1803",
+            "metin": "Louisiana’nın Fransa’dan satın alınması ülkeyi yaklaşık iki katına çıkardı"
+          },
+          {
+            "tarih": "1830–1838",
+            "metin": "Yerli halkları batıya süren yasa çıktı. Çerokilerin sürgününde yaklaşık 4 bin kişi öldü"
+          },
+          {
+            "tarih": "1848",
+            "metin": "Meksika ile savaş bitti, ülke Büyük Okyanus’a uzandı. Seneca Falls’ta kadın hakları toplantısı yapıldı"
+          },
+          {
+            "tarih": "1869",
+            "metin": "Kıtayı baştan başa geçen ilk demiryolu tamamlandı"
+          },
+          {
+            "tarih": "1929",
+            "metin": "Borsa çöktü, Büyük Bunalım başladı"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1776",
+            "metin": "Bağımsızlık Bildirisi kabul edildi"
+          },
+          {
+            "tarih": "1865",
+            "metin": "İç savaş bitti, kölelik kaldırıldı"
+          },
+          {
+            "tarih": "1920",
+            "metin": "Kadınların oy hakkı bütün ülkede anayasaya girdi"
+          },
+          {
+            "tarih": "1964",
+            "metin": "Irk, din ve cinsiyet ayrımcılığını yasaklayan Medeni Haklar Yasası çıktı"
+          },
+          {
+            "tarih": "2001",
+            "metin": "11 Eylül saldırıları, ardından Afganistan ve Irak savaşları"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yetki üç kol arasında bölünmüş: başkan, Kongre ve mahkemeler. Her biri ötekileri sınırlayabiliyor. Eyaletlerin de kendi meclisleri ve yasaları var, bu yüzden kurallar eyaletten eyalete değişebiliyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Başkan",
+            "not": "Dört yıllığına, en çok iki kez seçilir"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Kongre",
+            "not": "Temsilciler Meclisi 435, Senato 100 üyeli"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Yüksek Mahkeme",
+            "not": "Dokuz yargıç, genellikle ömür boyu görev yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "Başkanlık seçimi",
+            "deger": "Seçiciler Kurulu",
+            "not": "Halk doğrudan başkanı değil, eyaletinin seçicilerini belirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İdari yapı",
+            "deger": "50 eyalet ve başkent bölgesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yerli halklar",
+            "deger": "575 tanınmış topluluk",
+            "not": "Federal hükûmetin tanıdığı topluluklar, Ocak 2026",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kürtaj",
+            "deger": "Kararı kim vermeli?",
+            "not": "Yüksek Mahkeme 2022’de anayasada kürtaj hakkı bulunmadığına karar verip konuyu eyaletlere bıraktı. Destekleyenler arasında Katolik Kilisesi ve birçok Cumhuriyetçi, karşı çıkanlar arasında tıp kuruluşları ve Demokratların çoğu var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "ABD, millî gelire göre dünyanın en büyük ekonomisi. 2025’te dışarıdan aldığı mallar sattıklarından 1,24 trilyon dolar fazlaydı. Hizmet satışında ise 339,5 milyar dolar fazla verdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kişi başına gelir, 2025",
+            "deger": "Yaklaşık 90.300 $",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%4,3",
+            "not": "Yıl ortalaması",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ihracatı, 2025",
+            "deger": "2,20 trilyon $",
+            "kaynak": "BEA",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ithalatı, 2025",
+            "deger": "3,44 trilyon $",
+            "kaynak": "BEA",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan yerler",
+        "kaynak": "Vikipedi, toplam ihracattaki pay",
+        "cubuklar": [
+          {
+            "ad": "Avrupa Birliği",
+            "deger": 18.8,
+            "yazi": "%18,8"
+          },
+          {
+            "ad": "Meksika",
+            "deger": 15.3,
+            "yazi": "%15,3"
+          },
+          {
+            "ad": "Kanada",
+            "deger": 15.3,
+            "yazi": "%15,3"
+          },
+          {
+            "ad": "Çin",
+            "deger": 4.8,
+            "yazi": "%4,8"
+          },
+          {
+            "ad": "Birleşik Krallık",
+            "deger": 4.4,
+            "yazi": "%4,4"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "ABD büyük ölçüde göçle büyümüş bir ülke. 2024’te her yüz kişiden on beşi başka bir ülkede doğmuştu. 2025’te yaklaşık 3,6 milyon bebek doğdu, 3,1 milyon kişi öldü."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "İnsanlar kendini nasıl tanımlıyor? 2020",
+        "kaynak": "2020 Nüfus Sayımı, Vikipedi’den",
+        "cubuklar": [
+          {
+            "ad": "Beyaz",
+            "deger": 61.6,
+            "yazi": "%61,6"
+          },
+          {
+            "ad": "Siyah",
+            "deger": 12.4,
+            "yazi": "%12,4"
+          },
+          {
+            "ad": "Birden çok köken",
+            "deger": 10.2,
+            "yazi": "%10,2"
+          },
+          {
+            "ad": "Başka bir köken",
+            "deger": 8.4,
+            "yazi": "%8,4"
+          },
+          {
+            "ad": "Asyalı",
+            "deger": 6,
+            "yazi": "%6,0"
+          },
+          {
+            "ad": "Amerika yerlisi",
+            "deger": 1.1,
+            "yazi": "%1,1"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Latin Amerika kökenliler, 2020",
+            "deger": "%18,7",
+            "not": "Yukarıdaki grupların her birinde yer alabilirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Beklenen ömür, 2024",
+            "deger": "79 yıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "İngilizce",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Blues, caz, country, rock ve hip hop burada doğdu ya da biçimlendi. Bunların çoğunun kökünde Siyah Amerikalıların müziği var. Hollywood 20. yüzyılın başından beri dünya sinemasının en büyük merkezi.",
+          "Kasımın dördüncü perşembesi Şükran Günü’dür, aileler hindi sofrasında toplanır. 4 Temmuz bağımsızlığın bayramıdır. En sevilen dört takım sporu Amerikan futbolu, beyzbol, basketbol ve buz hokeyi. Hamburgerden pizzaya birçok “Amerikan” yemeği göçmenlerin mutfağından geldi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Doğuda Atlas Okyanusu, batıda Büyük Okyanus var. Ortadaki geniş ovaları batıda Kayalık Dağlar kesiyor. Alaska kuzeybatıda, Hawaii Büyük Okyanus’un ortasında, ana topraklardan ayrı duruyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "Yaklaşık 9,8 milyon km²",
+            "not": "Suların nasıl sayıldığına göre değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Denali",
+            "deger": "6.190 m",
+            "not": "Alaska’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En alçak nokta, Ölüm Vadisi",
+            "deger": "Deniz seviyesinin 86 m altı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Missouri",
+            "deger": "3.767 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "ABD Ekonomik Analiz Bürosu (BEA), 2025 büyüme verisi",
+      "not": "9 Nisan 2026, bea.gov",
+      "adres": "https://www.bea.gov/sites/default/files/2026-04/gdp4q25-3rd.pdf",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "ABD Ekonomik Analiz Bürosu (BEA), 2025 dış ticaret verisi",
+      "not": "Sonradan küçük düzeltmeler yapılmış olabilir",
+      "adres": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-december-and-annual-2025",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "ABD Nüfus İdaresi, 2025 nüfus tahmini ve 2020 sayımı",
+      "not": "Vikipedi derlemesinden aktarıldı",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): United States, Demographics, Economy, Geography, Dobbs v. Jackson, Civil Rights Act of 1964",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/United_States",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of the United States”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_United_States",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of the United States”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_the_United_States",
+      "karsilastirildi": true
+    }
+  ]
+}

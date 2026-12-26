@@ -1,0 +1,457 @@
+{
+  "yil": 2026,
+  "ad": "Çin",
+  "altBaslik": "Halk Cumhuriyeti, 1949’dan bugüne",
+  "konum": [110, 35],
+  "baskent": {
+    "ad": "Pekin",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çin, dünyanın en kalabalık iki ülkesinden biri. 1912’de imparatorluk sona erdi ve cumhuriyet kuruldu. İç savaşı kazanan Komünist Parti’nin önderi Mao Zedong, 1 Ekim 1949’da Çin Halk Cumhuriyeti’ni ilan etti. Yenilen hükûmet Tayvan’a çekildi.",
+          "Mao döneminin Büyük İleri Atılım politikası büyük bir kıtlığa yol açtı. Tahminler 15 ile 55 milyon arasında insanın öldüğünü söylüyor. 1966–1976 arasındaki Kültür Devrimi de ülkeyi derinden sarstı.",
+          "1978’den sonra Deng Xiaoping ekonomiyi piyasaya ve dış ticarete açtı. Ülke hızla sanayileşti, siyasette ise tek parti yönetimi sürdü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 2025 sonu",
+            "deger": "1,405 milyar",
+            "not": "Hong Kong, Makao ve Tayvan sayılmaz",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kişi başına gelir, 2025",
+            "deger": "99.665 yuan",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şehirde yaşayanlar, 2025",
+            "deger": "%67,9",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pekin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "MÖ 1600 – 1046 dolayı",
+            "metin": "Şang hanedanı. Bilinen en eski Çin yazısı bu dönemden"
+          },
+          {
+            "tarih": "MÖ 551–479",
+            "metin": "Konfüçyüs yaşadı"
+          },
+          {
+            "tarih": "MÖ 221",
+            "metin": "Qin hükümdarı ülkeyi birleştirip kendini ilk imparator ilan etti"
+          },
+          {
+            "tarih": "MÖ 202 – MS 220",
+            "metin": "Han hanedanı. Konfüçyüsçülük devletin resmî düşüncesi oldu"
+          },
+          {
+            "tarih": "618–907",
+            "metin": "Tang hanedanı"
+          },
+          {
+            "tarih": "960–1279",
+            "metin": "Song hanedanı"
+          },
+          {
+            "tarih": "1271–1368",
+            "metin": "Moğolların kurduğu Yuan hanedanı"
+          },
+          {
+            "tarih": "1368–1644",
+            "metin": "Ming hanedanı"
+          },
+          {
+            "tarih": "1644–1912",
+            "metin": "Mançuların kurduğu Çing hanedanı"
+          },
+          {
+            "tarih": "1840–1842",
+            "metin": "Britanya’yla Birinci Afyon Savaşı ve Nankin Antlaşması"
+          },
+          {
+            "tarih": "1851–1864",
+            "metin": "Taiping Ayaklanması, tarihin en kanlı iç savaşlarından biri"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Devrim imparatorluk yönetimini bitirdi"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1912",
+            "metin": "Çin Cumhuriyeti kuruldu"
+          },
+          {
+            "tarih": "1949",
+            "metin": "Çin Halk Cumhuriyeti ilan edildi"
+          },
+          {
+            "tarih": "1971",
+            "metin": "Birleşmiş Milletler’de Çin’i temsil hakkı Pekin’e geçti"
+          },
+          {
+            "tarih": "1978",
+            "metin": "Reform ve dışa açılma dönemi başladı"
+          },
+          {
+            "tarih": "1989",
+            "metin": "Tiananmen Meydanı’ndaki protestolar orduyla bastırıldı"
+          },
+          {
+            "tarih": "2001",
+            "metin": "Dünya Ticaret Örgütü’ne katıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çin’i Komünist Parti yönetiyor, partinin öncü rolü anayasada yazıyor. Devlet kurumları ile parti iç içe. En güçlü makam cumhurbaşkanlığı değil, partinin genel sekreterliği.",
+          "2018’de anayasadaki iki dönem sınırı kaldırıldı. Böylece cumhurbaşkanı ikiden fazla dönem görev yapabiliyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Parti",
+            "deger": "Çin Komünist Partisi",
+            "not": "Üst görevlerin adayları önce burada belirlenir"
+          },
+          {
+            "ad": "Yürütme",
+            "deger": "Devlet Konseyi",
+            "not": "Başbakanın yönettiği hükûmet"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Ulusal Halk Kongresi",
+            "not": "Yaklaşık 2.850 üye yılda bir toplanır, arada Daimî Komite çalışır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "İdari yapı",
+            "deger": "22 eyalet, 5 özerk bölge, 4 merkeze bağlı şehir",
+            "not": "Hong Kong ve Makao özel yönetim bölgesidir. Pekin, Tayvan’ı da 23. eyalet sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seçimler",
+            "deger": "Kongre üyeleri dolaylı seçilir",
+            "not": "Adayları parti denetler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tayvan",
+            "deger": "Kimin yönetiminde?",
+            "not": "Pekin adayı kendi toprağı sayar, ama yönetmez. Tayvan’ın kendi hükûmeti ve ordusu vardır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Sincan",
+            "deger": "Uygurlara yönelik uygulamalar",
+            "not": "BM İnsan Hakları Ofisi 2022’de keyfî tutuklamaların insanlığa karşı suç oluşturabileceğini yazdı. Çin bunu reddeder ve merkezlerin aşırılıkla mücadele için kurulduğunu söyler",
+            "kaynak": "BM",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1978’den sonraki reformlar Çin’i dünyanın en büyük sanayi ve ticaret güçlerinden biri yaptı. 2025’te mal ihracatı ithalattan 8,5 trilyon yuan fazlaydı. ABD’ye satış bir yılda %19,5 azaldı, Güneydoğu Asya’ya satış ise %14 arttı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Millî gelir, 2025",
+            "deger": "140,2 trilyon yuan",
+            "not": "İlk hesaplama",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%5,0",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şehirlerde işsizlik, 2025",
+            "deger": "%5,2",
+            "not": "Yıl ortalaması",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ihracatı, 2025",
+            "deger": "27 trilyon yuan",
+            "kaynak": "Çin İstatistik Bürosu",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "Millî gelir nereden geliyor? 2025",
+        "kaynak": "Çin İstatistik Bürosu",
+        "cubuklar": [
+          {
+            "ad": "Hizmetler",
+            "deger": 57.7,
+            "yazi": "%57,7"
+          },
+          {
+            "ad": "Sanayi ve inşaat",
+            "deger": 35.6,
+            "yazi": "%35,6"
+          },
+          {
+            "ad": "Tarım",
+            "deger": 6.7,
+            "yazi": "%6,7"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan yerler, 2025",
+        "kaynak": "Çin İstatistik Bürosu",
+        "cubuklar": [
+          {
+            "ad": "Güneydoğu Asya (ASEAN)",
+            "deger": 4.76,
+            "yazi": "4,76 trilyon yuan"
+          },
+          {
+            "ad": "Avrupa Birliği",
+            "deger": 4.01,
+            "yazi": "4,01 trilyon yuan"
+          },
+          {
+            "ad": "ABD",
+            "deger": 3.01,
+            "yazi": "3,01 trilyon yuan"
+          },
+          {
+            "ad": "Hong Kong",
+            "deger": 2.4,
+            "yazi": "2,40 trilyon yuan"
+          },
+          {
+            "ad": "Japonya",
+            "deger": 1.13,
+            "yazi": "1,13 trilyon yuan"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çin’in nüfusu azalıyor. 2025’te 7,92 milyon bebek doğdu, 11,31 milyon kişi öldü. Yüz kişiden yirmi üçü 60 yaşında ya da daha büyük."
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "İnsanlar ülkenin neresinde yaşıyor? 2020",
+        "kaynak": "7. Genel Nüfus Sayımı",
+        "cubuklar": [
+          {
+            "ad": "Doğu",
+            "deger": 39.9,
+            "yazi": "%39,9"
+          },
+          {
+            "ad": "Batı",
+            "deger": 27.1,
+            "yazi": "%27,1"
+          },
+          {
+            "ad": "Orta",
+            "deger": 25.8,
+            "yazi": "%25,8"
+          },
+          {
+            "ad": "Kuzeydoğu",
+            "deger": 7,
+            "yazi": "%7,0"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Halklar, 2020",
+            "deger": "%91,1 Han",
+            "not": "Yaklaşık 125 milyon kişi azınlık halklarından",
+            "kaynak": "7. Genel Nüfus Sayımı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "Standart Çince",
+            "not": "Kantonca gibi başka Çin dillerini de yüz milyonlarca kişi konuşur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Yüzyıllar boyunca devlet görevlisi olmak isteyenler Konfüçyüs metinlerinden sınava girdi. Aileye saygı ve eğitime verilen önem bu gelenekle güçlendi. Aynı yazı farklı lehçeleri konuşanları birbirine bağladı. Güzel yazı yalnızca bir beceri değil, kişiyi olgunlaştıran bir sanat sayılır.",
+          "Tek bir Çin mutfağı yok. En bilinen dört gelenek Siçuan, Şandong, Kanton ve Huaiyang’dır. Çayın MÖ 2. yüzyılda içildiğini gösteren kalıntılar bulundu. Eski evler ve saraylar simetrik avlular çevresinde kurulur, bahçeler ise bilerek düzensiz yapılır."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Batıda Tibet Platosu ve çöller, doğuda büyük nehirlerin suladığı kalabalık ovalar var. İklim, güneydeki tropikal kuşaktan kuzeydeki çok soğuk bölgelere kadar değişiyor. Yağışları muson rüzgârları belirliyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "Yaklaşık 9,6 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Everest",
+            "deger": "8.849 m",
+            "not": "Nepal sınırında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En alçak nokta, Turfan Çöküntüsü",
+            "deger": "Deniz seviyesinin 154 m altı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En uzun nehir, Yangtze",
+            "deger": "6.300 km",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Haritayla ilgili not",
+        "satirlar": [
+          {
+            "ad": "Sınırlar",
+            "deger": "Bazıları anlaşmazlık konusu",
+            "not": "Hindistan sınırında ve Güney Çin Denizi’nde ülkelerin iddiaları çakışır. Harita Natural Earth verisini kullanır",
+            "kaynak": "Harita verisi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Çin Ulusal İstatistik Bürosu, 2025 İstatistik Bildirisi",
+      "not": "28 Şubat 2026, stats.gov.cn. Resmî ve ilk hesaplanan rakamlar",
+      "adres": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Çin Ulusal İstatistik Bürosu, 7. Genel Nüfus Sayımı",
+      "not": "11 Mayıs 2021, stats.gov.cn",
+      "adres": "https://www.stats.gov.cn/english/PressRelease/202105/t20210510_1817185.html",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "BM Haber, Sincan değerlendirmesi",
+      "not": "31 Ağustos 2022, news.un.org. Çin’in yanıtı da bu haberden alındı",
+      "adres": "https://news.un.org/en/story/2022/08/1125932",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Al Jazeera, 11 Mart 2018",
+      "not": "Cumhurbaşkanlığı dönem sınırının kaldırılması, 2.958 evet oyu, 2 hayır",
+      "adres": "https://www.aljazeera.com/news/2018/03/11/china-parliament-scraps-presidential-term-limits/",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): China, History of the PRC, National People’s Congress, Taiwan, Geography of China",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/China",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of China”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_China",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Chinese culture”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Chinese_culture",
+      "karsilastirildi": true
+    }
+  ]
+}

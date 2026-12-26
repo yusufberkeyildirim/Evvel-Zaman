@@ -1,0 +1,380 @@
+{
+  "yil": 2026,
+  "ad": "Rusya",
+  "altBaslik": "Federasyon, 1991’den bugüne",
+  "konum": [37.62, 55.76],
+  "baskent": {
+    "ad": "Moskova",
+    "konum": [37.62, 55.76]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya, Doğu Avrupa’dan Büyük Okyanus’a uzanan, yüz ölçümü en büyük ülke. I. Petro 1721’de Rus İmparatorluğu’nu ilan etti. 1917 devrimleri çarlığı yıktı ve Bolşevikleri iktidara getirdi.",
+          "Rusya, 1922’de kurulan Sovyetler Birliği’nin en büyük cumhuriyetiydi. Birlik, İkinci Dünya Savaşı’nın kazananlarından biri oldu, sonra ABD ile Soğuk Savaş’a girdi ve 1991’de dağıldı.",
+          "Rusya 2014’te Ukrayna’nın Kırım bölgesini ilhak etti, 24 Şubat 2022’de de ülkenin tamamına yönelik işgali başlattı. İlhaklar uluslararası düzeyde tanınmıyor."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, Rusya’nın resmî rakamı",
+            "deger": "Yaklaşık 146 milyon",
+            "not": "Kırım’ı da sayar. Kırım uluslararası düzeyde Ukrayna toprağı kabul edilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Büyüme, 2025",
+            "deger": "%1,0",
+            "kaynak": "Rosstat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Millî gelir, 2025",
+            "deger": "214,3 trilyon ruble",
+            "not": "Yaklaşık 2,8 trilyon dolar",
+            "kaynak": "Rosstat",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Moskova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Eski çağlardan bugüne",
+        "olaylar": [
+          {
+            "tarih": "862",
+            "metin": "Geleneğe göre kuzeyde ilk Rus devleti kuruldu"
+          },
+          {
+            "tarih": "988",
+            "metin": "Kiev Rus Devleti Bizans’tan Ortodoks Hristiyanlığı aldı"
+          },
+          {
+            "tarih": "1237–1240",
+            "metin": "Moğollar Rus şehirlerini aldı, Kiev Rus Devleti dağıldı"
+          },
+          {
+            "tarih": "1480",
+            "metin": "Ugra Irmağı’ndaki karşılaşma, Moğol egemenliğinin sonu sayıldı"
+          },
+          {
+            "tarih": "1547",
+            "metin": "IV. İvan ilk Rus çarı olarak taç giydi"
+          },
+          {
+            "tarih": "1613",
+            "metin": "Karışıklık döneminin ardından ilk Romanov tahta çıktı"
+          },
+          {
+            "tarih": "1762",
+            "metin": "II. Katerina iktidara geldi"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Napolyon’un istilası geri püskürtüldü"
+          },
+          {
+            "tarih": "1861",
+            "metin": "Köylüleri toprağa bağlayan serflik kaldırıldı"
+          },
+          {
+            "tarih": "1905",
+            "metin": "Kanlı Pazar ve ilk devrim. Çar meclis kurulmasını kabul etti"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "Bugüne nasıl gelindi?",
+        "olaylar": [
+          {
+            "tarih": "1721",
+            "metin": "Rus İmparatorluğu ilan edildi"
+          },
+          {
+            "tarih": "1917",
+            "metin": "Devrimlerle çarlık yıkıldı"
+          },
+          {
+            "tarih": "1922",
+            "metin": "Sovyetler Birliği kuruldu"
+          },
+          {
+            "tarih": "1991",
+            "metin": "Sovyetler Birliği dağıldı"
+          },
+          {
+            "tarih": "1993",
+            "metin": "Bugünkü anayasa kabul edildi"
+          },
+          {
+            "tarih": "2022",
+            "metin": "Ukrayna’nın tamamına yönelik işgal başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Anayasaya göre Rusya federal bir cumhuriyet. Uygulamada güç büyük ölçüde devlet başkanında toplanıyor. Demokrasiyi ölçen uluslararası araştırmalarda Rusya çok alt sıralarda yer alıyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yürütme",
+            "deger": "Devlet başkanı",
+            "not": "Altı yıllığına seçilir, hükûmeti yönlendirir"
+          },
+          {
+            "ad": "Yasama",
+            "deger": "Duma ve Federasyon Konseyi",
+            "not": "Duma 450 üyeli, beş yıllığına seçilir"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Mahkemeler",
+            "not": "Anayasa Mahkemesi yasaları denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yönetim",
+        "satirlar": [
+          {
+            "ad": "İdari yapı",
+            "deger": "83 tanınmış federal birim",
+            "not": "Rusya, Ukrayna’dan ilhak ettiğini söylediği altı birimi de sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kim ne kadar görevde kalabilir?",
+            "deger": "2020 anayasa değişikliği",
+            "not": "Önceki başkanlık dönemleri sayılmadı, böylece Vladimir Putin yeniden aday olabildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "2020 anayasa değişikliği",
+            "deger": "Halkın isteği mi, denetimin zayıflaması mı?",
+            "not": "Resmî sonuca göre oyların yaklaşık %78’i evetti. Avrupa Konseyi’nin hukuk kurulu Venedik Komisyonu, değişikliğin başkanı ölçüsüz güçlendirdiğini yazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ukrayna toprakları",
+            "deger": "Rusya kendisine ait sayıyor",
+            "not": "Kırım ve dört bölge uluslararası düzeyde Ukrayna toprağı kabul edilir. Harita da Kırım’ı Ukrayna’da gösterir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya’nın gelirlerinde petrol ve doğal gazın payı büyük. 2025’te ihracat azaldı, bütçenin petrol ve gaz geliri %24 düştü. Finlandiya Merkez Bankası’nın araştırma enstitüsü BOFIT, büyümeyi savaşla ilgili sanayilerin taşıdığını yazıyor.",
+          "Batılı ülkeler 2022’den sonra ağır yaptırımlar uyguladı. Rusya’nın ticareti büyük ölçüde Çin ve Hindistan’a yöneldi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İşsizlik, 2025",
+            "deger": "%2,2",
+            "not": "Başbakanın Duma’ya sunduğu rakam",
+            "kaynak": "Rusya hükûmeti",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mal ve hizmet ihracatı, 2025",
+            "deger": "%14 azaldı",
+            "kaynak": "BOFIT",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bütçe açığı, 2025",
+            "deger": "5,6 trilyon ruble",
+            "not": "Millî gelirin %2,6’sı",
+            "kaynak": "BOFIT",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortalama fiyat artışı, 2025",
+            "deger": "%9",
+            "kaynak": "BOFIT",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "cubuk",
+        "baslik": "En çok ihracat yapılan yerler, 2024",
+        "kaynak": "Vikipedi, toplam ihracattaki pay",
+        "cubuklar": [
+          {
+            "ad": "Çin",
+            "deger": 34.6,
+            "yazi": "%34,6"
+          },
+          {
+            "ad": "Hindistan",
+            "deger": 17.7,
+            "yazi": "%17,7"
+          },
+          {
+            "ad": "Avrupa Birliği",
+            "deger": 10.2,
+            "yazi": "%10,2"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rusya’nın nüfusu azalıyor. Resmî rakamlara göre 2024’te 1,22 milyon bebek doğdu, 1,82 milyon kişi öldü. Erkeklerin beklenen ömrü kadınlardan yaklaşık on bir yıl kısa."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Halklar, 2021",
+            "deger": "%71,7 Rus",
+            "not": "Kökenini belirtenler arasındaki oran. En büyük azınlık Tatarlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Beklenen ömür, 2023",
+            "deger": "Kadınlarda 78,7, erkeklerde 68 yıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Resmî dil",
+            "deger": "Rusça",
+            "not": "Cumhuriyetlerin kendi resmî dilleri de olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kültür ve gündelik hayat",
+        "paragraflar": [
+          "Rus edebiyatı 19. yüzyılda Gogol, Turgenyev, Dostoyevski, Tolstoy ve Çehov’la dünya çapında okundu. Müzikte Çaykovski, Rahmaninov, Stravinski ve Şostakoviç, balede Moskova’nın Bolşoy ve Petersburg’un Mariinski tiyatroları öne çıkar.",
+          "Ortodoks kiliselerinin soğan biçimli kubbeleri ve ikonaları ülkenin en tanınan görüntülerinden. Matruşka bebekler, kırmızı ve altın renkli Hohloma işleri, mavi beyaz Gjel seramikleri halk sanatının örnekleridir."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ural Dağları Avrupa ile Asya’yı ayırıyor. Doğusunda uçsuz bucaksız Sibirya var. Ülke on bir saat dilimine yayılıyor ve on dört ülkeyle kara sınırı bulunuyor. Baykal, dünyanın en derin gölü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüz ölçümü",
+            "deger": "17,1 milyon km²",
+            "not": "Uluslararası tanınan sınırlar içinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En yüksek nokta, Elbruz Dağı",
+            "deger": "5.642 m",
+            "not": "Kafkasya’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En alçak nokta, Hazar kıyısı",
+            "deger": "Deniz seviyesinin yaklaşık 28 m altı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Baykal Gölü",
+            "deger": "31.722 km²",
+            "not": "Dünyadaki yüzey tatlı suyunun beşte birinden fazlası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Rosstat, 2025 millî gelir verisi",
+      "not": "Interfax ve TASS haberlerinden aktarıldı. Rosstat’ın sitesi açılamadı",
+      "adres": "https://interfax.com/newsroom/top-stories/117073/",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "BOFIT, Finlandiya Merkez Bankası, 2026/07 bülteni",
+      "not": "2025 ekonomisi üzerine, bofit.fi",
+      "adres": "https://www.bofit.fi/en/monitoring/weekly/2026/vw202607_1/",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Rusya Başbakanı’nın Duma raporu, Şubat 2026",
+      "not": "İşsizlik rakamı için. Sputnik haberinden, bağımsız doğrulaması yok",
+      "adres": "https://www.globalsecurity.org/wmd/library/news/russia/2026/02/russia-260225-sputnik01.htm",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce): Russia, Demographics, Economy, Geography, Federal subjects, 2020 amendments",
+      "not": "Tarih, yönetim ve coğrafya için. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “History of Russia”",
+      "not": "“Eski çağlardan bugüne” bölümündeki tarihler. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/History_of_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "İngilizce Vikipedi, “Culture of Russia”",
+      "not": "“Kültür ve gündelik hayat” bölümü. Kitapla değiştirilecek",
+      "adres": "https://en.wikipedia.org/wiki/Culture_of_Russia",
+      "karsilastirildi": true
+    }
+  ]
+}
