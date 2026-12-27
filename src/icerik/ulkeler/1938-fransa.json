@@ -1,0 +1,279 @@
+{
+  "yil": 1938,
+  "ad": "Fransa",
+  "altBaslik": "Halk Cephesi’nden Münih’e, 1934–1940",
+  "konum": [2.5, 46.8],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1936 yazında milyonlarca Fransız işçi hayatında ilk kez ücretli tatile çıktı. Sosyalist Léon Blum’un Halk Cephesi hükümeti bunu büyük grevlerin ardından kabul ettirmişti.",
+          "İki yıl sonra umudun yerini kaygı aldı. Ekonomi toparlanmadı, hükümetler art arda düştü, siyaset sağ ve sol diye sertçe bölündü.",
+          "Eylül 1938’de başbakan Daladier Münih’te Hitler’in Çekoslovakya isteğini kabul etti. Dönüşte kendisini alkışlayan kalabalığa şaşırdığı anlatılır. Ülke 1940’ta altı haftada yenilecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1938",
+            "deger": "Yaklaşık 41,6 milyon",
+            "not": "1914’teki düzeyin hemen altında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, Nisan 1938",
+            "deger": "Édouard Daladier",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ücretli tatil, 1936",
+            "deger": "İki hafta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "6 Şubat 1934",
+            "metin": "Aşırı sağın Paris gösterisi kanlı bitti"
+          },
+          {
+            "tarih": "Mayıs 1936",
+            "metin": "Halk Cephesi seçimi kazandı"
+          },
+          {
+            "tarih": "Haziran 1936",
+            "metin": "Matignon Anlaşmaları"
+          },
+          {
+            "tarih": "1937",
+            "metin": "Blum hükümeti düştü, Picasso Guernica’yı Paris’te sergiledi"
+          },
+          {
+            "tarih": "30 Eylül 1938",
+            "metin": "Münih Anlaşması"
+          },
+          {
+            "tarih": "Kasım 1938",
+            "metin": "Genel grev başarısız oldu"
+          },
+          {
+            "tarih": "3 Eylül 1939",
+            "metin": "Almanya’ya savaş ilan edildi"
+          },
+          {
+            "tarih": "Haziran 1940",
+            "metin": "Fransa yenildi"
+          },
+          {
+            "tarih": "1940–1944",
+            "metin": "İşgal, Vichy yönetimi ve Direniş"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halk Cephesi sosyalistleri, komünistleri ve radikalleri faşizme karşı bir araya getirmişti. İspanya İç Savaşı’na yardım edilip edilmeyeceği ve ekonomi ortakları ayırdı. Birlik 1938 sonbaharında dağıldı.",
+          "Blum ülkenin ilk sosyalist ve ilk Yahudi başbakanıydı. Çok çirkin bir Yahudi düşmanlığıyla karşılaştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Meclis",
+            "deger": "Mebuslar ve Senato",
+            "not": "Hükümetleri sık sık düşürür"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Daladier",
+            "not": "Kararnameyle yönetme yetkisi alır"
+          },
+          {
+            "ad": "Sokak",
+            "deger": "Sendikalar ve birlikler",
+            "not": "Grev ve gösterilerle bastırır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Halk Cephesi",
+            "deger": "Başarı mı, başarısızlık mı?",
+            "not": "Tatil ve sendika hakları kalıcı oldu. Ekonomi siyaseti ise eleştirilir, suç Blum’un çekingenliğine ya da ortaklarına yüklenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1940 yenilgisi",
+            "deger": "Çürümüş bir ülke mi, komuta hatası mı?",
+            "not": "Yeni araştırmaların çoğu askerî kararların payını daha çok vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bunalım Fransa’ya geç geldi ve uzun sürdü. Haftalık çalışmanın 40 saate inmesi işçiyi sevindirdi, ama üretimi artırmakta zorlanan sanayi yakındı.",
+          "1938’de silahlanma hızlandı ve çalışma süresi yeniden uzatıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Matignon Anlaşmaları, 1936",
+            "deger": "Grev ve toplu sözleşme hakkı",
+            "not": "İki hafta ücretli izin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "40 saatlik hafta",
+            "deger": "1936’da geldi",
+            "not": "1938’de fiilen gevşetildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Grevden sonra",
+            "deger": "800 binden çok işçi işten çıkarıldı",
+            "not": "1938 sonunda",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Birinci Dünya Savaşı’nda ölenlerin boşluğunu Polonyalı, İtalyan ve İspanyol göçmenler doldurdu. Bunalımda ise yabancı düşmanlığı arttı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "Neredeyse yirmi yıldır artmıyordu",
+            "not": "Doğum oranı düşüktü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Oy hakları yoktu",
+            "not": "Blum hükümetinde yine de üç kadın görev aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mülteciler",
+            "deger": "1939 başında yüz binlerce İspanyol sınırı geçti",
+            "not": "Birçoğu kötü koşullu kamplara konuldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Tandem bisiklet ve çadırla denize gitmek yeni özgürlüğün resmi oldu. İşçiler için indirimli tren bileti çıkarıldı. Bazı kıyı kasabalarının varlıklı müşterileri bundan hoşlanmadı.",
+          "Sinemada Jean Gabin, radyoda Édith Piaf vardı. Köylerin çoğunda ise at hâlâ traktörden çok görülürdü."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Doğu sınırı Maginot Hattı denen dev bir savunma zinciriyle korunuyordu. Hat Belçika sınırında zayıflıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Paris ve kuzey",
+            "deger": "Sanayi ve grevlerin merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kırsal Fransa",
+            "deger": "Küçük çiftlikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürgeler",
+            "deger": "Kuzey ve Batı Afrika, Çinhindi, Suriye ve Lübnan",
+            "not": "1939’da dışsatımın yaklaşık üçte birini alıyorlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Popular Front (France)",
+      "not": "Blum, anlaşmalar, Daladier ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/Popular_Front_(France)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of France",
+      "not": "1914 ve 1938 nüfusu",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), French Third Republic",
+      "not": "Sömürge ticareti",
+      "adres": "https://en.wikipedia.org/wiki/French_Third_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1934 gösterisi, tatil anıları, sanatçılar, mülteciler ve 1940 tartışması tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

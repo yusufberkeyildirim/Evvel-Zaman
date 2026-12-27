@@ -1,0 +1,286 @@
+{
+  "yil": 1960,
+  "ad": "Çin",
+  "altBaslik": "Büyük İleri Atılım ve kıtlık, 1949–1966",
+  "konum": [104, 35.5],
+  "baskent": {
+    "ad": "Pekin",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960’ta Çin, tarihin en ölümcül kıtlığının ortasındaydı. Dünya bunu çok az biliyordu, çünkü yönetim gerçeği saklıyordu.",
+          "Mao Zedong’un önderliğindeki Komünist Parti 1949’da iktidara gelmişti. İlk yıllarda toprak dağıtıldı, okuma yazma yayıldı, salgınlarla savaşıldı. Muhalif sayılan pek çok insan da öldürüldü ya da kamplara gönderildi.",
+          "1958’de Mao, Çin’i birkaç yılda sanayi devine çevirecek Büyük İleri Atılım’ı başlattı. Köylüler dev komünlerde toplandı, bahçelerde çelik eritildi. Ürün azalırken raporlar rekor hasat yazdı ve devlet köylünün yiyeceğini de aldı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "1953’te 582,6, 1964’te 694,6 milyon",
+            "not": "Sayım sonuçları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıtlıkta ölenler, 1959–1961",
+            "deger": "15–55 milyon",
+            "not": "Birçok araştırma yaklaşık 30 milyon dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Parti başkanı",
+            "deger": "Mao Zedong",
+            "not": "Devlet başkanı 1959’dan sonra Liu Shaoqi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pekin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1 Ekim 1949",
+            "metin": "Çin Halk Cumhuriyeti ilan edildi"
+          },
+          {
+            "tarih": "1950",
+            "metin": "Evlilik Yasası çıktı, Çin Kore Savaşı’na girdi"
+          },
+          {
+            "tarih": "1957",
+            "metin": "Eleştiriye çağrıyı aydınlara yönelik baskı izledi"
+          },
+          {
+            "tarih": "1958",
+            "metin": "Büyük İleri Atılım ve komünler"
+          },
+          {
+            "tarih": "Mart 1959",
+            "metin": "Tibet’te ayaklanma, Dalay Lama Hindistan’a sığındı"
+          },
+          {
+            "tarih": "Temmuz 1959",
+            "metin": "Mareşal Peng Dehuai eleştirdi ve görevden alındı"
+          },
+          {
+            "tarih": "Ağustos 1960",
+            "metin": "Sovyet uzmanlar ülkeden ayrıldı"
+          },
+          {
+            "tarih": "1961",
+            "metin": "Politikadan geri dönülmeye başlandı"
+          },
+          {
+            "tarih": "1964",
+            "metin": "İlk atom bombası denendi"
+          },
+          {
+            "tarih": "1966",
+            "metin": "Kültür Devrimi başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bütün güç Komünist Parti’deydi. Yanlışı söylemek tehlikeliydi. 1959’da savunma bakanı Peng Dehuai Mao’ya özel bir mektupla durumu anlattı, “sağcı” diye suçlandı ve düşürüldü. Ardından milyonlarca parti üyesi cezalandırıldı.",
+          "Moskova ile dostluk da bozuluyordu. İki komünist dev birbirini ihanetle suçlamaya başladı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Önder",
+            "deger": "Mao Zedong",
+            "not": "Partinin yönünü belirler"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Liu Shaoqi, Zhou Enlai ve Deng Xiaoping",
+            "not": "Kıtlıktan sonra düzeltmeye çalışır"
+          },
+          {
+            "ad": "Köy",
+            "deger": "Komün ve parti görevlileri",
+            "not": "Yemek, iş ve cezayı denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kıtlığın nedeni",
+            "deger": "Hava mı, siyaset mi?",
+            "not": "Parti bir dönem doğal afetleri öne çıkardı. Araştırmacıların çoğu yanlış raporları, zorla tahıl alımını ve komünleri başlıca neden sayar. Liu Shaoqi’nin “%30 doğa, %70 insan” dediği aktarılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Tibet",
+            "deger": "Kurtuluş mu, işgal mi?",
+            "not": "Çin yönetimi eski bir parçasının birleşmesi der. Sürgündeki Tibetliler ve birçok araştırmacı ülkenin zorla alındığını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet fabrikaları, bankaları ve ticareti yönetiyordu. 1958’de çelik üretimini bir yılda ikiye katlama hedefi konuldu. İnsanlar tencerelerini bile fırınlara attı.",
+          "Sonuç çoğu zaman kullanılamayan demirdi. Tarladan çekilen işçiler yüzünden ürün de çürüdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Komünler, 1958 sonu",
+            "deger": "Yaklaşık 25 bin",
+            "not": "Her birinde ortalama 5 bin aile",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Çelik, 1958",
+            "deger": "10,7 milyon ton",
+            "not": "3 milyon tondan çoğu işe yaramazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tahıl",
+            "deger": "1960–1961’de %25’ten fazla azaldı",
+            "not": "1958–1960’ta dışarıya tahıl satılmaya devam edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kimin çocuğu olduğun hayatını belirliyordu. Toprak sahibi ya da “sağcı” sayılan ailelerin çocukları okulda ve işte dışlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Evlilik Yasası, 1950",
+            "deger": "Zorla ve çocuk yaşta evlilik yasaklandı",
+            "not": "Kadına boşanma hakkı tanındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprak dağıtımı",
+            "deger": "Yaklaşık 300 milyon köylü toprak aldı",
+            "not": "1950’lerin ortasında toprak kolektiflere geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Okuma yazma",
+            "deger": "1949 öncesinde halkın yaklaşık %80’i bilmiyordu",
+            "not": "Sonraki yıllarda büyük ilerleme oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Komünlerde herkes ortak yemekhanede yiyordu. İlk aylarda bol yemek vardı, sonra lapa sulandı, ardından yemekhaneler kapandı. İnsanlar ot, ağaç kabuğu ve kil yedi.",
+          "Şehirde mavi ve gri ceketler giyilir, tahıl ve kumaş karneyle alınırdı. Bisiklet, dikiş makinesi ve saat ailelerin en büyük hayaliydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Kıtlık her yerde aynı değildi. Anhui, Henan ve Siçuan gibi tarım bölgeleri şehirlerden çok daha ağır etkilendi."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Pekin ve Şanghay",
+            "deger": "Yiyecekte öncelik verildi",
+            "not": "Yine de eksiklik yaşandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tibet",
+            "deger": "1959 ayaklanması bastırıldı",
+            "not": "On binlerce kişi Hindistan ve Nepal’e gitti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hindistan sınırı",
+            "deger": "1962’de kısa bir savaş yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Great Leap Forward",
+      "not": "Komünler, çelik, tahıl, ölenler ve tartışma",
+      "adres": "https://en.wikipedia.org/wiki/Great_Leap_Forward",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), History of the People's Republic of China (1949–1976)",
+      "not": "Yasalar, toprak, Sovyetlerle ayrılık ve kampanyalar",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_People%27s_Republic_of_China_(1949%E2%80%931976)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Demographics of China",
+      "not": "1953 ve 1964 sayımları",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_China",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tibet’ten kaçış, ortak yemekhaneler, karneler, 1964 denemesi ve aile kökeni ayrımı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

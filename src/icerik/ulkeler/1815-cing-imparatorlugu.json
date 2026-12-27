@@ -1,0 +1,263 @@
+{
+  "yil": 1815,
+  "ad": "Çing İmparatorluğu",
+  "altBaslik": "Kalabalıklaşan dev, 1796–1839",
+  "konum": [104, 36],
+  "baskent": {
+    "ad": "Pekin",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1815’te dünyanın en kalabalık devleti Çing Çini’ydi. Nüfusu yüz yılda yaklaşık iki katına çıkmıştı. Çay, ipek ve porseleni bütün dünya istiyor, karşılığında ülkeye gümüş akıyordu.",
+          "Ama parlak yılların ardında sorunlar birikiyordu. Toprak nüfusa yetmiyor, memurlar yolsuzlukla suçlanıyor, ayaklanmalar hazineyi boşaltıyordu. 1813’te bir tarikat saraya kadar girdi.",
+          "Britanya ise gümüş ödemekten kurtulmak için Hindistan’dan kaçak afyon gönderiyordu. Bu ticaret bir kuşak sonra savaşa yol açacaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "18. yüzyılda 300 milyona ulaştı, sonra 400 milyona yaklaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "İmparator, 1796–1820",
+            "deger": "Jiaqing",
+            "not": "1799’a kadar asıl güç babası Qianlong’daydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Avrupalılara açık liman",
+            "deger": "Yalnız Kanton (Guangzhou)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pekin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1757 dolayı",
+            "metin": "Avrupa ticareti Kanton limanıyla sınırlandı"
+          },
+          {
+            "tarih": "1793",
+            "metin": "Britanyalı elçi Macartney saraya geldi"
+          },
+          {
+            "tarih": "1796–1804",
+            "metin": "Beyaz Lotus Ayaklanması"
+          },
+          {
+            "tarih": "1799",
+            "metin": "Qianlong öldü, gözdesi Heshen yolsuzluktan yargılandı"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Sekiz Trigram tarikatı Yasak Şehir’e saldırdı"
+          },
+          {
+            "tarih": "1816",
+            "metin": "Elçi Amherst imparatorun önünde yere kapanmayı reddetti"
+          },
+          {
+            "tarih": "1820",
+            "metin": "Daoguang imparator oldu"
+          },
+          {
+            "tarih": "1839",
+            "metin": "Lin Zexu afyon stoklarına el koydu, savaş başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hanedan Mançuydu, halkın büyük çoğunluğu ise Han Çinlisiydi. İmparator iki dünyayı birlikte yönetiyor, yüksek görevleri Mançularla Çinliler arasında paylaştırıyordu.",
+          "Memurlar yıllarca süren sınavlarla seçilirdi. Nüfus arttığı hâlde memur sayısı pek artmadı. Bir ilçe yöneticisi yüz binlerce kişiden sorumlu olabiliyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "İmparator",
+            "not": "Gökten aldığı kabul edilen yetkiyle yönetir"
+          },
+          {
+            "ad": "Yönetim",
+            "deger": "Sınavla seçilen memurlar",
+            "not": "Vergi, yargı ve düzen"
+          },
+          {
+            "ad": "Yerel güç",
+            "deger": "Toprak sahibi okumuş aileler",
+            "not": "Köy ile devlet arasında aracıdır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Gerileme ne zaman başladı?",
+            "deger": "1800’den önce mi, Afyon Savaşı’yla mı?",
+            "not": "Bazıları iç sorunları, bazıları dış baskıyı öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Batı neden öne geçti?",
+            "deger": "Tarihçiler tartışıyor",
+            "not": "Bir görüş, Çin’in zengin bölgelerinin 1750’lerde İngiltere’den geri olmadığını, bir başka görüş farkın daha eski olduğunu savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonomi küçük çiftçilere ve canlı bir iç pazara dayanıyordu. Pirinç, çay, pamuk ve ipek ırmaklar ve kanallarla taşınırdı. Patates, mısır ve yer fıstığı gibi Amerika bitkileri yamaçları da tarlaya çevirdi.",
+          "Vergi oranları sabit tutulduğu için devlet ülke büyürken yoksullaştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Dış ticaret",
+            "deger": "Yetkili tüccarlar aracılığıyla yapılırdı",
+            "not": "Yabancılar Kanton dışında dolaşamazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Afyon",
+            "deger": "Yasaktı, kaçak getiriliyordu",
+            "not": "Gümüşün yönünü zamanla tersine çevirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Aile, atalar ve yaş büyük saygı görürdü. Kitap okumak, sınavı kazanmak bütün aileyi yükseltebilirdi. Kazananlar ise binlerce aday arasından birkaç kişiydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Hakları babaya, kocaya ve oğula bağlıydı",
+            "not": "Han kadınlarının birçoğunun ayakları küçük yaşta bağlanırdı. Mançu kadınlarında bu yoktu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Erkekler",
+            "deger": "Uzun örgü zorunluydu",
+            "not": "Mançu yönetimine bağlılığın işareti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göç",
+            "deger": "Güneydoğu Asya’ya ve sınır bölgelerine",
+            "not": "Topraksızlık yüz binleri yola çıkardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Güneyde pirinç, kuzeyde buğday eriştesi ve buğulanmış ekmek yenirdi. Çayevinde iş görüşülür, öykücü dinlenirdi. Kırmızı Köşkün Rüyası adlı roman bu yıllarda elden ele okunuyordu.",
+          "Yeni yılda borçlar kapatılır, kapılara kırmızı kâğıtlar asılırdı. Köyün tapınağı aynı zamanda pazar, tiyatro ve toplantı yeriydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Çing toprakları bugünkü Çin’den genişti ve Moğolistan’ı da kapsıyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Aşağı Yangtze",
+            "deger": "Pirinç, ipek ve büyük şehirler",
+            "not": "Ülkenin en varlıklı yeri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mançurya",
+            "deger": "Hanedanın yurdu",
+            "not": "Han göçü uzun süre yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tibet, Moğolistan ve Sincan",
+            "deger": "Yerel önderlerle ayrı düzenlerde yönetildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Jiaqing Emperor",
+      "not": "Saltanat, Heshen, ayaklanmalar ve Amherst",
+      "adres": "https://en.wikipedia.org/wiki/Jiaqing_Emperor",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Qing dynasty",
+      "not": "Nüfus, vergi, Kanton düzeni ve afyon",
+      "adres": "https://en.wikipedia.org/wiki/Qing_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sınavlar, ayak bağlama, göç, roman, sofra ve Batı ile karşılaştırma tartışması tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

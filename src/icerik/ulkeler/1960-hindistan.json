@@ -1,0 +1,271 @@
+{
+  "yil": 1960,
+  "ad": "Hindistan",
+  "altBaslik": "Nehru’nun cumhuriyeti, 1947–1964",
+  "konum": [79, 22],
+  "baskent": {
+    "ad": "Yeni Delhi",
+    "konum": [77.21, 28.61]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan 1960’ta on üç yıldır bağımsızdı ve dünyanın en kalabalık demokrasisiydi. Çoğu okuma yazma bilmeyen yüz milyonlarca kişi sandığa gidiyordu. Partiler bu yüzden pusulada resimlerle gösteriliyordu.",
+          "Bağımsızlık büyük bir acıyla gelmişti. 1947’de ülke Hindistan ve Pakistan olarak bölündü, milyonlarca kişi evini bıraktı, yüz binlercesi öldürüldü. Ertesi yıl Gandhi bir suikasta kurban gitti.",
+          "Başbakan Nehru barajlar, çelik fabrikaları ve üniversiteler kurdu. Soğuk Savaş’ta ne ABD’nin ne Sovyetlerin yanında yer almak istedi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1961 sayımı",
+            "deger": "Yaklaşık 438,9 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1947–1964",
+            "deger": "Cevahirlal Nehru",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sayılan ana diller, 1961",
+            "deger": "1.652",
+            "not": "Bir bölümü lehçe ya da ad farkıdır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yeni Delhi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "15 Ağustos 1947",
+            "metin": "Bağımsızlık ve bölünme"
+          },
+          {
+            "tarih": "30 Ocak 1948",
+            "metin": "Gandhi öldürüldü"
+          },
+          {
+            "tarih": "26 Ocak 1950",
+            "metin": "Anayasa yürürlüğe girdi"
+          },
+          {
+            "tarih": "1951–1952",
+            "metin": "İlk genel seçim"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Eyalet sınırları dillere göre yeniden çizildi"
+          },
+          {
+            "tarih": "1959",
+            "metin": "Dalay Lama Hindistan’a sığındı"
+          },
+          {
+            "tarih": "1961",
+            "metin": "Goa Portekiz’den alındı"
+          },
+          {
+            "tarih": "1962",
+            "metin": "Çin’le savaş ağır yenilgiyle bitti"
+          },
+          {
+            "tarih": "1964",
+            "metin": "Nehru öldü"
+          },
+          {
+            "tarih": "1965",
+            "metin": "Pakistan’la savaş"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ambedkar’ın başkanlığında yazılan anayasa herkese oy hakkı verdi ve dokunulmazlığı yasakladı. Ulusal Kongre Partisi seçimleri rahat kazanıyordu, ama basın ve muhalefet serbestti.",
+          "Eyaletler dillerine göre sınır istedi. 1956’daki düzenleme ülkenin dağılacağı korkusunu boşa çıkardı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan Nehru",
+            "not": "Dış siyaseti de kendisi yürütür"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Lok Sabha",
+            "not": "Halkın oyuyla seçilir"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "Kendi meclis ve hükümetleri",
+            "not": "Okul, polis ve tarım onların işidir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Nehru’nun ekonomisi",
+            "deger": "Sanayinin temeli mi, büyümenin freni mi?",
+            "not": "Destekleyenler fabrikaları ve okulları, eleştirenler izin düzenini ve yavaş büyümeyi hatırlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Keşmir",
+            "deger": "Hindistan ve Pakistan arasında",
+            "not": "İki ülke de bölgenin tamamında hak iddia eder, bölge 1949’dan beri fiilen bölünmüştür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet beş yıllık planlar yapıyor, ağır sanayiyi kendisi kuruyordu. Özel şirketler ise neredeyse her adımda izin almak zorundaydı.",
+          "Tarım hâlâ yağmura bağlıydı. Tahıl yetmeyince ABD’den buğday getirildi. Yeşil Devrim denen verimli tohumlar ancak 1960’ların ikinci yarısında yayılacaktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Planlama Komisyonu",
+            "deger": "1950’de kuruldu",
+            "not": "Başında Nehru vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Teknoloji enstitüleri (IIT) açıldı",
+            "not": "İlki 1951’de Kharagpur’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yasalar değişti, alışkanlıklar daha yavaş değişti. Dokunulmazlık suç sayıldı, ama birçok köyde Dalitler ortak kuyuya yaklaştırılmıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "1950’lerin yasaları boşanma ve miras hakkı getirdi",
+            "not": "Hindu ailelerini kapsıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kast",
+            "deger": "Kamu işi ve okulda kontenjan ayrıldı",
+            "not": "Dalitler ve kabile toplulukları için",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İlk seçime katılım",
+            "deger": "%60’ın üzerinde",
+            "not": "1951–1952",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Hint sineması altın çağındaydı. 1960’ta gösterilen Mughal-e-Azam için insanlar günlerce kuyrukta bekledi. Radyodan film şarkıları ve kriket yayınları dinlenirdi.",
+          "Köyde öküz arabası, şehirde bisiklet ve tramvay vardı. Mutfakta yemek çoğunlukla tezek ya da odun ateşinde pişerdi. Bayramlar her dinin takvimine göre yılı renklendirirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Bölünme yüzünden Pakistan, Hindistan’ın iki yanında iki parçaydı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Pencap ve Bengal",
+            "deger": "Bölünmenin en ağır yaşandığı yerler",
+            "not": "Milyonlarca göçmen Delhi ve Kalküta’ya yerleşti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Goa",
+            "deger": "Aralık 1961’e kadar Portekiz sömürgesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Himalaya sınırı",
+            "deger": "Çin’le anlaşmazlık",
+            "not": "İki kesimi bugün de çözülmüş değil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), History of the Republic of India",
+      "not": "Seçim, Nehru, planlar, Goa ve savaşlar",
+      "adres": "https://en.wikipedia.org/wiki/History_of_the_Republic_of_India",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 1961 census of India",
+      "not": "Nüfus ve diller",
+      "adres": "https://en.wikipedia.org/wiki/1961_census_of_India",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Bölünme, Ambedkar, eyaletlerin düzenlenmesi, sinema, buğday yardımı ve köy hayatı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
