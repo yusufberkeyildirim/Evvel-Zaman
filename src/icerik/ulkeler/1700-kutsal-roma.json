@@ -1,0 +1,273 @@
+{
+  "yil": 1700,
+  "ad": "Kutsal Roma İmparatorluğu",
+  "altBaslik": "Yüzlerce prenslik ve özgür şehrin ortak yasalar altında yaşadığı, sürekli meclisi olan birlik",
+  "konum": [9.8, 50.6],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bu imparatorluk tek bir ülke gibi çalışmazdı. İçinde Saksonya ve Bavyera gibi büyük prenslikler, küçücük kontluklar, piskoposluklar ve özgür şehirler vardı.",
+          "İmparator I. Leopold Viyana’da otururdu. Avusturya ve Bohemya bu haritada imparatorluğun içinde kalır. Birliğin dışındaki Macaristan ise Avusturya adıyla ayrıca görünür.",
+          "Birliği ortak meclis, mahkemeler ve alışkanlık ayakta tutuyordu. Otuz Yıl Savaşı’nın yıkımından sonra kimse yeniden bir iç savaş istemiyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 1658–1705",
+            "deger": "I. Leopold",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sürekli meclis",
+            "deger": "1663’ten beri Regensburg’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seçici prensler",
+            "deger": "Hannover ile dokuz",
+            "not": "1692’de eklendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "İmparator Viyana’da, meclis Regensburg’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1648",
+            "metin": "Vestfalya Barışı prenslerin haklarını genişletti"
+          },
+          {
+            "tarih": "1663",
+            "metin": "Meclis sürekli hâle geldi"
+          },
+          {
+            "tarih": "1685",
+            "metin": "Fransız Protestanlar Alman şehirlerine sığındı"
+          },
+          {
+            "tarih": "1689",
+            "metin": "Fransız ordusu Heidelberg ve Speyer’i yıktı"
+          },
+          {
+            "tarih": "1692",
+            "metin": "Hannover seçici prenslik oldu"
+          },
+          {
+            "tarih": "1697",
+            "metin": "Saksonya prensi Lehistan kralı seçildi"
+          },
+          {
+            "tarih": "1700",
+            "metin": "Protestan bölgeler takvimini yeniledi"
+          },
+          {
+            "tarih": "1701",
+            "metin": "Brandenburg prensi Prusya’da kral oldu"
+          },
+          {
+            "tarih": "1704",
+            "metin": "Blenheim’da Fransızlar ve Bavyera yenildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Prensler kendi ordusunu kurabilir, antlaşma yapabilirdi, ama imparatora karşı birleşmemeleri gerekirdi. Meclisten yasa çıkması yıllar alabilirdi.",
+          "Bir köylü bile prensine karşı imparatorluk mahkemesinde dava açabilirdi. Davalar ağır işlerdi, fakat pek çok anlaşmazlık silaha sarılmadan çözülürdü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "İmparator",
+            "deger": "I. Leopold",
+            "not": "Saygınlığı büyük, doğrudan gücü sınırlı"
+          },
+          {
+            "ad": "Seçiciler",
+            "deger": "Dokuz büyük prens",
+            "not": "Yeni imparatoru seçer"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Prensler ve şehirler",
+            "not": "Regensburg’da elçilerle toplanır"
+          },
+          {
+            "ad": "Mahkemeler",
+            "deger": "İki yüksek mahkeme",
+            "not": "Prensler arası davalara da bakar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Bu bir devlet miydi?",
+            "deger": "Çağdaşları bile karar verememişti",
+            "not": "Hukukçu Pufendorf onu düzensiz ve canavara benzer bir yapı saymıştı. Bugün birçok tarihçi barışı koruyan bir hukuk birliği olarak görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bavyera’nın tutumu",
+            "deger": "İhanet mi, denge arayışı mı?",
+            "not": "Bavyera prensi veraset savaşında imparatora karşı Fransa’yla birleşti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Otuz Yıl Savaşı bazı bölgelerde halkın yarısından çoğunu götürmüştü. 1700’e gelindiğinde boş köylerin çoğu yeniden dolmuştu.",
+          "Hamburg deniz ticaretiyle, Leipzig kitap ve kürk fuarlarıyla büyüyordu. Yüzlerce gümrük kapısı ve ayrı para ise ticareti yavaşlatırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Leipzig fuarı",
+            "deger": "Yılda üç kez",
+            "not": "Doğu ile Batı’nın tüccarları buluşurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gümrükler",
+            "deger": "Ren boyunca onlarca durak",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Saksonya",
+            "deger": "Gümüş, dokuma ve 1710’dan sonra porselen",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzey çoğunlukla Protestan, güney ve Ren boyu Katolikti. Hangi inancın nerede yaşayacağı barış antlaşmasıyla belirlenmişti.",
+          "Her prens Versailles gibi bir saray istiyordu. Bu yarış köylüye vergi, sanatçılara ise iş getirdi. Bach 1685’te Eisenach’ta, Händel aynı yıl Halle’de doğdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Takvim",
+            "deger": "Protestanlar 18 Şubat 1700’den 1 Mart’a atladı",
+            "not": "Böylece Katoliklerle gün farkı kapandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cadı davaları",
+            "deger": "Azalıyordu",
+            "not": "Hukukçu Thomasius 1701’de bunlara karşı yazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yahudiler",
+            "deger": "Çoğu şehirde yasaklı ya da gettoda",
+            "not": "Birkaç banker ise saraylara borç verirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde kilise çanı günü bölerdi. Çavdar ekmeği, lahana, bezelye ve bira temel yiyecekti. Patates henüz bahçede yetişen bir meraktı.",
+          "Genç zanaatkârlar ustalık öncesi yıllarca şehir şehir gezerdi. Yanlarında bir bohça ve lonca selamı bulunurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Haritadaki tek renk yanıltıcıdır. İçeride üç yüze yakın ayrı yönetim vardı ve bazıları birkaç köyden oluşuyordu."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Saksonya",
+            "deger": "Dresden, Leipzig ve madenler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bavyera",
+            "deger": "Katolik güney ve Münih",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ren boyu",
+            "deger": "Piskoposluklar, şarap ve Fransız akınları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey kıyısı",
+            "deger": "Hamburg, Bremen ve Hannover",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Leopold I, Holy Roman Emperor",
+      "not": "İmparator, meclis, Hannover, Prusya ve Fransa savaşları",
+      "adres": "https://en.wikipedia.org/wiki/Leopold_I,_Holy_Roman_Emperor",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Vestfalya, Heidelberg, Pufendorf, Leipzig, takvim, Thomasius ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

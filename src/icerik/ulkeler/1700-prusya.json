@@ -1,0 +1,280 @@
+{
+  "yil": 1700,
+  "ad": "Prusya",
+  "altBaslik": "Dağınık topraklarını orduyla ve göçmenlerle birleştirip krallık tacına uzanan Hohenzollern devleti",
+  "konum": [17, 53.4],
+  "baskent": {
+    "ad": "Berlin",
+    "konum": [13.4, 52.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Prusya 1700’de henüz krallık değildi. Hükümdarı III. Friedrich, Brandenburg seçici prensi ve Prusya düküydü. Toprakları Ren’den Baltık’a kadar parça parça dağılmıştı.",
+          "İspanya mirası savaşı yaklaşırken imparatorun askere ihtiyacı vardı. Friedrich 8 bin asker sözü verdi ve karşılığında krallığı kabul edildi.",
+          "18 Ocak 1701’de Königsberg’de tacı kendi eliyle başına koydu. Artık “Prusya’da kral I. Friedrich” idi. Bu küçük devlet yüz yetmiş yıl sonra Almanya’yı birleştirecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar, 1688–1713",
+            "deger": "III. Friedrich",
+            "not": "1701’den sonra kral I. Friedrich",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Taç giyme",
+            "deger": "18 Ocak 1701",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İmparatora verilen asker",
+            "deger": "8 bin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Berlin",
+            "not": "Taç töreni Königsberg’de yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1657–1660",
+            "metin": "Prusya Dükalığı Lehistan’a bağlılıktan kurtuldu"
+          },
+          {
+            "tarih": "1685",
+            "metin": "Potsdam Buyruğu Fransız Protestanları çağırdı"
+          },
+          {
+            "tarih": "1688",
+            "metin": "Friedrich başa geçti"
+          },
+          {
+            "tarih": "1694",
+            "metin": "Halle Üniversitesi açıldı"
+          },
+          {
+            "tarih": "1696",
+            "metin": "Berlin’de sanat akademisi"
+          },
+          {
+            "tarih": "1700",
+            "metin": "Bilimler akademisi, başında Leibniz"
+          },
+          {
+            "tarih": "18 Ocak 1701",
+            "metin": "Königsberg’de taç giyme"
+          },
+          {
+            "tarih": "1709–1711",
+            "metin": "Doğu Prusya’da veba"
+          },
+          {
+            "tarih": "1713",
+            "metin": "“Asker Kral” I. Friedrich Wilhelm başa geçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Unvanı neden “Prusya kralı” değil de “Prusya’da kral” idi? Çünkü Prusya’nın batısı Lehistan’a aitti ve oranın kralı da vardı. Tam unvan 1772’de kullanıldı.",
+          "Friedrich’in babası sürekli ordu kurmuş ve soylularla anlaşmıştı. Onlar vergiyi kabul etti, karşılığında köylüler üzerindeki yetkileri arttı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "III. Friedrich",
+            "not": "Gösterişi ve törenleri sever"
+          },
+          {
+            "ad": "Junkerler",
+            "deger": "Toprak sahibi soylular",
+            "not": "Subay ve memur olurlar"
+          },
+          {
+            "ad": "Savaş kurulu",
+            "deger": "Ordu için vergi toplar",
+            "not": "Dağınık ülkeyi birbirine bağlar"
+          },
+          {
+            "ad": "Bakanlar",
+            "deger": "Danckelman, sonra Wartenberg",
+            "not": "İkincisi savurganlıkla suçlandı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "I. Friedrich",
+            "deger": "Boşuna gösteriş mi, akıllı yatırım mı?",
+            "not": "Torunu Büyük Friedrich onu küçük işlerde büyük, büyük işlerde küçük saymıştı. Bugün taç, devletin saygınlığını artıran bir adım olarak görülür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Prusya militarizmi",
+            "deger": "Baştan beri böyle miydi?",
+            "not": "Friedrich’in Berlin’i bilim ve sanatla da tanınıyordu. Asker devleti görüntüsü asıl oğluyla başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Brandenburg’un toprağı kumluydu. Bu yüzden devlet insan çağırdı. Yirmi bine yakın Fransız Protestan geldi, yanlarında dokuma, saat ve bahçecilik bilgisi getirdi.",
+          "Doğudaki büyük çiftlikler tahılı Königsberg ve Danzig’den Batı’ya satardı. Bu tahılı serf köylüler ekerdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tüketim vergisi",
+            "deger": "Şehir kapısında alınırdı",
+            "not": "Soylular büyük ölçüde muaftı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kiralık asker",
+            "deger": "Ordu, müttefiklerin parasıyla ayakta kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Afrika denemesi",
+            "deger": "Bugünkü Gana’da bir kale",
+            "not": "Brandenburglular da köle ticareti yaptı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hükümdar Kalvenci, halkın çoğu Lutherciydi. Bu yüzden devlet farklı Protestan inançları yan yana yaşatmayı öğrendi. Yahudiler özel izin ve vergiyle oturabiliyordu.",
+          "Eşi Sophie Charlotte felsefeyi severdi, Leibniz’le uzun uzun yazışırdı. Berlin’deki Charlottenburg Sarayı adını ondan alır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Berlin",
+            "deger": "1700’de 30 bin kadar",
+            "not": "Her beş kişiden biri Fransız göçmen olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Halle",
+            "deger": "Pietist yetimhane ve okullar",
+            "not": "Francke’nin kurumu 1690’larda başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Doğuda beye bağlı",
+            "not": "İzinsiz taşınamaz ve evlenemezdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Berlin’de sokaklara 1680’lerden sonra fener asıldı. Fransız fırıncılar beyaz ekmeği, bahçıvanlar kuşkonmazı ve karnabaharı sevdirdi.",
+          "Köyde çavdar lapası, bira çorbası ve lahana yenirdi. Uzun kış gecelerinde kadınlar bir evde toplanıp keten eğirirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke tek parça değildi. Haritada bu adla yalnızca doğudaki Prusya Dükalığı görünür, Brandenburg ve Berlin Kutsal Roma İmparatorluğu’nun içindedir. Berlin’den Königsberg’e gitmek için Lehistan topraklarından geçmek gerekirdi. Bu dağınıklık, güçlü orduyu ve memurluğu daha da önemli kıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Brandenburg",
+            "deger": "Berlin, göller ve kumlu tarlalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Prusya",
+            "deger": "Königsberg, tahıl ve kehribar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pomeranya’nın doğusu",
+            "deger": "Baltık kıyısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kleve ve Mark",
+            "deger": "Ren boyundaki küçük batı toprakları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Frederick I of Prussia",
+      "not": "Taç giyme, unvan, akademiler, asker ve torununun değerlendirmesi",
+      "adres": "https://en.wikipedia.org/wiki/Frederick_I_of_Prussia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Potsdam Buyruğu, Halle, veba, vergiler, Gana’daki kale, Berlin nüfusu ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
