@@ -1,0 +1,273 @@
+{
+  "yil": 1530,
+  "ad": "Babür İmparatorluğu",
+  "altBaslik": "Orta Asyalı bir şair hükümdarın dört yılda Kuzey Hindistan’da kurduğu, onun ölümüyle sallanan devlet",
+  "konum": [75.5, 29.5],
+  "baskent": {
+    "ad": "Agra",
+    "konum": [78.02, 27.18]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Babür, baba tarafından Timur’un, anne tarafından Cengiz Han’ın soyundandı. Fergana’daki tahtını kaybetti, Kabil’e yerleşti ve sonra Hindistan’a yöneldi.",
+          "1526’da Panipat’ta kendisinden çok kalabalık olan Delhi sultanını top ve tüfekle yendi. Ertesi yıl Racput beylerini, 1529’da doğudaki Afganları durdurdu.",
+          "26 Aralık 1530’da Agra’da öldü. Oğlu Hümayun’a zengin, ama henüz yerleşmemiş bir ülke bıraktı. Hümayun on yıl sonra bu ülkeyi kaybedecek, sonra geri alacaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar, 1526–1530",
+            "deger": "Babür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonraki hükümdar",
+            "deger": "Hümayun",
+            "not": "Aralık 1530’da başa geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Panipat Savaşı",
+            "deger": "21 Nisan 1526",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Agra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1483",
+            "metin": "Babür Fergana’da doğdu"
+          },
+          {
+            "tarih": "1504",
+            "metin": "Kabil’i aldı"
+          },
+          {
+            "tarih": "21 Nisan 1526",
+            "metin": "Birinci Panipat Savaşı"
+          },
+          {
+            "tarih": "16 Mart 1527",
+            "metin": "Khanwa’da Racputlara karşı zafer"
+          },
+          {
+            "tarih": "Mayıs 1529",
+            "metin": "Ghaghra Savaşı"
+          },
+          {
+            "tarih": "26 Aralık 1530",
+            "metin": "Babür öldü"
+          },
+          {
+            "tarih": "1540",
+            "metin": "Hümayun, Şîr Şah’a yenilip ülkeyi terk etti"
+          },
+          {
+            "tarih": "1555",
+            "metin": "Hümayun Delhi’yi geri aldı"
+          },
+          {
+            "tarih": "1556",
+            "metin": "Ekber tahta çıktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet hâlâ bir ordugâh gibiydi. Babür toprakları kendisiyle gelen komutanlara dağıttı. Birçoğu sıcaktan yakınıyor ve Kabil’e dönmek istiyordu.",
+          "Timur geleneğinde ülke hükümdarın oğulları arasında paylaşılırdı. Hümayun’un kardeşi Kâmran Kabil ve Pencap’ı aldı. Bu bölünme sonraki yenilgide rol oynadı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Padişah",
+            "deger": "Babür, sonra Hümayun",
+            "not": "Savaşta ordunun başındadır"
+          },
+          {
+            "ad": "Beyler",
+            "deger": "Türk ve Moğol komutanlar",
+            "not": "Toprak geliri karşılığında asker besler"
+          },
+          {
+            "ad": "Kardeşler",
+            "deger": "Kâmran ve ötekiler",
+            "not": "Kendi bölgelerinde neredeyse bağımsız"
+          },
+          {
+            "ad": "Yerel güçler",
+            "deger": "Racput ve Afgan önderler",
+            "not": "Kimi bağlandı, kimi direnişi sürdürdü"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Ayodhya",
+            "deger": "Cami bir tapınağın yerine mi yapıldı?",
+            "not": "Babür adına yapılan cami 1992’de Hindu milliyetçilerce yıkıldı. Hindistan Yüksek Mahkemesi 2019’da, caminin yapımı için bir tapınağın yıkıldığının kanıtlanmadığını belirtti ve yeri Hindulara verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Babür’ün mirası",
+            "deger": "Kurucu mu, istilacı mı?",
+            "not": "Orta Asya’da ulusal kahraman sayılır. Hindistan’da görüşler ayrılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ganj ovasının toprağı çok verimliydi. Buğday, pirinç, şeker kamışı, pamuk ve çivit yetişirdi. Köylü ürünün bir bölümünü vergi olarak verirdi.",
+          "Babür Delhi ve Agra hazinelerini cömertçe dağıttı. Kabil’deki herkese birer gümüş para gönderdiğini kendisi yazar. Ama hazine çabuk boşaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak geliri",
+            "deger": "Komutanlara dağıtılırdı",
+            "not": "Karşılığında atlı asker hazır tutarlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kabil yolu",
+            "deger": "At, kuru meyve ve ipek gelirdi",
+            "not": "Hindistan’dan kumaş ve şeker giderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın büyük çoğunluğu Hinduydu. Şehirlerde ve sarayda Müslümanlar ağırlıktaydı. Köy hayatı kastlara, toprağa ve muson yağmuruna göre düzenlenirdi.",
+          "Aynı yıllarda Guru Nanak Pencap’ta Sihliğin temelini attı. Şair Kebîr’in Hindu ve Müslüman ayrımını sorgulayan dizeleri de dilden dile dolaşıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Babürname",
+            "deger": "Hükümdarın kendi anıları",
+            "not": "Çağatay Türkçesiyle yazdı. Hayvanları, meyveleri ve kendi yanılgılarını da anlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bahçeler",
+            "deger": "Dörde bölünmüş çarbağ",
+            "not": "Hint sıcağında Kabil’i özlediği için yaptırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Diller",
+            "deger": "Sarayda Türkçe ve Farsça",
+            "not": "Halk Hintçenin çeşitlerini konuşurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Babür anılarında kavunu, buzlu suyu ve iyi atı olmadığı için Hindistan’dan yakınır. Mangoyu ise beğenir. Kabil’den kavun gelince gözleri dolduğunu yazar.",
+          "Köylü sabah serinliğinde tarlaya çıkar, öğlen mercimek, pirinç ya da yufka yerdi. Muson gecikirse bütün köy gökyüzüne bakardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Kabil dağlarından Ganj ovasının ortasına uzanıyordu. Güneydeki Dekkan sultanlıkları ve Vijayanagara bağımsızdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Agra ve Delhi",
+            "deger": "Yönetim ve hazine",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pencap",
+            "deger": "Orta Asya’ya giden yolun üstünde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kabil",
+            "deger": "Hanedanın eski merkezi ve yazlık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Ganj",
+            "deger": "Afgan beylerinin güçlü olduğu sınır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Babur",
+      "not": "Tarihler, savaşlar, Babürname, bahçeler, Ayodhya ve paylaşım",
+      "adres": "https://en.wikipedia.org/wiki/Babur",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Hümayun’un sürgünü, ekonomi, Guru Nanak, Kebîr ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

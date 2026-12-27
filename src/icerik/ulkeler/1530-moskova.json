@@ -1,0 +1,278 @@
+{
+  "yil": 1530,
+  "ad": "Moskova Çarlığı",
+  "altBaslik": "Komşu Rus prensliklerini yutan, Kırım ve Litvanya ile çekişen büyük knezlik",
+  "konum": [42, 58],
+  "baskent": {
+    "ad": "Moskova",
+    "konum": [37.62, 55.75]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Moskova iki kuşakta küçük bir knezlikten Doğu Avrupa’nın en geniş devletlerinden birine dönüştü. Büyük Knez III. Vasili 1510’da Pskov’u, 1514’te Smolensk’i, 1521’de Ryazan’ı aldı.",
+          "Haritadaki “çarlık” adı aslında biraz sonraya aittir. Vasili resmen büyük knezdi. Çar olarak taç giyen ilk hükümdar, 25 Ağustos 1530’da doğan oğlu Ivan olacaktı. Dünya onu “Korkunç Ivan” diye tanıdı.",
+          "Güneyden gelen Kırım akınları en büyük korkuydu. 1521’de Kırım ordusu Moskova surlarına dayanmıştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Büyük Knez, 1505–1533",
+            "deger": "III. Vasili",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pskov’un alınması",
+            "deger": "1510",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Smolensk’in alınması",
+            "deger": "1514",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Moskova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1480",
+            "metin": "Altın Orda’ya bağlılık fiilen sona erdi"
+          },
+          {
+            "tarih": "1510",
+            "metin": "Pskov’un halk meclisi kapatıldı"
+          },
+          {
+            "tarih": "1514",
+            "metin": "Smolensk Litvanya’dan alındı"
+          },
+          {
+            "tarih": "1521",
+            "metin": "Kırım Hanı Moskova’ya dayandı"
+          },
+          {
+            "tarih": "1526",
+            "metin": "Vasili, Elena Glinskaya ile evlendi"
+          },
+          {
+            "tarih": "25 Ağustos 1530",
+            "metin": "Ivan doğdu"
+          },
+          {
+            "tarih": "3 Aralık 1533",
+            "metin": "Vasili öldü, üç yaşındaki Ivan başa geçti"
+          },
+          {
+            "tarih": "1547",
+            "metin": "Ivan çar olarak taç giydi"
+          },
+          {
+            "tarih": "1552",
+            "metin": "Kazan alındı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Vasili büyük soyluların, yani boyarların ayrıcalıklarını kıstı. Onu eleştiren diplomat Bersen-Beklemişev 1525’te idam edildi. Avusturyalı elçi Herberstein, hiçbir Avrupa hükümdarının halkı üzerinde bu kadar gücü olmadığını yazdı.",
+          "İlk eşi Solomonia çocuk doğurmayınca onu manastıra kapattı ve yeniden evlendi. Bu karar kilisede de tartışma yarattı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Büyük Knez",
+            "deger": "III. Vasili",
+            "not": "Toprak ve görev dağıtır"
+          },
+          {
+            "ad": "Boyarlar",
+            "deger": "Eski soylu aileler",
+            "not": "Danışma kurulunda otururlar"
+          },
+          {
+            "ad": "Hizmetliler",
+            "deger": "Atlı askerler",
+            "not": "Askerlik karşılığında toprak alırlar"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Metropolit ve manastırlar",
+            "not": "Büyük toprak sahibi, hükümdarı destekler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "“Üçüncü Roma” düşüncesi",
+            "deger": "Ne kadar etkiliydi?",
+            "not": "Rahip Filofey Moskova’yı Roma ve İstanbul’un mirasçısı saydı. Bunun o dönemde devlet siyasetini yönlendirip yönlendirmediği tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Pskov ve Ryazan",
+            "deger": "Birleşme mi, ilhak mı?",
+            "not": "Rus tarih yazımı uzun süre birleşme dedi. Bu şehirler ise özgürlüklerini yitirdi, Pskov’dan yaklaşık 300 aile sürüldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke çavdar, yulaf, keten, bal mumu ve kürkle geçinirdi. Kuzey ormanlarının samuru Avrupa’da ve Osmanlı ülkesinde çok pahalıydı.",
+          "Para azdı. Devlet bu yüzden askerin maaşını toprakla ödedi. Bu düzen köylünün toprağa daha sıkı bağlanmasına yol açtı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Hizmet toprağı (pomestye)",
+            "deger": "Asker savaşırsa toprağı işletir",
+            "not": "Hak kişiye aitti, kolayca miras kalmazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kürk ticareti",
+            "deger": "Novgorod ve Moskova üzerinden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aziz Yuri günü",
+            "deger": "Köylü yılda yalnızca o günlerde taşınabilirdi",
+            "not": "Bu hak sonra tümüyle kalktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın neredeyse tamamı köylüydü. Ormanda açılan tarlalar birkaç yılda yorulur, aile yeni bir yer açardı. Manastırlar uzak bölgelere yerleşimi de götürdü.",
+          "Kremlin’in tuğla surlarını ve büyük kiliselerini birkaç on yıl önce İtalyan ustalar yapmıştı. Moskova’nın kalanı ise ahşaptı ve sık sık yanardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Ortodoks Hristiyanlık",
+            "not": "Oruç günleri yılın yarısına yaklaşırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Soylu kadınlar ayrı odalarda yaşardı",
+            "not": "Köylü kadınlar tarlada çalışırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tatarlar",
+            "deger": "Hem düşman hem hizmetli",
+            "not": "Bazı Tatar prensleri Moskova’ya geçip toprak aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kulübeler büyük bir fırının çevresinde kurulur, kışın aile fırının üstünde uyurdu. Lahana çorbası, çavdar ekmeği ve kvas her gün vardı.",
+          "Uzun kışta kızak en hızlı ulaşımdı. Cumartesi buharlı hamama gidilir, sonra karda yuvarlanılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet Beyaz Deniz’den güneydeki orman bozkırına uzanıyordu. Güneyde doğal bir engel yoktu. Bu yüzden Oka Irmağı boyunca her yaz nöbet tutulurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Moskova ve çevresi",
+            "deger": "Yönetim ve en kalabalık köyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Novgorod ve Pskov",
+            "deger": "Eski ticaret şehirleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey ormanları",
+            "deger": "Kürk, tuz ve manastırlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Oka boyu",
+            "deger": "Kırım ve Kazan akınlarına karşı sınır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Vasili III of Russia",
+      "not": "İlhaklar, 1521, evlilikler, boyarlar ve ölüm",
+      "adres": "https://en.wikipedia.org/wiki/Vasili_III_of_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ivan’ın doğum günü, Herberstein, Üçüncü Roma, toprak düzeni ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

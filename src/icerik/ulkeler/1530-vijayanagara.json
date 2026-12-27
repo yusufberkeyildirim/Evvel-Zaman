@@ -1,0 +1,273 @@
+{
+  "yil": 1530,
+  "ad": "Vijayanagara",
+  "altBaslik": "Güney Hindistan’ı birleştiren, taş tapınakları ve kalabalık pazarlarıyla ünlü Hindu imparatorluğu",
+  "konum": [77, 14.3],
+  "baskent": {
+    "ad": "Vijayanagara",
+    "konum": [76.47, 15.33]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Vijayanagara “zafer şehri” demektir. 1336’da kurulan devlet zamanla Güney Hindistan’ın neredeyse tamamını yönetti. Başkenti granit kayalıkların arasında, bugünkü Hampi’deydi.",
+          "En parlak hükümdarı Krişnadevaraya 1529’da öldü. Yerine kardeşi Açyuta geçti. Yeni kral hem kuzeydeki Bijapur Sultanlığı’na hem de içerideki rakiplerine karşı ülkeyi korumaya çalışıyordu.",
+          "Portekizli gezginler başkentin büyüklüğüne hayran kalmıştı. Otuz beş yıl sonra ise bu şehir yağmalanıp terk edilecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar, 1529–1542",
+            "deger": "Açyuta Devaraya",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Önceki hükümdar, 1509–1529",
+            "deger": "Krişnadevaraya",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1500 dolayı",
+            "deger": "Yaklaşık 18 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kuruluş",
+            "deger": "1336",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1336",
+            "metin": "Harihara ve Bukka kardeşler devleti kurdu"
+          },
+          {
+            "tarih": "1509",
+            "metin": "Krişnadevaraya tahta çıktı"
+          },
+          {
+            "tarih": "1520",
+            "metin": "Raichur’da Bijapur’a karşı zafer"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Krişnadevaraya öldü"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Açyuta güneyde Tamraparni’de kazandı"
+          },
+          {
+            "tarih": "1542–1543",
+            "metin": "Taht kavgası"
+          },
+          {
+            "tarih": "Ocak 1565",
+            "metin": "Talikota yenilgisi, başkent yağmalandı"
+          },
+          {
+            "tarih": "1646",
+            "metin": "İmparatorluğun sonu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral eyaletleri “nayaka” denen komutanlara bırakırdı. Onlar vergi toplar, asker besler ve başkente pay gönderirdi. Merkez güçsüzleşince bu komutanlar bağımsız davrandı.",
+          "Kral aynı zamanda tapınakların koruyucusuydu. Dokuz gün süren Mahanavami bayramında bütün beyler sarayda bağlılıklarını gösterirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Açyuta",
+            "not": "Damat Rama Raya güçlü bir rakiptir"
+          },
+          {
+            "ad": "Nayakalar",
+            "deger": "Komutan ve toprak yöneticisi",
+            "not": "Güneyde sonra kendi devletlerini kurdular"
+          },
+          {
+            "ad": "Tapınaklar",
+            "deger": "Toprak, kredi ve iş verir"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Loncalar ve yabancılar",
+            "not": "At ve kumaş ticaretini yürütür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hindu kalesi mi?",
+            "deger": "Eski yorum artık sorgulanıyor",
+            "not": "Devlet uzun süre Müslüman sultanlıklara karşı bir set olarak anlatıldı. Oysa ordusunda Müslümanlar vardı, saray sultanlıklarla kültür ve ittifak alışverişi yapıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kurucular",
+            "deger": "Kannada mı, Telugu mu?",
+            "not": "Kökenleri konusunda araştırmacılar anlaşamaz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kurak Dekkan yaylasında hayat, taş bentler ve göletlerle suyun toplanmasına bağlıydı. Pirinç, pamuk, darı ve baharat yetişirdi.",
+          "Batı kıyısındaki limanlardan biber, pamuklu kumaş ve değerli taş satılırdı. En önemli alım ise savaş atıydı. Arabistan ve İran’dan gelen atların ticaretini Portekizliler Goa üzerinden denetliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Varaha",
+            "deger": "Altın para",
+            "not": "Yanında bakır ve gümüş de kullanılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Limanlar",
+            "deger": "Kaynaklar 300 dolayında liman sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Elmas",
+            "deger": "Dekkan’daki yataklardan",
+            "not": "Avrupalı gezginler çok etkilenmişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Toplum kastlara bölünmüştü ve meslek çoğu zaman aileden gelirdi. Buna karşın zanaatkârlar tapınak inşaatları sayesinde güç ve saygınlık kazanabiliyordu.",
+          "Kadınlar sarayda kâtip, muhasebeci, güreşçi ve müzisyen olarak da çalışırdı. Şair Tirumalamba Devi kralın düğününü anlatan bir eser yazdı. Dul kadınların yakılması ise bazı ailelerde uygulanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Şiva ve Vişnu tapınakları",
+            "not": "Müslüman, Caynacı ve Hristiyan topluluklar da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Diller",
+            "deger": "Kannada, Telugu, Tamil ve Sanskritçe",
+            "not": "Krişnadevaraya’nın kendisi Telugu dilinde bir destan yazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mimari",
+            "deger": "Vitthala Tapınağı ve taş araba",
+            "not": "Bugün Dünya Mirası’nda",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Pazarda gül satıcıları, kumaşçılar ve kuyumcular yan yana dizilirdi. Gezgin Paes, insanların gülsüz yaşayamadığını yazar. Tapınak arabası sokaktan çekilirken herkes dışarı çıkardı.",
+          "Halk pirinç, darı, mercimek ve hindistan cevizi yerdi. Yemekten sonra betel yaprağı çiğnenirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Başkenti Tungabhadra Irmağı ve dev kayalar koruyordu. Surların içinde tarlalar bile vardı. Kuzeyde ırmaklar arasındaki verimli Raichur bölgesi sultanlıklarla bitmeyen bir kavga konusuydu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tungabhadra boyu",
+            "deger": "Başkent ve su yapıları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı kıyısı",
+            "deger": "Biber ve limanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu kıyısı",
+            "deger": "Pamuklu dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tamil ülkesi",
+            "deger": "Büyük tapınak şehirleri ve nayakalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Vijayanagara Empire",
+      "not": "Hükümdarlar, nüfus, ekonomi, toplum, 1565 ve kökenler",
+      "adres": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Raichur Savaşı, nayaka düzeni, at ticareti, gezgin Paes ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
