@@ -1,0 +1,273 @@
+{
+  "yil": 1000,
+  "ad": "Çola İmparatorluğu",
+  "altBaslik": "Güney Hindistan’dan denize açılan, dev tapınakları ve köy meclisleriyle tanınan Tamil devleti",
+  "konum": [79.2, 12.2],
+  "baskent": {
+    "ad": "Thanjavur",
+    "konum": [79.13, 10.79]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral I. Rajaraja 985 dolayında tahta çıktı ve Çola Devleti’ni bölgenin en büyük gücü yaptı. Komşu Tamil krallıklarını yendi, Sri Lanka’nın kuzeyini ve Maldivleri aldı.",
+          "1000 yılında bütün ülkenin toprağını ölçtürdü. Bu büyük sayım vergiyi ve orduyu düzenlemeye yaradı.",
+          "Başkent Thanjavur’da yükselen granit tapınak 1010 dolayında tamamlandı. Yaklaşık 60 metrelik kulesiyle döneminin en yüksek yapılarından biriydi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 985–1014 dolayı",
+            "deger": "I. Rajaraja",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonraki kral, 1014–1044",
+            "deger": "I. Rajendra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprak ölçümü",
+            "deger": "1000",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Thanjavur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "985 dolayı",
+            "metin": "Rajaraja tahta çıktı"
+          },
+          {
+            "tarih": "993 dolayı",
+            "metin": "Sri Lanka’nın kuzeyine sefer"
+          },
+          {
+            "tarih": "1000",
+            "metin": "Büyük toprak ölçümü"
+          },
+          {
+            "tarih": "1010 dolayı",
+            "metin": "Thanjavur’daki büyük tapınak"
+          },
+          {
+            "tarih": "1017 dolayı",
+            "metin": "Rajendra Sri Lanka’nın kralını esir aldı"
+          },
+          {
+            "tarih": "1023 dolayı",
+            "metin": "Ordu Ganj’a ulaştı"
+          },
+          {
+            "tarih": "1025",
+            "metin": "Srivijaya limanlarına deniz seferi"
+          },
+          {
+            "tarih": "1279",
+            "metin": "Pandyalar hanedanı bitirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral, tapınaklara cömert bağışlar yaparak ve zaferlerini taşa yazdırarak gücünü gösterirdi. Bugün o dönemi en çok bu yazıtlardan biliyoruz.",
+          "Gündelik işler ise köydeydi. Brahman köylerinde sabha, öteki köylerde ur denen meclisler su, yol, vergi ve mahkeme işlerine bakardı. Bir köyün yazıtı üyelerin çömlekten kura çekilerek seçildiğini anlatır."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Rajaraja",
+            "not": "Ordu, donanma ve tapınakların koruyucusu"
+          },
+          {
+            "ad": "Görevliler",
+            "deger": "Vergi ve kayıt memurları"
+          },
+          {
+            "ad": "Köy meclisi",
+            "deger": "Sabha ve ur",
+            "not": "Yalnızca toprak sahibi erkekler katılırdı"
+          },
+          {
+            "ad": "Loncalar",
+            "deger": "Ayyavole ve Manigramam",
+            "not": "Kendi askerleri olan büyük tüccar birlikleri"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Ne kadar merkezî?",
+            "deger": "Güçlü devlet mi, gevşek birlik mi?",
+            "not": "Bazı tarihçiler bürokrasiyi, bazıları köylerin özerkliğini öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Denizaşırı seferler",
+            "deger": "Fetih mi, ticaret baskını mı?",
+            "not": "Güneydoğu Asya’da kalıcı bir yönetim kurulmadı. Amaç büyük olasılıkla deniz yolundaki engelleri kaldırmaktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kaveri Deltası Hindistan’ın pirinç ambarlarındandı. Kanallar ve göletler sayesinde yılda iki hasat alınabiliyordu.",
+          "Pamuklu kumaş, baharat, inci ve wootz çeliği Çin’den Mısır’a kadar satılırdı. Tapınaklar da toprak kiralar, borç verir ve yüzlerce kişiye iş sağlardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak vergisi",
+            "deger": "Başlıca gelir",
+            "not": "Ürünün belli bir payı olarak alınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dış satım",
+            "deger": "Pamuklu kumaş ve çelik",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çin’e elçilik",
+            "deger": "1015’te Song sarayına ulaştı",
+            "not": "Yol yaklaşık üç yıl sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Toplumda Brahmanlar ve toprak sahibi Vellalarlar üstte yer alırdı. Dokumacılar hem ticaret yapar hem savaşırdı. En altta toprakta çalışan bağımlı işçiler vardı.",
+          "Kadınlar mülk edinip tapınaklara bağış yapabilirdi. Büyük tapınağa yüzlerce dansçı kadın yerleştirildiği yazıtlarda ad ad geçer."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Şiva öncelikliydi",
+            "not": "Vişnu’ya, Budizme ve Caynacılığa da bağış yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sanat",
+            "deger": "Dans eden Şiva’nın tunç heykelleri",
+            "not": "Bugün dünyanın birçok müzesinde görülür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Tamilce",
+            "not": "Kesintisiz iki bin yıllık bir edebiyatı var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sabah kapının önüne pirinç unuyla desen çizilirdi. Bu âdet, kolam, bugün de yaşıyor. Yemek muz yaprağında pirinç, mercimek ve yoğurttu.",
+          "Tapınak bayramlarında tanrı heykelleri sokakta gezdirilir, davul ve nefesli çalgılar gece boyu susmazdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devletin kalbi Kaveri Irmağı’nın deltasıydı. Uzun doğu kıyısı muson rüzgârlarıyla gemileri Güneydoğu Asya’ya götürürdü. Haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kaveri Deltası",
+            "deger": "Pirinç, tapınak ve başkent",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pandya ülkesi",
+            "deger": "Güneyde, Madurai çevresi, yenilmiş rakip",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Sri Lanka",
+            "deger": "993 dolayından sonra Çola yönetiminde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıyı limanları",
+            "deger": "Nagapattinam ve Mamallapuram",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Chola Empire",
+      "not": "Hükümdarlar, 1000 ölçümü, tapınak, meclisler, loncalar ve ekonomi",
+      "adres": "https://en.wikipedia.org/wiki/Chola_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tapınağın yüksekliği, 993, 1023 ve 1025 tarihleri, Çin elçiliği, kura yazıtı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

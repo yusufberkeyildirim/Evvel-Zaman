@@ -1,0 +1,278 @@
+{
+  "yil": 1000,
+  "ad": "Fransa Krallığı",
+  "altBaslik": "Kralının saygı gördüğü, ama gerçek gücün büyük beylerde olduğu ülke",
+  "konum": [2, 47.2],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa’da yeni bir hanedan başa geçeli çok olmamıştı. Hugues Capet 987’de kral seçilmiş, oğlu II. Robert 996’da yerine geçmişti. Bu aile sekiz yüzyıl boyunca Fransa’nın tahtında kalacaktı.",
+          "1000 yılında ise kralın sözü yalnızca Paris ile Orléans çevresinde gerçekten geçiyordu. Normandiya, Akitanya, Flandre ve Blois beyleri kendi ordularına, mahkemelerine ve kalelerine sahipti.",
+          "Robert dindarlığıyla anılır. Aynı kral, kuzeni Bertha’yla evlendiği için papalıkla yıllarca kavga etmişti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 996–1031",
+            "deger": "II. Robert (Dindar)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hanedanın başlangıcı",
+            "deger": "987",
+            "not": "Hugues Capet",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Burgonya’nın alınması",
+            "deger": "1002’den sonra",
+            "not": "Yaklaşık on beş yıl sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kralın merkezleri",
+            "deger": "Paris ve Orléans",
+            "not": "Sabit bir başkent henüz yoktu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "987",
+            "metin": "Hugues Capet kral seçildi"
+          },
+          {
+            "tarih": "996",
+            "metin": "II. Robert tek başına kral oldu"
+          },
+          {
+            "tarih": "998",
+            "metin": "Kilise, Robert’ten eşi Bertha’dan ayrılmasını istedi"
+          },
+          {
+            "tarih": "1001",
+            "metin": "Robert Bertha’dan ayrıldı"
+          },
+          {
+            "tarih": "1005–1006",
+            "metin": "Burgonya’nın çoğu krala geçti"
+          },
+          {
+            "tarih": "28 Aralık 1022",
+            "metin": "Orléans’da din görevlileri sapkınlıkla suçlanıp yakıldı"
+          },
+          {
+            "tarih": "1027",
+            "metin": "Robert, oğlu Henri’ye taç giydirdi"
+          },
+          {
+            "tarih": "1031",
+            "metin": "Robert öldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral, prensler arasında “eşitler içinde birinci”ydi. Kutsal yağla taç giydiği için saygınlığı büyüktü, ama güçlü bir kontu zorla yola getiremezdi. 1023’te Blois kontu Eudes’e boyun eğdirmeyi başaramadı.",
+          "Capet’ler tahtı korumak için akıllıca bir yol buldu. Kral daha hayattayken oğluna taç giydirirdi. Böylece seçim yavaş yavaş biçimsel bir törene dönüştü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "II. Robert",
+            "not": "Kutsal saygınlığı var, ordusu küçük"
+          },
+          {
+            "ad": "Prensler",
+            "deger": "Dükler ve kontlar",
+            "not": "Kendi ülkelerinde neredeyse bağımsızlar"
+          },
+          {
+            "ad": "Kale beyleri",
+            "deger": "Şatosu olan yerel güçler",
+            "not": "Köylüden kendi adlarına vergi alırlar"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Piskoposlar ve Cluny",
+            "not": "Barış yeminleriyle şiddeti sınırlamaya çalışır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Bin yılı dönümü",
+            "deger": "Ani bir devrim mi, yavaş değişim mi?",
+            "not": "Bazı tarihçiler kale beylerinin 1000 dolayında düzeni birden değiştirdiğini savunur. Bazıları değişimin çok daha yavaş olduğunu gösterir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Orléans yargılaması, 1022",
+            "deger": "İnanç mı, siyasî hesap mı?",
+            "not": "Suçlamaların güvenilir olmadığı ve olayda rakiplerin hesaplaştığı düşünülür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Neredeyse herkes topraktan geçinirdi. Köyler ormanları açıyor, ağır saban ve su değirmeni yaygınlaşıyordu. Nüfus yavaş yavaş artmaya başlamıştı.",
+          "Köylülerin bir bölümü özgürdü, bir bölümü beyin toprağına bağlıydı. Değirmeni, fırını ve şarap presini kullanmak için beye pay verilirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Beylik hakları",
+            "deger": "Ürün, iş günü ve geçiş parası",
+            "not": "Bölgeden bölgeye çok değişirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pazarlar",
+            "deger": "Troyes ve Paris’te büyüyordu",
+            "not": "Şehirler hâlâ küçüktü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hac yolları",
+            "deger": "Santiago’ya giden yolcular",
+            "not": "Han, köprü ve kilise yapımını artırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde ve güneyde birbirinden farklı diller konuşulurdu. Yazı dili Latinceydi ve okuryazarların çoğu din adamıydı.",
+          "Kilise, Tanrı Barışı denen toplantılarda şövalyelere köylüye, rahibe ve tüccara saldırmamaları için yemin ettirdi. Bu yemin her zaman tutulmadı, ama şiddete karşı ilk halk hareketlerinden biri sayılır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Cluny Manastırı",
+            "deger": "Avrupa’nın en etkili manastırı",
+            "not": "Yüzlerce manastır ona bağlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Gerbert d’Aurillac",
+            "not": "Robert’in hocasıydı. 999’da II. Silvester adıyla papa oldu ve abaküsü yaygınlaştırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yapılar",
+            "deger": "Taş kiliseler çoğaldı",
+            "not": "Bir keşiş, dünyanın “beyaz bir kilise örtüsü” giydiğini yazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylü evleri ahşap ve çamurdandı. Ortadaki ateşin dumanı çatıdan çıkardı. Sofrada kara ekmek, bakla, soğan ve sulu şarap olurdu.",
+          "Kötü hasat sık sık açlık getirirdi. Buna karşılık yıl boyunca onlarca aziz günü kutlanır, o günlerde çalışılmazdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Krallık bugünkü Fransa’dan daha dardı. Rhône’un doğusu Burgonya Krallığı’na ve imparatorluğa bağlıydı. Kuzeyde ise bugünkü Belçika’nın bir parçası Fransa’daydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Paris ve Orléans çevresi",
+            "deger": "Kralın kendi toprağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Normandiya",
+            "deger": "Viking soyundan gelen düklerin düzenli ülkesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Akitanya",
+            "deger": "Güneyin büyük dükalığı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Burgonya",
+            "deger": "Manastırlar ve bağlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Robert II of France",
+      "not": "Tarihler, evlilikler, Burgonya, prensler ve 1022",
+      "adres": "https://en.wikipedia.org/wiki/Robert_II_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Bin yılı tartışması, ekonomi, Tanrı Barışı, Cluny, Gerbert ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "yil": 1000,
+  "ad": "Gana İmparatorluğu",
+  "altBaslik": "Sahra’nın güney kıyısında altın ile tuzun buluştuğu yeri tutan Soninke krallığı",
+  "konum": [-7.5, 15.5],
+  "baskent": {
+    "ad": "Kumbi Saleh",
+    "konum": [-7.97, 15.77]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bu eski Gana, bugünkü Gana ülkesi değildir. Bugünkü Moritanya ile Mali’nin sınırındaydı. Halkı ona Wagadu derdi. “Gana” ise hükümdarın unvanıydı.",
+          "Ülkenin gücü yerinden geliyordu. Güneydeki altın ile çölden gelen tuz burada el değiştirirdi. Arap yazarlar Gana’yı “altın ülkesi” diye anlattı.",
+          "Kral eski inanca bağlıydı, ama Müslüman tüccarlara ve kâtiplere sarayında yer veriyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Yüzölçümü, 1000 dolayı",
+            "deger": "Yaklaşık 650 bin km²",
+            "not": "Sınırlar kesin değildir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Halk",
+            "deger": "Soninkeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kumbi Saleh",
+            "not": "Yaygın görüş budur, giderek daha çok tartışılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "En ayrıntılı anlatı",
+            "deger": "1067–1068",
+            "not": "Endülüslü yazar Bekrî",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "8. yüzyıl",
+            "metin": "Arap yazarları Gana’dan söz etmeye başladı"
+          },
+          {
+            "tarih": "990 dolayı",
+            "metin": "Awdaghust kervan şehri Gana’ya bağlandı"
+          },
+          {
+            "tarih": "1054",
+            "metin": "Murâbıtlar Awdaghust’u aldı"
+          },
+          {
+            "tarih": "1067–1068",
+            "metin": "Bekrî ülkeyi anlattı"
+          },
+          {
+            "tarih": "1076 dolayı",
+            "metin": "Murâbıt baskısı ya da fethi (tartışmalı)"
+          },
+          {
+            "tarih": "13. yüzyıl",
+            "metin": "Mali İmparatorluğu bölgeyi devraldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral çevredeki küçük kralların oğullarını sarayında tutardı. Bu hem onur hem güvenceydi. Bekrî, kralın her sabah atıyla dolaşıp halkın şikâyetlerini dinlediğini yazar.",
+          "Taht kralın oğluna değil, kız kardeşinin oğluna geçerdi. Böylece soyun anneden geldiği kesin olurdu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Gana ya da Kaya Maghan",
+            "not": "Altın külçelerinin sahibi ve yüce yargıç"
+          },
+          {
+            "ad": "Bağlı krallar",
+            "deger": "Haraç ve asker verirler"
+          },
+          {
+            "ad": "Müslümanlar",
+            "deger": "Hazineci, çevirmen, kâtip",
+            "not": "Sarayda önemli görevler onlardaydı"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Kutsal korunun bekçileri",
+            "not": "Kralın gücünü inançla desteklerler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Murâbıtlar Gana’yı fethetti mi?",
+            "deger": "Kanıt zayıf",
+            "not": "Eski kitaplar 1076’da fetih anlatır. Kazılarda yıkım izi bulunmadı. Ticaret yollarının kayması ve kuraklık da neden olarak gösterilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Devleti kim kurdu?",
+            "deger": "Yerel Soninkeler",
+            "not": "Sömürge dönemi yazarları kuzeyden gelen beyazların kurduğunu öne sürdü. Bugün bu görüş reddedilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral altın külçelerini kendine ayırır, altın tozunu halka bırakırdı. Böylece altının değeri düşmezdi.",
+          "Altın aslında Gana’nın içinden değil, daha güneydeki Bambuk ve Bure’den gelirdi. Gana bu ticaretin aracısıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tuz vergisi",
+            "deger": "Girişte 1, çıkışta 2 dinar",
+            "not": "Her eşek yükü için alınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sessiz ticaret",
+            "deger": "Taraflar birbirini görmeden malları bırakırmış",
+            "not": "Arap yazarların anlattığı bu yöntemin gerçekliği kuşkuludur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Tarım",
+            "deger": "Darı, sorgum ve pamuk",
+            "not": "O dönemde bölge bugünkünden daha yağışlıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bekrî başkentin iki şehirden oluştuğunu yazar. Birinde kralın sarayı, kutsal koru ve yuvarlak evler vardı. Ötekinde Müslüman tüccarlar, on iki cami ve bilginler bulunurdu.",
+          "Halkın çoğu köyde yaşıyordu. Demirciler hem gerekli hem biraz ürkütücü sayılırdı, çünkü ateşle ve toprakla konuştuklarına inanılırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Efsane",
+            "deger": "Wagadu’nun yılanı Bida",
+            "not": "Her yıl bir kız istediği, öldürülünce kuraklığın geldiği anlatılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Saray",
+            "deger": "Altın işlemeli kılıçlar ve köpekler",
+            "not": "Bekrî, köpeklerin bile altın tasma taktığını yazar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Savaş tutsakları kuzeye satılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylerde evler kerpiç ve sazdandı. Kadınlar darıyı havanda döver, akşam yemeği büyük bir kaptan birlikte yenirdi.",
+          "Kervan aylar süren çöl yolundan gelince kuyuların başı kalabalıklaşırdı. Tuzun küçük bir parçası bile evde özenle saklanırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Sahra ile savanın birleştiği yarı kurak kuşaktaydı. Güneyde Senegal ve Nijer ırmakları vardı. Devletin gücü sınır çizgisine değil, yollara ve köylere dayanırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kumbi Saleh çevresi",
+            "deger": "Saray ve tüccar şehri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Awdaghust",
+            "deger": "Çölün kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney savanı",
+            "deger": "Tarım köyleri ve altına giden yol",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ghana Empire",
+      "not": "Ad, köken, Bekrî’nin anlatısı, altın, vergi, din ve Murâbıt tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Ghana_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Awdaghust, bağlı krallar, Wagadu efsanesi, sessiz ticaret ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
