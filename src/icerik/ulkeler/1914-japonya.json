@@ -1,0 +1,281 @@
+{
+  "yil": 1914,
+  "ad": "Japon İmparatorluğu",
+  "altBaslik": "Yarım yüzyılda büyük devletler arasına giren, savaşı Asya’da genişlemek için fırsat gören imparatorluk",
+  "konum": [138, 36.5],
+  "baskent": {
+    "ad": "Tokyo",
+    "konum": [139.69, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya elli yıl önce dışa kapalı bir ülkeydi. 1914’te ise Çin’i ve Rusya’yı yenmiş, Kore’yi ve Tayvan’ı almış bir imparatorluktu.",
+          "İmparator Meiji 1912’de öldü ve yerine oğlu Taişo geçti. Yeni imparatorun sağlığı zayıftı. Halk ve partiler, perde arkasındaki yaşlı devlet adamlarının ve ordunun gücünü daha açıkça sorgulamaya başladı.",
+          "Avrupa’da savaş çıkınca Japonya, müttefiki Britanya’nın yanında Almanya’ya savaş ilan etti. Asıl hedefi Çin’deki ve Pasifik’teki Alman topraklarıydı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 1912–1926",
+            "deger": "Taişo (Yoshihito)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, Nisan 1914–1916",
+            "deger": "Ōkuma Shigenobu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaş ilanı",
+            "deger": "23 Ağustos 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Qingdao’nun düşüşü",
+            "deger": "7 Kasım 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1905",
+            "metin": "Rusya yenildi"
+          },
+          {
+            "tarih": "1910",
+            "metin": "Kore ilhak edildi"
+          },
+          {
+            "tarih": "30 Temmuz 1912",
+            "metin": "İmparator Meiji öldü"
+          },
+          {
+            "tarih": "Şubat 1913",
+            "metin": "Halkın öfkesi Katsura hükümetini düşürdü"
+          },
+          {
+            "tarih": "23 Ağustos 1914",
+            "metin": "Almanya’ya savaş ilanı"
+          },
+          {
+            "tarih": "7 Kasım 1914",
+            "metin": "Qingdao teslim oldu"
+          },
+          {
+            "tarih": "Ocak 1915",
+            "metin": "Çin’e Yirmi Bir İstek verildi"
+          },
+          {
+            "tarih": "1918",
+            "metin": "Pirinç ayaklanmaları hükümeti düşürdü"
+          },
+          {
+            "tarih": "1 Mart 1919",
+            "metin": "Kore’de bağımsızlık gösterileri başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1889 anayasası egemenliği imparatora veriyordu. Gerçekte kararlar, başbakanı öneren “genrō” adlı yaşlı devlet adamları, ordu, bakanlar ve meclis arasında pazarlıkla alınırdı.",
+          "1912–13’te ordu istediği bütçeyi alamayınca hükümeti düşürdü. Buna öfkelenen kalabalıklar meclisin çevresini sardı ve bu kez yeni hükümet istifa etti. İlk defa sokak bir başbakanı devirmişti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "İmparator",
+            "deger": "Taişo",
+            "not": "Kâğıt üzerinde bütün yetki onda"
+          },
+          {
+            "ad": "Genrō",
+            "deger": "Yaşlı devlet adamları",
+            "not": "Başbakanı onlar önerir"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Kara ve deniz kuvvetleri",
+            "not": "Bakanını çekerek hükümeti düşürebilir"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Bütçeyi onaylar",
+            "not": "Yalnızca belli bir vergi ödeyen erkekler oy verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yirmi Bir İstek, 1915",
+            "deger": "Çin için ağır bir baskı",
+            "not": "Japon hükümeti var olan haklarını güvenceye aldığını savundu. Çin’de ve dışarıda egemenliğe saldırı sayıldı, en ağır bölümü geri çekildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kore’nin ilhakı",
+            "deger": "Japonya antlaşmaya dayandı",
+            "not": "Kore, 1910 antlaşmasının baskıyla imzalandığını ve geçersiz olduğunu savunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İpek ve pamuklu kumaş dışarıya satılan malların başındaydı. Mitsui ve Mitsubishi gibi aile şirketleri bankadan madene, gemiden fabrikaya uzanıyordu.",
+          "Savaş başlamadan ülke borç içindeydi. Avrupalı satıcılar Asya’dan çekilince siparişler Japonya’ya aktı ve ülke borçlu olmaktan çıkıp alacaklı oldu. Ama fiyatlar da arttı. 1918’de pirinç pahalanınca ülke çapında ayaklanmalar çıktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Dokuma fabrikaları",
+            "deger": "İşçilerin çoğu genç kadındı",
+            "not": "Köyden sözleşmeyle gelir, yatakhanelerde kalırlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köy",
+            "deger": "Ortakçılık yaygındı",
+            "not": "Kira çoğu yerde ürünün yarısına yaklaşıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Savaşın etkisi",
+            "deger": "Borçludan alacaklıya",
+            "not": "Müttefiklerin siparişleri sanayiyi büyüttü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zorunlu ilkokul sayesinde çocukların neredeyse hepsi okuma yazma öğreniyordu. Gazete ve dergi okuru hızla arttı. Öğrenciler, gazeteciler ve işçiler oy hakkının genişlemesini istiyordu.",
+          "Sömürgelerde durum farklıydı. Kore’de askerî yönetim vardı. Basın kapatılmış, toplantılar yasaklanmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Seitō dergisi 1911’de çıktı",
+            "not": "Siyasî toplantıya katılmaları yasaktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Oy hakkı",
+            "deger": "1919 ve 1920’de büyük yürüyüşler",
+            "not": "Bütün erkeklere ancak 1925’te verildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İnanç",
+            "deger": "Şinto ve Budizm yan yana",
+            "not": "Devlet imparatora saygıyı okullarda öğretiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Tokyo’da tramvay, elektrik, kahvehane ve sinema gündelik hayata girmişti. Erkekler işe ceketle gider, evde kimono giyerdi.",
+          "Köyde ise pirinç tarlası, ipek böceği ve tapınak şenliği yılın ritmini belirlerdi. Birçok aile kendi yetiştirdiği pirinci satıp arpa karışık yerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dağlık adalarda düz toprak azdı, nüfus ise hızla artıyordu. Yöneticiler bu durumu dışarıda toprak aramanın gerekçesi olarak gösterdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tokyo ve Osaka",
+            "deger": "Yönetim, banka ve dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hokkaidō",
+            "deger": "Aynuların yurdu",
+            "not": "19. yüzyılda yoğun Japon yerleşimine açıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kore ve Tayvan",
+            "deger": "Sömürge yönetimi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pasifik adaları",
+            "deger": "Alman adaları 1914’te işgal edildi",
+            "not": "Sonra Milletler Cemiyeti mandası oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Taishō era",
+      "not": "Taişo bunalımı, başbakanlar, savaş, Yirmi Bir İstek ve ekonomi",
+      "adres": "https://en.wikipedia.org/wiki/Taish%C5%8D_era",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Fabrikalardaki kadınlar, köy hayatı, Seitō dergisi, Kore yönetimi ve Kore’nin ilhak hakkındaki görüşü tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "yil": 1914,
+  "ad": "Amerika Birleşik Devletleri",
+  "altBaslik": "Dünyanın en büyük sanayi ülkesi, Avrupa’nın savaşına uzaktan bakan ve kendi içinde reform tartışan devlet",
+  "konum": [-98, 39.5],
+  "baskent": {
+    "ad": "Washington",
+    "konum": [-77.04, 38.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914’te ABD dünyanın en çok üreten ülkesiydi. Fabrikaları, demiryolları ve kalabalık şehirleri hızla büyüyordu. Her yıl yüz binlerce göçmen limanlara iniyordu.",
+          "Bu büyüme büyük şirketleri çok güçlendirmiş, işçileri ise kötü koşullarda bırakmıştı. “İlerlemeci” denen reformcular tekelleri sınırlamak, gıdayı denetlemek ve oy hakkını genişletmek istiyordu.",
+          "Avrupa’da savaş çıkınca Başkan Woodrow Wilson tarafsızlık ilan etti. Ülke savaşa ancak 6 Nisan 1917’de girdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başkan, 1913–1921",
+            "deger": "Woodrow Wilson",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1912 seçimi",
+            "deger": "Oyların %41,8’i, 435 seçici",
+            "not": "Cumhuriyetçiler Taft ile Roosevelt arasında bölünmüştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Washington",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Savaşa giriş",
+            "deger": "6 Nisan 1917",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1906",
+            "metin": "Gıda ve ilaç güvenliği yasası"
+          },
+          {
+            "tarih": "Kasım 1912",
+            "metin": "Wilson başkan seçildi"
+          },
+          {
+            "tarih": "1913",
+            "metin": "Gelir vergisi ve merkez bankası (Fed) kuruldu"
+          },
+          {
+            "tarih": "Ocak 1914",
+            "metin": "Ford günlük ücreti 5 dolara çıkardı"
+          },
+          {
+            "tarih": "Nisan 1914",
+            "metin": "Donanma Meksika’nın Veracruz limanını işgal etti"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Panama Kanalı açıldı ve Wilson tarafsızlık ilan etti"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Haiti’ye asker gönderildi"
+          },
+          {
+            "tarih": "1916",
+            "metin": "Wilson az farkla yeniden seçildi"
+          },
+          {
+            "tarih": "6 Nisan 1917",
+            "metin": "Almanya’ya savaş ilan edildi"
+          },
+          {
+            "tarih": "1920",
+            "metin": "Kadınların oy hakkı anayasaya girdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetim başkan, Kongre ve mahkemeler arasında bölünmüştü. 1913’teki anayasa değişikliğiyle senatörleri artık eyalet meclisleri değil, halk seçmeye başladı.",
+          "Demokrasi herkes için aynı değildi. Güney eyaletlerinde oy vergisi ve okuma sınavları siyahların çoğunu sandıktan uzak tutuyordu. Kadınlar ise yalnızca bazı eyaletlerde oy verebiliyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Woodrow Wilson",
+            "not": "Demokrat, reform yanlısı"
+          },
+          {
+            "ad": "Kongre",
+            "deger": "Senato ve Temsilciler Meclisi",
+            "not": "Yasa ve bütçe onun elindedir"
+          },
+          {
+            "ad": "Mahkemeler",
+            "deger": "Yüksek Mahkeme",
+            "not": "Yasaları iptal edebilir"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "48 eyalet",
+            "not": "Oy hakkı, okul ve ırk ayrımı yasalarını kendileri yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Wilson’ın mirası",
+            "deger": "Reformcu, ama ayrımcı",
+            "not": "Bankacılık ve tekel yasaları övülür. Aynı başkan federal dairelerde siyahlarla beyazların ayrılmasına izin verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Latin Amerika’ya müdahale",
+            "deger": "Düzen mi, çıkar mı?",
+            "not": "Hükümet istikrar ve demokrasi gerekçesini öne sürdü. Eleştirenler bunu yayılmacılık olarak görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çelik, petrol, pamuk ve otomobil ülkeyi zenginleştiriyordu. Henry Ford’un Detroit’teki yürüyen bandı bir otomobilin yapım süresini saatlerden dakikalara yaklaştırdı.",
+          "Savaş önce ticareti sarstı, sonra patlattı. İngiltere ve Fransa silah, buğday ve borç için New York’a geldi. Birkaç yıl içinde ABD borçlu ülkeden alacaklı ülkeye dönüştü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Merkez bankası, 1913",
+            "deger": "Bölge bankaları ve merkezî bir kurul",
+            "not": "Para krizlerini önlemek için kuruldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gelir vergisi, 1913",
+            "deger": "3.000 doların üstü için %1",
+            "not": "Gümrük vergileri de indirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tekellere karşı, 1914",
+            "deger": "Clayton Yasası ve Ticaret Komisyonu",
+            "not": "Rekabeti bozan anlaşmaları hedef aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "New York, Chicago ve Pittsburgh’da sokaklarda onlarca dil duyulurdu. İtalya’dan, Rusya’dan ve Avusturya-Macaristan’dan gelenler dar apartmanlarda yaşar, fabrikada, madende ve terzi atölyesinde çalışırdı.",
+          "Güneyde Jim Crow yasaları okulda, trende ve lokantada siyahları ayırıyordu. Linç cinayetleri çoğu zaman cezasız kalıyordu. Savaş yıllarında yüz binlerce siyah iş bulmak için kuzey şehirlerine göç etti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Oy hakkı için yürüyorlardı",
+            "not": "Anayasa değişikliği 1920’de onaylandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çocuk işçiler",
+            "deger": "Eyaletler yaş sınırı koyuyordu",
+            "not": "Reformcular maden ve dokuma fabrikalarındaki çocukları belgeledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yerli halklar",
+            "deger": "Çoğu ayrılmış bölgelerde yaşıyordu",
+            "not": "Hepsine yurttaşlık ancak 1924’te verildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Şehirli bir işçi sabah tramvaya biner, akşam birkaç sente sessiz film izlerdi. Charlie Chaplin ilk filmlerini 1914’te çekti. Pazar günleri beyzbol maçları dolardı.",
+          "Çiftlikte ise gün gün doğmadan başlardı. Elektrik köylerin çoğuna henüz gelmemişti. Aileler istediklerini kalın posta kataloglarından seçerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke iki okyanus arasına yayılıyordu. Alaska, Hawaii, Porto Riko ve Filipinler de ABD yönetimindeydi. Panama Kanalı iki kıyı arasındaki deniz yolunu çok kısalttı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzeydoğu",
+            "deger": "Banka, liman ve fabrika",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orta Batı",
+            "deger": "Buğday, mısır, et ve otomobil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Pamuk, yoksul ortakçılar ve ırk ayrımı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı",
+            "deger": "Maden, orman, demiryolu ve hızla büyüyen Kaliforniya",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Progressive Era",
+      "not": "Reformlar, değişiklikler ve ırk ayrımı",
+      "adres": "https://en.wikipedia.org/wiki/Progressive_Era",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Woodrow Wilson",
+      "not": "1912 seçimi, vergi, merkez bankası, müdahaleler ve savaş",
+      "adres": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ford’un ücreti ve bandı, Panama Kanalı, göçmen hayatı, Chaplin ve 1924 yasası tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

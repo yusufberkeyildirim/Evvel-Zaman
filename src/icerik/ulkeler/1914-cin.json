@@ -1,0 +1,299 @@
+{
+  "yil": 1914,
+  "ad": "Çin Cumhuriyeti",
+  "altBaslik": "İki bin yıllık imparatorluktan sonra kurulan, daha ilk yıllarında tek adam yönetimine kayan cumhuriyet",
+  "konum": [108, 34],
+  "baskent": {
+    "ad": "Pekin",
+    "konum": [116.4, 39.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çin’de son imparator 1912’de tahttan çekildi ve cumhuriyet kuruldu. Devrimin simgesi Sun Yat-sen’di, ama ordu Yuan Shikai’nin elindeydi. Sun, ülke bölünmesin diye başkanlığı ona bıraktı.",
+          "1913 başındaki seçimi Kuomintang kazandı. Partinin başbakan olması beklenen önderi Song Jiaoren mart ayında bir tren istasyonunda vuruldu. Yuan’dan şüphelenildi, ama suçu kanıtlanmadı. Yazın çıkan ayaklanmayı bastıran Yuan partiyi yasakladı ve Ocak 1914’te meclisi dağıttı.",
+          "Mayıs 1914’te yeni bir anayasa metni başkana neredeyse sınırsız yetki verdi. Cumhuriyetin adı duruyordu, ama içi boşalmıştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı, 1912–1916",
+            "deger": "Yuan Shikai",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Meclisin dağıtılması",
+            "deger": "Ocak 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pekin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1913 dış borcu",
+            "deger": "25 milyon sterlin",
+            "not": "Meclisin onayı alınmadan yabancı bankalarla imzalandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "Ekim 1911",
+            "metin": "Wuchang Ayaklanması devrimi başlattı"
+          },
+          {
+            "tarih": "Şubat 1912",
+            "metin": "Son imparator Puyi tahttan çekildi"
+          },
+          {
+            "tarih": "Mart 1913",
+            "metin": "Song Jiaoren öldürüldü"
+          },
+          {
+            "tarih": "Ağustos 1913",
+            "metin": "“İkinci Devrim” bastırıldı"
+          },
+          {
+            "tarih": "Ocak 1914",
+            "metin": "Meclis dağıtıldı"
+          },
+          {
+            "tarih": "Kasım 1914",
+            "metin": "Japonya, Almanların elindeki Qingdao’yu aldı"
+          },
+          {
+            "tarih": "Ocak 1915",
+            "metin": "Japonya Yirmi Bir İstek’i verdi"
+          },
+          {
+            "tarih": "Aralık 1915",
+            "metin": "Yuan kendini imparator ilan etti"
+          },
+          {
+            "tarih": "Mart 1916",
+            "metin": "Ayaklanmalar üzerine imparatorluktan vazgeçti"
+          },
+          {
+            "tarih": "6 Haziran 1916",
+            "metin": "Yuan öldü, ülke komutanlar arasında bölündü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yuan eski imparatorluk ordusunun en güçlü komutanıydı. Eyaletleri kendine bağlı subaylarla yönetti, eyalet meclislerini kapattı ve basını sansürledi.",
+          "Güneydeki eyaletler ile sürgündeki Kuomintang ona karşıydı. İmparatorluk hayali kendi subaylarını da ondan uzaklaştırdı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Yuan Shikai",
+            "not": "Bakanları, valileri ve orduyu belirler"
+          },
+          {
+            "ad": "Komutanlar",
+            "deger": "Eyaletlerde vergi ve asker toplar",
+            "not": "1916’dan sonra ülkeyi paylaştılar"
+          },
+          {
+            "ad": "Yabancılar",
+            "deger": "Büyük devletler",
+            "not": "Gümrük geliri, borçlar ve liman bölgeleri üzerinde söz sahibi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yuan Shikai",
+            "deger": "Düzen kurucu mu, cumhuriyeti yıkan mı?",
+            "not": "Çoğu tarihçi onu diktatör olarak anlatır. Bazıları dağılan bir ülkeyi bir arada tutmaya çalıştığını da vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Song Jiaoren’i kim öldürttü?",
+            "deger": "Yuan’dan şüphelenildi",
+            "not": "Kanıt yetersizliği yüzünden resmen suçlanmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Moğolistan ve Tibet",
+            "deger": "Çin kendi toprağı sayıyordu",
+            "not": "İkisi de 1911’den sonra Pekin’in denetiminden çıkmıştı. Bu yüzden haritada ayrı görünürler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın büyük çoğunluğu küçük tarlalarda çalışan köylülerdi. Çay, ipek ve soya dışarıya satılır, kıyı şehirlerinde pamuk fabrikaları açılırdı.",
+          "Devletin kasası boştu. Eski yönetimden kalan savaş tazminatları ve yeni borçlar gelirin büyük bölümünü götürüyordu. Avrupa savaşa girince yabancı mallar azaldı, Çinli fabrikacılar için kısa bir altın dönem başladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yabancı krediler",
+            "deger": "Tuz vergisi güvence gösterildi",
+            "not": "1913 borcu Kuomintang’ın büyük tepkisini çekti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Antlaşma limanları",
+            "deger": "Yabancıların kendi mahkeme ve polisi vardı",
+            "not": "Şanghay bunların en büyüğüydü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yirmi Bir İstek, 1915",
+            "deger": "Yumuşatılmış biçimi kabul edildi",
+            "not": "Japonya’nın Şandong ve Mançurya’daki ayrıcalıklarını genişletti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devrim gündelik hayatta en çok saçlarda göründü. Erkekler Mançu yönetiminin zorunlu kıldığı uzun örgüyü kesti. Yeni okullar açıldı, kızların ayaklarını bağlama âdeti yasaklandı, ama köylerde uzun süre devam etti.",
+          "Kentlerde gençler Avrupa ve Japonya’dan gelen düşünceleri tartışıyordu. 1915’te çıkan Yeni Gençlik dergisi, aile düzenini ve eski yazı dilini sorgulayan bir kuşağın sesi oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Budizm, Taoculuk ve ata saygısı bir arada",
+            "not": "Konfüçyüsçü törenleri Yuan yeniden canlandırmaya çalıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Takvim",
+            "deger": "1912’de Güneş takvimi",
+            "not": "Halk bayramlarını eski ay takvimine göre kutlamayı sürdürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okuma yazma",
+            "deger": "Azınlıktaydı",
+            "not": "Klasik yazı dili konuşulandan çok farklıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylünün günü tarlada, pazar yerinde ve atalar için yakılan tütsünün başında geçerdi. Kuzeyde buğday ve darı, güneyde pirinç yenirdi.",
+          "Şanghay’da ise tramvay, elektrik lambası ve sinema vardı. Aynı sokakta ipek giyen tüccar, takım elbiseli öğrenci ve yük taşıyan hamal yan yana yürürdü."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde Sarı Irmak’ın buğday ovaları, ortada Yangtze’nin pirinç tarlaları, güneyde dağlar ve limanlar vardı. Demiryolu yeni yeni bu bölgeleri birbirine bağlıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey ve Pekin",
+            "deger": "Yönetim ve ordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aşağı Yangtze ve Şanghay",
+            "deger": "Ticaret, banka ve fabrika",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve Kanton",
+            "deger": "Devrimcilerin güçlü olduğu yer",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şandong",
+            "deger": "Qingdao 1914’e kadar Almanya’nın elindeydi",
+            "not": "Japonya savaşın başında aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Beiyang government",
+      "not": "Meclis, anayasa, yasaklar ve borçlar",
+      "adres": "https://en.wikipedia.org/wiki/Beiyang_government",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Yuan Shikai",
+      "not": "Tarihler, 1913 borcu ve imparatorluk denemesi",
+      "adres": "https://en.wikipedia.org/wiki/Yuan_Shikai",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Taishō era",
+      "not": "Qingdao ve Yirmi Bir İstek",
+      "adres": "https://en.wikipedia.org/wiki/Taish%C5%8D_era",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ekonomi, saç ve ayak bağlama âdetleri, Yeni Gençlik dergisi, Tibet ve Moğolistan tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

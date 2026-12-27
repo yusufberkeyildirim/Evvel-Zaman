@@ -1,0 +1,269 @@
+{
+  "yil": 1530,
+  "ad": "Cürçenler",
+  "altBaslik": "Kuzeydoğunun orman ve ırmaklarında kabileler hâlinde yaşayan, yüz yıl sonra Çin’i alacak halk",
+  "konum": [129, 46],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Cürçenlerin ataları 12. yüzyılda Jin Devleti’ni kurmuş ve Kuzey Çin’i yönetmişti. Moğollar bu devleti yıktı. 1530’da Cürçenler Mançurya’da birçok kabileye bölünmüş olarak yaşıyordu.",
+          "Bir devletleri ve başkentleri yoktu. Kabile önderleri Ming sarayından unvan ve ticaret izni alır, karşılığında kürk, at ve inci götürürdü.",
+          "Bu yıllarda kimse onları büyük bir tehlike saymıyordu. Oysa Nurhaci 1580’lerde kabileleri birleştirmeye başlayacak, torunları 1644’te Pekin’e girip Çing hanedanını kuracaktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Ming’in saydığı ana gruplar",
+            "deger": "Üç",
+            "not": "Cianco, Hayşi ve “yabani” denen kuzeyliler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ming’e bağlı birlik sayısı",
+            "deger": "384",
+            "not": "Kâğıt üzerindeki askerî birimlerdi, gerçek denetim sınırlıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kabilelerin birleşmesi",
+            "deger": "1586 sonrası",
+            "not": "Nurhaci’nin yaklaşık otuz yılını aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Her kabilenin kendi köyleri ve surlu yerleri vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1115",
+            "metin": "Cürçenler Jin Devleti’ni kurdu"
+          },
+          {
+            "tarih": "1234",
+            "metin": "Moğollar Jin’i yıktı"
+          },
+          {
+            "tarih": "1409",
+            "metin": "Ming, Amur boyunda Nurgan karakolunu kurdu"
+          },
+          {
+            "tarih": "1434",
+            "metin": "Karakol bırakıldı"
+          },
+          {
+            "tarih": "1444",
+            "metin": "Eski Cürçen yazısını bilen kalmadığı bildirildi"
+          },
+          {
+            "tarih": "1586",
+            "metin": "Nurhaci kabileleri birleştirmeye başladı"
+          },
+          {
+            "tarih": "1616",
+            "metin": "Nurhaci kendini han ilan etti"
+          },
+          {
+            "tarih": "1635",
+            "metin": "Halk Mançu adını aldı"
+          },
+          {
+            "tarih": "1644",
+            "metin": "Mançular Pekin’e girdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "En küçük birim köy ve soydu. Güçlü önderler çevre köyleri kendine bağlar, ama öldüklerinde bu birlik çoğu zaman dağılırdı.",
+          "Ming’in siyaseti kabileleri ayrı tutmaktı. Birine unvan verip ötekine ticaret izni vermeyerek aralarında denge kuruyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Önderler",
+            "deger": "Kabile başları",
+            "not": "Ming unvanı ve ticaret izniyle güçlenir"
+          },
+          {
+            "ad": "Soylar",
+            "deger": "Hala ve mukun",
+            "not": "Evlilik, av ve yardım bu bağlarla yürür"
+          },
+          {
+            "ad": "Ming",
+            "deger": "Liaodong’daki komutanlar",
+            "not": "Pazarı açıp kapatarak baskı yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Ming’e bağlı mıydılar?",
+            "deger": "Unvan alırlardı, ama kendilerini yönetirlerdi",
+            "not": "Çinli tarihçiler bağlılığı, birçok başka araştırmacı fiilî bağımsızlığı öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Göçebe miydiler?",
+            "deger": "Hayır, çoğu yerleşikti",
+            "not": "Moğollara benzetilirler. Oysa çoğu köyde oturur, tarım ve avcılığı birlikte yapardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Güneydeki Cürçenler darı ve buğday eker, domuz ve sığır beslerdi. Kuzeydekiler daha çok balıkçılık ve avla geçinirdi.",
+          "En değerli malları ormandan gelirdi. Ginseng kökü, samur kürkü ve ırmak incisi Çin ve Kore pazarlarında yüksek fiyata satılırdı. Karşılığında demir alet, kumaş ve öküz alınırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "At pazarları",
+            "deger": "Liaodong sınır kasabalarında",
+            "not": "Ticaret izni önderlerin en büyük güç kaynağıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ginseng ve inci",
+            "deger": "Cianco Cürçenlerinin başlıca malları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarla açma",
+            "deger": "Orman yakılarak yapılırdı",
+            "not": "Toprak yorulunca yeni yer açılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Aileler duvarları kerpiç, altı ısıtılan sedirli evlerde otururdu. Birkaç ev bir köyü, birkaç köy bir soyu oluştururdu. Avda kurulan küçük gruplar savaşta da birlikte dövüşürdü. Nurhaci’nin ünlü sancak ordusu sonradan bu düzenin üstüne kuruldu.",
+          "Eski Cürçen yazısı unutulmuştu. Mektuplar Moğolca yazılırdı. Bugünkü Mançu alfabesi de yüzyılın sonunda Moğol yazısından türetildi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Şamanlık",
+            "not": "Şaman sözcüğünün kökeni bölgenin Tunguz dillerine bağlanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıyafet",
+            "deger": "Ata binmeye uygun dar kollu kaftan",
+            "not": "Erkekler başın önünü tıraş eder, arkada örgü bırakırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Esirler",
+            "deger": "Çinli ve Koreli tutsaklar tarlada çalıştırılırdı",
+            "not": "Bu, Ming ve Kore ile sık sık kavga çıkarırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kışın erkekler haftalarca samur avına çıkar, donmuş ırmak yol olarak kullanılırdı. Evde kadınlar deri işler, darı ezer ve domuz yağı eritirdi.",
+          "Yılın büyük olayı pazardı. Kürk yüklü kızaklar sınır kasabasına iner, dönüşte tencere, iğne ve renkli kumaş taşırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bölge geniş ormanlar, ırmaklar ve bataklıklarla kaplıydı. Kış altı ay sürebilirdi. Haritadaki sınır yaklaşıktır, çünkü kabilelerin toprağı çizgiyle ayrılmamıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Çangbay Dağları ve Liaodong’un doğusu",
+            "deger": "Cianco Cürçenleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sungari Irmağı boyu",
+            "deger": "Hayşi Cürçenleri",
+            "not": "Moğollardan en çok etkilenenler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amur boyu ve kuzey",
+            "deger": "“Yabani” denen balıkçı ve avcılar",
+            "not": "Bu adı Ming memurları vermişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Jurchen people",
+      "not": "Gruplar, Nurgan, ekonomi, yazı, soylar ve Nurhaci",
+      "adres": "https://en.wikipedia.org/wiki/Jurchen_people",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1616, 1635 ve 1644 tarihleri, evler, kıyafet, esirler, şaman sözcüğü ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

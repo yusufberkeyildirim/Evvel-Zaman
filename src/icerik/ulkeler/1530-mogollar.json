@@ -1,0 +1,284 @@
+{
+  "yil": 1530,
+  "ad": "Moğollar (Kuzey Yuan)",
+  "altBaslik": "Cengiz Han’ın soyundan hanların altı tümene ayırdığı, Çin’le savaşıp ticaret isteyen bozkır halkı",
+  "konum": [108, 45.5],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Moğollar 1368’de Çin’i kaybedip bozkıra çekildi. Hanları kendilerini hâlâ büyük Yuan hanedanının devamı sayıyordu. Tarihçiler bu döneme Kuzey Yuan der.",
+          "15. yüzyıl kargaşa içinde geçti. Sonra Dayan Han ile onu çocukken tahta çıkaran Mandukhai Hatun doğudaki Moğolları yeniden birleştirdi. Dayan Han halkı altı büyük birliğe, yani tümene ayırdı ve başlarına oğullarını koydu.",
+          "1530’da bu düzen sürüyordu. Bir büyük han vardı, ama her tümen kendi önderinin sözünü dinliyordu. Sabit bir başkent yoktu, hanın çadırı neredeyse merkez orasıydı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Dayan Han’ın tahta çıkışı",
+            "deger": "1480 dolayı",
+            "not": "Yaklaşık sekiz yaşındaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Dayan Han’ın ölümü",
+            "deger": "1517 ile 1543 arası",
+            "not": "Kaynaklar anlaşamıyor. Birçok araştırmacı 1517’yi doğru bulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Doğu Moğol tümenleri",
+            "deger": "Altı",
+            "not": "Halha, Çahar, Uryanhay, Ordos, Tümed ve Yöngşiyebü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Eski başkent Karakurum önemini yitirmişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1368",
+            "metin": "Moğollar Çin’den çekildi"
+          },
+          {
+            "tarih": "1449",
+            "metin": "Oyrat önderi Esen, Ming imparatorunu Tumu’da esir aldı"
+          },
+          {
+            "tarih": "1480 dolayı",
+            "metin": "Dayan Han tahta çıktı"
+          },
+          {
+            "tarih": "1510",
+            "metin": "Dayan Han batıdaki üç tümeni yendi"
+          },
+          {
+            "tarih": "1517",
+            "metin": "Moğollar Pekin’e yaklaştı"
+          },
+          {
+            "tarih": "1550",
+            "metin": "Altan Han Pekin önlerine geldi"
+          },
+          {
+            "tarih": "1571",
+            "metin": "Ming batı tümenlerine ticaret izni verdi"
+          },
+          {
+            "tarih": "1577",
+            "metin": "Altan Han, Dalay Lama ile görüştü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yalnızca Cengiz Han’ın soyundan gelenler han olabilirdi. Dayan Han bu kuralı yeniden güçlendirdi ve Moğol olmayan ya da soydan gelmeyen komutanların etkisini kırdı.",
+          "Toprağı oğullar arasında bölmek içeride uzun bir barış getirdi, ama büyük hanın gücünü azalttı. Sonraki yıllarda Tümedlerin önderi Altan, büyük hana kendi hanlığını kabul ettirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Büyük han",
+            "deger": "Dayan Han’ın soyu",
+            "not": "Çahar tümeniyle doğuda oturur"
+          },
+          {
+            "ad": "Prensler",
+            "deger": "Tümenlerin başında",
+            "not": "Otlağı ve savaşı kendileri düzenler"
+          },
+          {
+            "ad": "Hatunlar",
+            "deger": "Hanın eşleri",
+            "not": "Mandukhai gibi ordu yöneten de oldu"
+          },
+          {
+            "ad": "Boylar",
+            "deger": "Aileler ve soylar",
+            "not": "Asker ve hayvan verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Bu devlete ne ad verilmeli?",
+            "deger": "Kuzey Yuan mı, Moğol hanlığı mı?",
+            "not": "Hanlar Yuan mirasını sahiplendi. Ming ise onları hanedan saymadı ve “Tatar” dedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Akınlar neden bitmiyordu?",
+            "deger": "Yağma mı, kapanan pazarlar mı?",
+            "not": "Ming kaynakları saldırganlığı anlatır. Araştırmacılar ticaretin kesilmesini ve salgınları da sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zenginlik at, koyun, keçi, sığır ve deveydi. Moğollar et, süt, yün ve deri üretiyor, tahıl, kumaş, demir kap ve çayı ise dışarıdan alıyordu.",
+          "En yakın satıcı Çin’di. Ming yönetimi 15. yüzyılın sonunda sınır pazarlarını kapatınca bozkırdakiler ihtiyaçlarını akınlarla almaya çalıştı. Kavga ancak 1571’de pazarlar yeniden açılınca duruldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Göç",
+            "deger": "Yılda birkaç kez yer değiştirilirdi",
+            "not": "Kışlak ve yaylak soylar arasında paylaşılmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sınır ticareti",
+            "deger": "At ver, kumaş ve tahıl al",
+            "not": "1495’ten sonra Ming pazarları kapattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Akınlar",
+            "deger": "Ming’in kuzey sınırına",
+            "not": "Hayvan, tahıl ve esir alınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hayat “ger” denen keçe çadırda geçerdi. Aile çadırı bir saatte sökebilir, eşyasını deve ve arabalarla taşırdı. Çocuklar küçük yaşta ata binerdi.",
+          "İnançta gök tanrısı, ateş ve atalar öndeydi, şamanlar hastaya ve kayba çare arardı. Tibet Budizmi Yuan sarayından beri biliniyordu, ama halkın çoğu ona 1570’lerden sonra geçti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Sürüyü, sütü ve çadırı yönetirdi",
+            "not": "Göç ve savaş sırasında işler onlara kalırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Şamanlık ve atalar",
+            "not": "Budizm sonraki kuşakta yayıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Anlatı",
+            "deger": "Cengiz Han’ın soyu ezbere bilinirdi",
+            "not": "Destanlar çadırda söylenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Yazın kımız mayalanır, peynir güneşte kurutulurdu. Kışın et yenir, tezek yakılırdı. Yabancı bir yolcu bile çadıra çağrılır ve doyurulurdu.",
+          "Yaz şenliğinde güreş, okçuluk ve at yarışı yapılırdı. Bu üç oyun bugünkü Naadam bayramında hâlâ var."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ortada Gobi Çölü, kuzeyinde ve doğusunda geniş otlaklar uzanıyordu. Kış çok sertti. “Zud” denen buzlu kışlarda sürülerin büyük bölümü ölebilir, açlık başlayabilirdi.",
+          "Güneyde Ming, bu yıllarda bugün Çin Seddi dediğimiz duvarları uzatıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Doğu bozkırı",
+            "deger": "Çahar ve Halha tümenleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sarı Irmak’ın büyük kıvrımı",
+            "deger": "Ordos tümeni",
+            "not": "Cengiz Han’ın kutsal çadırları buradaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gobi’nin güneyi",
+            "deger": "Tümed tümeni",
+            "not": "Altan Han sonradan burada Hohhot şehrini kurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı",
+            "deger": "Oyratların yurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Dayan Khan",
+      "not": "Tahta çıkışı, tümenler, savaşlar ve ölüm tarihi tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Dayan_Khan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Northern Yuan",
+      "not": "Düzen, Ming ile ticaret, Altan Han ve Budizm",
+      "adres": "https://en.wikipedia.org/wiki/Northern_Yuan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Karakurum’un durumu, 1550 seferi, göç düzeni, çadır hayatı, şenlikler, zud ve Hohhot tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

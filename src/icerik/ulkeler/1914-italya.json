@@ -1,0 +1,279 @@
+{
+  "yil": 1914,
+  "ad": "İtalya Krallığı",
+  "altBaslik": "Birliğini yeni kurmuş, kuzeyi sanayileşen, güneyi göç veren ve savaşta taraf seçmeye çalışan krallık",
+  "konum": [12.5, 42.8],
+  "baskent": {
+    "ad": "Roma",
+    "konum": [12.48, 41.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya yarım yüzyıldır tek bir devletti. Milano ve Torino’da fabrikalar yükseliyor, güneyde ise milyonlarca kişi yoksulluktan kaçıp Amerika’ya gidiyordu.",
+          "Ülkenin en etkili siyasetçisi Giovanni Giolitti Mart 1914’te başbakanlığı bıraktı. Haziranda grevler ve ayaklanmalar ülkeyi bir hafta sarstı.",
+          "İtalya, Almanya ve Avusturya-Macaristan’ın müttefikiydi. Ama savaş çıkınca tarafsız kaldı. Hükümet iki tarafla da gizlice pazarlık etti ve 1915 baharında eski müttefiklerine karşı savaşa girdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1900–1946",
+            "deger": "III. Vittorio Emanuele",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1914–1916",
+            "deger": "Antonio Salandra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1910",
+            "deger": "Yaklaşık 34,6 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Roma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1861",
+            "metin": "İtalya Krallığı kuruldu"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Osmanlı’ya karşı Libya için savaş"
+          },
+          {
+            "tarih": "1912",
+            "metin": "Oy hakkı erkeklerin çoğuna genişledi"
+          },
+          {
+            "tarih": "1913",
+            "metin": "Yeni kurallarla ilk seçim"
+          },
+          {
+            "tarih": "Haziran 1914",
+            "metin": "“Kızıl Hafta” grevleri ve ayaklanmaları"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Tarafsızlık ilanı"
+          },
+          {
+            "tarih": "Nisan 1915",
+            "metin": "Gizli Londra Antlaşması"
+          },
+          {
+            "tarih": "Mayıs 1915",
+            "metin": "Avusturya-Macaristan’a savaş ilanı"
+          },
+          {
+            "tarih": "1922",
+            "metin": "Mussolini iktidara geldi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Giolitti’nin yöntemi herkesle uzlaşmaktı. Sosyalistlere sosyal sigorta, Katoliklere siyasette yer, milliyetçilere Libya’yı verdi. Eleştirenler ise güneyde oy uğruna yolsuzluğa göz yumduğunu söyledi.",
+          "1912 reformu oy verebilen erkeklerin sayısını yaklaşık 8 milyona çıkardı. Yeni seçmenler sosyalistleri, Katolikleri ve milliyetçileri güçlendirdi, eski uzlaşma dağıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "III. Vittorio Emanuele",
+            "not": "Hükümeti atar, orduya komuta eder"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan Salandra",
+            "not": "Savaşa giriş kararını dar bir çevreyle aldı"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Çoğunluğu savaşa istekli değildi"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Papa Vatikan’da",
+            "not": "1870’te Roma’yı alan devleti hâlâ tanımıyordu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Savaşa giriş",
+            "deger": "Birliğin son adımı mı, gereksiz bir kıyım mı?",
+            "not": "Yandaşları Trento ve Trieste’yi almak istedi. Halkın ve siyasetçilerin büyük bölümü tarafsızlıktan yanaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Libya’daki yönetim",
+            "deger": "Sömürgecilik ve sürgün",
+            "not": "Binlerce Libyalı İtalyan adalarına sürüldü. Tremiti’ye gönderilenlerin üçte biri 1912’ye kadar öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sanayi 1880’lerden beri büyüyordu ve en parlak yıllarını 1912–13’te yaşadı. Fiat otomobil, Pirelli lastik, Olivetti yazı makinesi yapıyordu. Kömürü az olan ülke Alplerdeki barajlardan elektrik üretti.",
+          "Güneyde ise büyük toprak sahiplerinin buğday çiftlikleri ve küçücük köylü tarlaları vardı. İş azdı, ücret düşüktü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Göç",
+            "deger": "1860’tan savaşa kadar 16 milyon kişi",
+            "not": "Yaklaşık 9 milyonu geri dönmedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Göçmen parası",
+            "deger": "Ailelere gönderilen dolarlar",
+            "not": "Birçok köy bununla ayakta kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sosyal sigorta",
+            "deger": "1912’de devlet eliyle",
+            "not": "Giolitti’nin reformlarından biriydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1861’de her beş kişiden neredeyse dördü okuma yazma bilmiyordu. Elli yılda bu oran ancak yarıya indi ve güneyde çok daha yüksek kaldı.",
+          "Çoğu insan evde İtalyanca değil, kendi bölgesinin dilini konuşurdu. Farklı bölgelerden askerler cephede birbirini anlamakta zorlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kuzey ve güney",
+            "deger": "İki ayrı dünya gibiydi",
+            "not": "“Güney sorunu” bugün de tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Oy hakları yoktu",
+            "not": "İlk kez 1946’da oy verdiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sanat",
+            "deger": "Fütüristler makineyi ve hızı övdü",
+            "not": "1909 bildirisi savaşı da yüceltiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kuzeydeki işçi sabah polenta yer, akşam halk evinde sosyalist gazeteyi okurdu. Güneydeki gündelikçi ise iş bulmak için güneş doğmadan köy meydanında beklerdi.",
+          "Opera hâlâ halkın eğlencesiydi. Sinemada Cabiria adlı uzun tarih filmi 1914’te büyük ilgi gördü. Napoli limanında her hafta aileler okyanusu geçecek yakınlarıyla vedalaşırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Alpler kuzeyde duvar gibi yükseliyordu. İtalya’nın almak istediği Trento ve Trieste bu duvarın ardında, Avusturya-Macaristan’daydı. Savaşın büyük bölümü de bu dağlarda geçti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzeybatı",
+            "deger": "Milano, Torino ve Cenova arasındaki sanayi üçgeni",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orta İtalya",
+            "deger": "Ortakçı köyler, Roma’da yönetim",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve adalar",
+            "deger": "Büyük çiftlikler, sıtma ve göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sömürgeler",
+            "deger": "Eritre, Somali, Libya ve On İki Ada",
+            "not": "On İki Ada 1912’de Osmanlı’dan alındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Italy",
+      "not": "Giolitti, oy hakkı, Libya, tarafsızlık, göç ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Italy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kızıl Hafta, kral ve Kilise ilişkisi, şirketler, fütüristler, Cabiria ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

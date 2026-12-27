@@ -1,0 +1,292 @@
+{
+  "yil": 1960,
+  "ad": "Japonya",
+  "altBaslik": "Yenilgiden on beş yıl sonra barışçı anayasasıyla büyüyen, ABD ile ittifakını sokaklarda tartışan ülke",
+  "konum": [138, 36.5],
+  "baskent": {
+    "ad": "Tokyo",
+    "konum": [139.69, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya 1945’te yıkılmış, 1952’ye kadar ABD’nin işgalinde kalmıştı. 1960’ta ise fabrikaları tam hızla çalışıyordu ve hayat savaş öncesinden iyiydi.",
+          "Aynı yıl ülke tarihinin en büyük gösterilerini gördü. Hükümet ABD ile güvenlik antlaşmasını yeniliyordu. Milyonlarca kişi Japonya’nın yeni bir savaşa sürükleneceğinden korktu.",
+          "Antlaşma yürürlüğe girdi, ama Başbakan Kishi istifa etti. Yerine geçen Ikeda siyaset kavgasını bırakıp herkese gelirini iki katına çıkarma sözü verdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 1926–1989",
+            "deger": "Hirohito",
+            "not": "1947 anayasasına göre devletin simgesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1957–Temmuz 1960",
+            "deger": "Kishi Nobusuke",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1960–1964",
+            "deger": "Ikeda Hayato",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tokyo",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1947",
+            "metin": "Yeni anayasa yürürlüğe girdi"
+          },
+          {
+            "tarih": "1952",
+            "metin": "ABD işgali bitti"
+          },
+          {
+            "tarih": "19 Ocak 1960",
+            "metin": "Yeni güvenlik antlaşması imzalandı"
+          },
+          {
+            "tarih": "19 Mayıs 1960",
+            "metin": "Muhalefet polis zoruyla çıkarıldı, meclis antlaşmayı onayladı"
+          },
+          {
+            "tarih": "15 Haziran 1960",
+            "metin": "Öğrenci Kanba Michiko meclisteki çatışmada öldü"
+          },
+          {
+            "tarih": "19 Haziran 1960",
+            "metin": "Antlaşma yürürlüğe girdi"
+          },
+          {
+            "tarih": "Ekim 1960",
+            "metin": "Sosyalist önder Asanuma kürsüde öldürüldü"
+          },
+          {
+            "tarih": "Aralık 1960",
+            "metin": "Geliri İkiye Katlama Planı"
+          },
+          {
+            "tarih": "Ekim 1964",
+            "metin": "Tokyo Olimpiyatları ve hızlı tren"
+          },
+          {
+            "tarih": "1973",
+            "metin": "Petrol krizi hızlı büyümeyi bitirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1947 anayasası savaşı reddediyor ve kadınlara eşit haklar tanıyordu. Ülke yine de sınırlı bir savunma gücü kurmuştu. ABD üsleri de yerinde duruyordu.",
+          "Muhafazakâr Liberal Demokrat Parti 1955’ten beri iktidardaydı. Sosyalistler ise tarafsız bir Japonya istiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümet",
+            "deger": "Liberal Demokrat Parti",
+            "not": "1955’ten sonra on yıllarca iktidarda kaldı"
+          },
+          {
+            "ad": "Muhalefet",
+            "deger": "Sosyalist Parti ve sendikalar",
+            "not": "Sōhyō’nun 15 Haziran grevine 6,4 milyon işçi katıldı"
+          },
+          {
+            "ad": "Bürokrasi",
+            "deger": "Maliye ve sanayi bakanlıkları",
+            "not": "Ekonomiye yön verir"
+          },
+          {
+            "ad": "ABD",
+            "deger": "Askerî üsler",
+            "not": "Okinawa 1972’ye kadar onun yönetimindeydi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Güvenlik antlaşması",
+            "deger": "Koruma mı, savaşa ortaklık mı?",
+            "not": "Hükümet eski antlaşmadan daha eşit olduğunu söyledi. Karşı çıkanlar ülkenin hedef olacağını savundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kishi Nobusuke",
+            "deger": "Savaş dönemi bakanıydı",
+            "not": "İşgal sırasında savaş suçu şüphesiyle tutuklanmış, yargılanmadan bırakılmıştı. Birçok kişi ona bu yüzden güvenmiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kore Savaşı sırasında gelen ABD siparişleri fabrikaları canlandırmıştı. Aileler çok tasarruf ediyor, bankalar bu parayı şirketlere aktarıyordu. Sanayi Bakanlığı döviz ve teknolojiyi seçtiği alanlara yönlendiriyordu.",
+          "Ikeda’nın planı on yılda geliri ikiye katlamayı amaçladı. Ekonomi bunu yedi yıldan kısa sürede başardı. Bedeli ise kirli hava ve sulardı. Minamata’da cıva zehirlenmesi binlerce kişiyi hasta etti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yıllık büyüme, 1957–1973",
+            "deger": "Yaklaşık %10",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Planın hedefi",
+            "deger": "Yılda %7,2",
+            "not": "Gerçekleşen büyüme bunu aştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şirket grupları",
+            "deger": "Birbirinin hissesini tutar",
+            "not": "Banka çevresinde toplanır, yabancıların satın almasını zorlaştırır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylerden gelen gençler trenlerle Tokyo ve Osaka’ya taşınıyordu. Büyük şirkette çalışan erkek “maaşlı adam” yeni hayatın simgesi oldu. Çoğu zaman aynı şirkette emekli olmayı beklerdi.",
+          "Kadınlar artık oy veriyor ve okuyordu. Yine de evlenince işi bırakmaları beklenirdi. Hiroşima ve Nagazaki’den sağ kalanlar ise hastalıkla ve ayrımcılıkla uğraşıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Üç hazine",
+            "deger": "Televizyon, çamaşır makinesi, buzdolabı",
+            "not": "Yeni evlilerin hayali buydu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gençlik",
+            "deger": "Öğrenci birliği Zengakuren",
+            "not": "1960 gösterilerinin en önündeydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Koreliler",
+            "deger": "Yüz binlerce kişi",
+            "not": "Sömürge döneminden kalmışlardı ve yurttaş sayılmıyorlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Şehirli aileler “danchi” denen yeni apartmanlara taşındı. Yemekte pirinç ve çorbanın yanına ekmek ve süt de girdi. Hazır makarna 1958’de çıktı.",
+          "Televizyonun önünde komşular güreş ve beyzbol izlerdi. Akira Kurosawa’nın filmleri dünyayı dolaşıyordu. Baharda herkes hâlâ kiraz ağaçlarının altında toplanırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk 1945’te dağılmış, Japonya ana adalarına dönmüştü. Nüfusun ve fabrikaların çoğu Pasifik kıyısındaki dar şeride yığıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tokyo ile Osaka arası",
+            "deger": "Sanayi ve nüfusun kalbi",
+            "not": "Hızlı tren 1964’te bu iki şehri bağladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey ve kırsal bölgeler",
+            "deger": "Pirinç ve şehirlere giden gençler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okinawa",
+            "deger": "ABD yönetimindeydi",
+            "not": "1972’de geri verildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuril Adaları",
+            "deger": "Sovyetler Birliği’nin elinde",
+            "not": "Japonya güneydeki dört ada üzerinde hak iddia eder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Anpo protests",
+      "not": "Antlaşma, gösteriler, sayılar, Kishi ve Asanuma",
+      "adres": "https://en.wikipedia.org/wiki/Anpo_protests",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Japanese economic miracle",
+      "not": "Büyüme, plan, bakanlık ve şirket grupları",
+      "adres": "https://en.wikipedia.org/wiki/Japanese_economic_miracle",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kishi’nin tutukluluğu, Minamata, Okinawa, Kuriller, gündelik hayat ve sinema tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
