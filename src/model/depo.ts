@@ -1,6 +1,8 @@
 // İçerik deposu: src/icerik klasöründeki bütün JSON dosyalarını okur.
 // Klasöre yeni bir dosya koyman yeterli, burada bir şey değiştirmen gerekmez.
-import type { Donem, Gorsel, HaritaYeri, Savas, UlkeYazisi } from './turler';
+import type { AdsizYer, Donem, Gorsel, HaritaYeri, Konum, Savas, UlkeYazisi } from './turler';
+import { icinde } from '../kure/geometri';
+import adsizYerListesi from '../icerik/adsizYerler.json';
 import yerler from '../icerik/yerler.json';
 import gorselListesi from '../icerik/gorseller.json';
 
@@ -17,6 +19,13 @@ export const BUGUN: number = YILLAR[YILLAR.length - 1];
 export const tarihiYerler = yerler as unknown as { sehirler: HaritaYeri[]; bolgeler: HaritaYeri[] };
 
 export const gorseller = gorselListesi as Gorsel[];
+
+export const adsizYerler = adsizYerListesi as unknown as AdsizYer[];
+
+/** Haritada devleti olmayan noktanın o yılki yazısı. Bölgeler çakışırsa listede önce gelen seçilir. */
+export function adsizYerBul(yil: number, [lon, lat]: Konum, liste = adsizYerler): AdsizYer | undefined {
+  return liste.find((y) => y.yillar.includes(yil) && icinde(y.sinir.flat(), lon, lat));
+}
 
 /** Ülke verilmezse dönemin resmi, verilirse o ülkenin o yıldaki resmi. */
 export function gorselBul(yil: number, ulke: string | null): Gorsel | undefined {

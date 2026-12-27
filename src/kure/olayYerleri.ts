@@ -44,6 +44,7 @@ function isaretCiz(c: CanvasRenderingContext2D, x: number, y: number, secili: bo
 }
 
 function adYaz(c: CanvasRenderingContext2D, o: OlayYeri, x: number, y: number, depo: YaziDeposu, yer: YerTutucu): void {
+  if (!o.ad) return;
   const resim = depo.hakVarsaAl(o.tarih ? `${o.ad}, ${o.tarih}` : o.ad, o.secili ? 17 : 15, 'sehir');
   if (!resim) return;
   const { tuval, w, h } = resim;

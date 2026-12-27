@@ -124,6 +124,35 @@
       }
     ]
   },
+  "haritaNotu": {
+    "metin": "Moğollar, Oyratlar, Cürçenler, Turfan ve Yarkent hanlıkları kaynak haritada yoktu, onları biz ekledik. Ming’in kuzey sınırını Çin Seddi ile Liaodong’a, Kore’ninkini bütün yarımadaya göre çizdik. Bozkırda kesin bir sınır çizgisi olmadığı için bu sınırlar yaklaşıktır.",
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce): Northern Yuan",
+        "not": "Moğolların ve Oyratların yaşadığı yerler",
+        "adres": "https://en.wikipedia.org/wiki/Northern_Yuan",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce): Yarkent Khanate",
+        "not": "1514’te kurulan hanlığın şehirleri",
+        "adres": "https://en.wikipedia.org/wiki/Yarkent_Khanate",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce): Turpan Khanate",
+        "not": "Turfan ve Hami’nin yönetimi",
+        "adres": "https://en.wikipedia.org/wiki/Turpan_Khanate",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce): Manchuria under Ming rule",
+        "not": "Ming’in Liaodong’daki yönetimi ve Cürçenler",
+        "adres": "https://en.wikipedia.org/wiki/Manchuria_under_Ming_rule",
+        "karsilastirildi": true
+      }
+    ]
+  },
   "savaslar": [
     {
       "id": "1530-0",
@@ -869,7 +898,7 @@
       "taraflar": {
         "a": {
           "ad": "Oyrat Moğolları, Esen Tayşi",
-          "haritadakiAdlar": []
+          "haritadakiAdlar": ["Oyratlar"]
         },
         "b": {
           "ad": "Ming ordusu, Zhengtong İmparatoru",
@@ -879,7 +908,7 @@
       "sonuc": "Moğol zaferi, Ming imparatoru esir düştü",
       "neOldu": "Moğol önderi Esen, Temmuz 1449’da üç koldan Ming topraklarına girdi. Yirmi bir yaşındaki imparator orduyu kendisi yönetmeye karar verdi. Bu karar birkaç gün içinde, yeterli hazırlık yapılmadan alındı.\n\nOrdu fırtınalar içinde Datong’a kadar yürüdü, orada önceki yenilginin izlerini görünce geri döndü. Moğollar önce artçıları yok etti. Ana ordu 31 Ağustos’ta Tumu’da konakladı. Ertesi gün yaklaşık 20 bin Moğol atlısı saldırdı ve çok daha kalabalık olan Ming ordusunu dağıttı.\n\nEsen imparatoru esir aldı ama bundan istediği kazancı elde edemedi. Pekin’de Savunma Bakanı Yu Qian direnişi örgütledi, imparatorun kardeşi tahta çıkarıldı. Ekimde Pekin’e gelen Moğollar beş gün kadar savaşıp çekildi.",
       "nedenOnemli": "İmparator bir yıl kadar sonra geri verildi, ama kardeşi onu sarayın bir köşesinde gözetim altında tuttu. Esen’in başarısızlığı da kendi gücünü sarstı, birkaç yıl sonra öldürüldü.\n\nMing bu olaydan sonra bozkıra büyük seferler yapmaktan uzaklaştı ve savunmaya yöneldi. Bugün gördüğümüz taş Çin Seddi’nin büyük bölümü sonraki yüz elli yılda yapıldı.",
-      "devletler": ["Ming İmparatorluğu"],
+      "devletler": ["Ming İmparatorluğu", "Oyratlar"],
       "yalnizUlkede": true,
       "kesinlik": "kayitli",
       "not": "Ming ordusunun 500 bin kişi olduğu yazılır, ama gerçek sayı büyük olasılıkla çok daha azdı. Okların yolu yaklaşıktır.",
