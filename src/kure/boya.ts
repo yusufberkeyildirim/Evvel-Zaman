@@ -1,6 +1,6 @@
 // Seçilen ülkeleri ya da savaşın taraflarını boyamak için düz harita üzerinde bir maske hazırlar.
 import type { Renk } from './ressam';
-import { CIZGI, HARITA_BOY, HARITA_EN, kimlikYeri, type Cizgi, type YilHaritasi } from './veri';
+import { ACIK_DENIZ, CIZGI, HARITA_BOY, HARITA_EN, kimlikYeri, type Cizgi, type YilHaritasi } from './veri';
 
 /** Ülke adı ve boyanacağı renk. Aynı renk nesnesini paylaşanlar tek bölge sayılır. */
 export type Boya = Map<string, Renk>;
@@ -32,7 +32,7 @@ export function maskeHazirla(harita: YilHaritasi, kimlik: Uint16Array, kiyi: Ciz
     cizgiSayaci.set(renk, sayac);
     for (const n of ulke.cizgiler) sayac.set(n, (sayac.get(n) ?? 0) + 1);
   }
-  for (let i = 0; i < noktalar.length; i++) noktalar[i] = renkler[kimlik[i]];
+  for (let i = 0; i < noktalar.length; i++) noktalar[i] = renkler[kimlik[i] & ~ACIK_DENIZ]; // renk kıyıya kadar dolsun
 
   // Aynı bölgenin iki ülkesi arasında kalan çizgi iki kez sayılır, dış sınır ise bir kez
   const disSinir: Cizgi[] = [];

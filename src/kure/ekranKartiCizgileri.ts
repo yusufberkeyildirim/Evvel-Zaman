@@ -1,10 +1,10 @@
 // Küre hareket ederken sınırları, nehirleri ve savaşın yakın planını ekran kartıyla çizer.
 // Böylece yaklaşırken görüntü bulanık kalmaz, çizgiler durmayı beklemeden keskin görünür.
 import { cizgiKatmanlari, haritaKenari, type CizgiKatmani, type CizgiSahnesi } from './cizgiler';
-import { RADYAN } from './geometri';
+import { gorunurMu, RADYAN, type Kapsam } from './geometri';
 import { degiskenYerleri, programKur, satirdanSutuna } from './glsl';
 import type { Gorunum } from './ressam';
-import type { YakinPlan } from './veri';
+import type { Cizgi, YakinPlan } from './veri';
 
 // Her çizgi parçası (a ile b arası) ekranda ince bir dikdörtgendir. w, çizginin başından beri gidilen yoldur.
 // w büyümüyorsa a ile b ayrı çizgilere aittir, arası çizilmez.
@@ -42,9 +42,20 @@ void main() {
 interface Depo {
   kaynak: object;
   tampon: WebGLBuffer;
-  /** Eşiğe göre sıralı: [eşik, o eşiğe kadar olan nokta sayısı]. */
-  sayilar: [number, number][];
+  /** Eşiğe göre sıralı parçalar. */
+  parcalar: Parca[];
 }
+
+/** Tampondaki ardışık noktalar. Ekranda görünmeyen parçalar ekran kartına çizdirilmez. */
+interface Parca extends Kapsam {
+  bas: number;
+  son: number;
+  esik: number;
+}
+
+const PARCA_BOYU = 128;
+/** Aradaki görünmeyen parçalar bundan azsa tek seferde çizmek, ayrı ayrı çizmekten hızlıdır. */
+const EN_COK_BOSLUK = 768;
 
 /** Uzaktan bakınca birbirine bundan yakın noktalar (radyan) atlanır, yoksa ekran kartı görünmeyen ayrıntıyla yorulur. */
 const KABA_ARALIK = [0.012, 0.004, 0.0013, 0];
@@ -73,7 +84,7 @@ export class EkranKartiCizgileri {
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
   }
 
-  ciz(g: Gorunum, olcek: number, sahne: CizgiSahnesi): void {
+  ciz(g: Gorunum, olcek: number, sahne: CizgiSahnesi, incelik: number): void {
     const { gl, cogalt, cizgiY: yer } = this;
     if (!cogalt) return;
     gl.useProgram(this.cizgiP);
@@ -91,19 +102,28 @@ export class EkranKartiCizgileri {
     }
     const yakinlik = Math.log2((2 * Math.PI * g.yaricap) / 256);
     const aralik = KABA_ARALIK.find((a) => a * g.yaricap < EN_COK_SAPMA)!;
-    for (const katman of cizgiKatmanlari(sahne, yakinlik)) {
-      const { tampon, sayilar } = this.depoAl(katman, aralik);
+    for (const katman of cizgiKatmanlari(sahne, yakinlik, incelik)) {
+      const { tampon, parcalar } = this.depoAl(katman, aralik);
       const { renk, kalinlik, kesik, esik = Infinity } = katman;
-      const nokta = sayilar.findLast(([e]) => e <= esik)?.[1] ?? 0;
-      if (nokta < 2) continue;
+      const gorunen: [bas: number, son: number][] = [];
+      for (const parca of parcalar) {
+        if (parca.esik > esik) break;
+        if (!gorunurMu(g, parca)) continue;
+        const onceki = gorunen.at(-1);
+        if (onceki && parca.bas - onceki[1] < EN_COK_BOSLUK) onceki[1] = parca.son;
+        else gorunen.push([parca.bas, parca.son]);
+      }
+      if (!gorunen.length) continue;
       const s = renk[3];
       gl.uniform4f(yer.renk, (renk[0] / 255) * s, (renk[1] / 255) * s, (renk[2] / 255) * s, s);
       gl.uniform2f(yer.kesik, kesik?.[0] ?? 0, kesik?.[1] ?? 0);
       gl.uniform1f(yer.yarim, kalinlik / 2);
       gl.bindBuffer(gl.ARRAY_BUFFER, tampon);
-      gl.vertexAttribPointer(1, 4, gl.FLOAT, false, 16, 0);
-      gl.vertexAttribPointer(2, 4, gl.FLOAT, false, 16, 16);
-      cogalt.drawArraysInstancedANGLE(gl.TRIANGLE_STRIP, 0, 4, nokta - 1);
+      for (const [bas, son] of gorunen) {
+        gl.vertexAttribPointer(1, 4, gl.FLOAT, false, 16, bas * 16);
+        gl.vertexAttribPointer(2, 4, gl.FLOAT, false, 16, bas * 16 + 16);
+        cogalt.drawArraysInstancedANGLE(gl.TRIANGLE_STRIP, 0, 4, son - bas);
+      }
     }
     for (const i of [1, 2]) {
       cogalt.vertexAttribDivisorANGLE(i, 0);
@@ -142,11 +162,18 @@ export class EkranKartiCizgileri {
     const eski = this.depolar.get(anahtar);
     if (eski?.kaynak === kaynak) return eski;
     const gl = this.gl;
-    const liste = esik === undefined ? cizgiler() : [...cizgiler()].sort((a, b) => a[0] - b[0]);
+    // Birbirine yakın çizgiler yan yana dursun ki ekrandakiler az sayıda parçada toplansın
+    const kare = (l: Cizgi) => Math.floor((l[2] + 9000) / 2000) * 100 + Math.floor((l[1] + 18000) / 2000);
+    const sira = (l: Cizgi) => (esik === undefined ? 0 : l[0] * 10000) + kare(l);
+    const liste = cizgiler()
+      .filter((l) => l.length > 4)
+      .sort((a, b) => sira(a) - sira(b));
     const noktalar = new Float32Array(liste.reduce((t, l) => t + (l.length - 1) / 2, 0) * 4);
-    const sayilar: [number, number][] = [];
+    const parcalar: Parca[] = [];
     let n = 0;
     for (const cizgi of liste) {
+      let bas = n / 4;
+      const cizgiEsigi = esik === undefined ? 0 : cizgi[0];
       let yol = 0;
       for (let i = 1; i < cizgi.length; i += 2) {
         const lon = (cizgi[i] * RADYAN) / 100;
@@ -161,14 +188,30 @@ export class EkranKartiCizgileri {
         }
         noktalar.set([x, y, z, yol], n);
         n += 4;
+        const son = n / 4 - 1;
+        if (son - bas < PARCA_BOYU && i < cizgi.length - 2) continue;
+        parcalar.push({ bas, son, esik: cizgiEsigi, ...kapsamBul(noktalar, bas, son) });
+        bas = son; // sonraki parça bu noktadan sürer
       }
-      sayilar.push([esik === undefined ? 0 : cizgi[0], n / 4]);
     }
     const tampon = eski?.tampon ?? gl.createBuffer()!;
     gl.bindBuffer(gl.ARRAY_BUFFER, tampon);
     gl.bufferData(gl.ARRAY_BUFFER, noktalar.subarray(0, n), gl.STATIC_DRAW);
-    const depo = { kaynak, tampon, sayilar: esik === undefined ? sayilar.slice(-1) : sayilar };
+    const depo = { kaynak, tampon, parcalar };
     this.depolar.set(anahtar, depo);
     return depo;
   }
+}
+
+function kapsamBul(noktalar: Float32Array, bas: number, son: number): Kapsam {
+  const enAz = [2, 2, 2];
+  const enCok = [-2, -2, -2];
+  for (let i = bas * 4; i <= son * 4; i += 4) {
+    for (let j = 0; j < 3; j++) {
+      enAz[j] = Math.min(enAz[j], noktalar[i + j]);
+      enCok[j] = Math.max(enCok[j], noktalar[i + j]);
+    }
+  }
+  const orta = enAz.map((n, j) => (n + enCok[j]) / 2) as Kapsam['orta'];
+  return { orta, yaricap: Math.hypot(...enAz.map((n, j) => enCok[j] - n)) / 2 };
 }

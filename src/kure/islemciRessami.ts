@@ -1,4 +1,5 @@
-import { HARITA_BOY, HARITA_EN, resimAl, tuvalAc, type YakinPlan } from './veri';
+import { SU } from './glsl';
+import { HARITA_BOY, HARITA_EN, karaAl, resimAl, tuvalAc, type YakinPlan } from './veri';
 import { tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
 /** Ekran kartı yoksa küreyi işlemciyle, nokta nokta çizer. */
@@ -7,6 +8,8 @@ export class IslemciRessami implements Ressam {
   private c: CanvasRenderingContext2D;
   private resimler = new Map<number, Uint32Array>();
   private simdiki: Uint32Array | null = null;
+  /** Her noktanın ne kadarı kara, 0 ile 255 arası. */
+  private kara: Uint8ClampedArray | null = null;
   private boyali: Uint32Array | null = null;
   private goruntu: ImageData | null = null;
   /** Yükseklikten harita satırına hazır tablo, her noktada asin hesaplamamak için. */
@@ -20,12 +23,15 @@ export class IslemciRessami implements Ressam {
 
   async hazirla(yil: number): Promise<void> {
     if (this.resimler.has(yil)) return;
-    const resim = await createImageBitmap(await resimAl(yil), { resizeWidth: HARITA_EN, resizeHeight: HARITA_BOY });
-    const c = tuvalAc(HARITA_EN, HARITA_BOY).getContext('2d', { willReadFrequently: true })!;
-    c.drawImage(resim, 0, 0);
-    resim.close();
-    this.resimler.set(yil, new Uint32Array(c.getImageData(0, 0, HARITA_EN, HARITA_BOY).data.buffer));
+    this.kara ??= (await noktalar(await karaAl('kara'))).filter((_, i) => i % 4 === 0);
+    const renkler = await noktalar(await resimAl(yil));
+    for (let i = 0; i < renkler.length; i++) if (i % 4 < 3) renkler[i] = SU[i % 4] + ((renkler[i] - SU[i % 4]) * this.kara[i >> 2]) / 255;
+    this.resimler.set(yil, new Uint32Array(renkler.buffer));
     if (this.resimler.size > 3) this.resimler.delete(this.resimler.keys().next().value!);
+  }
+
+  incelik(): number {
+    return 0;
   }
 
   onHazirla(yil: number): Promise<unknown> {
@@ -69,7 +75,7 @@ export class IslemciRessami implements Ressam {
     const b = new Uint8Array(a.length);
     for (let i = 0; i < a.length; i += 4) {
       const isik = a[i] * 0.3 + a[i + 1] * 0.59 + a[i + 2] * 0.11;
-      const secili = m[i + 3] > 127;
+      const secili = m[i + 3] > 127 && this.kara![i >> 2] > 127;
       for (let j = i; j < i + 3; j++) b[j] = Math.min(255, secili ? (m[j] * isik) / 114.75 : (isik + (a[j] - isik) * 0.62) * 0.74);
       b[i + 3] = 255;
     }
@@ -114,6 +120,14 @@ export class IslemciRessami implements Ressam {
     }
     this.c.putImageData(this.goruntu!, 0, 0);
   }
+}
+
+async function noktalar(dosya: Blob): Promise<Uint8ClampedArray<ArrayBuffer>> {
+  const resim = await createImageBitmap(dosya, { resizeWidth: HARITA_EN, resizeHeight: HARITA_BOY });
+  const c = tuvalAc(HARITA_EN, HARITA_BOY).getContext('2d', { willReadFrequently: true })!;
+  c.drawImage(resim, 0, 0);
+  resim.close();
+  return c.getImageData(0, 0, HARITA_EN, HARITA_BOY).data;
 }
 
 /** Math.atan2'nin yaklaşık ama çok daha hızlı hâli. */

@@ -1,6 +1,7 @@
-// Yaklaşınca dağları keskinleştiren ince kabartma. Dünya küçük karelere (karo) bölünmüştür,
-// yalnızca ekranda görünen karolar iner. Her karo haritanın üstüne çarpılarak çizilir.
-import { degiskenYerleri, programKur, satirdanSutuna } from './glsl';
+// Yaklaşınca dağları ve kıyıları keskinleştiren ince ayrıntı. Dünya küçük karelere (karo) bölünmüştür,
+// yalnızca ekranda görünen karolar iner. Harita, karodaki dağ ışığı ve kıyıyla yeniden çizilir.
+import { degiskenYerleri, ISIK, programKur, satirdanSutuna, YUZEY } from './glsl';
+import { sinirla } from './geometri';
 import type { Gorunum } from './ressam';
 import { kabartmaKarosuAl, kabartmaListesiAl } from './veri';
 
@@ -9,6 +10,7 @@ const EN_INCE = 3;
 const KARO = 512;
 /** Komşu karolarla ek yeri görünmesin diye her karonun çevresinde bir noktalık taşma vardır. */
 const DOSYA_ENI = KARO + 2;
+const DOSYA_BOYU = 2 * DOSYA_ENI;
 /** Dörtgen ağın bir kenarındaki parça sayısı. */
 const AG = 12;
 const BELIRME = 220;
@@ -16,26 +18,39 @@ const BELIRME = 220;
 const EN_COK_BUYUTME = 1.35;
 const AYNI_ANDA = 6;
 
-const TEPE = `attribute vec2 a; uniform mat3 M; uniform vec2 C, O; uniform vec4 yer, parca; varying vec2 u;
+const TEPE = `${ISIK}attribute vec2 a; uniform mat3 M; uniform vec2 C, O; uniform vec4 yer, parca; varying vec2 u, h; varying float isik;
 void main() {
   float x = mix(yer.x, yer.z, a.x), y = mix(yer.y, yer.w, a.y);
   vec3 v = M * vec3(cos(y) * cos(x), cos(y) * sin(x), sin(y));
   u = mix(parca.xy, parca.zw, a);
+  h = vec2(x / 6.2831853 + .5, .5 - y / 3.14159265);
+  isik = aydinlik(v);
   gl_Position = vec4(C + v.xy * O, 1. - v.z, 1.);
 }`;
-// Karışım ayarı 2 x karo x harita sonucunu verir, bu yüzden 0,5 haritayı değiştirmez
-const RENK = `uniform sampler2D K; uniform float guc; varying vec2 u;
+// Karonun üst yarısı dağların ışığı, alt yarısı karadır (kıyı tam 0,5). nokta: bir karo noktasının ekrandaki boyu.
+const RENK = `${YUZEY}uniform sampler2D K; uniform float guc, nokta, olcek; varying vec2 u, h; varying float isik;
 void main() {
-  gl_FragColor = vec4(vec3(.5 + guc * (texture2D(K, u).r - .502)), 1.);
+  float dag = .35 + 1.3 * texture2D(K, u).r;
+  float k = 2. * texture2D(K, u + vec2(0., .5)).r - 1.;
+  float kiyi = 1.2 * nokta * k / max(.02, 1. - k * k); // kıyıya uzaklık, ekran noktasıyla
+  vec3 c = yuzey(h, clamp(kiyi + .5, 0., 1.), dag);
+  float cizgi = clamp(.55 * olcek + .5 - abs(kiyi), 0., 1.);
+  float secili = sec > 0. ? sec * smoothstep(.4, .6, texture2D(S, h).a) : 0.;
+  c = mix(c, vec3(.10, .10, .09), .7 * cizgi * (1. - secili));
+  c = mix(c * isik, vec3(1., .96, .89), clamp(1.1 * olcek + .5 - abs(kiyi), 0., 1.) * secili);
+  gl_FragColor = vec4(c, 1.) * guc;
 }`;
 
 type KaroYeri = [boy: number, x: number, y: number];
+type KaroCizimi = [hedef: KaroYeri, kaynak: KaroYeri, karo: Karo, guc: number];
 interface Karo {
   doku: WebGLTexture;
   geldi: number;
 }
 
 const adi = ([boy, x, y]: KaroYeri) => `${boy}/${x}_${y}`;
+/** Ekvatorun ekrandaki boyu, ekran noktasıyla. */
+const ekvatorBoyu = (g: Pick<Gorunum, 'yaricap'>) => 2 * Math.PI * g.yaricap * Math.min(2, window.devicePixelRatio || 1);
 const enSayisi = (boy: number) => 8 << boy;
 
 export class KabartmaKarolari {
@@ -48,9 +63,12 @@ export class KabartmaKarolari {
   /** Son kullanılan sonda durur, yer kalmayınca baştaki silinir. */
   private karolar = new Map<string, Karo>();
   private istenen: KaroYeri[] = [];
+  private saydamlar: KaroCizimi[] = [];
   private inen = new Set<string>();
   private inmeyen = new Set<string>();
   private sayac = 0;
+  /** Ekvatorun tuvaldeki boyu. */
+  private ekvator = 0;
 
   /** yenidenCiz: yeni karo gelince çağrılır. enCok: ekran kartında tutulacak karo sayısı. */
   constructor(
@@ -59,7 +77,22 @@ export class KabartmaKarolari {
     private yenidenCiz: () => void
   ) {
     this.program = programKur(gl, TEPE, RENK, ['a']);
-    this.yer = degiskenYerleri(gl, this.program, ['M', 'C', 'O', 'yer', 'parca', 'K', 'guc'] as const);
+    this.yer = degiskenYerleri(gl, this.program, [
+      'M',
+      'C',
+      'O',
+      'yer',
+      'parca',
+      'A',
+      'B',
+      'S',
+      'K',
+      'guc',
+      'gecis',
+      'sec',
+      'nokta',
+      'olcek'
+    ] as const);
     const noktalar: number[] = [];
     const ucgenler: number[] = [];
     for (let y = 0; y <= AG; y++) for (let x = 0; x <= AG; x++) noktalar.push(x / AG, y / AG);
@@ -96,44 +129,41 @@ export class KabartmaKarolari {
       });
   }
 
-  /** haritaEni: altta duran harita resminin eni. O resim keskin göründüğü sürece karo gerekmez. */
-  ciz(g: Gorunum, haritaEni: number): void {
-    const cevre = 2 * Math.PI * g.yaricap * Math.min(2, window.devicePixelRatio || 1); // ekvatorun ekrandaki boyu
-    const guc = Math.min(1, cevre / haritaEni - 1);
+  /** Karoların belirginliği. haritaEni: altta duran harita resminin eni. O resim keskin göründüğü sürece karo gerekmez. */
+  guc(g: Pick<Gorunum, 'yaricap'>, haritaEni: number): number {
+    return this.liste ? sinirla(ekvatorBoyu(g) / haritaEni - 1, 0, 1) : 0;
+  }
+
+  /**
+   * Tam belirmiş karoları çizer, öbürlerini saydamlariCiz'e bırakır.
+   * 0, 1 ve 2. doku birimlerinde haritalar ve seçim maskesi bağlı olmalıdır.
+   */
+  ciz(g: Gorunum, haritaEni: number, guc: number, olcek: number): void {
+    const cevre = ekvatorBoyu(g);
+    this.ekvator = 2 * Math.PI * g.yaricap * olcek;
     this.istenen = [];
-    if (guc <= 0) return;
-    this.hazirla();
-    if (!this.liste) return;
+    this.saydamlar = [];
+    if (cevre > haritaEni) this.hazirla();
+    if (!guc || !this.liste) return;
     const boy = Math.min(EN_INCE, Math.max(1, Math.ceil(Math.log2(cevre / (8 * KARO * EN_COK_BUYUTME)))));
     const gorunen: { k: KaroYeri; uzaklik: number }[] = [];
     for (let y = 0; y < 8; y++) for (let x = 0; x < 16; x++) this.gorunenleriBul(g, [1, x, y], boy, gorunen);
     if (!gorunen.length) return;
     gorunen.sort((a, b) => a.uzaklik - b.uzaklik); // ekranın ortası önce iner
 
-    const { gl, yer } = this;
-    const m = g.matris;
-    gl.useProgram(this.program);
-    gl.bindBuffer(gl.ARRAY_BUFFER, this.ag);
-    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.ucgenler);
-    gl.enableVertexAttribArray(0);
-    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-    gl.uniformMatrix3fv(yer.M, false, satirdanSutuna(m));
-    gl.uniform2f(yer.C, (2 * g.cx) / g.en - 1, 1 - (2 * g.cy) / g.boy);
-    gl.uniform2f(yer.O, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
-    gl.uniform1i(yer.K, 5);
-    gl.activeTexture(gl.TEXTURE5);
-    gl.enable(gl.BLEND);
-    gl.blendFunc(gl.DST_COLOR, gl.SRC_COLOR);
-
     const simdi = performance.now();
     let beliriyor = false;
+    const opaklar: KaroCizimi[] = [];
+    const ekle = (...cizim: KaroCizimi) => (cizim[3] === 1 ? opaklar : this.saydamlar).push(cizim);
     const kabalar = new Map<string, KaroYeri>();
     for (const { k } of gorunen) {
       const karo = this.kullan(k);
       if (!karo && !this.inmeyen.has(adi(k))) this.istenen.push(k);
       const belirme = karo ? Math.min(1, (simdi - karo.geldi) / BELIRME) : 0;
-      if (karo) this.karoCiz(k, k, karo, guc * belirme);
-      if (belirme === 1) continue;
+      if (karo && belirme === 1) {
+        ekle(k, k, karo, guc);
+        continue;
+      }
       if (karo) beliriyor = true;
       // İncesi gelene kadar aynı yerin daha kaba karosu görünür
       let ust = k;
@@ -145,14 +175,44 @@ export class KabartmaKarolari {
       if (kaba) {
         const kabaBelirme = Math.min(1, (simdi - kaba.geldi) / BELIRME);
         if (kabaBelirme < 1) beliriyor = true;
-        this.karoCiz(k, ust, kaba, guc * kabaBelirme * (1 - belirme));
+        ekle(k, ust, kaba, guc * kabaBelirme);
       } else if (k[0] > 1 && this.liste.has(adi(ust)) && !this.inmeyen.has(adi(ust))) kabalar.set(adi(ust), ust);
+      if (karo) ekle(k, k, karo, guc * belirme);
     }
-    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    if (opaklar.length) this.hazirlan(g, olcek);
+    for (const cizim of opaklar) this.karoCiz(...cizim);
     this.istenen.unshift(...kabalar.values());
     this.yerAc(gorunen.length);
     if (this.istenen.length && !this.sayac) this.sayac = window.setTimeout(() => this.indir(), 90); // hızla geçilen yerler boşuna inmesin
     if (beliriyor) this.yenidenCiz();
+  }
+
+  private hazirlan(g: Gorunum, olcek: number): void {
+    const { gl, yer } = this;
+    const m = g.matris;
+    gl.useProgram(this.program);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.ag);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.ucgenler);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    gl.uniformMatrix3fv(yer.M, false, satirdanSutuna(m));
+    gl.uniform2f(yer.C, (2 * g.cx) / g.en - 1, 1 - (2 * g.cy) / g.boy);
+    gl.uniform2f(yer.O, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
+    gl.uniform1i(yer.A, 0);
+    gl.uniform1i(yer.B, 1);
+    gl.uniform1i(yer.S, 2);
+    gl.uniform1i(yer.K, 5);
+    gl.uniform1f(yer.gecis, g.gecis);
+    gl.uniform1f(yer.sec, g.secim);
+    gl.uniform1f(yer.olcek, olcek);
+    gl.activeTexture(gl.TEXTURE5);
+  }
+
+  /** Belirmekte olan karoları haritanın üstüne çizer. */
+  saydamlariCiz(g: Gorunum, olcek: number): void {
+    if (!this.saydamlar.length) return;
+    this.hazirlan(g, olcek);
+    for (const cizim of this.saydamlar) this.karoCiz(...cizim);
   }
 
   /** Karoyu ekranda görünüyorsa dörde böle böle istenen boya iner. */
@@ -202,7 +262,8 @@ export class KabartmaKarolari {
     const x = 1 + (hedef[1] - kaynak[1] * kat) * boy;
     const y = 1 + (hedef[2] - kaynak[2] * kat) * boy;
     gl.uniform4f(yer.yer, bati, kuzey, bati + aci, kuzey - aci);
-    gl.uniform4f(yer.parca, x / DOSYA_ENI, y / DOSYA_ENI, (x + boy) / DOSYA_ENI, (y + boy) / DOSYA_ENI);
+    gl.uniform4f(yer.parca, x / DOSYA_ENI, y / DOSYA_BOYU, (x + boy) / DOSYA_ENI, (y + boy) / DOSYA_BOYU);
+    gl.uniform1f(yer.nokta, this.ekvator / (enSayisi(kaynak[0]) * KARO));
     gl.uniform1f(yer.guc, guc);
     gl.bindTexture(gl.TEXTURE_2D, doku);
     gl.drawElements(gl.TRIANGLES, AG * AG * 6, gl.UNSIGNED_SHORT, 0);

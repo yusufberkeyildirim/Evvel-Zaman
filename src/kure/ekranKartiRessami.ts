@@ -1,36 +1,31 @@
 import type { CizgiSahnesi } from './cizgiler';
 import { EkranKartiCizgileri } from './ekranKartiCizgileri';
-import { programKur, satirdanSutuna } from './glsl';
+import { ISIK, programKur, satirdanSutuna, YUZEY } from './glsl';
 import { KabartmaKarolari } from './kabartmaKarolari';
-import { resimAl, type YakinPlan } from './veri';
+import { karaAl, resimAl, type YakinPlan } from './veri';
 import { DOKUNMATIK, tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
 // Aşağıdaki iki metin ekran kartında çalışan GLSL programlarıdır.
 // TEPE düz haritayı topun üzerine oturtur, RENK her noktanın rengini ve ışığını hesaplar.
-const TEPE = `attribute vec2 a; uniform mat3 M; uniform vec2 C, R; varying vec2 u; varying float isik;
+const TEPE = `${ISIK}attribute vec2 a; uniform mat3 M; uniform vec2 C, R; varying vec2 u; varying float isik;
 void main() {
   float x = (a.x - .5) * 6.2831853, y = (.5 - a.y) * 3.14159265;
   vec3 v = M * vec3(cos(y) * cos(x), cos(y) * sin(x), sin(y));
   u = a;
-  isik = .60 + .52 * max(0., dot(v, vec3(-.42, .45, .788)));
+  isik = aydinlik(v);
   gl_Position = vec4(C + v.xy * R, 1. - v.z, 1.); // arka yüz kendiliğinden kırpılır
 }`;
-const RENK = `uniform sampler2D A, B, S; uniform float gecis, sec; varying vec2 u; varying float isik;
+const RENK = `${YUZEY}uniform sampler2D K; uniform float kenar; varying vec2 u; varying float isik;
 void main() {
-  vec3 c = texture2D(A, u).rgb;
-  if (gecis < 1.) c = mix(texture2D(B, u).rgb, c, gecis);
-  if (sec > 0.) {
-    vec4 s = texture2D(S, u);
-    s = vec4(s.rgb / max(s.a, .01), 1.) * smoothstep(.38, .62, s.a);
-    float l = dot(c, vec3(.3, .59, .11));
-    c = mix(c, mix(vec3(l), c, .62) * .74 * (1. - s.a) + s.rgb * l / .45, sec);
-  }
+  float kara = texture2D(K, u).r;
+  vec3 c = yuzey(u, kara, 1.);
+  c = mix(c, vec3(.17, .12, .09), kenar * kara * (1. - kara)); // uzaktan bakınca kıyı ince bir çizgiyle belli olur
   gl_FragColor = vec4(c * isik, 1.);
 }`;
 /** Harita resmi ekran kartına bu yükseklikte dilimlerle gönderilir. */
 const DILIM = 256;
 const PLAN_DILIMI = 428;
-const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'gecis', 'sec'] as const;
+const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'K', 'gecis', 'sec', 'kenar'] as const;
 
 /** Küreyi ekran kartıyla (WebGL) çizer. */
 export class EkranKartiRessami implements Ressam {
@@ -46,6 +41,9 @@ export class EkranKartiRessami implements Ressam {
   private hazirlanan = new Map<number, Promise<void>>();
   private simdiki: number | null = null;
   private onceki: number | null = null;
+  /** Karanın ve suyun yeri, bütün yıllarda ortaktır. */
+  private karaDokusu: WebGLTexture | null = null;
+  private karaIsi: Promise<void> | null = null;
   private maskeDokusu: WebGLTexture | null = null;
   private maske: ImageData | null = null;
   /** Bütün yıllarda ortak olan ince dağ ayrıntısı. */
@@ -63,7 +61,7 @@ export class EkranKartiRessami implements Ressam {
     const gl = tuval.getContext('webgl', {
       alpha: false,
       antialias: false,
-      depth: false,
+      depth: true, // karoların kapladığı yerde altta kalan harita hesaplanmaz
       powerPreference: 'high-performance',
       failIfMajorPerformanceCaveat: !zorla
     });
@@ -83,7 +81,7 @@ export class EkranKartiRessami implements Ressam {
     });
     tuval.addEventListener('webglcontextrestored', async () => {
       this.dokular.clear();
-      this.maskeDokusu = this.onceki = null;
+      this.maskeDokusu = this.karaDokusu = this.karaIsi = this.onceki = null;
       this.kur();
       if (this.simdiki !== null) await this.hazirla(this.simdiki);
       this.kayip = false;
@@ -123,6 +121,7 @@ export class EkranKartiRessami implements Ressam {
     gl.uniform1i(this.yer.A, 0);
     gl.uniform1i(this.yer.B, 1);
     gl.uniform1i(this.yer.S, 2);
+    gl.uniform1i(this.yer.K, 6);
     gl.clearColor(ZEMIN[0] / 255, ZEMIN[1] / 255, ZEMIN[2] / 255, 1);
   }
 
@@ -146,10 +145,28 @@ export class EkranKartiRessami implements Ressam {
     return DOKUNMATIK ? resimAl(yil) : this.hazirla(yil); // telefonun belleği az, orada yalnızca indirilir
   }
 
+  /** Zayıf ekran kartları 4096 noktalık resmi alamaz, onlara küçültülür. */
+  private resimAc(dosya: Blob): Promise<ImageBitmap> {
+    const kucuk = this.gl.getParameter(this.gl.MAX_TEXTURE_SIZE) < 4096;
+    return createImageBitmap(dosya, kucuk ? { resizeWidth: 2048, resizeHeight: 1024 } : undefined);
+  }
+
+  private async karaKur(): Promise<void> {
+    const resim = await this.resimAc(await karaAl('kara'));
+    this.karaDokusu = await this.dokuyaYukle(resim.width, resim.height, this.gl.LUMINANCE, DILIM, (y) =>
+      createImageBitmap(resim, 0, y, resim.width, DILIM)
+    );
+    resim.close();
+  }
+
   private async dokuKur(yil: number): Promise<void> {
     const gl = this.gl;
-    const kucuk = gl.getParameter(gl.MAX_TEXTURE_SIZE) < 4096;
-    const resim = await createImageBitmap(await resimAl(yil), kucuk ? { resizeWidth: 2048, resizeHeight: 1024 } : undefined);
+    this.karaIsi ??= this.karaKur().catch((hata) => {
+      this.karaIsi = null; // sonraki istekte yeniden denenir
+      throw hata;
+    });
+    await this.karaIsi;
+    const resim = await this.resimAc(await resimAl(yil));
     this.haritaEni = resim.width;
     this.dokular.set(
       yil,
@@ -162,6 +179,10 @@ export class EkranKartiRessami implements Ressam {
       this.dokular.delete(eskiYil);
       gl.deleteTexture(eskiDoku);
     }
+  }
+
+  incelik(g: Pick<Gorunum, 'yaricap'>): number {
+    return this.kabartma.guc(g, this.haritaEni);
   }
 
   yakiniHazirla(): void {
@@ -244,12 +265,29 @@ export class EkranKartiRessami implements Ressam {
     tuvalBoyu(tuval, g.en, g.boy, olcek);
     gl.viewport(0, 0, tuval.width, tuval.height);
     gl.disable(gl.SCISSOR_TEST);
-    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     if (g.gizliAlt) {
       gl.enable(gl.SCISSOR_TEST);
       gl.scissor(0, Math.floor(g.gizliAlt * olcek), tuval.width, tuval.height);
     }
+    const simdi = this.dokular.get(this.simdiki)!;
+    const once = this.onceki === null ? simdi : (this.dokular.get(this.onceki) ?? simdi);
+    const incelik = this.incelik(g);
+    for (const [birim, doku] of [
+      [0, simdi],
+      [1, once],
+      [2, this.maskeDokusu ?? simdi],
+      [6, this.karaDokusu]
+    ] as const) {
+      gl.activeTexture(gl.TEXTURE0 + birim);
+      gl.bindTexture(gl.TEXTURE_2D, doku);
+    }
+    // Önce ince karolar çizilir. Derinlik ölçüldüğü için arkalarında kalan harita ekran kartını yormaz
     gl.disable(gl.BLEND);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthRange(0, 0.4);
+    this.kabartma.ciz(g, this.haritaEni, incelik, olcek);
+    gl.depthRange(0.5, 1);
     gl.useProgram(this.program);
     this.yuzeyiBagla();
     gl.uniformMatrix3fv(yer.M, false, satirdanSutuna(g.matris));
@@ -257,17 +295,13 @@ export class EkranKartiRessami implements Ressam {
     gl.uniform2f(yer.R, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
     gl.uniform1f(yer.gecis, g.gecis);
     gl.uniform1f(yer.sec, g.secim);
-    const simdi = this.dokular.get(this.simdiki)!;
-    const once = this.onceki === null ? simdi : (this.dokular.get(this.onceki) ?? simdi);
-    [simdi, once, this.maskeDokusu ?? simdi].forEach((doku, i) => {
-      gl.activeTexture(gl.TEXTURE0 + i);
-      gl.bindTexture(gl.TEXTURE_2D, doku);
-    });
+    gl.uniform1f(yer.kenar, incelik ? 2.4 : 1.2); // karo gelene kadar kıyı çizgisiz kalmasın
     gl.drawElements(gl.TRIANGLES, this.ucgenSayisi, gl.UNSIGNED_SHORT, 0);
-    this.kabartma.ciz(g, this.haritaEni);
-    if (!cizgiler) return;
+    gl.disable(gl.DEPTH_TEST);
     gl.enable(gl.BLEND);
-    this.cizgiler.ciz(g, olcek, cizgiler);
+    this.kabartma.saydamlariCiz(g, olcek);
+    if (!cizgiler) return;
+    this.cizgiler.ciz(g, olcek, cizgiler, incelik);
     if (!cizgiler.yakinPlan) return;
     this.yuzeyiBagla();
     this.cizgiler.yakinPlanCiz(g, cizgiler.yakinPlan, this.ucgenSayisi);

@@ -1,6 +1,37 @@
+import { createHash } from 'node:crypto';
+import { readdirSync, readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
+
+/** Klasördeki dosyaların içeriğinden kısa bir ad çıkarır. Dosyalardan biri değişince ad da değişir. */
+function surum(klasor: string, altiDa: boolean): string {
+  const ozet = createHash('sha256');
+  const dosyalar = readdirSync(klasor, { recursive: altiDa, withFileTypes: true }).filter((d) => d.isFile());
+  for (const yol of dosyalar.map((d) => `${d.parentPath}/${d.name}`).sort()) ozet.update(yol).update(readFileSync(yol));
+  return ozet.digest('hex').slice(0, 8);
+}
+
+// Harita dosyaları "?v=sürüm" ile istenir. Böylece ziyaretçinin tarayıcısı saklanan eski haritayı göstermez.
+const VERI = {
+  harita: surum('public/veri', false),
+  kabartma: surum('public/veri/kabartma', true),
+  savas: surum('public/veri/savas', true)
+};
+/** Uygulamanın açılışta istediği dosyalar. sw.js bunları index.html'de görüp internetsiz açılış için saklar. */
+const ACILIS = ['2026.json', '2026.webp', '2026.id.webp', 'kara.webp', 'kiyi.json', 'yer.json', 'iller.json'];
 
 export default defineConfig({
   base: './', // site bir alt klasörde de açılabilsin
+  define: { VERI_SURUMU: JSON.stringify(VERI) },
+  plugins: [
+    {
+      name: 'acilis-dosyalari',
+      transformIndexHtml: () =>
+        ACILIS.map((ad) => ({
+          tag: 'link',
+          attrs: { rel: 'internetsiz', href: `./veri/${ad}?v=${VERI.harita}` },
+          injectTo: 'head' as const
+        }))
+    }
+  ],
   build: { chunkSizeWarningLimit: 800 }
 });

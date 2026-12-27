@@ -1,5 +1,4 @@
 // Harita dosyalarını indirir ve elde tutar. Dosyalar public/veri klasöründedir.
-import { BUGUN } from '../model/depo';
 import type { Konum } from '../model/turler';
 import { icinde } from './geometri';
 
@@ -80,7 +79,8 @@ interface HamUlke {
 }
 
 async function indir(yol: string): Promise<Response> {
-  const yanit = await fetch(`${import.meta.env.BASE_URL}veri/${yol}`);
+  const surum = VERI_SURUMU[yol.startsWith('kabartma/') ? 'kabartma' : yol.startsWith('savas/') ? 'savas' : 'harita'];
+  const yanit = await fetch(`${import.meta.env.BASE_URL}veri/${yol}?v=${surum}`);
   if (!yanit.ok) throw new Error(`${yol} açılamadı`);
   return yanit;
 }
@@ -145,17 +145,23 @@ export const haritaAl = birKez(async (yil: number): Promise<YilHaritasi> => {
   return { yil, ulkeler, buyuktenKucuge: [...ulkeler].sort((a, b) => b.alan - a.alan), cizgiler: ham.cizgi };
 });
 
-/** Kıyılar her yıl aynıdır, bugünkü haritadan alınır. */
-export const kiyiAl = birKez(async (_: 'kiyi') => (await haritaAl(BUGUN)).cizgiler.filter((c) => c[0] === CIZGI.kiyi));
+/** Kıyılar her yıl aynıdır (GSHHG). Yaklaşınca kıyıyı kabartma karoları daha ince çizer. */
+export const kiyiAl = birKez((_: 'kiyi') => jsonAl<Cizgi[]>('kiyi.json'));
+
+/** Karanın ve suyun yeri: 0 su, 255 kara. */
+export const karaAl = birKez(async (_: 'kara') => (await indir('kara.webp')).blob());
 
 export const resimAl = birKez(async (yil: number) => (await indir(`${yil}.webp`)).blob());
 
 /**
- * Mapzen Terrain Tiles yüksekliklerinden üretilmiş ince kabartma karoları, "boy/x_y" adıyla. Orta gri değişiklik yok demektir.
+ * Mapzen Terrain Tiles yüksekliklerinden üretilmiş ince kabartma karoları, "boy/x_y" adıyla. Üst yarısı dağların ışığı, alt yarısı kıyıdır.
  * Listede her boyda bulunan karoların sıraları vardır (satır x satırdaki karo sayısı + sütun). Denizde karo yoktur.
  */
 export const kabartmaListesiAl = birKez((_: 'liste') => jsonAl<Record<string, number[]>>('kabartma/liste.json'));
 export const kabartmaKarosuAl = async (ad: string) => createImageBitmap(await (await indir(`kabartma/${ad}.webp`)).blob());
+
+/** Kıyının hemen açığındaki deniz noktalarına eklenir, geri kalan sayı en yakın ülkenindir. */
+export const ACIK_DENIZ = 0x8000;
 
 /** Her noktada hangi ülkenin olduğunu tutar: 0 deniz ya da sahipsiz toprak, n ise ulkeler[n - 1]. */
 export const kimlikAl = birKez(async (yil: number): Promise<Uint16Array> => {
@@ -167,7 +173,7 @@ export const kimlikAl = birKez(async (yil: number): Promise<Uint16Array> => {
   resim.close();
   const renkler = c.getImageData(0, 0, HARITA_EN, HARITA_BOY).data;
   const kimlik = new Uint16Array(HARITA_EN * HARITA_BOY);
-  for (let i = 0, j = 0; i < kimlik.length; i++, j += 4) kimlik[i] = renkler[j] | (renkler[j + 1] << 8);
+  for (let i = 0, j = 0; i < kimlik.length; i++, j += 4) kimlik[i] = renkler[j] | (renkler[j + 1] << 8) | (renkler[j + 2] ? ACIK_DENIZ : 0);
   return kimlik;
 });
 
