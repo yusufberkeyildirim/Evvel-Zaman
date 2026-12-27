@@ -1,0 +1,274 @@
+{
+  "yil": 1000,
+  "ad": "Kiev Knezliği",
+  "altBaslik": "Baltık’ı İstanbul’a bağlayan ırmaklar boyunca kurulan ve yeni Hristiyan olan Doğu Slav devleti",
+  "konum": [31, 52.5],
+  "baskent": {
+    "ad": "Kiev",
+    "konum": [30.52, 50.45]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İskandinav tüccar ve savaşçılar ile Slav kabileleri Dinyeper Irmağı boyunca büyük bir devlet kurmuştu. Tarihçiler ona Kiev Rusyası ya da Kiev Knezliği der. O dönemde halk ülkeye kısaca “Rus” derdi.",
+          "Knez Vladimir 988’de Bizans’ın Hristiyanlığını kabul etti ve Bizans imparatorunun kız kardeşiyle evlendi. Halkı da vaftiz olmaya zorladı. Bu değişim yüzyıllar sürdü.",
+          "Bugünkü Ukrayna, Rusya ve Belarus kökenlerini bu devlete bağlar. Bu yüzden Kiev’in mirası bugün de siyasetin konusudur."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Knez, 980–1015",
+            "deger": "I. Vladimir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1000 dolayı",
+            "deger": "Yaklaşık 5,4 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Yüzölçümü",
+            "deger": "Yaklaşık 1,33 milyon km²",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kiev",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "882",
+            "metin": "Geleneğe göre Oleg Kiev’i merkez yaptı"
+          },
+          {
+            "tarih": "988",
+            "metin": "Vladimir Hristiyan oldu"
+          },
+          {
+            "tarih": "1015",
+            "metin": "Vladimir öldü, oğulları savaştı"
+          },
+          {
+            "tarih": "1019",
+            "metin": "Yaroslav Kiev’i aldı"
+          },
+          {
+            "tarih": "1036",
+            "metin": "Yaroslav tek başına hükümdar kaldı"
+          },
+          {
+            "tarih": "1037 dolayı",
+            "metin": "Kiev’de Ayasofya’nın yapımı"
+          },
+          {
+            "tarih": "1054",
+            "metin": "Yaroslav öldü"
+          },
+          {
+            "tarih": "1240",
+            "metin": "Moğollar Kiev’i yıktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Knez, silahlı adamlarıyla (drujina) kabilelerden haraç toplardı. Oğullarını ve komutanlarını şehirlere yönetici gönderirdi.",
+          "Tahtın kime geçeceği konusunda kesin bir kural yoktu. Bu yüzden her knezin ölümü kardeşler arasında savaş demekti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Knez",
+            "deger": "Vladimir",
+            "not": "Savaşır, haraç toplar, yargılar"
+          },
+          {
+            "ad": "Drujina",
+            "deger": "Savaşçı yoldaşları",
+            "not": "Knez onlarsız karar alamaz"
+          },
+          {
+            "ad": "Şehirler",
+            "deger": "Halk meclisi veçe",
+            "not": "Novgorod’da çok etkiliydi"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Yeni ve Bizans’a bağlı",
+            "not": "Yazı ve hukuk getirdi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Devleti kim kurdu?",
+            "deger": "İskandinavlar mı, Slavlar mı?",
+            "not": "Bugün çoğu araştırmacı ilk Rusların İskandinav olduğunu ve hızla Slavlaştığını kabul eder. Konu uzun süre milliyetçi tartışmalara karıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Miras kimin?",
+            "deger": "Ukrayna, Rusya ve Belarus sahiplenir",
+            "not": "O çağda bugünkü milletler yoktu. Tarihçilerin birçoğu ortak bir geçmişten söz eder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zenginlik ırmaklardaydı. Kürk, bal mumu, bal ve köleler Dinyeper’den Karadeniz’e, oradan İstanbul’a indirilirdi. Karşılığında ipek, şarap ve gümüş alınırdı.",
+          "Tekneler hızlı akan yerlerde karadan çekilir, bu sırada Peçenek saldırısından korkulurdu. Volga yolu ise İslam ülkelerine açılıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Haraç",
+            "deger": "Kürk, bal ve gümüş",
+            "not": "Knez kışın kabileleri dolaşarak toplardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dinyeper yolu",
+            "deger": "Baltık ile İstanbul arasında",
+            "not": "Kiev bu yolun kilit noktasıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köle ticareti",
+            "deger": "Savaş tutsakları satılırdı",
+            "not": "İstanbul ve İslam ülkeleri alıcıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çoğu insan orman içinde küçük köylerde yaşayan çiftçilerdi. Eski tanrıların heykelleri yıkılmıştı, ama köylüler orman ve ocak ruhlarına inanmayı sürdürdü. Novgorod gibi kuzey şehirleri yeni dine direndi.",
+          "Yaroslav’ın yazdırdığı Russkaya Pravda adlı yasa birçok suça idam yerine para cezası veriyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yazı",
+            "deger": "Kiril alfabesi yayıldı",
+            "not": "Novgorod’da huş kabuğuna yazılmış mektuplar bulundu. Çoğu 1000’den sonradır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Mülk ve miras hakları vardı",
+            "not": "Vladimir’in büyükannesi Olga ülkeyi yönetmişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Novgorod",
+            "deger": "10–15 bin kişi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler kütüktendi, ortada büyük bir fırın olurdu. Sofrada çavdar ekmeği, lahana, mantar, balık ve bal şarabı vardı. Haftada bir buhar banyosu yapılırdı.",
+          "Kışın kızaklar donmuş ırmakta giderdi. Pazarda Arap gümüşü, İskandinav kılıcı ve Bizans camı yan yana satılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde sık ormanlar, güneyde geniş bozkır vardı. Köyler ırmak kıyılarında toplanırdı. Bozkırdan gelen Peçenekler için güneye uzun toprak setler yapıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kiev",
+            "deger": "Knezin merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Novgorod",
+            "deger": "Kuzeyin ticaret şehri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Polotsk ve Smolensk",
+            "deger": "Irmak yollarının birleştiği yerler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bozkır sınırı",
+            "deger": "Kaleler ve toprak setler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kievan Rus'",
+      "not": "Vladimir, din, ticaret, hukuk, nüfus ve kökenler",
+      "adres": "https://en.wikipedia.org/wiki/Kievan_Rus%27",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "882 geleneği, Ayasofya, 1240, veçe, setler, huş kabuğu mektuplar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

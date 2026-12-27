@@ -1,0 +1,276 @@
+{
+  "yil": 1530,
+  "ad": "Yarkent Hanlığı",
+  "altBaslik": "Babür’ün kuzeninin kurduğu, çölün kıyısındaki vaha şehirlerinden yönetilen Müslüman hanlık",
+  "konum": [78, 39],
+  "baskent": {
+    "ad": "Yarkent",
+    "konum": [77.25, 38.42]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Taklamakan Çölü’nün batısındaki vahalar bu yıllarda yeni bir hanlığın elindeydi. Sultan Said Han 1514’te Kaşgar, Yarkent ve Hotan’ı yerel Duğlat beyinden almış, Yarkent’i başkent yapmıştı.",
+          "Said Han, Cengiz Han’ın oğlu Çağatay’ın soyundan geliyordu ve Hindistan’da Babür İmparatorluğu’nu kuran Babür’ün kuzeniydi. Halkın çoğu ise Türkçe konuşan Müslüman çiftçi ve esnaftı, bugünkü Uygurların ataları.",
+          "1530’da ülke görece sakindi. Han birkaç yıl sonra Ladakh seferinden dönerken yüksek bir geçitte öldü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kuruluş",
+            "deger": "1514",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Han, 1514–1533",
+            "deger": "Sultan Said Han",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonraki han, 1533–1565",
+            "deger": "Abdürreşid Han",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yarkent",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1514",
+            "metin": "Said Han Kaşgar, Yarkent ve Hotan’ı aldı"
+          },
+          {
+            "tarih": "1516 dolayı",
+            "metin": "Turfan’daki ağabeyi Mansur ile barıştı"
+          },
+          {
+            "tarih": "1527–1528",
+            "metin": "Bolor dağlarına sefer"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Ladakh ve Keşmir’e sefer"
+          },
+          {
+            "tarih": "1533",
+            "metin": "Said Han dönüş yolunda öldü"
+          },
+          {
+            "tarih": "1570",
+            "metin": "Yarkent, Turfan’ı aldı"
+          },
+          {
+            "tarih": "1678–1705",
+            "metin": "Cungarlar hanlığı kendine bağladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Han soyu bozkır geleneğinden geliyordu, ama yönettiği yer şehirler ve köylerdi. Şehirlerin başına akrabalarını ve güvendiği beyleri koyardı.",
+          "Nakşibendî hocaları sarayda çok saygı görürdü. Bu ailelerin gücü sonraki yüzyıllarda hanların gücünü bile geçti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Han",
+            "deger": "Sultan Said",
+            "not": "Çağatay soyundan"
+          },
+          {
+            "ad": "Beyler",
+            "deger": "Duğlat ailesi ve başkaları",
+            "not": "Orduyu ve şehirleri yönetir. Mirza Haydar en ünlüsüdür"
+          },
+          {
+            "ad": "Hocalar",
+            "deger": "Sufî şeyhleri",
+            "not": "Halk üzerinde büyük etkileri vardır"
+          },
+          {
+            "ad": "Boylar",
+            "deger": "Kırgız ve Kazaklar",
+            "not": "Dağlarda bazen dost, bazen rakip"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hanın ölüm yılı",
+            "deger": "1533, bazı kaynaklarda 1531",
+            "not": "Çoğu araştırmacı 1533’ü kabul eder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Dağ seferleri",
+            "deger": "Din uğruna mı, ganimet için mi?",
+            "not": "Mirza Haydar onları kutsal savaş olarak anlatır. Seferler aynı zamanda yağma getiriyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hayat dağlardan inen kar suyuna bağlıydı. Kanallarla buğday, pamuk, kavun ve üzüm yetiştirilirdi. Hotan’ın yeşimi ve ipeği çok uzaklarda bile aranırdı.",
+          "Eski İpek Yolu’nun bu bölümü canlılığını yitirmemişti. Kervanlar Çin’e yeşim ve at, Orta Asya’ya çay ve kumaş götürürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Sulama",
+            "deger": "Her köyün su sırası vardı",
+            "not": "Suyun paylaşımı kavga çıkmasın diye görevlilerce izlenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeşim",
+            "deger": "Hotan ırmaklarından toplanırdı",
+            "not": "Çin’de en değerli taş sayılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kervanlar",
+            "deger": "Karakurum geçitlerinden Hindistan’a da giderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirlerde pazar, cami, medrese ve han iç içeydi. Kaşgar’da farklı şehirlerden tüccarlar ayrı mahallelerde kalırdı.",
+          "İslam batı vahalarına yüzyıllar önce gelmişti. Budizmin eski tapınakları ise kumların altında kalmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Çağatay Türkçesi ve Farsça",
+            "not": "Şiir ve tarih iki dilde de yazılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Sünni İslam",
+            "not": "Türbeler halkın buluşma yeriydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarih",
+            "deger": "Mirza Haydar’ın Tarih-i Reşidî’si",
+            "not": "Bölge hakkında bilinenlerin çoğu bu kitaptan gelir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kerpiç evlerin avlusunda asma ve dut ağaçları olurdu. Yazın sıcaktan damda uyunurdu. Pazar günü köylüler eşekleriyle şehre akın ederdi.",
+          "Sofrada tandır ekmeği, koyun eti, erişte ve kavun vardı. Düğünlerde uzun makamlar çalınırdı. Bu müzik geleneği bugün Uygur On İki Makamı olarak yaşıyor."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ortada kimsenin geçmek istemediği Taklamakan Çölü, çevresinde inci dizisi gibi vahalar vardı. Güneyde ve batıda dünyanın en yüksek dağları yükseliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kaşgar",
+            "deger": "Batıdan gelen yolların kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yarkent",
+            "deger": "Başkent ve en büyük vahalardan biri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hotan",
+            "deger": "Yeşim, ipek ve halı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aksu",
+            "deger": "Kuzeyde, Turfan Hanlığı’yla sınırda",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Yarkent Khanate",
+      "not": "Kuruluş, hanlar, seferler, din ve son",
+      "adres": "https://en.wikipedia.org/wiki/Yarkent_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Turpan Khanate",
+      "not": "Mansur Han’la ilişkiler ve 1570",
+      "adres": "https://en.wikipedia.org/wiki/Turpan_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sulama, yeşim ticareti, müzik, gündelik hayat ve barış yılı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "yil": 1000,
+  "ad": "Gazneliler",
+  "altBaslik": "Köle askerlikten gelen bir ailenin Farsça konuşan sarayla ve Hindistan seferleriyle büyüttüğü Türk devleti",
+  "konum": [66, 33.5],
+  "baskent": {
+    "ad": "Gazne",
+    "konum": [68.42, 33.55]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Gazneliler, Sâmânî ordusunda yükselen Türk köle askerlerin kurduğu bir devletti. 1000 yılında tahtta 998’de başa geçen Mahmud vardı. Kısa sürede doğu İslam dünyasının en güçlü hükümdarı oldu.",
+          "Mahmud kışları Hindistan’a sefere çıktı. Tapınaklardan ve hazinelerden gelen altınla Gazne’yi camiler, bahçeler ve kitaplıklarla donattı. Şair Firdevsî ile bilgin Bîrûnî onun döneminde yaşadı.",
+          "Bu seferler tarihte iki ayrı biçimde anılır. Kimileri için bir din kahramanlığı, kimileri için büyük bir yıkımdır."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar, 998–1030",
+            "deger": "Gazneli Mahmud",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hindistan seferleri",
+            "deger": "17",
+            "not": "Geleneksel sayıdır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Gazne",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı topraklarının kaybı",
+            "deger": "1040",
+            "not": "Dandanakan’da Selçuklulara yenildiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "977",
+            "metin": "Sebük Tegin Gazne’nin başına geçti"
+          },
+          {
+            "tarih": "998",
+            "metin": "Mahmud yönetimi aldı"
+          },
+          {
+            "tarih": "1001",
+            "metin": "Peşaver’de Hindu Şahi hükümdarını yendi"
+          },
+          {
+            "tarih": "1010 dolayı",
+            "metin": "Firdevsî Şehname’yi tamamladı"
+          },
+          {
+            "tarih": "1018",
+            "metin": "Mathura yağmalandı, Kannauj alındı"
+          },
+          {
+            "tarih": "1026",
+            "metin": "Somnath Tapınağı yağmalandı"
+          },
+          {
+            "tarih": "1029",
+            "metin": "Rey alındı"
+          },
+          {
+            "tarih": "1030",
+            "metin": "Mahmud öldü"
+          },
+          {
+            "tarih": "1040",
+            "metin": "Dandanakan yenilgisi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mahmud, Bağdat’taki Abbâsî halifesinin adını hutbede okutur, karşılığında unvan alırdı. Gerçekte kimseden emir almazdı.",
+          "Devlet işleri İranlı kâtiplerin elindeydi ve Farsça yürürdü. Ordunun başında ise Türk komutanlar vardı. Casuslar ve ulaklar uzak illeri saraya bağlardı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Sultan",
+            "deger": "Mahmud",
+            "not": "Orduya kendisi komuta eder"
+          },
+          {
+            "ad": "Vezir",
+            "deger": "İranlı kâtipler",
+            "not": "Vergi ve yazışmayı yürütür"
+          },
+          {
+            "ad": "Gulamlar",
+            "deger": "Türk köle askerler",
+            "not": "Ordunun çekirdeğidir, en üst göreve çıkabilirler"
+          },
+          {
+            "ad": "Halife",
+            "deger": "Bağdat’ta",
+            "not": "Unvan ve meşruluk verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hindistan seferleri",
+            "deger": "Din mi, ganimet mi?",
+            "not": "Saray tarihçileri inanç savaşını öne çıkardı. Birçok tarihçi asıl amacın hazine olduğunu düşünür. Ordusunda Hindu birlikler de vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Somnath, 1026",
+            "deger": "Bugün de siyasetin konusu",
+            "not": "Yıkımın boyutu ve sonraki yüzyıllarda nasıl hatırlandığı tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Gelirin üç kaynağı vardı: Horasan’ın vergileri, Çin ile Akdeniz arasındaki ticaret yolları ve Hindistan’dan gelen ganimet. Somnath’tan 20 milyon dinar değerinde mal alındığı anlatılır.",
+          "Büyük ordu pahalıydı. Horasan köylüsü ağır vergilerden bunalmıştı. Selçuklular gelince birçok şehrin direnmemesinde bunun da payı olduğu düşünülür."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ganimet",
+            "deger": "Altın, fil ve tutsak",
+            "not": "Çok sayıda insan köle olarak satıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Filler",
+            "deger": "Hindistan’dan getirilirdi",
+            "not": "Savaşta ve törende güç gösterisiydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ticaret yolları",
+            "deger": "Gazne, Belh ve Herat’tan geçerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede Farsça, Türkçe, Arapça ve Hint dilleri konuşuluyordu. Şehir halkının çoğu Müslümandı. Dağlarda ve doğuda Budistler ile Hindular yaşıyordu.",
+          "Mahmud Sünniliği destekledi, İsmailîlere ve bazı düşünürlere baskı yaptı. Aynı saray şairlere bol para dağıttı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Firdevsî",
+            "deger": "Şehname’yi Mahmud’a sundu",
+            "not": "Karşılığını alamadığı öyküsü çok ünlüdür, ama doğruluğu kesin değildir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bîrûnî",
+            "deger": "Hindistan üzerine büyük bir kitap yazdı",
+            "not": "Sanskritçe öğrendi ve Hindu inancını tarafsız anlatmaya çalıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köleler",
+            "deger": "Hem işçi hem asker",
+            "not": "Bir köle asker vali bile olabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Gazne’de saray bahçelerinde polo oynanır, bayramlarda filler geçit yapardı. Nevruz ve Mihrican gibi eski İran bayramları da kutlanırdı.",
+          "Dağ köylerinde ise insanlar kerpiç evlerde oturur, koyun besler, arpa ve buğday ekerdi. Kış ayları karın altında geçerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Gazne yüksek bir yaylada, Hindistan’a inen geçitlerin yakınındaydı. Bu yer seferler için çok elverişliydi. Devlet Mahmud’un ölümünde Hazar’ın güneyinden Kuzey Hindistan’a uzanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Gazne ve Kabil",
+            "deger": "Merkez ve ordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Horasan",
+            "deger": "Nişabur, Herat ve Belh gibi zengin şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pencap",
+            "deger": "Sonradan ülkenin yeni kalbi oldu",
+            "not": "Merkezi Lahor’du",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Harezm",
+            "deger": "1017’de alındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ghaznavids",
+      "not": "Mahmud, seferler, ordu, kültür, ekonomi ve 1040",
+      "adres": "https://en.wikipedia.org/wiki/Ghaznavids",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Şehname’nin tarihi, vergiler, bayramlar, Bîrûnî’nin kitabı, 1017 ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

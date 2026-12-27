@@ -1,0 +1,266 @@
+{
+  "yil": 1000,
+  "ad": "Büveyhîler",
+  "altBaslik": "Halifeyi yerinde bırakıp ülkeyi kendileri yöneten Deylemli Şiî aile",
+  "konum": [50.5, 32],
+  "baskent": {
+    "ad": "Şiraz",
+    "konum": [52.53, 29.6]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Büveyhîler Hazar’ın güneyindeki dağlardan gelen Deylemli askerlerdi. 945’te Bağdat’a girdiler. Abbâsî halifesini tahtından indirmediler, ama bütün gücü kendi ellerine aldılar.",
+          "Tuhaf bir düzendi. Şiî bir aile, Sünni halifenin adına ülkeyi yönetiyordu. Ülke de tek parça değildi, kardeşler ve kuzenler Fars, Irak ve Rey’i paylaşıyordu.",
+          "1000 yılında Fars ve Irak Bahâüddevle’nin elindeydi. En parlak günler geride kalmıştı, ama şehirler hâlâ bilginlerle doluydu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Fars hükümdarı, 998–1012",
+            "deger": "Bahâüddevle",
+            "not": "Irak’ı 989’dan beri yönetiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Rey hükümdarı, 997–1029",
+            "deger": "Mecdüddevle",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bağdat’a giriş",
+            "deger": "945",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Abbâsî halifesi, 991–1031",
+            "deger": "Kadir-Billâh",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "934",
+            "metin": "Aile Fars’ta gücü aldı"
+          },
+          {
+            "tarih": "945",
+            "metin": "Bağdat’a girdiler"
+          },
+          {
+            "tarih": "978–983",
+            "metin": "Adudüddevle ülkeyi birleştirdi"
+          },
+          {
+            "tarih": "998",
+            "metin": "Bahâüddevle Fars’ı da aldı"
+          },
+          {
+            "tarih": "1029",
+            "metin": "Gazneli Mahmud Rey’i aldı"
+          },
+          {
+            "tarih": "1055",
+            "metin": "Selçuklu Tuğrul Bey Bağdat’a girdi"
+          },
+          {
+            "tarih": "1062",
+            "metin": "Hanedan sona erdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Büveyhî hükümdarları eski İran unvanı “şahanşah”ı yeniden kullandı. Paralarda hem kendi adları hem halifenin adı yazılırdı.",
+          "Ordunun iki kolu vardı: Deylemli yayalar ve Türk atlılar. İkisi sık sık kavga eder, aile içi savaşları büyütürdü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Emirler",
+            "deger": "Üç merkezde aynı aile",
+            "not": "Şiraz, Rey ve Bağdat"
+          },
+          {
+            "ad": "Halife",
+            "deger": "Kadir-Billâh",
+            "not": "Siyasî gücü yok, dinî saygınlığı var"
+          },
+          {
+            "ad": "Vezirler",
+            "deger": "Bilgin ve yazar kişiler",
+            "not": "Sahib bin Abbad en ünlüsüydü"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Deylemliler ve Türkler",
+            "not": "Maaşı gecikince ayaklanır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Halife neden kaldırılmadı?",
+            "deger": "Uzlaşma mı, hesap mı?",
+            "not": "Çoğu tarihçi, Sünni çoğunluğu karşılarına almamak için olduğunu düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bu çağın değeri",
+            "deger": "Çöküş mü, altın çağ mı?",
+            "not": "Siyasî birlik dağılmıştı. Buna karşın felsefe, tıp ve edebiyat çok parlaktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Askerlere para yerine toprağın vergi gelirini toplama hakkı verildi. Buna ikta denir. Hazineyi rahatlattı, ama bazı askerler köylüyü ezdi ve kanalları bakımsız bıraktı.",
+          "Adudüddevle barajlar, köprüler ve büyük bir hastane yaptırmıştı. Şiraz yakınındaki Bend-i Emir barajı bugün de duruyor."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "İkta",
+            "deger": "Maaş yerine vergi hakkı",
+            "not": "Sonra Selçuklular da kullandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Deniz ticareti",
+            "deger": "Basra Körfezi’nden Hindistan ve Çin’e",
+            "not": "Siraf limanı 977 dolayındaki depremden sonra geriledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dokuma",
+            "deger": "Fars’ın kumaşları ünlüydü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bağdat’ta Sünni ve Şiî mahalleleri arasında sık sık kavga çıkardı. Aşure ve Gadir-i Hum günleri bu dönemde ilk kez büyük halk törenlerine dönüştü.",
+          "Fars’ta çok sayıda Zerdüşt, Irak’ta Hristiyan ve Yahudi topluluklar vardı. Bazıları vezir ve hekim olarak saraya kadar yükseldi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Yazıda Arapça, şiirde Farsça da",
+            "not": "Halk çoğu yerde Farsça konuşurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "İbn Sînâ genç bir hekimdi",
+            "not": "Birkaç yıl sonra Büveyhî şehirlerinde çalıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hastane",
+            "deger": "Adudî Hastanesi, Bağdat",
+            "not": "Hekimler hem tedavi eder hem ders verirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Bağdat’ta kitapçılar çarşısı bilgi alışverişinin merkeziydi. Zenginler hamamda ve bahçede buluşur, şairleri dinlerdi.",
+          "Köylüler ekmek, hurma ve mercimekle yaşardı. Nevruz’da ateş yakılır, insanlar birbirine su serperdi. Bunu Müslümanlar da Zerdüştler de yapardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Dicle ve Fırat ovasından İran yaylasına uzanıyordu. Arada geçilmesi zor Zagros Dağları vardı. Bu yüzden her bölgenin kendi merkezi oldu.",
+          "Haritadaki sınırlar yaklaşıktır. İndus boyundaki topraklar gerçekte uzun süreli bir Büveyhî yönetimi görmedi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Fars",
+            "deger": "Şiraz, ailenin en güçlü merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Irak",
+            "deger": "Bağdat, halife ve ordular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cibal",
+            "deger": "Rey, Hemedan ve İsfahan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Buyid dynasty",
+      "not": "Hükümdarlar, bölünme, ikta, toplum ve son",
+      "adres": "https://en.wikipedia.org/wiki/Buyid_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Halifenin adı, tören günleri, hastane, İbn Sînâ, Siraf ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

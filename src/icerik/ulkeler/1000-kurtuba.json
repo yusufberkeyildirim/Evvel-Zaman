@@ -1,0 +1,286 @@
+{
+  "yil": 1000,
+  "ad": "Kurtuba Halifeliği",
+  "altBaslik": "Avrupa’nın en büyük şehrini barındıran, gücü halifenin değil vezirin kullandığı Endülüs devleti",
+  "konum": [-4.5, 38.5],
+  "baskent": {
+    "ad": "Kurtuba",
+    "konum": [-4.78, 37.89]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Endülüs, İber Yarımadası’nın Müslümanların yönettiği bölümüydü. Başkenti Kurtuba, sokak lambaları, hamamları ve kitaplıklarıyla Avrupa’nın en büyük şehirlerinden biriydi.",
+          "1000 yılında tahtta Halife II. Hişam vardı, ama yönetimi veziri Mansur yürütüyordu. Hişam on yaşlarındayken halife olmuş, saraya kapatılmıştı.",
+          "Mansur kuzeydeki Hristiyan krallıklarına art arda seferler yaptı. O ölünce düzen çok hızlı çöktü ve halifelik otuz yıl içinde dağıldı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Halife, 976’dan sonra",
+            "deger": "II. Hişam",
+            "not": "Gerçek güç vezirdeydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vezir, 1002’ye kadar",
+            "deger": "Mansur (Almanzor)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kurtuba’nın nüfusu",
+            "deger": "Tahminler çok değişir",
+            "not": "Yarım milyondan fazla diyenler de, 100 bin dolayını savunanlar da var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Halifeliğin sonu",
+            "deger": "1031",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "929",
+            "metin": "III. Abdurrahman halifeliğini ilan etti"
+          },
+          {
+            "tarih": "976",
+            "metin": "II. Hakem öldü, küçük Hişam tahta çıktı"
+          },
+          {
+            "tarih": "985",
+            "metin": "Barselona alındı"
+          },
+          {
+            "tarih": "987–990",
+            "metin": "Kurtuba Camisi büyütüldü"
+          },
+          {
+            "tarih": "997",
+            "metin": "Santiago de Compostela seferi"
+          },
+          {
+            "tarih": "1002",
+            "metin": "Mansur öldü"
+          },
+          {
+            "tarih": "1009",
+            "metin": "İç savaş başladı"
+          },
+          {
+            "tarih": "1013",
+            "metin": "Berberî birlikler Kurtuba’yı yağmaladı"
+          },
+          {
+            "tarih": "1031",
+            "metin": "Halifelik kaldırıldı, ülke küçük devletlere bölündü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mansur eski Arap ailelerinin ordusuna güvenmedi. Kuzey Afrika’dan Berberî askerler ve Hristiyan paralı askerler getirdi. Bu ordu ona bağlıydı, devlete değil.",
+          "Dindar çevreleri kazanmak için II. Hakem’in ünlü kitaplığındaki bazı felsefe ve astroloji kitaplarını ayıklattı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Vezir",
+            "deger": "Mansur",
+            "not": "Orduyu, hazineyi ve sarayı yönetir"
+          },
+          {
+            "ad": "Halife",
+            "deger": "II. Hişam",
+            "not": "Adı hutbede okunur, kendisi görünmez"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Berberîler ve saray köleleri",
+            "not": "1009’dan sonra birbirleriyle savaştılar"
+          },
+          {
+            "ad": "Kadılar",
+            "deger": "Din bilginleri",
+            "not": "Hukuku ve halkın güvenini ellerinde tutar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Birlikte yaşama",
+            "deger": "Hoşgörü mü, eşitsizlik mi?",
+            "not": "Yahudiler ve Hristiyanlar inançlarını sürdürdü ve yüksek görevlere geldi. Ama ayrı vergi öder, hukukta eşit sayılmazlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Mansur",
+            "deger": "Büyük komutan mı, çöküşün nedeni mi?",
+            "not": "Hiç olmadığı kadar zafer kazandı. Halifenin otoritesini boşaltması ise sonraki iç savaşı hazırladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sulama kanalları ve su çarkları kurak toprağı bahçeye çevirdi. Pirinç, şeker kamışı, narenciye, pamuk ve patlıcan yarımadada bu dönemde yaygınlaştı.",
+          "Kurtuba’nın derisi, ipeği, fildişi kutuları ve seramikleri Akdeniz’e satılırdı. Sahra’nın güneyinden altın, Avrupa’dan köleler gelirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Sulama",
+            "deger": "Devletin ve köylülerin kanalları",
+            "not": "Bazı kuralları Valensiya’da bugün de uygulanıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vergi",
+            "deger": "Gayrimüslimler cizye öderdi",
+            "not": "Müslümanlar da toprak ve ürün vergisi verirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dış ticaret",
+            "deger": "İpek, zeytinyağı, seramik ve altın",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halk karışıktı. Araplar, Berberîler, din değiştirmiş yerliler, Hristiyanlar ve Yahudiler çoğu zaman ayrı mahallelerde yaşardı. Arapça yazılır, evlerde Latinceden gelen bir dil de konuşulurdu.",
+          "Hekim Zehravî, ameliyat aletlerini çizimleriyle anlatan bir kitap yazdı. Kitap yüzyıllarca Avrupa’da okutuldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kitap",
+            "deger": "Yılda on binlerce el yazması kopyalanırdı",
+            "not": "Kaynaklar 70–80 bin sayısını verir, abartılı olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Bazıları hattat ve şairdi",
+            "not": "Saraydaki eğitimli kadınların birçoğu köleydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yahudiler",
+            "deger": "Bilim ve ticarette parlak bir dönem",
+            "not": "1011’deki iç savaşta Kurtuba’da saldırıya uğradılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler sokağa kapalı, avluya açıktı. Avluda bir ağaç, bir kuyu ve gölge olurdu. İnsanlar haftada birkaç kez hamama giderdi.",
+          "Sofrada ekmek, nohut, sebze, zeytinyağı ve balık vardı. İyi evlerde yemekler sırayla gelir, bardaklar camdan olurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halifelik yarımadanın güneyini ve ortasını tutuyordu. Kuzeyde León, Kastilya, Navarra ve Barselona vardı. Arada kalelerle dolu, nüfusu seyrek bir sınır kuşağı uzanırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kurtuba ve Sevilla",
+            "deger": "Guadalquivir vadisi, ülkenin kalbi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu kıyısı",
+            "deger": "Valensiya ve Murcia’nın bahçeleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toledo ve Zaragoza",
+            "deger": "Sınır illeri, sık sık başına buyruk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Fas",
+            "deger": "Berberî beylerle ittifaklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Almanzor",
+      "not": "Mansur, Hişam, ordu, cami ve seferler",
+      "adres": "https://en.wikipedia.org/wiki/Almanzor",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Al-Andalus",
+      "not": "Kurtuba, ekonomi, topluluklar ve çöküş",
+      "adres": "https://en.wikipedia.org/wiki/Al-Andalus",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Daha düşük nüfus tahmini, ürünler, Zehravî, Valensiya’daki sulama ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
