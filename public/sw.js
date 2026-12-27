@@ -56,8 +56,9 @@ async function sayfayiGetir(istek) {
 async function dosyayiGetir(olay) {
   const depo = await caches.open(DEPO);
   const kopya = await depo.match(olay.request);
-  // assets içindekilerin adı her sürümde değişir, kopyası varsa yeniden istemek gerekmez
-  if (kopya && olay.request.url.includes('/assets/')) return kopya;
+  // assets içindekilerin adı her sürümde değişir, dağ kabartması ise hiç değişmez: kopyası varsa yeniden istemek gerekmez.
+  // Kabartma yeniden üretilirse klasörünün adı da değişmeli.
+  if (kopya && /\/(assets|kabartma)\//.test(olay.request.url)) return kopya;
   const yeni = fetch(olay.request).then(async (yanit) => {
     if (yanit.ok) await depo.put(olay.request, yanit.clone());
     return yanit;
