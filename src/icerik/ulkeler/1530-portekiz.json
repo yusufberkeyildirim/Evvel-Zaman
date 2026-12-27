@@ -1,0 +1,284 @@
+{
+  "yil": 1530,
+  "ad": "Portekiz",
+  "altBaslik": "Küçük bir ülkeden Brezilya’ya, Afrika kıyılarına ve Hint Okyanusu’na uzanan deniz imparatorluğu",
+  "konum": [-8, 39.6],
+  "baskent": {
+    "ad": "Lizbon",
+    "konum": [-9.14, 38.72]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Portekiz’in nüfusu azdı, ama gemileri dünyanın yarısını dolaşıyordu. Vasco da Gama 1498’de Afrika’yı dolanıp Hindistan’a varmıştı. Otuz yıl sonra Lizbon, Avrupa’ya biber satan en büyük limanlardan biriydi.",
+          "Kral III. João bu geniş ağı ayakta tutmaya çalışıyordu. İmparatorluk büyük topraklardan çok, kalelerden ve limanlardan oluşuyordu. Merkezi Hindistan’daki Goa’ydı.",
+          "Zenginliğin karanlık bir yüzü de vardı. Portekizliler ticareti top gücüyle tekellerine almaya çalıştı ve Afrika’dan köle taşımayı büyük bir iş hâline getirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1521–1557",
+            "deger": "III. João",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Zaragoza Antlaşması",
+            "deger": "1529",
+            "not": "Baharat Adaları için İspanya’ya 350 bin düka ödendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğudaki merkez",
+            "deger": "Goa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Lizbon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1498",
+            "metin": "Vasco da Gama Hindistan’a ulaştı"
+          },
+          {
+            "tarih": "1500",
+            "metin": "Cabral Brezilya kıyısına çıktı"
+          },
+          {
+            "tarih": "1510",
+            "metin": "Goa alındı"
+          },
+          {
+            "tarih": "1511",
+            "metin": "Malakka alındı"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Zaragoza Antlaşması"
+          },
+          {
+            "tarih": "Ocak 1531",
+            "metin": "Büyük deprem Lizbon’u yıktı"
+          },
+          {
+            "tarih": "1534",
+            "metin": "Brezilya on iki bölgeye ayrılmaya başladı"
+          },
+          {
+            "tarih": "1536",
+            "metin": "Engizisyon kuruldu"
+          },
+          {
+            "tarih": "1539",
+            "metin": "Brezilya’ya Gine’den köleler getirildi"
+          },
+          {
+            "tarih": "1549",
+            "metin": "Salvador kenti kuruldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral deniz ticaretinin en kârlı bölümünü kendi tekelinde tutuyordu. Uzak kaleleri valiler yönetirdi. Bir emrin Goa’ya ulaşması aylar aldığı için valiler çoğu zaman bildiğini yapardı.",
+          "Brezilya önce boyar ağaç kesilen bir kıyıydı. Fransızlar da gelmeye başlayınca kral burayı soylulara dağıtarak yerleşime açtı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "III. João",
+            "not": "Baharat ticaretinin de sahibi"
+          },
+          {
+            "ad": "Vali",
+            "deger": "Goa’da oturur",
+            "not": "Doğudaki kaleleri ve donanmayı yönetir"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Komutan ve toprak sahibi",
+            "not": "Uzak görevlerle zengin olmayı umarlar"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Kralın yakın ortağı",
+            "not": "Misyonerleri ve sonra Engizisyon’u yürütür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Keşif mi, fetih mi?",
+            "deger": "Bakış açısına göre değişir",
+            "not": "Portekiz bu çağla uzun süre övündü. Asya, Afrika ve Brezilya’da ise saldırı, yağma ve kölelikle de hatırlanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Engizisyon",
+            "deger": "Binlerce kişi yargılandı",
+            "not": "1543–1684 arasında en az 1.379 kişi yakıldı. Hedefin çoğu Yahudi kökenli ailelerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Biber, karanfil, tarçın ve Hint kumaşı gemilerle gelir, çoğu Antwerpen üzerinden Avrupa’ya satılırdı. Afrika’dan altın, fildişi ve köle alınırdı.",
+          "Kazanç göründüğü kadar kalıcı değildi. Kaleler, donanma ve saray çok para yutuyor, dış borç büyüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Geçiş belgesi (cartaz)",
+            "deger": "Hint Okyanusu’ndaki tüccarlardan istendi",
+            "not": "Belgesi olmayan gemiye el konabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Baharat Adaları",
+            "deger": "Karanfil ve küçük hindistan cevizi",
+            "not": "İspanya ile çekişme 1529’da para ödenerek bitti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şeker",
+            "deger": "Madeira ve São Tomé’de köle emeğiyle",
+            "not": "Sonra Brezilya’ya taşındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylülerin çoğu tahıl, zeytin ve bağla uğraşırdı. Gençler gemilere yazılır, birçoğu geri dönmezdi. Hindistan yolunda hastalık ve fırtına her seferde can alırdı.",
+          "Lizbon’da Afrikalılar göze çarpacak kadar çoktu. Büyük bölümü ev işlerinde ve limanda çalıştırılan kölelerdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yeni Hristiyanlar",
+            "deger": "1497’de zorla vaftiz edilen Yahudiler ve torunları",
+            "not": "Şüphe ve baskı altında yaşadılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Harita ve denizcilik",
+            "not": "Lizbon’un haritacıları Avrupa’nın en iyilerindendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Edebiyat",
+            "deger": "Gil Vicente’nin oyunları",
+            "not": "Saray ve halkla birlikte alay ederdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Liman mahallesinde tarçın kokusu balık kokusuna karışırdı. Kadınlar kocalarından bazen yıllarca haber alamazdı.",
+          "Sofrada ekmek, zeytinyağı, sardalya ve şarap vardı. Tuzlu morina yavaş yavaş ülkenin yemeği oluyordu. Manueline denen yapılarda taşa halatlar ve deniz kabukları oyulurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Portekiz’in Avrupa’daki sınırları bugünkünden pek farklı değildi. Dünyadaki varlığı ise kıyıya dizilmiş noktalardan oluşuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Lizbon ve Tejo ağzı",
+            "deger": "Saray, tersane ve depolar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Atlas Okyanusu adaları",
+            "deger": "Madeira, Azorlar ve São Tomé",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Afrika kıyıları",
+            "deger": "Elmina gibi kaleler ve ticaret yerleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu",
+            "deger": "Goa, Hürmüz ve Malakka",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), John III of Portugal",
+      "not": "Tarihler, Zaragoza, Brezilya, Engizisyon, ticaret ve borç",
+      "adres": "https://en.wikipedia.org/wiki/John_III_of_Portugal",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Vasco da Gama, Malakka, deprem, geçiş belgesi, 1497 vaftizi, toplum ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

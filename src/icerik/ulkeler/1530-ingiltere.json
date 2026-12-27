@@ -1,0 +1,280 @@
+{
+  "yil": 1530,
+  "ad": "İngiltere ve İrlanda",
+  "altBaslik": "Kralının boşanma isteği yüzünden Roma’dan kopmak üzere olan ada krallığı",
+  "konum": [-1.5, 52.5],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.12, 51.5]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral VIII. Henry erkek bir varis istiyordu. İlk eşi Aragonlu Catherine’den yalnızca kızı Mary hayatta kalmıştı. Papadan evliliği geçersiz saymasını istedi, papa ise kararı hep erteledi.",
+          "Bu iş 1529’da baş danışmanı Kardinal Wolsey’yi yerinden etti. 1530’da Wolsey, ihanetten yargılanmaya giderken öldü.",
+          "Birkaç yıl içinde Henry kendi kilisesinin başına geçti, manastırları kapattı ve İngiltere’nin yolunu değiştirdi. 1530’da ise halkın çoğu hâlâ Katolikti ve bunu beklemiyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1509–1547",
+            "deger": "VIII. Henry",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kraliçe, 1533’e kadar",
+            "deger": "Aragonlu Catherine",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Roma’dan kopuş",
+            "deger": "1534",
+            "not": "Kral, İngiltere Kilisesi’nin başı ilan edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1527",
+            "metin": "Henry evliliğinin geçersiz sayılmasını istedi"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Wolsey görevden alındı"
+          },
+          {
+            "tarih": "1530",
+            "metin": "Wolsey öldü"
+          },
+          {
+            "tarih": "1533",
+            "metin": "Henry, Anne Boleyn ile evlendi, Elizabeth doğdu"
+          },
+          {
+            "tarih": "1534",
+            "metin": "Üstünlük Yasası"
+          },
+          {
+            "tarih": "1535",
+            "metin": "Thomas More idam edildi"
+          },
+          {
+            "tarih": "1536",
+            "metin": "Anne Boleyn idam edildi, kuzeyde büyük ayaklanma çıktı"
+          },
+          {
+            "tarih": "1536–1540",
+            "metin": "Manastırlar kapatıldı"
+          },
+          {
+            "tarih": "1541",
+            "metin": "Henry, İrlanda kralı unvanını aldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral çok güçlüydü, ama yeni vergi için Parlamento’ya ihtiyacı vardı. Henry’nin danışmanı Thomas Cromwell büyük değişiklikleri hep Parlamento’dan geçirdi. Bu, farkında olmadan Parlamento’yu da güçlendirdi.",
+          "İrlanda’da İngiliz yönetimi yalnızca Dublin çevresinde gerçekten geçerliydi. Adanın çoğunu Galli beyler ve eski Norman aileleri yönetiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "VIII. Henry",
+            "not": "Danışmanlarını yükseltir ve düşürür"
+          },
+          {
+            "ad": "Danışman",
+            "deger": "Önce Wolsey, sonra Cromwell",
+            "not": "Yönetimin gerçek yükünü taşırlar"
+          },
+          {
+            "ad": "Parlamento",
+            "deger": "Lordlar ve Avam",
+            "not": "Vergi ve yasa onun onayını ister"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "1530’da Roma’ya bağlı",
+            "not": "Ülke toprağının büyük bir bölümüne sahip"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kopuşun nedeni",
+            "deger": "Aşk mı, varis mi, para mı?",
+            "not": "Tarihçiler bu nedenleri farklı ağırlıklarla birlikte anlatır. Henry inançta uzun süre Katolikliğe yakın kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Manastırların kapatılması",
+            "deger": "Reform mu, yağma mı?",
+            "not": "Hükümet yolsuzluk gerekçesini öne sürdü. Topraklar taca ve soylulara geçti, yoksullar sığındığı yerleri yitirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin serveti koyundaydı. İngiliz yünü ve kumaşı Londra’dan Antwerpen’e satılırdı. Bazı toprak sahipleri ortak otlakları çitle çevirip köylüyü yerinden etti.",
+          "Henry babasından dolu bir hazine almıştı, ama savaşlar ve saraylar onu boşalttı. Manastır toprakları sonra taca yılda yaklaşık 120 bin sterlin kazandırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kumaş ihracatı",
+            "deger": "Başlıca dış gelir",
+            "not": "Tüccarlar Londra’da toplandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çitleme",
+            "deger": "Tartışmalı bir değişimdi",
+            "not": "Thomas More “koyunlar insanları yiyor” diye yazmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Manastır gelirleri",
+            "deger": "Yaklaşık 800 ev kapatıldı",
+            "not": "1540’a kadar tamamlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu köyde, kilise ve lordun toprağı çevresinde yaşardı. Kilise günleri hem ibadet hem eğlenceydi. Terleme hastalığı ve veba şehirlerde ara ara çok can alırdı.",
+          "William Tyndale’in İngilizce Yeni Ahit’i yasaktı, ama kaçak olarak elden ele dolaşıyordu. İngilizce Kutsal Kitap ancak 1539’da kiliselere girdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Resmen Katolik",
+            "not": "Yeni düşünceler Londra ve üniversitelerde yayılıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Hukukta babaya ve kocaya bağlıydılar",
+            "not": "Dullar iş yürütebilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Serseriler",
+            "deger": "Ağır cezalar vardı",
+            "not": "İşsiz gezenler kırbaçlanabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylü esmer ekmek, bezelye çorbası, peynir ve bira ile beslenirdi. Su güvenli sayılmadığından çocuklar bile hafif bira içerdi.",
+          "Sarayda ise mızrak oyunları, danslar ve maskeli eğlenceler vardı. Kral gençliğinde iyi bir sporcu ve müzisyendi. Hampton Court’ta kapalı tenis alanı yaptırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İskoçya ayrı bir krallıktı ve Fransa’ya yakındı. Galler 1530’larda İngiliz hukukuna bağlandı. Kıta Avrupası’nda ise yalnızca Calais kalmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Londra ve güneydoğu",
+            "deger": "Saray, ticaret ve kumaş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey",
+            "deger": "Katolikliğe bağlı, 1536’da ayaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Galler",
+            "deger": "1535–36’da İngiltere’ye katıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İrlanda",
+            "deger": "İngiliz gücü Dublin çevresiyle sınırlıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Henry VIII",
+      "not": "Evlilik davası, Wolsey, 1534, manastırlar, ayaklanma ve gelirler",
+      "adres": "https://en.wikipedia.org/wiki/Henry_VIII",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "İrlanda’nın yönetimi, çitleme, Tyndale, hastalıklar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

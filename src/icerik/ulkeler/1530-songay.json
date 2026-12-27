@@ -1,0 +1,271 @@
+{
+  "yil": 1530,
+  "ad": "Songay",
+  "altBaslik": "Nijer Irmağı boyunca altın, tuz ve kitap ticaretini elinde tutan Batı Afrika imparatorluğu",
+  "konum": [-1.5, 16.2],
+  "baskent": {
+    "ad": "Gao",
+    "konum": [-0.04, 16.27]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Songay, Afrika’nın en büyük devletlerinden biriydi. Gücü Nijer Irmağı’ndan ve Sahra kervanlarından geliyordu. Gao’da saray, Timbuktu’da bilginler, Cenne’de pazar vardı.",
+          "Büyük hükümdar Askiya Muhammed 1528’de oğulları tarafından tahttan indirildi. Artık yaşlıydı ve gözleri görmüyordu. Yerine geçen Musa kardeşleriyle savaştı ve 1531’de devrildi.",
+          "İmparatorluk bu kavgalara rağmen ayakta kaldı ve yüzyılın ortasında yeniden güçlendi. Sonunu ise 1591’de Fas’tan gelen tüfekli ordu getirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar, 1528–1531",
+            "deger": "Askiya Musa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Önceki hükümdar, 1493–1528",
+            "deger": "Askiya Muhammed",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Gao",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonu",
+            "deger": "1591",
+            "not": "Fas ordusu Tondibi’de kazandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1464",
+            "metin": "Sonni Ali tahta çıktı, Songay büyüdü"
+          },
+          {
+            "tarih": "1493",
+            "metin": "Askiya Muhammed yönetimi aldı"
+          },
+          {
+            "tarih": "1496–1497",
+            "metin": "Hacca gitti"
+          },
+          {
+            "tarih": "1528",
+            "metin": "Oğulları onu tahttan indirdi"
+          },
+          {
+            "tarih": "1531",
+            "metin": "Musa devrildi, Benkan başa geçti"
+          },
+          {
+            "tarih": "1549–1582",
+            "metin": "Askiya Davud ile yeni parlak dönem"
+          },
+          {
+            "tarih": "1591",
+            "metin": "Tondibi yenilgisi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Askiya Muhammed vergi, adalet ve ordu için görevliler atadı, ölçü ve tartıları birleştirdi. Ülkeyi büyük askerî bölgelere ayırdı. Bağlı kalan yerel beyler ise yerinde bırakıldı.",
+          "Tahtın kime geçeceği belirsizdi. Hükümdarın çok sayıda oğlu olduğu için neredeyse her değişim bir kavgayla yapıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Askiya",
+            "deger": "Hükümdar",
+            "not": "Gao’da oturur, orduya komuta eder"
+          },
+          {
+            "ad": "Kurmina-fari",
+            "deger": "Batı illerinin yöneticisi",
+            "not": "Çoğu zaman hükümdarın kardeşi ya da oğlu"
+          },
+          {
+            "ad": "Bilginler",
+            "deger": "Timbuktu’nun kadıları",
+            "not": "Şehirde büyük saygınlıkları var"
+          },
+          {
+            "ad": "Yerel beyler",
+            "deger": "Vergi verdikçe yerinde kalır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Sonni Ali",
+            "deger": "Kurucu mu, zalim mi?",
+            "not": "Timbuktulu Müslüman yazarlar onu zalim olarak anlatır. Halk anlatılarında güçlü ve büyülü bir kahramandır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Timbuktu “üniversitesi”",
+            "deger": "Tek bir okul değildi",
+            "not": "Dersler camilerde ve hocaların evlerinde verilirdi. Öğrenci sayısı üzerine verilen büyük rakamlar kesin değildir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyden tuz, güneyden altın gelirdi. İkisi Nijer kıyısında buluşurdu. Taghaza’daki tuz madenlerini Songay denetliyordu. Köleler de bu ticaretin büyük bir parçasıydı.",
+          "Irmak boyunda darı, pirinç ve sebze ekilir, balık tutulurdu. Hükümdarın çiftliklerinde köleler çalışırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tuz",
+            "deger": "Çölde kesilen büyük levhalar",
+            "not": "Güneyde çok değerliydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Irmak taşımacılığı",
+            "deger": "Büyük tekneler Cenne ile Gao arasında",
+            "not": "Kervanın yükünü ırmak devralırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kitap ticareti",
+            "deger": "Kuzey Afrika’dan getirilirdi",
+            "not": "Gezgin Leo Africanus, kitabın başka mallardan çok kazandırdığını yazar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Meslekler soylara bağlıydı. Demirciler, balıkçılar, tekneciler ve ozanlar kendi içlerinden evlenirdi. En üstte soylular, en altta savaş tutsakları ve köleler vardı.",
+          "Hükümdar ve şehirliler Müslümandı. Köylerde ise ırmak ve toprak ruhlarına saygı sürüyordu. İki dünya çoğu zaman yan yana yaşadı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Timbuktu",
+            "deger": "Bilginler ve el yazmaları şehri",
+            "not": "Binlerce yazma aile kitaplıklarında bugüne ulaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Pazarda söz sahibiydiler",
+            "not": "Gezginler onların özgürlüğüne şaşırmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ozanlar",
+            "deger": "Tarihi ezbere anlatırdı",
+            "not": "Griot denir, bugün de sürer",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler ve camiler kerpiçtendi. Her yıl yağmurlardan sonra herkes toplanıp duvarları yeniden sıvardı. Akşam serinliğinde müzik ve sohbet başlardı.",
+          "Kervan geldiğinde şehir bayram yerine dönerdi. Deve sesleri, tuz levhaları, bakır kaplar ve yeni kitaplar bir anda pazarı doldururdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nijer Irmağı çölün kenarına kadar uzanan büyük bir kıvrım yapar. Songay’ın bütün büyük şehirleri bu kıvrımın kıyısındaydı. Haritadaki sınır yaklaşıktır, çünkü çölde egemenlik yollar ve kuyularla ölçülürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Gao",
+            "deger": "Başkent ve saray",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Timbuktu",
+            "deger": "Bilim ve çöl ticareti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cenne",
+            "deger": "İç Nijer deltası, pirinç ve pazar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Taghaza",
+            "deger": "Çölün ortasındaki tuz madenleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Songhai Empire",
+      "not": "Hükümdarlar, yönetim, ekonomi, toplum ve 1591",
+      "adres": "https://en.wikipedia.org/wiki/Songhai_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Askiya Muhammed’in görme kaybı, Sonni Ali anlatıları, Leo Africanus, yazmalar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

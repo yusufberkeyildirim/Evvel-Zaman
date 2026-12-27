@@ -1,0 +1,287 @@
+{
+  "yil": 1530,
+  "ad": "Kırım Hanlığı",
+  "altBaslik": "Cengiz soyundan hanların Osmanlı korumasında yönettiği, atlı akınlarıyla kuzey komşularını ürküten hanlık",
+  "konum": [34.8, 46.3],
+  "baskent": {
+    "ad": "Salaçık",
+    "konum": [33.92, 44.745]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kırım Hanlığı Altın Orda dağılırken doğdu. Kurucusu Hacı Giray 1441’de bağımsızlığını kazandı. Soyu üç yüz yıldan uzun süre tahtta kaldı.",
+          "1475’te Osmanlılar kıyıdaki Ceneviz limanlarını aldı ve hanlık padişahın korumasına girdi. Hanlar yine de kendi parasını bastırıyor, kendi elçilerini gönderiyordu.",
+          "1530’da tahtta Saadet Giray vardı. Uzun yıllar İstanbul’da yaşamıştı ve Osmanlı düzenini Kırım’a getirmeye çalışıyordu. Güçlü boy beyleri buna direniyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Han, 1524–1532",
+            "deger": "I. Saadet Giray",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuruluş",
+            "deger": "1441",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Osmanlı korumasına giriş",
+            "deger": "1475",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Merkez",
+            "deger": "Salaçık",
+            "not": "Hemen yanındaki Bahçesaray 1532’de kuruldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1441",
+            "metin": "Hacı Giray hanlığı kurdu"
+          },
+          {
+            "tarih": "1475",
+            "metin": "Osmanlılar Kefe’yi aldı"
+          },
+          {
+            "tarih": "1502",
+            "metin": "Kırım, Altın Orda’nın son kalıntısını yıktı"
+          },
+          {
+            "tarih": "1521",
+            "metin": "Mehmed Giray Moskova’ya dayandı"
+          },
+          {
+            "tarih": "1523",
+            "metin": "Mehmed Giray öldürüldü"
+          },
+          {
+            "tarih": "1524",
+            "metin": "Padişah hanları atamaya başladı"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Sahib Giray han oldu, Bahçesaray kuruldu"
+          },
+          {
+            "tarih": "1774",
+            "metin": "Osmanlı koruması sona erdi"
+          },
+          {
+            "tarih": "1783",
+            "metin": "Rusya Kırım’ı ilhak etti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Han, Cengiz Han’ın soyundan gelirdi ve bu ona bozkırda büyük saygınlık verirdi. Ama Şirin, Barın, Argın ve Kıpçak boylarının beyleri olmadan savaşa çıkamaz, tahtını koruyamazdı.",
+          "Padişah 1524’ten sonra hanı seçmeye başladı. Osmanlı seferlerine Kırım atlıları da katılırdı. Kefe ve güney kıyısını ise doğrudan Osmanlılar yönetiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Han",
+            "deger": "Giray ailesi",
+            "not": "Padişahın onayıyla tahta çıkar"
+          },
+          {
+            "ad": "Kalgay",
+            "deger": "Hanın veliahdı",
+            "not": "Genellikle kardeşi ya da oğludur"
+          },
+          {
+            "ad": "Beyler",
+            "deger": "Dört büyük boy",
+            "not": "Askerin çoğunu onlar getirir"
+          },
+          {
+            "ad": "Padişah",
+            "deger": "Koruyucu",
+            "not": "Güney limanları doğrudan onundur"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Osmanlı’ya bağlılık",
+            "deger": "Uydu mu, ortak mı?",
+            "not": "Hanlık bağlıydı, ama kendi dış siyasetini yürüttü. Tarihçiler bağın sıkılığını farklı değerlendirir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Köle akınlarının boyutu",
+            "deger": "Yaklaşık 2 milyon, 1500–1700",
+            "not": "Bir tarihçinin tahminidir. Başkaları daha düşük sayılar verir. Akınların Ukrayna, Polonya ve Rusya’da derin izler bıraktığı kesindir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bozkırda sürüler otlar, dağ yamaçlarında bağ ve bahçe yetişirdi. Limanlardan tahıl, tuz, deri ve bal satılırdı.",
+          "Savaş tutsaklarının satışı hanlığın en kazançlı işlerinden biriydi. Akınlarda yakalanan köylüler Kefe pazarına götürülür, oradan İstanbul’a gönderilirdi. Kimi serbest kalır, çoğu evini bir daha görmezdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Köle ticareti",
+            "deger": "Kefe pazarında",
+            "not": "Hanlık ve Osmanlı görevlileri vergi alırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Haraç",
+            "deger": "Moskova ve Polonya “hediye” gönderirdi",
+            "not": "Kürk ve para karşılığında akın olmaması umulurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Zanaat",
+            "deger": "Bıçak ve kilim",
+            "not": "Kırım bıçakları çok aranırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hanlıkta Kırım Tatarları, Nogaylar, Rumlar, Ermeniler, Karaylar, Yahudiler ve Cenevizlilerin torunları bir arada yaşardı. Kırım’ın kendi köylüsü özgürdü, toprağa bağlı değildi.",
+          "Kuzeydeki Nogaylar çadırda, güneydeki Tatarlar taş evli köylerde otururdu. İkisinin hayatı birbirinden çok farklıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Sünni İslam",
+            "not": "Hristiyan ve Yahudi topluluklar kendi ibadetlerini sürdürürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Kırım Tatarcası",
+            "not": "Yazışmada Osmanlı Türkçesi de kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Eğitim",
+            "deger": "Zincirli Medrese, 1500 dolayı",
+            "not": "Salaçık’ta, bugün de ayakta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Misafire kahveden önceki bu çağda ayran, boza ve et sunulurdu. Bahar gelince Hıdırellez’de ateşten atlanır, güreş tutulurdu.",
+          "Akına çıkan atlı yanına iki üç yedek at, biraz kavrulmuş darı ve kurutulmuş et alırdı. Geride kalan kadınlar sürüyü ve bağı yönetirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dar bir kıstak yarımadayı bozkıra bağlar. Kuzeyde uçsuz otlaklar, güneyde dağlar ve ılık bir kıyı vardır. Hanlığın toprağı kuzeyde Dinyeper’e ve Azak çevresine uzanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey bozkırı",
+            "deger": "Nogaylar ve sürüler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dağ etekleri",
+            "deger": "Salaçık, Karasubazar, bağ ve bahçe",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney kıyısı",
+            "deger": "Doğrudan Osmanlı yönetiminde",
+            "not": "Merkezi Kefe’ydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orkapı",
+            "deger": "Kıstağı kapatan kale ve hendek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Crimean Khanate",
+      "not": "Kuruluş, Osmanlı bağı, boylar, köle ticareti, ekonomi ve ilhak",
+      "adres": "https://en.wikipedia.org/wiki/Crimean_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Vasili III of Russia",
+      "not": "1521 seferi",
+      "adres": "https://en.wikipedia.org/wiki/Vasili_III_of_Russia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Saadet Giray, 1502, Zincirli Medrese, Nogaylar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "yil": 1530,
+  "ad": "Fransa",
+  "altBaslik": "Esirlikten dönen kralının sarayları, savaşları ve Osmanlı’yla dostluğuyla yeniden toparlanan krallık",
+  "konum": [2.3, 46.8],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa Avrupa’nın en kalabalık krallığıydı. Kral I. François 1525’te Pavia’da yenilip esir düşmüş, İspanya’da bir yıl tutulmuştu. Yerine rehin bıraktığı iki oğlu ancak 1530’da serbest kaldı.",
+          "Fransa’nın dört yanı Habsburg topraklarıyla çevriliydi. François bu kuşatmayı kırmak için Kanuni Sultan Süleyman ile dostluk kurdu. Bir Hristiyan kralın Müslüman bir padişahla anlaşması Avrupa’da büyük tepki çekti.",
+          "Aynı kral sanatın da koruyucusuydu. Leonardo da Vinci son yıllarını onun yanında geçirdi. Loire boyunda yeni saraylar yükseldi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1515–1547",
+            "deger": "I. François",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pavia yenilgisi",
+            "deger": "24 Şubat 1525",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cambrai Barışı",
+            "deger": "1529",
+            "not": "Kralın annesi ile imparatorun halası görüştü, “Hanımlar Barışı” denir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "not": "Saray sık sık Loire boyundaki şatolarda olurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1515",
+            "metin": "François kral oldu ve Marignano’da kazandı"
+          },
+          {
+            "tarih": "1525",
+            "metin": "Pavia’da esir düştü"
+          },
+          {
+            "tarih": "1529",
+            "metin": "Cambrai Barışı"
+          },
+          {
+            "tarih": "1530",
+            "metin": "Kralın iki oğlu serbest kaldı"
+          },
+          {
+            "tarih": "1532",
+            "metin": "Bretanya’nın krallıkla birliği kesinleşti"
+          },
+          {
+            "tarih": "17 Ekim 1534",
+            "metin": "Afişler Olayı Protestanlara baskıyı başlattı"
+          },
+          {
+            "tarih": "1534",
+            "metin": "Jacques Cartier Kanada kıyılarına ulaştı"
+          },
+          {
+            "tarih": "1539",
+            "metin": "Fransızca resmî yazı dili oldu"
+          },
+          {
+            "tarih": "1543",
+            "metin": "Fransız ve Osmanlı donanması Nice’e saldırdı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral yasayı yapar, vergiyi toplar ve piskoposları seçerdi. Yine de tek başına değildi. Paris’teki yüksek mahkeme yasalara itiraz edebilir, eyaletler ve şehirler eski haklarını savunurdu.",
+          "1539’daki Villers-Cotterêts buyruğu mahkeme ve yönetim yazılarında Latince yerine Fransızcayı zorunlu kıldı. Kiliselere doğumları ve ölümleri yazma görevi de verdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. François",
+            "not": "Kendi kararıyla savaş ve barış yapar"
+          },
+          {
+            "ad": "Kral ailesi",
+            "deger": "Annesi Louise de Savoie",
+            "not": "Kral esirken ülkeyi o yönetti"
+          },
+          {
+            "ad": "Mahkemeler",
+            "deger": "Paris Parlamentosu",
+            "not": "Yasaları kayda geçirir, itiraz edebilir"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Büyük aileler",
+            "not": "Eyaletleri ve orduyu yönetirler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Osmanlı ile dostluk",
+            "deger": "Akıllı denge mi, ihanet mi?",
+            "not": "Habsburglar onu Hristiyanlığa ihanetle suçladı. Fransa ise ayakta kalmak için bir ortak arıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Protestanlara baskı",
+            "deger": "Kral önce hoşgörülüydü",
+            "not": "1534’ten sonra idamlar başladı. 1545’te Mérindol’de Valdocu köylüler katledildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylüler nüfusun büyük çoğunluğuydu ve buğday, üzüm, keten yetiştirirdi. Nüfus arttıkça toprak bölünüyor, ekmek pahalanıyordu.",
+          "Lyon panayırlarında İtalyan bankacılar kralın savaşlarına borç verirdi. En ağır vergi olan taille’i ise soylular ödemezdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Taille",
+            "deger": "Köylünün ödediği doğrudan vergi",
+            "not": "Soylular ve din adamları bağışıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tuz vergisi (gabelle)",
+            "deger": "Bölgeden bölgeye çok değişirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Osmanlı limanları",
+            "deger": "Fransız tüccara kolaylık",
+            "not": "Kumaş gider, ipek ve baharat gelirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede tek bir dil konuşulmuyordu. Güneyde Oksitanca, Bretanya’da Bretonca duyulurdu. Matbaa sayesinde kitaplar ucuzladı, Luther’in düşünceleri de böyle yayıldı.",
+          "François 1530’da Yunanca ve İbranice okutan kraliyet hocalarını atadı. Bu kurum bugünkü Collège de France’ın başlangıcıdır. Rabelais 1532’de dev Pantagruel’i yazdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Rönesans",
+            "deger": "İtalyan ustalar saraya çağrıldı",
+            "not": "Chambord ve Fontainebleau bu yıllarda yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Kralın ablası Marguerite yazardı",
+            "not": "Baskı gören düşünürleri korudu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Paris’in dar sokaklarında satıcılar bağırarak mal satar, geceleri kapılar kilitlenirdi. Halk ekmek, çorba ve şarapla doyardı.",
+          "Köyde yılın en güzel günleri bağ bozumu ve panayırdı. Kötü hasat yıllarında ise aileler yollara düşer, şehir kapılarında ekmek beklerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Doğu sınırı bugünkünden içerideydi. Lorraine, Franche-Comté ve Savoya Fransa’nın dışındaydı. Bretanya bu haritada ayrı görünür, çünkü birliği ancak 1532’de kesinleşti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Paris ve kuzey",
+            "deger": "Tahıl ovaları ve yönetim",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Loire vadisi",
+            "deger": "Kralın şatoları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Lyon",
+            "deger": "Panayır, banka ve ipek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Oksitanca konuşulan bağ ve zeytin ülkesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Francis I of France",
+      "not": "Pavia, Cambrai, Osmanlı dostluğu, Afişler Olayı, 1539 ve Mérindol",
+      "adres": "https://en.wikipedia.org/wiki/Francis_I_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Çocukların dönüşü, Bretanya birliği, Cartier, vergiler, Rabelais ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
