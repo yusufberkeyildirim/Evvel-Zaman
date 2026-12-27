@@ -1,0 +1,275 @@
+{
+  "yil": 1000,
+  "ad": "Liao",
+  "altBaslik": "Bozkır atlılarıyla Çinli çiftçileri iki ayrı düzenle yöneten Kitan imparatorluğu",
+  "konum": [118, 44.5],
+  "baskent": {
+    "ad": "Shangjing",
+    "konum": [119.4, 43.97]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Liao Devleti’ni Moğolca’ya akraba bir dil konuşan Kitanlar kurdu. Ülkeleri Mançurya’dan Moğol bozkırına ve bugünkü Pekin çevresine uzanıyordu.",
+          "1000 yılında tahtta İmparator Shengzong oturuyordu. Ama yönetimin asıl sahibi annesi, Naip İmparatoriçe Chengtian’dı. Savaşta orduya kendisi komuta ederdi.",
+          "1004’te güneydeki Song Devleti’nin üzerine yürüdü. Ertesi yıl imzalanan Chanyuan Antlaşması iki ülkeye yüz yılı aşan bir barış getirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 982–1031",
+            "deger": "Shengzong",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Naip, 1009’a kadar",
+            "deger": "İmparatoriçe Chengtian (Xiao Yanyan)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus",
+            "deger": "Yaklaşık 750 bin Kitan, 2–3 milyon Çinli",
+            "not": "En yüksek dönem için",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başlıca başkent",
+            "deger": "Shangjing",
+            "not": "Devletin birden çok başkenti vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "907–916",
+            "metin": "Abaoji Kitanları birleştirip imparator oldu"
+          },
+          {
+            "tarih": "938",
+            "metin": "Pekin çevresindeki on altı bölge alındı"
+          },
+          {
+            "tarih": "982",
+            "metin": "Shengzong on bir yaşında tahta çıktı"
+          },
+          {
+            "tarih": "991",
+            "metin": "İlk genel nüfus sayımı"
+          },
+          {
+            "tarih": "1005",
+            "metin": "Song ile Chanyuan Antlaşması"
+          },
+          {
+            "tarih": "1009",
+            "metin": "İmparatoriçe Chengtian öldü"
+          },
+          {
+            "tarih": "1125",
+            "metin": "Cürçenler Liao’yu yıktı"
+          },
+          {
+            "tarih": "1132 dolayı",
+            "metin": "Kaçanlar Orta Asya’da Karahitay Devleti’ni kurdu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Liao iki yönetimi yan yana yürüttü. Kuzey yönetimi göçebelere bozkır töresiyle, güney yönetimi Çinli köylülere Tang yasalarıyla bakardı.",
+          "İmparator tek bir sarayda kalmazdı. Mevsimlere göre kamp değiştirir, devlet işlerini balık avında ve geyik avında bile yürütürdü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Naip",
+            "deger": "Chengtian",
+            "not": "Kendi on bin atlısı vardı"
+          },
+          {
+            "ad": "Kuzey yönetimi",
+            "deger": "Kitanlar ve öteki göçebeler"
+          },
+          {
+            "ad": "Güney yönetimi",
+            "deger": "Çinli çiftçiler ve şehirler"
+          },
+          {
+            "ad": "Xiao ailesi",
+            "deger": "İmparatoriçelerin geldiği boy",
+            "not": "Tahtın değişmez ortağıydı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Yıllık ödeme",
+            "deger": "Haraç mı, barış bedeli mi?",
+            "not": "Song her yıl gümüş ve ipek verdi. Çinli yazarlar bunu utanç saydı. Oysa bedeli bir savaşın masrafından çok daha azdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Çin hanedanı mı?",
+            "deger": "Resmî Çin tarihinde sayılır",
+            "not": "Bazı araştırmacılar onu Çin’in değil, bozkırın bir imparatorluğu olarak görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde at ve koyun sürüleri, güneyde tahıl tarlaları vardı. Song’dan gelen ipek ve gümüşün büyük bölümü sınır pazarlarında yeniden Song mallarına harcanırdı.",
+          "Kitanlar at, kürk, tuz ve koyun satar, çay, porselen ve kitap alırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "1005 ödemesi",
+            "deger": "Her yıl ipek ve gümüş",
+            "not": "200 bin top ipek ve 100 bin ons gümüş olarak bilinir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sınır pazarları",
+            "deger": "Barıştan sonra çoğaldı",
+            "not": "At satışı ise sıkı denetlenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Uzak ticaret",
+            "deger": "Orta Asya ve Kore ile",
+            "not": "Mezarlarda İran camı ve Baltık kehribarı bulundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kitan kadınları ata biner, ava çıkar ve mülk yönetirdi. Komşuları Çin’deki kadınlardan daha özgürdüler.",
+          "Kitanların kendi yazıları vardı, ama bu yazı bugün hâlâ tam çözülemedi. Budizm hızla yayılıyor, taş ve ahşap pagodalar yükseliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Saç",
+            "deger": "Erkekler tepeyi tıraş eder, yanlarda tutam bırakırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gömü",
+            "deger": "Altın ve gümüş maskeler",
+            "not": "Soyluların yüzüne ve bedenine konurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İsim",
+            "deger": "“Kitay” sözü onlardan gelir",
+            "not": "Türkçe ve Rusçada uzun süre Çin anlamında kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Bahar kampında ilk kuğuyu avlayan kişi onurlandırılırdı. Buzda açılan delikten tutulan ilk balıkla şölen verilirdi.",
+          "Güneydeki Çinli köylü ise tarlasında darı ve buğday eker, vergisini tahılla öderdi. Aynı devletin iki halkı çok farklı günler yaşardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Pasifik kıyısından Moğol bozkırının ortasına uzanıyordu. Pekin ovası en zengin parçasıydı ve Song onu hep geri almak istedi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Yukarı Başkent çevresi",
+            "deger": "Kitanların yurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney Başkenti",
+            "deger": "Bugünkü Pekin",
+            "not": "En kalabalık ve zengin bölge",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu",
+            "deger": "Eski Balhae toprakları ve ormanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeybatı bozkırı",
+            "deger": "Haraç veren göçebe boylar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Liao dynasty",
+      "not": "Shengzong, Chengtian, ikili yönetim, 1005, sayım, nüfus ve son",
+      "adres": "https://en.wikipedia.org/wiki/Liao_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ödemenin miktarı, mezar buluntuları, saç ve gömü âdetleri, “Kitay” sözü ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

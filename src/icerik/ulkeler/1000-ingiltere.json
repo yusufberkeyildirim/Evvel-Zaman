@@ -1,0 +1,276 @@
+{
+  "yil": 1000,
+  "ad": "İngiltere",
+  "altBaslik": "İyi örgütlenmiş, zengin, ama Danimarka akınlarına gümüşle karşı koymaya çalışan krallık",
+  "konum": [-1.3, 52.4],
+  "baskent": {
+    "ad": "Winchester",
+    "konum": [-1.31, 51.06]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İngiltere yarım yüzyıldır tek krallıktı. Parası düzgün, yerel yönetimi komşularından ileriydi. Zenginliği ise Vikingleri çekiyordu.",
+          "Kral Æthelred Danimarka filolarını uzaklaştırmak için giderek daha büyük miktarda gümüş ödedi. Akıncılar parayı alıp gidiyor, sonra yeniden geliyordu.",
+          "1013’te Danimarka kralı Svend ülkeyi ele geçirdi. Birkaç yıl sonra oğlu Knud İngiltere, Danimarka ve Norveç’i birlikte yönetecekti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 978–1013 ve 1014–1016",
+            "deger": "Æthelred",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "991 ödemesi",
+            "deger": "10 bin pound gümüş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1011 dolayındaki ödeme",
+            "deger": "48 bin pound gümüş",
+            "not": "Yirmi yılda beş katına yaklaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başlıca kraliyet şehri",
+            "deger": "Winchester",
+            "not": "Londra ticarette ve savunmada öne çıkıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "978",
+            "metin": "Æthelred, kardeşi öldürülünce kral oldu"
+          },
+          {
+            "tarih": "991",
+            "metin": "Maldon yenilgisi ve ilk büyük ödeme"
+          },
+          {
+            "tarih": "1002",
+            "metin": "Æthelred, Normandiyalı Emma ile evlendi"
+          },
+          {
+            "tarih": "13 Kasım 1002",
+            "metin": "Danimarkalıların öldürülmesi emri"
+          },
+          {
+            "tarih": "1012",
+            "metin": "Yıllık ordu vergisi başladı"
+          },
+          {
+            "tarih": "1013",
+            "metin": "Danimarka kralı Svend İngiltere’yi aldı"
+          },
+          {
+            "tarih": "1016",
+            "metin": "Æthelred öldü, Knud kral oldu"
+          },
+          {
+            "tarih": "1066",
+            "metin": "Normanlar İngiltere’yi fethetti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Büyük kararlar witan denen soylular ve din adamları kurulunda alınırdı. Ülke shire denen illere bölünmüştü. İllerde kralın görevlisi olan şerif bu dönemde ortaya çıktı.",
+          "Kralın emirleri kısa İngilizce mektuplarla illere giderdi. O çağda halkın dilinde yönetim yazısı yazan başka Batı Avrupa ülkesi pek yoktu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Æthelred",
+            "not": "Yasa yapar, para bastırır"
+          },
+          {
+            "ad": "Witan",
+            "deger": "Soylular ve piskoposlar",
+            "not": "Krala danışman, bazen onu seçen kurul"
+          },
+          {
+            "ad": "Ealdorman",
+            "deger": "İllerin büyük beyleri",
+            "not": "Bazıları savaşta taraf değiştirdi"
+          },
+          {
+            "ad": "Şerif",
+            "deger": "Kralın ildeki görevlisi",
+            "not": "Vergi ve mahkemeye bakar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kral ne kadar kötüydü?",
+            "deger": "“Hazırlıksız” lakabı",
+            "not": "Lakap aslında “kötü öğüt almış” anlamına gelen bir söz oyunudur. 1970’lerden beri tarihçiler onu daha adil değerlendirir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1002 öldürmeleri",
+            "deger": "Ne kadar yaygındı?",
+            "not": "Bütün Danimarkalıların öldürüldüğü çok kuşkulu. Yeni gelen paralı askerler hedef alınmış olabilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İngiliz gümüş penisi çok saftı ve düzenli olarak yeniden basılırdı. Bu kadar iyi işleyen bir para düzeni Avrupa’da az görülürdü. İskandinavya’daki gömülerde bugün binlerce İngiliz penisi bulunuyor.",
+          "Halkın çoğu tahıl eker, koyun ve domuz beslerdi. York, Londra ve Lincoln’da tarak, ayakkabı ve kumaş yapan zanaatkârlar vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Danegeld",
+            "deger": "Akıncılara ödenen gümüş",
+            "not": "Ad sonradan verildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para basımı",
+            "deger": "Onlarca şehirde, tek ölçüyle",
+            "not": "Kral belirli aralıklarla kalıbı değiştirirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprak ölçüsü (hide)",
+            "deger": "Vergi ve asker buna göre istenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzey ve doğuda birkaç kuşak önce yerleşmiş Danimarkalıların torunları yaşardı. Dilleri İngilizceye “sky” ve “egg” gibi pek çok sözcük bıraktı.",
+          "Köylüler özgür olabilir, beye hizmet borçlu olabilir ya da köle olabilirdi. Köleler nüfusun kayda değer bir bölümüydü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Edebiyat",
+            "deger": "Beowulf’un tek yazması",
+            "not": "1000 dolayında kopyalandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Manastırlarda yenilenme",
+            "not": "Rahip Ælfric İngilizce vaazlar yazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Mülk edinebilirlerdi",
+            "not": "Vasiyetnamelerinden biliyoruz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Büyük ahşap salonda ateş yanar, bey adamlarına bira ve et dağıtır, ozan eski kahramanları anlatırdı.",
+          "Köylü evinde ise ekmek, lapa, peynir ve sebze vardı. Akın haberi gelince aileler hayvanlarını alıp surlu kasabalara sığınırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde İskoçya, batıda Galli prenslikler vardı. Doğu kıyısı Kuzey Denizi’ne açıktı ve gemiyle gelen herkes için kolay bir hedefti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Wessex",
+            "deger": "Kraliyet ailesinin yurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mercia",
+            "deger": "Orta İngiltere’nin tahıl ülkesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Danelaw",
+            "deger": "Danimarka âdetlerinin sürdüğü doğu ve kuzey",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Northumbria",
+            "deger": "Uzak ve başına buyruk kuzey",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Æthelred the Unready",
+      "not": "Tarihler, ödemeler, 1002, 1013, yönetim, para ve değerlendirmeler",
+      "adres": "https://en.wikipedia.org/wiki/%C3%86thelred_the_Unready",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Lakabın anlamı, Beowulf yazması, dil, kölelik ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

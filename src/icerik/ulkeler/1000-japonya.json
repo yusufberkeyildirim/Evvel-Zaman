@@ -1,0 +1,266 @@
+{
+  "yil": 1000,
+  "ad": "Japonya (Fujiwara)",
+  "altBaslik": "İmparatorun hüküm sürdüğü, Fujiwara ailesinin yönettiği, şiirin ve inceliğin çağı",
+  "konum": [137, 36],
+  "baskent": {
+    "ad": "Kyoto",
+    "konum": [135.77, 35.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Başkent Heian-kyō, yani bugünkü Kyoto, birkaç bin soylunun kapalı dünyasıydı. İmparator tahttaydı, ama kararlar Fujiwara ailesinden çıkıyordu.",
+          "Ailenin başındaki Michinaga kızlarını imparatorlarla evlendirdi ve torunlarını tahta oturttu. 1000 yılında istediğini imparator yapıp istediğini indirebilecek kadar güçlüydü.",
+          "Aynı sarayda Murasaki Shikibu, Genji’nin Hikâyesi’ni yazıyordu. Bu kitap dünyanın ilk büyük romanlarından biri sayılır."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 986–1011",
+            "deger": "Ichijō",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Asıl yönetici",
+            "deger": "Fujiwara no Michinaga",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Soylu sınıfı",
+            "deger": "Yaklaşık 5 bin kişi",
+            "not": "Beş milyon kadar nüfus içinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Heian-kyō",
+            "not": "Bugünkü Kyoto",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "794",
+            "metin": "Başkent Heian-kyō’ya taşındı"
+          },
+          {
+            "tarih": "990’lar",
+            "metin": "Sei Shōnagon Yastıkname’yi yazdı"
+          },
+          {
+            "tarih": "1000",
+            "metin": "Michinaga’nın kızı Shōshi imparatoriçe oldu"
+          },
+          {
+            "tarih": "1000–1008 dolayı",
+            "metin": "Genji’nin Hikâyesi yazıldı"
+          },
+          {
+            "tarih": "1016",
+            "metin": "Michinaga naip oldu"
+          },
+          {
+            "tarih": "1028",
+            "metin": "Michinaga öldü"
+          },
+          {
+            "tarih": "1185",
+            "metin": "Yönetim savaşçılara geçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fujiwara’lar imparatoru devirmek yerine onun dedesi olmayı seçti. Çocuk imparatorun yerine naip, yetişkin imparatorun yanında baş danışman olarak yönettiler.",
+          "Devlet işleri giderek ailenin kendi ofislerinde yürütüldü. İllerdeki yöneticiler ise merkezden uzakta kendi servetini kurdu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "İmparator",
+            "deger": "Ichijō",
+            "not": "Kutsal ve törensel"
+          },
+          {
+            "ad": "Fujiwara",
+            "deger": "Michinaga",
+            "not": "Atamaları ve evlilikleri belirler"
+          },
+          {
+            "ad": "Tapınaklar",
+            "deger": "Hiei Dağı ve Nara",
+            "not": "Toprakları ve silahlı adamları var"
+          },
+          {
+            "ad": "İl savaşçıları",
+            "deger": "Taira ve Minamoto",
+            "not": "Uzakta düzeni sağlar, güçleri artar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Çağın yüzü",
+            "deger": "Altın çağ mı, kopuk bir seçkinler dünyası mı?",
+            "not": "Edebiyat eşsizdi. Ama yazılanlar nüfusun binde birini anlatır, köylü bu kitaplarda neredeyse hiç görünmez",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylüler pirinç, darı ve arpa ekerdi. Pirinç çoğu zaman vergi ve kira olarak giderdi. Kuraklık, sel ve salgın köyleri boşaltabiliyordu.",
+          "Soylular ve tapınaklar shōen denen vergisiz malikânelere sahipti. Köylüler vergi memurundan kurtulmak için topraklarını bu büyüklere devrederdi. Devletin geliri bu yüzden azaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Shōen",
+            "deger": "Vergiden bağışık malikâne",
+            "not": "Köylü işler, ürünün payı başkente giderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para",
+            "deger": "Neredeyse kullanılmazdı",
+            "not": "Pirinç ve ipek para yerine geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dış ticaret",
+            "deger": "Çinli tüccarlar Kyushu’ya gelirdi",
+            "not": "Kitap, ilaç ve porselen getirirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Erkekler resmî yazıda Çince kullanırdı. Kadınlar ise sesleri gösteren kana harfleriyle yazdı. Çağın en büyük eserleri bu yüzden kadınlardan ve Japonca olarak geldi.",
+          "Sarayda insan, el yazısı, koku seçimi ve bir şiire verdiği yanıtla ölçülürdü. Evlilikte koca çoğu zaman karısının evine gelirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Tendai ve Shingon Budizmi, Şinto",
+            "not": "Amida’nın cennetine inanç yayılıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Mülk miras alabilirlerdi",
+            "not": "Soylular perde arkasında yaşardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Uğursuz yönler",
+            "deger": "Fal yolculuğu belirlerdi",
+            "not": "Yön kötüyse önce başka bir yerde gecelenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Saraylı kadınlar kat kat ipek giyer, renklerin mevsime uymasına dikkat ederdi. Dişleri siyaha boyamak güzellik sayılırdı. Bahçede kiraz seyredilir, ay ışığında müzik yapılırdı.",
+          "Köylü ise toprak tabanlı kulübede yaşar, kenevirden giysi giyer, darı lapası ve yabani ot yerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devletin gücü Kyoto çevresinde yoğundu. Honshu’nun kuzeyindeki Emişilerin torunları ve Hokkaidō’daki topluluklar büyük ölçüde kendi başlarına yaşıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kyoto havzası",
+            "deger": "Saray, tapınaklar ve soylular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kantō ovası",
+            "deger": "Atlı savaşçıların yükseldiği doğu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kyushu",
+            "deger": "Çin ve Kore’ye açılan kapı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Honshu",
+            "deger": "Altın, at ve sınır savaşları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Heian period",
+      "not": "Michinaga, malikâneler, kitaplar, kana, din ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/Heian_period",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "İmparator Ichijō, Michinaga’nın naiplik tarihleri, savaşçı aileler, para, güzellik ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

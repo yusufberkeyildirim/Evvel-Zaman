@@ -1,0 +1,275 @@
+{
+  "yil": 1000,
+  "ad": "Khmer İmparatorluğu",
+  "altBaslik": "Su kanalları ve tapınak dağlarıyla ormanın içinde dev bir şehir kuran Angkor devleti",
+  "konum": [104, 13.2],
+  "baskent": {
+    "ad": "Angkor",
+    "konum": [103.87, 13.43]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Khmer krallarının başkenti Angkor, bugünkü Kamboçya’daydı. 1000 yılında tahtta V. Jayavarman vardı. Uzun ve görece barışçı dönemi sanatın ve bilimin çok geliştiği yıllardı.",
+          "O 1001’de ölünce üç kişi birden kral olduğunu öne sürdü. Kavgayı I. Suryavarman kazandı ve 1006 dolayında Angkor’a yerleşti.",
+          "Ünlü Angkor Wat henüz yoktu, yüz yıl sonra yapılacaktı. Ama kentin dev su göletleri ve ince oymalı Banteay Srei Tapınağı çoktan tamamlanmıştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 968–1001 dolayı",
+            "deger": "V. Jayavarman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonraki büyük kral, 1006–1050",
+            "deger": "I. Suryavarman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Baray göleti",
+            "deger": "900 dolayı",
+            "not": "I. Yasovarman yaptırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Angkor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "802",
+            "metin": "Geleneğe göre II. Jayavarman devleti kurdu"
+          },
+          {
+            "tarih": "900 dolayı",
+            "metin": "Angkor başkent oldu"
+          },
+          {
+            "tarih": "967",
+            "metin": "Banteay Srei Tapınağı açıldı"
+          },
+          {
+            "tarih": "1001–1006",
+            "metin": "Taht kavgası"
+          },
+          {
+            "tarih": "1006 dolayı",
+            "metin": "Suryavarman Angkor’u aldı"
+          },
+          {
+            "tarih": "12. yüzyıl",
+            "metin": "Angkor Wat yapıldı"
+          },
+          {
+            "tarih": "1296–1297",
+            "metin": "Çinli elçi Zhou Daguan ülkeyi anlattı"
+          },
+          {
+            "tarih": "1431",
+            "metin": "Angkor geleneğe göre Siyamlılarca alındı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral, tanrı Şiva ile özel bir bağı olan kutsal hükümdar sayılırdı. Her büyük kral kendi tapınak dağını yaptırırdı. V. Jayavarman’ınki Ta Keo’dur.",
+          "Suryavarman 1011’de binlerce görevlisine bağlılık yemini ettirdi. Yemin metni sarayın kapısındaki taşa kazındı ve bugün hâlâ okunuyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "V. Jayavarman",
+            "not": "Kutsal hükümdar, su ve tapınak yaptırır"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Brahman aileler",
+            "not": "Tören, eğitim ve danışmanlık onlarda"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "İl yöneticileri",
+            "not": "Taht kavgasında taraf olurlar"
+          },
+          {
+            "ad": "Tapınaklar",
+            "deger": "Toprak, köy ve depo sahibi",
+            "not": "Ekonominin de merkezi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Göletler ne içindi?",
+            "deger": "Sulama mı, tören mi?",
+            "not": "Eskiden pirinç sulaması için yapıldığı düşünülürdü. Bazı araştırmacılar kutsal anlamını, bazıları kuraklığa karşı depolamayı öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Angkor neden bırakıldı?",
+            "deger": "Savaş, iklim ve ticaret",
+            "not": "Son araştırmalar uzun kuraklık ve ani sellerin su düzenini bozduğunu gösteriyor. Tek bir neden yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Tonle Sap Gölü yağmur mevsiminde birkaç katına büyür, sonra geri çekilir. Geride verimli toprak ve bol balık bırakır. Khmer zenginliği bu döngüye dayanırdı.",
+          "Para kullanılmazdı. Pirinç, kumaş ve gümüş değiş tokuş edilirdi. Vergi de ürünle ve işle ödenirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Su düzeni",
+            "deger": "Göletler, kanallar ve setler",
+            "not": "Kent dünyanın sanayi öncesi en geniş yerleşimlerinden biri oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tapınak köyleri",
+            "deger": "Her tapınağı besleyen köyler vardı",
+            "not": "Yazıtlar kaç kap pirinç verildiğini bile sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çola ile ilişki",
+            "deger": "Suryavarman Güney Hint kralına dostluk aradı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu pirinç çiftçisi ve balıkçıydı. Üstlerinde soylular ve rahipler, altlarında köleler yer alırdı. Kölelerin bir bölümü savaş tutsağı, bir bölümü borçluydu.",
+          "Taş yalnızca tanrılar içindi. Kral sarayı bile ahşaptandı, bu yüzden bugün geriye yalnız tapınaklar kaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Hinduizm, yanında Budizm",
+            "not": "Suryavarman Budizme yakındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Pazar onların elindeydi",
+            "not": "Sarayda bilgin ve görevli kadınlar da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yazı",
+            "deger": "Sanskritçe ve Khmerce yazıtlar",
+            "not": "Kitaplar palmiye yaprağındaydı ve çürüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler sudan ve yılandan korunmak için direkler üstündeydi. İnsanlar bellerine bir kumaş sarar, sıcakta günde birkaç kez yıkanırdı.",
+          "Yemek pirinç, balık ezmesi, sebze ve palmiye şekeriydi. Yağmurlar başlayınca tekneler yol olur, kurakta aynı yer tarlaya dönerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin merkezi Tonle Sap Gölü ile Mekong arasındaki düzlüktü. Bugünkü Kamboçya’nın yanında Tayland’ın ve Laos’un bir bölümüne de uzanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Angkor",
+            "deger": "Göletler, tapınaklar ve saray",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tonle Sap",
+            "deger": "Balık ve sel tarımı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Khorat Yaylası",
+            "deger": "Bugünkü Tayland’ın kuzeydoğusu, tuz ve demir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mekong Deltası",
+            "deger": "Denize açılan bataklık ova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Khmer Empire",
+      "not": "Krallar, taht kavgası, su düzeni, din ve toplum",
+      "adres": "https://en.wikipedia.org/wiki/Khmer_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Banteay Srei’nin yılı, 1011 yemini, gölet tartışması, para ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

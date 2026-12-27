@@ -1,0 +1,277 @@
+{
+  "yil": 1000,
+  "ad": "Macarlar",
+  "altBaslik": "Bozkırdan gelen savaşçı boyların Hristiyan bir krallığa dönüştüğü ülke",
+  "konum": [19.5, 47.2],
+  "baskent": {
+    "ad": "Esztergom",
+    "konum": [18.74, 47.79]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Macarlar yüz yıl önce bozkırdan Karpat Havzası’na gelmişti. Uzun süre Avrupa’ya atlı akınlar yaptılar. 955’teki büyük yenilgiden sonra yerleşik hayata geçmeye başladılar.",
+          "Prens István 1000 yılının sonunda ya da 1001’in başında kral olarak taç giydi. Böylece Macaristan Hristiyan krallıklar arasına girdi.",
+          "Bu değişim barış içinde olmadı. István, eski inanca bağlı akrabası Koppány’ı yendi ve bedenini parçalatıp kalelere astırdı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1038’e kadar",
+            "deger": "I. István",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Taç giyme",
+            "deger": "25 Aralık 1000 ya da 1 Ocak 1001",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kilise merkezi",
+            "deger": "Esztergom",
+            "not": "Başpiskoposluk burada kuruldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başlıca merkez",
+            "deger": "Esztergom",
+            "not": "Sonra Székesfehérvár da öne çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "895 dolayı",
+            "metin": "Macarlar Karpat Havzası’na yerleşti"
+          },
+          {
+            "tarih": "955",
+            "metin": "Lechfeld yenilgisi Batı akınlarını bitirdi"
+          },
+          {
+            "tarih": "997",
+            "metin": "István başa geçti ve Koppány’ı yendi"
+          },
+          {
+            "tarih": "1000–1001",
+            "metin": "István taç giydi"
+          },
+          {
+            "tarih": "1003 dolayı",
+            "metin": "Erdel’deki dayısı Gyula’nın ülkesini aldı"
+          },
+          {
+            "tarih": "1030",
+            "metin": "İmparator II. Konrad’ın saldırısı püskürtüldü"
+          },
+          {
+            "tarih": "1031",
+            "metin": "Veliaht Imre öldü"
+          },
+          {
+            "tarih": "1038",
+            "metin": "István öldü, taht kavgaları başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "István ülkeyi illere böldü. Her ilin merkezinde bir kale, başında krala bağlı bir ispán vardı. Boy önderlerinin gücü böylece zayıfladı.",
+          "Almanya’dan gelen şövalyeler ve din adamları kralı destekledi. Yine de István kendi başpiskoposluğunu kurarak ülkesini Alman kilisesinden bağımsız tuttu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. István",
+            "not": "Toprakların büyük bölümü onundur"
+          },
+          {
+            "ad": "İspánlar",
+            "deger": "İl yöneticileri",
+            "not": "Kale, asker ve vergiye bakarlar"
+          },
+          {
+            "ad": "Boy önderleri",
+            "deger": "Eski soylu aileler",
+            "not": "Kimi kralla birleşti, kimi yenildi"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Piskoposlar ve Benediktenler",
+            "not": "Yazı ve yönetim onlarla geldi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tacı kim gönderdi?",
+            "deger": "Papa mı, imparator mu?",
+            "not": "Efsane Papa II. Silvester’i anar. Bir çağdaş yazar İmparator III. Otto’nun desteğini anlatır. Büyük olasılıkla ikisinin de payı vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hristiyanlaşma",
+            "deger": "Kurtuluş mu, zorlama mı?",
+            "not": "István azizdir ve ulusal kahramandır. Yasaları ise eski inancı sert biçimde bastırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ova at ve sığır sürüleri için çok elverişliydi. Halk artık giderek daha çok tahıl ekiyor ve köylere yerleşiyordu.",
+          "Erdel’in tuzu ve gümüşü değerliydi. 1018’den sonra Kudüs’e giden hacılar Macaristan’dan geçti, yollar ve pazarlar canlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Hizmet köyleri",
+            "deger": "Her köy bir iş yapardı",
+            "not": "Demirci, arıcı ya da seyis köylerinin adları bugün de yaşıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para",
+            "deger": "István gümüş sikke bastırdı",
+            "not": "Komşu ülkelerde bile taklit edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kilise vergisi",
+            "deger": "Ürünün onda biri",
+            "not": "Her on köy bir kilise yapmak zorundaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede Macarların yanında Slavlar, Peçenekler, Almanlar ve Bulgarlar yaşıyordu. István oğluna yazdırdığı öğütlerde yabancıların bir ülkeyi güçlendirdiğini söyler.",
+          "Yasalar pazar günü çalışmayı yasaklıyor, dulları ve yetimleri koruyordu. Büyücülük sayılan eski törenler ise cezalandırılıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Eski inanç",
+            "deger": "Şamanlar ve kutsal ağaçlar",
+            "not": "1046’da büyük bir pagan ayaklanması çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Macarca Slav dillerine benzemez",
+            "not": "Uzak akrabaları Ural çevresindedir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Miras",
+            "deger": "20 Ağustos bugün ulusal bayramdır",
+            "not": "István’ın aziz ilan edildiği gündür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Birçok aile yazın çadırda, kışın yere yarı gömülü evlerde yaşıyordu. Kazanda et ve darı pişer, kımız ile bira içilirdi.",
+          "Erkekler geniş kemerlerini gümüş süslerle donatırdı. At, zenginliğin ve onurun ölçüsüydü. Eskiden savaşçılar atlarıyla gömülürdü."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Karpat Dağları ülkeyi bir yay gibi çevreler. Ortada Tuna ve Tisza’nın geçtiği geniş ova uzanır. Bozkırdan gelenler için burası tanıdık bir manzaraydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tuna’nın batısı",
+            "deger": "Kale, kilise ve eski Roma yolları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyük Ova",
+            "deger": "Sürüler ve köyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Erdel",
+            "deger": "Tuz ve gümüş, 1003 dolayında krala bağlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey dağları",
+            "deger": "Madenler ve Slav köyleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Stephen I of Hungary",
+      "not": "Tarihler, taç tartışması, Koppány, iller, kilise ve yasalar",
+      "adres": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "895, 955, 1030 ve 1046 olayları, ekonomi, hac yolu ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
