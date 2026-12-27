@@ -150,9 +150,12 @@ export const kiyiAl = birKez(async (_: 'kiyi') => (await haritaAl(BUGUN)).cizgil
 
 export const resimAl = birKez(async (yil: number) => (await indir(`${yil}.webp`)).blob());
 
-/** Mapzen Terrain Tiles yüksekliklerinden üretilmiş ince kabartma (8192 x 4096, gri, kuzeyden güneye sekiz dosya). Orta gri değişiklik yok demektir. */
-export const kabartmaAl = birKez(async (sira: number) => (await indir(`kabartma/${sira}.webp`)).blob());
-export const KABARTMA_DILIMI = 512;
+/**
+ * Mapzen Terrain Tiles yüksekliklerinden üretilmiş ince kabartma karoları, "boy/x_y" adıyla. Orta gri değişiklik yok demektir.
+ * Listede her boyda bulunan karoların sıraları vardır (satır x satırdaki karo sayısı + sütun). Denizde karo yoktur.
+ */
+export const kabartmaListesiAl = birKez((_: 'liste') => jsonAl<Record<string, number[]>>('kabartma/liste.json'));
+export const kabartmaKarosuAl = async (ad: string) => createImageBitmap(await (await indir(`kabartma/${ad}.webp`)).blob());
 
 /** Her noktada hangi ülkenin olduğunu tutar: 0 deniz ya da sahipsiz toprak, n ise ulkeler[n - 1]. */
 export const kimlikAl = birKez(async (yil: number): Promise<Uint16Array> => {

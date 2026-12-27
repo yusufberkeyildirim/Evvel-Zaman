@@ -2,7 +2,7 @@
 // Böylece yaklaşırken görüntü bulanık kalmaz, çizgiler durmayı beklemeden keskin görünür.
 import { cizgiKatmanlari, haritaKenari, type CizgiKatmani, type CizgiSahnesi } from './cizgiler';
 import { RADYAN } from './geometri';
-import { degiskenYerleri, programKur } from './glsl';
+import { degiskenYerleri, programKur, satirdanSutuna } from './glsl';
 import type { Gorunum } from './ressam';
 import type { YakinPlan } from './veri';
 
@@ -50,8 +50,6 @@ interface Depo {
 const KABA_ARALIK = [0.012, 0.004, 0.0013, 0];
 /** Atlanan nokta ekranda en çok bu kadar piksel fark yaratabilir. */
 const EN_COK_SAPMA = 1.8;
-
-const satirdanSutuna = (m: number[]) => [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]];
 
 export class EkranKartiCizgileri {
   private cogalt: ANGLE_instanced_arrays | null;

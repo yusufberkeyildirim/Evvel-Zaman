@@ -189,3 +189,11 @@ it('devleti olmayan yer, yıla ve noktaya göre bulunur', () => {
   expect(adsizYerBul(1700, [5, 5], liste)?.ad).toBe('büyük');
   expect(adsizYerBul(1815, [5, 5], liste)).toBeUndefined();
 });
+
+it('listedeki her kabartma karosunun dosyası var', () => {
+  const eksik = Object.entries(veri('kabartma/liste.json') as Record<string, number[]>).flatMap(([boy, siralar]) => {
+    const en = 8 << Number(boy);
+    return siralar.map((s) => `${boy}/${s % en}_${Math.floor(s / en)}`).filter((ad) => !existsSync(`public/veri/kabartma/${ad}.webp`));
+  });
+  expect(eksik).toEqual([]);
+});

@@ -1,7 +1,8 @@
 import type { CizgiSahnesi } from './cizgiler';
 import { EkranKartiCizgileri } from './ekranKartiCizgileri';
-import { programKur } from './glsl';
-import { HARITA_EN, kabartmaAl, KABARTMA_DILIMI, resimAl, type YakinPlan } from './veri';
+import { programKur, satirdanSutuna } from './glsl';
+import { KabartmaKarolari } from './kabartmaKarolari';
+import { resimAl, type YakinPlan } from './veri';
 import { DOKUNMATIK, tuvalBoyu, ZEMIN, type Gorunum, type Ressam } from './ressam';
 
 // Aşağıdaki iki metin ekran kartında çalışan GLSL programlarıdır.
@@ -14,11 +15,10 @@ void main() {
   isik = .60 + .52 * max(0., dot(v, vec3(-.42, .45, .788)));
   gl_Position = vec4(C + v.xy * R, 1. - v.z, 1.); // arka yüz kendiliğinden kırpılır
 }`;
-const RENK = `uniform sampler2D A, B, S, K; uniform float gecis, sec, kabartma; varying vec2 u; varying float isik;
+const RENK = `uniform sampler2D A, B, S; uniform float gecis, sec; varying vec2 u; varying float isik;
 void main() {
   vec3 c = texture2D(A, u).rgb;
   if (gecis < 1.) c = mix(texture2D(B, u).rgb, c, gecis);
-  if (kabartma > 0.) c *= 1. + kabartma * (texture2D(K, u).r - .502); // yaklaşınca dağların ince ayrıntısı
   if (sec > 0.) {
     vec4 s = texture2D(S, u);
     s = vec4(s.rgb / max(s.a, .01), 1.) * smoothstep(.38, .62, s.a);
@@ -30,7 +30,7 @@ void main() {
 /** Harita resmi ekran kartına bu yükseklikte dilimlerle gönderilir. */
 const DILIM = 256;
 const PLAN_DILIMI = 428;
-const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'K', 'gecis', 'sec', 'kabartma'] as const;
+const DEGISKENLER = ['M', 'C', 'R', 'A', 'B', 'S', 'gecis', 'sec'] as const;
 
 /** Küreyi ekran kartıyla (WebGL) çizer. */
 export class EkranKartiRessami implements Ressam {
@@ -48,13 +48,17 @@ export class EkranKartiRessami implements Ressam {
   private onceki: number | null = null;
   private maskeDokusu: WebGLTexture | null = null;
   private maske: ImageData | null = null;
-  /** Bütün yıllarda ortak olan ince dağ dokusu. İlk yaklaşmada iner, telefonda kullanılmaz. */
-  private kabartma: WebGLTexture | null = null;
-  private kabartmaIstendi = DOKUNMATIK;
+  /** Bütün yıllarda ortak olan ince dağ ayrıntısı. */
+  private kabartma!: KabartmaKarolari;
+  /** Ekran kartındaki harita resminin eni. */
+  private haritaEni = 4096;
   private kayip = false;
 
-  /** Ekran kartı kullanılamıyorsa null döner. */
-  static dene(tuval: HTMLCanvasElement, geriGeldi: (sifirlandi: boolean) => void): EkranKartiRessami | null {
+  /**
+   * Ekran kartı kullanılamıyorsa null döner.
+   * geriGeldi: ekran kartı sıfırlanıp yeniden kurulunca, yenidenCiz: haritaya yeni bir ayrıntı eklenince çağrılır.
+   */
+  static dene(tuval: HTMLCanvasElement, geriGeldi: () => void, yenidenCiz: () => void): EkranKartiRessami | null {
     const zorla = new URLSearchParams(location.search).has('ekranKarti'); // yalnızca denemeler için
     const gl = tuval.getContext('webgl', {
       alpha: false,
@@ -63,13 +67,14 @@ export class EkranKartiRessami implements Ressam {
       powerPreference: 'high-performance',
       failIfMajorPerformanceCaveat: !zorla
     });
-    return gl && new EkranKartiRessami(tuval, gl, geriGeldi);
+    return gl && new EkranKartiRessami(tuval, gl, geriGeldi, yenidenCiz);
   }
 
   private constructor(
     private tuval: HTMLCanvasElement,
     private gl: WebGLRenderingContext,
-    private geriGeldi: (sifirlandi: boolean) => void
+    geriGeldi: () => void,
+    private yenidenCiz: () => void
   ) {
     this.kur();
     tuval.addEventListener('webglcontextlost', (olay) => {
@@ -78,13 +83,12 @@ export class EkranKartiRessami implements Ressam {
     });
     tuval.addEventListener('webglcontextrestored', async () => {
       this.dokular.clear();
-      this.maskeDokusu = this.kabartma = this.onceki = null;
-      this.kabartmaIstendi = DOKUNMATIK;
+      this.maskeDokusu = this.onceki = null;
       this.kur();
       if (this.simdiki !== null) await this.hazirla(this.simdiki);
       this.kayip = false;
       this.maskeKoy(this.maske);
-      geriGeldi(true);
+      geriGeldi();
     });
   }
 
@@ -93,6 +97,7 @@ export class EkranKartiRessami implements Ressam {
     const program = programKur(gl, TEPE, RENK, ['a']);
     this.program = program;
     this.cizgiler = new EkranKartiCizgileri(gl);
+    this.kabartma = new KabartmaKarolari(gl, DOKUNMATIK ? 60 : 160, this.yenidenCiz); // yüz karo yaklaşık 26 MB
     gl.useProgram(program);
     this.yer = Object.fromEntries(DEGISKENLER.map((ad) => [ad, gl.getUniformLocation(program, ad)])) as typeof this.yer;
 
@@ -118,7 +123,6 @@ export class EkranKartiRessami implements Ressam {
     gl.uniform1i(this.yer.A, 0);
     gl.uniform1i(this.yer.B, 1);
     gl.uniform1i(this.yer.S, 2);
-    gl.uniform1i(this.yer.K, 5);
     gl.clearColor(ZEMIN[0] / 255, ZEMIN[1] / 255, ZEMIN[2] / 255, 1);
   }
 
@@ -146,6 +150,7 @@ export class EkranKartiRessami implements Ressam {
     const gl = this.gl;
     const kucuk = gl.getParameter(gl.MAX_TEXTURE_SIZE) < 4096;
     const resim = await createImageBitmap(await resimAl(yil), kucuk ? { resizeWidth: 2048, resizeHeight: 1024 } : undefined);
+    this.haritaEni = resim.width;
     this.dokular.set(
       yil,
       await this.dokuyaYukle(resim.width, resim.height, gl.RGB, DILIM, (y) => createImageBitmap(resim, 0, y, resim.width, DILIM))
@@ -159,32 +164,8 @@ export class EkranKartiRessami implements Ressam {
     }
   }
 
-  /** Kabartma ekrandaki haritaya göre ne kadar belirgin olsun? Harita resmi keskin göründüğü sürece gerekmez. */
-  private kabartmaGucu(yaricap: number, olcek: number): number {
-    const tamOlcek = Math.min(2, window.devicePixelRatio || 1);
-    const buyutme = (Math.PI * yaricap * tamOlcek) / HARITA_EN; // harita resminin bir noktası ekranda kaç nokta
-    const guc = Math.min(1, Math.max(0, buyutme - 1));
-    if (guc > 0) void this.kabartmaIste();
-    // Çözünürlük düşürülmüşse bilgisayar zor yetişiyordur, kabartma küre durunca çizilir
-    return this.kabartma && olcek >= tamOlcek ? guc : 0;
-  }
-
-  /** Yaklaşınca görünen kabartma, harita açıldıktan sonra boş anda hazırlanır. Yaklaşırken beklenmez. */
   yakiniHazirla(): void {
-    void this.kabartmaIste();
-  }
-
-  private async kabartmaIste(): Promise<void> {
-    const { gl } = this;
-    if (this.kabartmaIstendi || gl.getParameter(gl.MAX_TEXTURE_SIZE) < 8192) return;
-    this.kabartmaIstendi = true;
-    try {
-      const dilimAl = async (y: number) => createImageBitmap(await kabartmaAl(y / KABARTMA_DILIMI));
-      this.kabartma = await this.dokuyaYukle(8192, 4096, gl.LUMINANCE, KABARTMA_DILIMI, dilimAl, false);
-      this.geriGeldi(false);
-    } catch {
-      // inmezse harita bugüne kadarki gibi, kabartmasız görünür
-    }
+    this.kabartma.hazirla();
   }
 
   async planHazirla(plan: YakinPlan): Promise<void> {
@@ -260,7 +241,6 @@ export class EkranKartiRessami implements Ressam {
   ciz(g: Gorunum, olcek: number, cizgiler?: CizgiSahnesi): void {
     if (this.kayip || this.simdiki === null) return;
     const { gl, yer, tuval } = this;
-    const m = g.matris;
     tuvalBoyu(tuval, g.en, g.boy, olcek);
     gl.viewport(0, 0, tuval.width, tuval.height);
     gl.disable(gl.SCISSOR_TEST);
@@ -272,21 +252,19 @@ export class EkranKartiRessami implements Ressam {
     gl.disable(gl.BLEND);
     gl.useProgram(this.program);
     this.yuzeyiBagla();
-    gl.uniformMatrix3fv(yer.M, false, [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]]);
+    gl.uniformMatrix3fv(yer.M, false, satirdanSutuna(g.matris));
     gl.uniform2f(yer.C, (2 * g.cx) / g.en - 1, 1 - (2 * g.cy) / g.boy);
     gl.uniform2f(yer.R, (2 * g.yaricap) / g.en, (2 * g.yaricap) / g.boy);
     gl.uniform1f(yer.gecis, g.gecis);
     gl.uniform1f(yer.sec, g.secim);
-    gl.uniform1f(yer.kabartma, this.kabartmaGucu(g.yaricap, olcek));
     const simdi = this.dokular.get(this.simdiki)!;
     const once = this.onceki === null ? simdi : (this.dokular.get(this.onceki) ?? simdi);
     [simdi, once, this.maskeDokusu ?? simdi].forEach((doku, i) => {
       gl.activeTexture(gl.TEXTURE0 + i);
       gl.bindTexture(gl.TEXTURE_2D, doku);
     });
-    gl.activeTexture(gl.TEXTURE5);
-    gl.bindTexture(gl.TEXTURE_2D, this.kabartma ?? simdi);
     gl.drawElements(gl.TRIANGLES, this.ucgenSayisi, gl.UNSIGNED_SHORT, 0);
+    this.kabartma.ciz(g, this.haritaEni);
     if (!cizgiler) return;
     gl.enable(gl.BLEND);
     this.cizgiler.ciz(g, olcek, cizgiler);

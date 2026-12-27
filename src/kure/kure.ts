@@ -134,7 +134,12 @@ export class Kure {
   ) {
     this.sinirC = sinirT.getContext('2d')!;
     this.yaziC = yaziT.getContext('2d')!;
-    this.ressam = EkranKartiRessami.dene(haritaT, (sifirlandi) => this.yuzeyiYenile(sifirlandi)) ?? new IslemciRessami(haritaT);
+    this.ressam =
+      EkranKartiRessami.dene(
+        haritaT,
+        () => this.yuzeyiYenile(),
+        () => this.yuzeyiTazele()
+      ) ?? new IslemciRessami(haritaT);
     dogaAl()
       .then((doga) => {
         this.doga = doga;
@@ -434,9 +439,15 @@ export class Kure {
     if (!this.sinirGizli) this.sinirlariCiz();
   }
 
-  /** Ekran kartına yeni bir resim geldi: küre duruyorsa bile yeniden çizilir. */
-  private yuzeyiYenile(sifirlandi: boolean): void {
-    if (sifirlandi && this.savas) {
+  /** Haritaya yeni bir ayrıntı eklendi: küre duruyorsa bile yüzeyi yeniden çizilir. */
+  private yuzeyiTazele(): void {
+    this.yenidenBoya = true;
+    this.iste();
+  }
+
+  /** Ekran kartı sıfırlandı: her şey baştan çizilir. */
+  private yuzeyiYenile(): void {
+    if (this.savas) {
       this.savas.yakinPlan = null;
       this.yakinPlaniGetir(this.savas.savas);
     }
@@ -468,7 +479,7 @@ export class Kure {
     // Yalnızca yazılar değişiyorsa küre yeniden çizilmez
     if (suruyor || degisti || this.yenidenBoya) {
       const hareketli = suruyor || this.tutuluyor;
-      const cizgiler = this.savasiKartCizer || this.kalite > 0.5 ? this.cizgiSahnesi() : undefined;
+      const cizgiler = this.savasiKartCizer || (this.sinirGizli && this.kalite > 0.5) ? this.cizgiSahnesi() : undefined;
       const hareketOlcegi = Math.min(2, this.olcek) * this.kalite;
       this.ressam.ciz(this.gorunum(gizliAlt), !hizli ? 0.5 : hareketli ? hareketOlcegi : this.olcek, cizgiler);
     }
