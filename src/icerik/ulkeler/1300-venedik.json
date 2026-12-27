@@ -1,0 +1,275 @@
+{
+  "yil": 1300,
+  "ad": "Venedik",
+  "altBaslik": "Bataklık adalar üzerinde kurulan ve Doğu ile Batı arasındaki deniz ticaretiyle yaşayan cumhuriyet",
+  "konum": [12.2, 45.7],
+  "baskent": {
+    "ad": "Venedik",
+    "konum": [12.33, 45.44]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Venedik’in ne kralı ne de geniş tarlaları vardı. Zenginliği gemilerden geliyordu. Baharat, ipek ve şeker Mısır’dan ve Karadeniz’den burada toplanır, bütün Avrupa’ya satılırdı.",
+          "1297’de Büyük Meclis’e kimlerin gireceği yeniden belirlendi. Meclis önce büyüdü, sonra kapısı yeni ailelere kapandı. Böylece cumhuriyet beş yüz yıl sürecek bir soylular yönetimine dönüştü.",
+          "En büyük rakibi Cenova’ydı. İki şehir 1298’de Curzola’da savaştı ve Cenova kazandı. Geleneğe göre Marco Polo anılarını Cenova hapishanesinde anlattı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Doç (başkan), 1289–1311",
+            "deger": "Pietro Gradenigo",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Meclisin kapanması (Serrata)",
+            "deger": "1297",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cenova ile barış",
+            "deger": "1299",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Onlar Konseyi",
+            "deger": "1310",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1204",
+            "metin": "Haçlılarla birlikte Konstantinopolis yağmalandı"
+          },
+          {
+            "tarih": "1284",
+            "metin": "Altın duka basılmaya başladı"
+          },
+          {
+            "tarih": "1295",
+            "metin": "Marco Polo Çin’den döndü"
+          },
+          {
+            "tarih": "1297",
+            "metin": "Büyük Meclis’in kapanması"
+          },
+          {
+            "tarih": "1298",
+            "metin": "Curzola yenilgisi"
+          },
+          {
+            "tarih": "1299",
+            "metin": "Cenova ile barış"
+          },
+          {
+            "tarih": "1310",
+            "metin": "Tiepolo ayaklanması bastırıldı, Onlar Konseyi kuruldu"
+          },
+          {
+            "tarih": "1348",
+            "metin": "Veba şehrin yarıdan fazlasını öldürdü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Doç ömür boyu seçilirdi, ama elleri bağlıydı. Yanında danışmanlar olmadan mektup bile açamazdı. Seçimi defalarca kura ve oylamayla yapılır, böylece hile zorlaştırılırdı.",
+          "1310’da birkaç eski aile yönetimi devirmek istedi. Ayaklanma bastırıldı ve devletin güvenliği için Onlar Konseyi kuruldu. Geçici olması düşünülmüştü, kalıcı oldu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Doç",
+            "deger": "Pietro Gradenigo",
+            "not": "Törende büyük, yetkide sınırlı"
+          },
+          {
+            "ad": "Büyük Meclis",
+            "deger": "Soylu ailelerin erkekleri",
+            "not": "Görevlileri seçer"
+          },
+          {
+            "ad": "Senato",
+            "deger": "Ticaret ve dış siyaset"
+          },
+          {
+            "ad": "Onlar",
+            "deger": "1310’dan sonra",
+            "not": "Gizli soruşturmalar yürütür"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Marco Polo Çin’e gitti mi?",
+            "deger": "Çoğu tarihçi evet der",
+            "not": "Çin Seddi’nden ve çaydan söz etmemesi kuşku doğurdu. Para ve tuz üzerine verdiği ayrıntılar ise belgelerle uyuşuyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1297 kapanması",
+            "deger": "Darbe mi, düzenleme mi?",
+            "not": "Meclis o yıl aslında genişledi. Kapının tam olarak kapanması yıllar aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet her yıl silahlı kafileler hâlinde kadırga gönderirdi. Tüccarlar kadırgalarda yer kiralar, riski ortaklarla paylaşırdı. Tersane (Arsenale) gemileri devlet eliyle yapardı.",
+          "Tuz da büyük gelirdi. Venedik çevredeki şehirlere tuzu kendi fiyatıyla satardı. Cam ustaları yangın tehlikesi yüzünden 1291’de Murano Adası’na taşındı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Duka",
+            "deger": "3,5 gram saf altın",
+            "not": "Akdeniz’in en güvenilir paralarından biri oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortaklık (commenda)",
+            "deger": "Biri para koyar, öteki yola çıkar",
+            "not": "Yoksul bir denizci bile kâr edebilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Faiz sınırı",
+            "deger": "1298’de %10–12",
+            "not": "Ticaretten de %5 vergi alındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirde 100 bin dolayında insan yaşıyor olmalıydı. Soylular az, tüccar ve zanaatkâr çoktu. Yunan, Alman, Slav ve Ermeni toplulukları kendi mahallelerinde otururdu.",
+          "Venedik gemileri Karadeniz’den köle de taşıdı. Çoğu Tatar ve Çerkes olan bu insanlar Mısır’a asker, İtalya’ya hizmetçi olarak satılırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "Yaklaşık 100 bin",
+            "not": "Kesin kayıt yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Çeyizleri kendi mallarıydı",
+            "not": "Bazıları deniz ticaretine para yatırırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "San Marco devletin koruyucusu",
+            "not": "Azizin kalıntısı 828’de Mısır’dan kaçırılmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sokak yerine kanal vardı, ama köprülerin çoğu ahşaptı ve atlılar da geçerdi. Tatlı su yağmur sarnıçlarında toplanır, meydandaki kuyudan çekilirdi.",
+          "Sofrada balık, pirinç ve şarap olurdu. Yükseliş Günü’nde doç denize altın bir yüzük atar, şehri denizle evlendirirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehir sığ bir lagünün ortasındaki adalara kurulmuştu. Bataklık zemine binlerce kazık çakılmıştı. Su hem surdu hem yol.",
+          "Venedik kendi topraklarını İtalya’da değil, denizde arıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Lagün",
+            "deger": "Şehir, Murano ve tuzlalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dalmaçya kıyısı",
+            "deger": "Gemilere kereste, denizci ve liman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Girit",
+            "deger": "Buğday ve şarap, sık sık ayaklanan sömürge",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu limanları",
+            "deger": "Tana ve İskenderiye’de tüccar mahalleleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Republic of Venice",
+      "not": "Meclis, Onlar Konseyi, Cenova savaşı, faiz ve Girit",
+      "adres": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Duka, Marco Polo, kadırga düzeni, nüfus, köle ticareti ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

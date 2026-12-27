@@ -1,0 +1,282 @@
+{
+  "yil": 1300,
+  "ad": "İngiliz toprakları",
+  "altBaslik": "I. Edward’ın Galler’i aldığı, İskoçya’ya saldırdığı ve parlamentoya vergi sorduğu ada krallığı",
+  "konum": [-1.8, 52.3],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.12, 51.5]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral I. Edward uzun boylu, sert ve hukuka meraklı bir hükümdardı. 1283’te Galler’i fethetti ve dağların çevresine büyük kaleler yaptırdı.",
+          "Sonra gözünü İskoçya’ya çevirdi. Taht kavgasında hakemlik yaparken ülke üzerinde üstünlük istedi, 1296’da da işgal etti. William Wallace ve ardından Robert Bruce ona karşı direnişi yönetti.",
+          "Haritada İngiliz toprakları yazmasının nedeni budur. Edward’ın gücü İngiltere’yi, Galler’i, İrlanda’nın bir bölümünü ve Fransa’daki Gaskonya’yı kapsıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1272–1307",
+            "deger": "I. Edward",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Galler’in fethi",
+            "deger": "1282–1283",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "“Örnek Parlamento”",
+            "deger": "1295",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Londra",
+            "not": "Yönetim Westminster’daydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1283",
+            "metin": "Galler’in fethi tamamlandı"
+          },
+          {
+            "tarih": "1290",
+            "metin": "Yahudiler İngiltere’den sürüldü"
+          },
+          {
+            "tarih": "1295",
+            "metin": "Geniş katılımlı parlamento toplandı"
+          },
+          {
+            "tarih": "1296",
+            "metin": "İskoçya işgal edildi"
+          },
+          {
+            "tarih": "1297",
+            "metin": "Wallace, Stirling Köprüsü’nde kazandı"
+          },
+          {
+            "tarih": "1298",
+            "metin": "Edward, Falkirk’te Wallace’ı yendi"
+          },
+          {
+            "tarih": "1305",
+            "metin": "Wallace idam edildi"
+          },
+          {
+            "tarih": "1306",
+            "metin": "Robert Bruce İskoçya kralı oldu"
+          },
+          {
+            "tarih": "7 Temmuz 1307",
+            "metin": "Edward İskoçya yolunda öldü"
+          },
+          {
+            "tarih": "1314",
+            "metin": "İskoçlar Bannockburn’de kazandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Edward pek çok yasa çıkardı ve soylulardan ellerindeki hakların belgesini istedi. Parlamento o dönemde sürekli bir kurum değildi. Kral vergiye ihtiyaç duyunca toplanırdı.",
+          "1295’te her ilden iki şövalye, her kentten iki temsilci çağrıldı. Vergi isteyen kral, karşılığında şikâyetleri dinlemek zorunda kaldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Edward",
+            "not": "Yasa koyucu ve komutan"
+          },
+          {
+            "ad": "Baronlar",
+            "deger": "Büyük toprak sahipleri",
+            "not": "1297’de vergiler yüzünden krala direndiler"
+          },
+          {
+            "ad": "Parlamento",
+            "deger": "Lordlar, şövalyeler ve kentliler",
+            "not": "Vergiye onay verir"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Canterbury başpiskoposu",
+            "not": "Vergi konusunda papayı dinledi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "I. Edward",
+            "deger": "Büyük yasa koyucu mu, acımasız fatih mi?",
+            "not": "İngiliz tarihçilerin çoğu düzenini övdü. Galli ve İskoç tarihçiler fetihlerini sömürgecilik olarak görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Parlamentonun doğuşu",
+            "deger": "Demokrasinin başlangıcı mı?",
+            "not": "Kral onu halk için değil, vergi için topladı. Yine de temsil düşüncesi böyle kökleşti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İngiltere’nin altını koyunun sırtındaydı. Manastırlar ve beyler binlerce koyun besler, yün Flandre’ın dokuma şehirlerine satılırdı.",
+          "Kral 1275’ten sonra her yün çuvalından vergi aldı. Bu düzenli gelir sayesinde İtalyan bankacılardan savaş için borç bulabildi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yün vergisi",
+            "deger": "1275’te kalıcı oldu",
+            "not": "Sonra eklenen ağır vergi büyük tepki çekti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Olağanüstü vergiler",
+            "deger": "1294–1297’de 200 bin sterlinden çok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylü hizmeti",
+            "deger": "Birçok köylü beye bağlıydı",
+            "not": "Haftada birkaç gün beyin tarlasında çalışırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1290’da ülkedeki bütün Yahudiler sürüldü. Bu yasak üç buçuk yüzyıl sürdü. Önceki yıllarda da tefecilik ve para kırpma suçlamalarıyla yüzlercesi idam edilmişti.",
+          "Köylü İngilizce, bey Fransızca, rahip Latince konuşurdu. Oxford ve Cambridge üniversiteleri büyüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Galler",
+            "deger": "İngiliz hukuku ve yeni kasabalar",
+            "not": "Galliler surların içinde yaşayamıyordu. 1294’te büyük bir ayaklanma çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus",
+            "deger": "4 ile 6 milyon arasında",
+            "not": "Tahminler değişir. Sonraki yüzyılda kıtlık ve veba yarısını götürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Adalet",
+            "deger": "Jüriler ve gezici yargıçlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köy yaşamı ortak tarlaların çevresinde dönerdi. Her aile dağınık şeritlerde çalışır, ekim zamanını köy birlikte kararlaştırırdı.",
+          "Bira evde yapılır, çoğu zaman kadınlar satardı. Yaz ortası bayramında tepelerde ateşler yakılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzey sınırı İskoçya savaşlarıyla durmadan yer değiştirdi. Galler kıyısında Conwy, Harlech ve Caernarfon kaleleri bugün de duruyor."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Güneydoğu İngiltere",
+            "deger": "Londra, tahıl ve liman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey",
+            "deger": "Manastırlar, koyun ve sınır savaşı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Galler",
+            "deger": "Yeni fethedilmiş dağlar ve kaleler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gaskonya",
+            "deger": "Bordeaux şarabı, Fransa ile çekişme",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Edward I of England",
+      "not": "Galler, İskoçya, parlamento, Yahudiler, vergiler ve değerlendirmeler",
+      "adres": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Nüfus, köy düzeni, 1314 ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
