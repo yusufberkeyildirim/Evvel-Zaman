@@ -1,0 +1,262 @@
+{
+  "yil": 1530,
+  "ad": "Oyratlar",
+  "altBaslik": "Bir zamanlar bütün bozkırı yöneten, şimdi batıya itilmiş dört boydan oluşan birlik",
+  "konum": [92, 48],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Oyratlar da Moğolca konuşur, ama kendilerini doğudaki Moğollardan ayrı görürdü. Önderleri Cengiz Han’ın soyundan gelmiyordu. Bu yüzden han unvanını almaları bozkırda kabul görmezdi.",
+          "En parlak çağları 15. yüzyılın ortasıydı. Önderleri Esen 1449’da Ming imparatorunu savaşta esir aldı ve sonra kendini han ilan etti. Kısa süre içinde devrilip öldürüldü, birlik de dağıldı.",
+          "1530’da Oyratlar batıya itilmişti ve kendi aralarında bölünmüştü. Yüz yıl sonra ise yeniden güçlenip Cungar Hanlığı’nı kuracaklardı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cengiz Han’a bağlanma",
+            "deger": "1207",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En güçlü oldukları dönem",
+            "deger": "1438–1454 dolayı",
+            "not": "Esen Tayşi zamanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başlıca boylar",
+            "deger": "Çoros, Torgut, Dörbet ve Hoşut",
+            "not": "Hangi boyların “Dört Oyrat” sayıldığı tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Göçebe önderlerin çadırları değişirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1207",
+            "metin": "Oyratlar Cengiz Han’a bağlandı"
+          },
+          {
+            "tarih": "1438",
+            "metin": "Esen, Oyratların başına geçti"
+          },
+          {
+            "tarih": "1449",
+            "metin": "Tumu’da Ming imparatoru esir alındı"
+          },
+          {
+            "tarih": "1480 sonrası",
+            "metin": "Mandukhai ve Dayan Han Oyratları batıya sürdü"
+          },
+          {
+            "tarih": "1552",
+            "metin": "Doğu Moğollarının yeni saldırıları başladı"
+          },
+          {
+            "tarih": "1628",
+            "metin": "Torgutlar Volga’ya doğru göç etmeye başladı"
+          },
+          {
+            "tarih": "1640",
+            "metin": "Moğollarla barış ve ortak yasa"
+          },
+          {
+            "tarih": "1648",
+            "metin": "Zaya Pandita Oyratlar için yeni bir yazı hazırladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Birlik tek bir devlet değil, boyların anlaşmasıydı. Önderler “tayşi” gibi unvanlar taşır, savaş için bir araya gelir, sonra yine kendi otlaklarına dönerdi.",
+          "Doğuda Dayan Han’ın soyu, güneyde Turfan ve Yarkent hanları, batıda Kazaklar vardı. Oyratlar otlak için üçüyle de çatışıyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Tayşiler",
+            "deger": "Boyların önderleri",
+            "not": "Babadan oğula geçer, ama güç de gerekir"
+          },
+          {
+            "ad": "Kurultay",
+            "deger": "Önderlerin toplantısı",
+            "not": "Savaş ve barışı konuşur"
+          },
+          {
+            "ad": "Boylar",
+            "deger": "Kendi otlağını yönetir",
+            "not": "Anlaşmazlıkta ayrılıp gidebilir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Oyrat kimdir?",
+            "deger": "Soy birliği mi, siyasî birlik mi?",
+            "not": "Bazı araştırmacılar ortak atadan çok ortak çıkarın onları birleştirdiğini düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Esen Tayşi",
+            "deger": "Birleştirici mi, tahtı çalan mı?",
+            "not": "Oyratlar için büyük bir önderdi. Cengiz soyuna bağlı kaynaklar onu hakkı olmayan bir tahta oturmakla suçlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Geçim at, koyun ve deveye dayanıyordu. Altay Dağları’nın ormanlarında avlanan samur ve sincap kürkleri de satılırdı.",
+          "Vaha şehirlerinden tahıl, kumaş ve demir alınırdı. Kervan yolları açık olduğunda bu ticaret iki tarafa da kazandırır, kapandığında akınlar başlardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yayla göçü",
+            "deger": "Yazın dağ, kışın vadi",
+            "not": "Altay’da göç düz bozkıra göre daha kısa mesafede yapılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ticaret",
+            "deger": "Turfan ve Hami pazarları",
+            "not": "At ve kürk karşılığında tahıl ve kumaş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Aileler keçe çadırda yaşar, soyunun geçmişini ezbere bilirdi. Boylar arasında evlilikler barışı korumanın yoluydu.",
+          "Bu yüzyılda Oyratların inancı tek biçimli değildi. Şamanlık yaygındı, Budizmi ve komşu hanlıklardan gelen İslam’ı bilenler de vardı. Tibet Budizmine topluca geçmeleri 17. yüzyılın başındadır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Şamanlık, Budizm ve İslam arasında",
+            "not": "1640’tan önce kesin bir yön yoktu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yazı",
+            "deger": "Moğol yazısı",
+            "not": "Kendi “açık yazı”larını 1648–49’da edindiler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Akşamları ateşin başında destan anlatıcıları dinlenirdi. Oyratların Cangar destanı bugün de Kalmukya’da ve Çin’in batısında söylenir.",
+          "Kışın kartalla ava çıkılır, yazın kımız içilirdi. Uzak bir akrabayı ziyaret etmek günlerce at sürmek demekti."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yurtları Altay Dağları’nın çevresi, bugünkü batı Moğolistan’dı. Yüksek dağlar, tuzlu göller ve kuru ovalar yan yana bulunurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Altay Dağları",
+            "deger": "Yazlık otlak ve av",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyük göller çukurluğu",
+            "deger": "Kışlaklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İrtiş’in yukarısı",
+            "deger": "17. yüzyılda buraya yayıldılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Volga boyu",
+            "deger": "Torgutların 1628’den sonraki yurdu",
+            "not": "Bugünkü Kalmukların ataları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Four Oirat",
+      "not": "Boylar, Esen, savaşlar, göçler, din ve yazı",
+      "adres": "https://en.wikipedia.org/wiki/Four_Oirat",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Dayan Khan",
+      "not": "Oyratlara karşı seferler",
+      "adres": "https://en.wikipedia.org/wiki/Dayan_Khan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kürk ticareti, göç düzeni, Cangar destanı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

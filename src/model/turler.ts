@@ -153,7 +153,8 @@ export interface UlkeYazisi {
   ad: string;
   altBaslik: string;
   konum: Konum;
-  baskent: AdliYer;
+  /** Sabit bir merkezi olmayan topluluklarda yazılmaz. */
+  baskent?: AdliYer;
   sekmeler: Partial<Record<string, Blok[]>>;
   kaynaklar: Kaynak[];
 }

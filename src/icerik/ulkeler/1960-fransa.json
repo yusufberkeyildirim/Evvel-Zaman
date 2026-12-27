@@ -1,0 +1,301 @@
+{
+  "yil": 1960,
+  "ad": "Fransa",
+  "altBaslik": "De Gaulle’ün yeni anayasasıyla güçlenen, imparatorluğunu bırakırken Cezayir’de savaşan ve hızla zenginleşen ülke",
+  "konum": [2.5, 46.7],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1958’de Cezayir’deki savaş Fransa’yı bir askerî darbenin eşiğine getirdi. Göreve çağrılan General Charles de Gaulle, güçlü bir cumhurbaşkanına dayanan yeni bir anayasa hazırlattı. Beşinci Cumhuriyet böyle doğdu ve bugün de sürüyor.",
+          "1960’ta Fransa’nın Afrika’daki on dört ülkesi bağımsız oldu. Cezayir ise farklıydı. Orada bir milyona yakın Avrupalı yaşıyordu ve savaş altıncı yılındaydı.",
+          "Evdeki hava ise iyimserdi. Ücretler artıyor, otomobil, buzdolabı ve televizyon hızla yayılıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı, 1959–1969",
+            "deger": "Charles de Gaulle",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1959–1962",
+            "deger": "Michel Debré",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Beşinci Cumhuriyet",
+            "deger": "4 Ekim 1958",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1 Kasım 1954",
+            "metin": "Cezayir’de bağımsızlık savaşı başladı"
+          },
+          {
+            "tarih": "Mayıs 1958",
+            "metin": "Cezayir bunalımı Dördüncü Cumhuriyet’i yıktı"
+          },
+          {
+            "tarih": "28 Eylül 1958",
+            "metin": "Yeni anayasa %80’i aşan oyla kabul edildi"
+          },
+          {
+            "tarih": "Ocak 1960",
+            "metin": "Cezayir’de Avrupalı aşırıların barikat haftası"
+          },
+          {
+            "tarih": "Şubat 1960",
+            "metin": "Sahra’da ilk atom bombası denemesi"
+          },
+          {
+            "tarih": "1960",
+            "metin": "Afrika’daki on dört ülke bağımsız oldu"
+          },
+          {
+            "tarih": "17 Ekim 1961",
+            "metin": "Paris polisi Cezayirli göstericileri öldürdü"
+          },
+          {
+            "tarih": "Mart 1962",
+            "metin": "Évian Anlaşmaları ve ateşkes"
+          },
+          {
+            "tarih": "5 Temmuz 1962",
+            "metin": "Cezayir bağımsız oldu"
+          },
+          {
+            "tarih": "Mayıs 1968",
+            "metin": "Öğrenci ve işçi ayaklanması"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Eski düzende hükümetler birkaç ayda bir düşüyordu. Yeni anayasa cumhurbaşkanına meclisi dağıtma ve halkoylamasına gitme yetkisi verdi. 1962’den sonra cumhurbaşkanını doğrudan halk seçti.",
+          "De Gaulle, Fransa’nın ABD’nin gölgesinde kalmamasını istiyordu. Kendi atom silahını yaptı ve Batı Almanya ile yakınlaştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Charles de Gaulle",
+            "not": "Dış siyaset, savunma ve Cezayir onun elinde"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Başbakan Debré",
+            "not": "Günlük yönetimi yürütür"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Yetkileri azaltıldı",
+            "not": "Hükümeti yine de düşürebilir"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Cezayir’de çok güçlü",
+            "not": "Bir bölümü 1961’de darbe denedi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Cezayir Savaşı’nda ölenler",
+            "deger": "Yaklaşık 400 bin ile 1,5 milyon arası",
+            "not": "Fransız yetkililer 350 bin dolayında, Cezayir devleti 1,5 milyon Cezayirli der. Yaklaşık 25 bin Fransız askeri de öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "İşkence",
+            "deger": "1957’de Fransa’da biliniyordu",
+            "not": "Ordu şüphelilere yaygın biçimde işkence yaptı. Bağımsızlık örgütü FLN de sivillere saldırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Harkiler",
+            "deger": "50–150 bin kişinin öldürüldüğü sanılıyor",
+            "not": "Fransa için savaşan Cezayirlilerdi. Yaklaşık 90 bini Fransa’ya ulaşabildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaştan sonraki otuz yıl sonradan “Otuz Şanlı Yıl” diye anıldı. Devlet uzun vadeli planlar yapıyor, enerji ve ulaşımı yönetiyor, şirketlere yön veriyordu.",
+          "1960’ta yeni frank çıktı ve eski yüz frank bir frank oldu. Ortak Pazar, Fransız çiftçisine ve fabrikasına geniş bir alan açtı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yıllık büyüme, 1950–1970",
+            "deger": "Yaklaşık %4",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ücretlerin alım gücü",
+            "deger": "1950’den 1975’e %170 arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Ortak Pazar",
+            "deger": "1958’de altı ülkeyle başladı",
+            "not": "Kömür ve çelik ortaklığı 1951’de kurulmuştu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köyler boşalıyor, şehirlerin çevresinde büyük toplu konutlar yükseliyordu. Fabrika ve şantiyelerde Cezayirli, İtalyan, İspanyol ve Portekizli işçiler çalışıyordu. Birçoğu Paris çevresindeki gecekondularda kalıyordu.",
+          "Evli kadınlar 1965’e kadar kocalarının izni olmadan işe giremiyor ve banka hesabı açamıyordu. Buna karşın üniversiteli genç kadınların sayısı hızla artıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "17 Ekim 1961",
+            "deger": "Paris’te polis katliamı",
+            "not": "Ölü sayısı uzun süre gizlendi ve bugün de tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Tatil",
+            "deger": "1956’da üç haftaya çıktı",
+            "not": "Ağustosta şehirler boşalırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Askerlik",
+            "deger": "Gençler Cezayir’e gönderildi",
+            "not": "Savaş bu yüzden hemen her aileye dokundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Aileler küçük Renault ve Citroën arabalarıyla denize giderdi. Pazar öğle yemeği saatler sürer, ekmek her gün fırından alınırdı.",
+          "Sinemada genç yönetmenlerin Yeni Dalgası esiyordu. Godard’ın Serseri Âşıklar filmi 1960’ta gösterime girdi. Radyoda Édith Piaf aynı yıl “Hiçbir şeyden pişman değilim” diyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fransa’nın Avrupa’daki sınırları değişmedi, ama dünyadaki sınırları birkaç yılda daraldı. Karayipler, Guyana, Réunion ve bazı Pasifik adaları Fransa’da kaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Paris çevresi",
+            "deger": "Yönetim, otomobil ve moda",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey ve Lorraine",
+            "deger": "Kömür, çelik ve dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve batı",
+            "deger": "Bağ, tahıl ve küçük çiftlikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cezayir",
+            "deger": "Fransa’nın illeri sayılıyordu",
+            "not": "1962’de bağımsız oldu, Avrupalıların çoğu Fransa’ya göçtü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), French Fifth Republic",
+      "not": "1958 bunalımı, anayasa, halkoylamaları ve Afrika",
+      "adres": "https://en.wikipedia.org/wiki/French_Fifth_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Algerian War",
+      "not": "Ölü tahminleri, işkence, barikatlar, 1961 ve Évian",
+      "adres": "https://en.wikipedia.org/wiki/Algerian_War",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Trente Glorieuses",
+      "not": "Büyüme ve ücretler",
+      "adres": "https://en.wikipedia.org/wiki/Trente_Glorieuses",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Atom denemesi, yeni frank, kadın hakları, izinler, göçmenler, sinema ve müzik tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
