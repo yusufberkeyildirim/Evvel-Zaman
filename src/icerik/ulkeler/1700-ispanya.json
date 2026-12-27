@@ -1,0 +1,283 @@
+{
+  "yil": 1700,
+  "ad": "İspanya",
+  "altBaslik": "Son Habsburg kralı çocuksuz ölürken bütün Avrupa’nın mirasını paylaşmaya çalıştığı dünya imparatorluğu",
+  "konum": [-4, 40],
+  "baskent": {
+    "ad": "Madrid",
+    "konum": [-3.7, 40.42]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1700 İspanya için bir ailenin sonuydu. Çocukluğundan beri hasta olan kral II. Carlos 1 Kasım’da öldü. İki evliliğinden de çocuğu olmamıştı.",
+          "Fransa, İngiltere ve Hollanda daha o yaşarken ülkesini kâğıt üzerinde bölüşmüştü. Carlos buna öfkelendi. Vasiyetinde bütün mirası tek kişiye, Fransa kralının torunu Philippe’e bıraktı.",
+          "Avusturya bunu kabul etmedi. Böylece on yıldan uzun süren İspanya Veraset Savaşı başladı. Savaşın sonunda tahtta Bourbon ailesi kaldı, ama Avrupa’daki topraklar elden çıktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1665–1700",
+            "deger": "II. Carlos",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeni kral",
+            "deger": "V. Felipe",
+            "not": "Fransa kralı XIV. Louis’nin torunu, 16 yaşında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1680 dolayı",
+            "deger": "6,6 milyon",
+            "not": "1600’de 8,5 milyon dolayındaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Madrid",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1665",
+            "metin": "II. Carlos üç yaşında kral oldu"
+          },
+          {
+            "tarih": "1668",
+            "metin": "Portekiz’in bağımsızlığı tanındı"
+          },
+          {
+            "tarih": "1678",
+            "metin": "Franche-Comté Fransa’ya bırakıldı"
+          },
+          {
+            "tarih": "1680’ler",
+            "metin": "Paranın değeri düzeltildi"
+          },
+          {
+            "tarih": "1697",
+            "metin": "Rijswijk Barışı"
+          },
+          {
+            "tarih": "1698–1700",
+            "metin": "Büyük devletler mirası paylaşma antlaşmaları yaptı"
+          },
+          {
+            "tarih": "1 Kasım 1700",
+            "metin": "II. Carlos öldü"
+          },
+          {
+            "tarih": "1701",
+            "metin": "Veraset savaşı başladı"
+          },
+          {
+            "tarih": "1704",
+            "metin": "İngilizler Cebelitarık’ı aldı"
+          },
+          {
+            "tarih": "1713–1714",
+            "metin": "Barış yapıldı, V. Felipe tahtta kaldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral, ayrı yasaları olan birçok ülkenin ortak hükümdarıydı. Kastilya, Aragon, Katalonya, Napoli ve Milano kendi kurumlarıyla yönetilirdi. Kararlar Madrid’deki kurullardan geçerdi.",
+          "Carlos çocukken ülkeyi annesi Mariana, sonra üvey ağabeyi Don Juan yönetti. Yeni Bourbon kralı ise Fransa’yı örnek alıp merkezi güçlendirecek, Aragon ve Katalonya’nın eski haklarını kaldıracaktı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "II. Carlos, sonra V. Felipe"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Büyük toprak sahipleri",
+            "not": "Sarayda kimin kral olacağı için çekiştiler"
+          },
+          {
+            "ad": "Kurullar",
+            "deger": "Kastilya, Hindistan, Devlet",
+            "not": "Ülkeleri yazışmayla yönetir"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Zengin ve etkili",
+            "not": "Engizisyon hâlâ çalışıyordu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "II. Carlos",
+            "deger": "Çaresiz bir hasta mı?",
+            "not": "Eski anlatım onu aciz gösterir. Yeni araştırmalar bu resimde sonraki hanedanın propagandasını görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Büyük çöküş",
+            "deger": "Ne zaman bitti?",
+            "not": "Bazı tarihçiler toparlanmanın Bourbonlardan önce, 1680’lerde başladığını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Amerika’dan gümüş gelmeye devam ediyordu. Ama çoğu İspanya’da kalmıyor, mal satan Fransız, Hollandalı ve Cenevizli tüccarlara gidiyordu.",
+          "1680’lerde bakır paranın değeri dörtte bire indirildi. Bu birçok kişiyi yoksullaştırdı, fakat uzun süren fiyat karmaşasını bitirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Devlet iflası",
+            "deger": "1557–1666 arasında dokuz kez",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gümüş filoları",
+            "deger": "Cádiz ve Sevilla’ya gelirdi",
+            "not": "Kaçak ticaret kayıtlı olandan büyük olabilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yün",
+            "deger": "Merinos sürüleri",
+            "not": "Mesta birliği göç yollarını korurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kıtlık, veba ve savaş Kastilya’yı boşaltmıştı. Kıyı bölgeleri, özellikle Katalonya ve Valensiya daha çabuk toparlanıyordu.",
+          "Ülkede sarayla sokak arasında büyük fark vardı. Buna rağmen tiyatro, boğa oyunları ve dinî alaylar herkesi aynı meydanda buluştururdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Köleler",
+            "deger": "1693 buyruğu",
+            "not": "İngiliz kolonilerinden Florida’ya kaçan kölelere sığınma hakkı verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Manastır ya da evlilik",
+            "not": "Drahoma parası bulmak aileleri zorlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sanat",
+            "deger": "Altın Çağ’ın sonu",
+            "not": "Oyun yazarı Calderón 1681’de öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Madrid’de moda içecek çikolataydı. Konuklara küçük fincanlarda, bol tarçınla verilirdi. Yoksulun sofrasında ise ekmek, nohut, soğan ve zeytinyağı vardı.",
+          "Yazın öğle sıcağında sokaklar boşalır, akşam serinliğinde herkes dışarı çıkardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İspanya’nın toprakları Amerika’dan Filipinler’e uzanıyordu. Avrupa’da Güney İtalya, Milano ve bugünkü Belçika da aynı krala bağlıydı. Haritada bunların bir kısmı ayrı adlarla görünür."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kastilya",
+            "deger": "Yönetim, tahıl ve yün",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aragon ve Katalonya",
+            "deger": "Kendi meclisleri ve limanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Endülüs",
+            "deger": "Amerika ticaretinin kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amerika",
+            "deger": "Meksika ve Peru, gümüş madenleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Charles II of Spain",
+      "not": "Kralın yaşamı, savaşlar, para, nüfus, vasiyet ve yeni değerlendirmeler",
+      "adres": "https://en.wikipedia.org/wiki/Charles_II_of_Spain",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1701 sonrası savaş, kurullar, gümüş filoları, Mesta, Calderón ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

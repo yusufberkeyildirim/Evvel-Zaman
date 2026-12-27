@@ -1,0 +1,280 @@
+{
+  "yil": 1700,
+  "ad": "İsveç",
+  "altBaslik": "Baltık’ı çevreleyen, demiri ve disiplinli ordusuyla son kez büyük devlet olan kuzey krallığı",
+  "konum": [16.5, 62],
+  "baskent": {
+    "ad": "Stockholm",
+    "konum": [18.07, 59.33]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İsveç az nüfuslu, soğuk bir ülkeydi. Buna karşın 17. yüzyılda Finlandiya’yı, bugünkü Estonya ve Letonya’nın bir bölümünü ve Almanya’da toprakları yönetiyordu.",
+          "1700’de komşuları genç kral XII. Karl’ın tecrübesizliğine güvenip birlikte saldırdı. On sekiz yaşındaki kral herkesi şaşırttı. Aynı yıl Danimarka’yı barışa zorladı ve Narva’da kat kat büyük Rus ordusunu yendi.",
+          "Ama savaş yirmi bir yıl sürdü. 1709’daki Poltava yenilgisinden sonra Karl Osmanlı’ya sığındı. Savaş bittiğinde İsveç artık büyük devlet değildi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1697–1718",
+            "deger": "XII. Karl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus",
+            "deger": "2,5 milyon dolayında",
+            "not": "Baltık ve Alman topraklarıyla",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Narva Savaşı",
+            "deger": "Kasım 1700",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Stockholm",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1680",
+            "metin": "Soyluların aldığı krallık toprakları geri alındı"
+          },
+          {
+            "tarih": "1695–1697",
+            "metin": "Büyük kıtlık, en ağır Finlandiya’da"
+          },
+          {
+            "tarih": "1697",
+            "metin": "XII. Karl tahta çıktı, Stockholm sarayı yandı"
+          },
+          {
+            "tarih": "1700",
+            "metin": "Büyük Kuzey Savaşı başladı, Narva zaferi"
+          },
+          {
+            "tarih": "1706",
+            "metin": "Lehistan kralı tahttan çekilmeye zorlandı"
+          },
+          {
+            "tarih": "1709",
+            "metin": "Poltava yenilgisi"
+          },
+          {
+            "tarih": "1709–1714",
+            "metin": "Karl Osmanlı topraklarında"
+          },
+          {
+            "tarih": "1718",
+            "metin": "Karl Norveç’te kuşatmada vuruldu"
+          },
+          {
+            "tarih": "1721",
+            "metin": "Nystad Barışı, Baltık toprakları Rusya’ya geçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "XI. Karl soylulardan krallık topraklarını geri almış ve borcu dörtte üç azaltmıştı. Meclis de krala neredeyse sınırsız yetki verdi. Oğlu bu gücü hazır buldu.",
+          "Karl hükümdarlığının çoğunu ülke dışında, orduyla geçirdi. Emirleri cepheden mektupla gelirdi. Ölümünden sonra meclis mutlak krallığı kaldırdı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "XII. Karl",
+            "not": "Mutlak yetkili ve hep cephede"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Soylu, rahip, kentli ve köylü",
+            "not": "Köylülerin kendi temsilcisi olması Avrupa’da enderdi"
+          },
+          {
+            "ad": "Memurlar",
+            "deger": "Stockholm’deki kurullar",
+            "not": "Vergiyi ve askeri sağlar"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Lutherci",
+            "not": "Köyde kayıt ve eğitim görevi yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "XII. Karl",
+            "deger": "Kahraman mı, ülkesini tüketen inatçı mı?",
+            "not": "İsveç’te iki yüz yıldır tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ölümü",
+            "deger": "Düşman mermisi mi, suikast mı?",
+            "not": "Kafatası birkaç kez incelendi. Araştırmaların çoğu karşı siperden gelen mermiyi olası görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İsveç’in gücü yeraltındaydı. 1685’te dışsatımın yüzde 80’den çoğu demir ve bakırdı. Falun madeni bir zamanlar Avrupa’nın bakırının büyük bölümünü çıkarmıştı.",
+          "Baltık’taki Riga limanından tahıl, keten ve kereste gelirdi. Tahıl oradan geldiği için bu toprakların kaybı doğrudan ekmeği etkiledi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Asker düzeni",
+            "deger": "Birkaç çiftlik bir askeri beslerdi",
+            "not": "Askere kulübe ve tarla verilir, savaşta çağrılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demir ocakları",
+            "deger": "Orman kömürüyle çalışırdı",
+            "not": "İngiltere en büyük alıcıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Devlet bankası",
+            "deger": "1668’de kuruldu",
+            "not": "Bugün de çalışan en eski merkez bankası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın büyük çoğunluğu köylüydü, ama çoğu özgürdü. Baltık topraklarındaki köylüler ise beylere bağlı serflerdi.",
+          "Kilise herkesin okumayı öğrenmesini isterdi. Rahip evleri gezip din kitabından okutur, sonucu deftere yazardı. Bu yüzden okuma oranı çok yüksekti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kıtlık",
+            "deger": "Finlandiya’da nüfusun dörtte biri ile üçte biri",
+            "not": "1696–1697, ölenler için tahmin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Savaşın yükü",
+            "deger": "Köyler erkeksiz kaldı",
+            "not": "Tarlayı kadınlar ve yaşlılar sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Samiler",
+            "deger": "Kuzeyin ren geyiği çobanları",
+            "not": "Hristiyan olmaya zorlandılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kışın gün birkaç saat sürerdi. Aile tek odada, ateşin başında ip eğirir ve tahta oyardı. Yazın gece neredeyse kararmaz, herkes hasada koşardı.",
+          "Sofrada kuru ekmek, tuzlu balık, yulaf lapası ve ekşi süt vardı. Kötü yıllarda una ağaç kabuğu karıştırılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Deniz bu ülkeyi ayırmaz, birleştirirdi. Finlandiya ve Baltık kıyısına gemiyle, kışın ise bazen buz üstünden gidilirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Orta İsveç",
+            "deger": "Başkent, demir ve bakır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Finlandiya",
+            "deger": "Orman, katran ve asker",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Livonya ve Estonya",
+            "deger": "Riga limanı ve tahıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney İsveç",
+            "deger": "Danimarka’dan yeni alınmış Skåne",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Swedish Empire",
+      "not": "XI. ve XII. Karl, toprakların geri alınması, ordu, savaşlar, nüfus ve madenler",
+      "adres": "https://en.wikipedia.org/wiki/Swedish_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kıtlık, okuma öğretimi, banka, ölüm tartışması, Samiler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

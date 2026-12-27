@@ -1,0 +1,279 @@
+{
+  "yil": 1700,
+  "ad": "Safevîler",
+  "altBaslik": "İsfahan’ın bahçeleri ve medreseleri parlarken ordusu ve hazinesi zayıflayan İran",
+  "konum": [54, 32.8],
+  "baskent": {
+    "ad": "İsfahan",
+    "konum": [51.67, 32.65]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1700’de İsfahan dünyanın en güzel şehirlerinden sayılırdı. Meydanı, köprüleri ve çinili camileri gezginleri büyülerdi. Ama dışarıdan parlak görünen devletin içi zayıflıyordu.",
+          "Şah Sultan Hüseyin haremde büyümüş, yönetmeyi öğrenmeden tahta çıkmıştı. Dindar ve yumuşak huyluydu. En son kim konuşursa ona hak verdiği anlatılır.",
+          "Osmanlı ile 1639’dan beri barış vardı, ordu ihmal edilmişti. 1722’de Afgan savaşçılar İsfahan’ı kuşattı. Şehir açlıktan teslim oldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şah, 1694–1722",
+            "deger": "Sultan Hüseyin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gülnâbâd yenilgisi",
+            "deger": "8 Mart 1722",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İsfahan kuşatmasında ölenler",
+            "deger": "80 binden çok",
+            "not": "Çoğu açlık ve hastalıktan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "İsfahan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1639",
+            "metin": "Osmanlı ile Kasrışirin Barışı"
+          },
+          {
+            "tarih": "1694",
+            "metin": "Sultan Hüseyin şah oldu"
+          },
+          {
+            "tarih": "1699",
+            "metin": "Büyük din bilgini Meclisî öldü"
+          },
+          {
+            "tarih": "1709",
+            "metin": "Mir Veys Kandehar’da ayaklandı"
+          },
+          {
+            "tarih": "1711",
+            "metin": "Üzerine gönderilen ordu yenildi"
+          },
+          {
+            "tarih": "8 Mart 1722",
+            "metin": "Gülnâbâd yenilgisi"
+          },
+          {
+            "tarih": "Ekim 1722",
+            "metin": "İsfahan teslim oldu"
+          },
+          {
+            "tarih": "1727",
+            "metin": "Tutsak şah öldürüldü"
+          },
+          {
+            "tarih": "1736",
+            "metin": "Nadir Şah Safevî hanedanına son verdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şah kararları saray ağalarına, harem çevresine ve din adamlarına bırakıyordu. Bu gruplar birbirinin işini bozduğu için hiçbir reform sonuna varmadı.",
+          "Kandehar valisi Gürgin Han Gürcü bir prensti ve sert yönetimi Afganları öfkelendirdi. Mir Veys onu 1709’da öldürdü. On üç yıl sonra oğlu Mahmud İsfahan’ın kapısındaydı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Şah",
+            "deger": "Sultan Hüseyin",
+            "not": "Saray dışını az tanır"
+          },
+          {
+            "ad": "Din bilginleri",
+            "deger": "Meclisî ve ardılları",
+            "not": "Şiî kurallarını sıkılaştırdılar"
+          },
+          {
+            "ad": "Saray ağaları",
+            "deger": "Harem ve hazineye yakın"
+          },
+          {
+            "ad": "Gulâmlar",
+            "deger": "Gürcü, Ermeni ve Çerkes kökenliler",
+            "not": "Asker ve vali olurlar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Çöküşün nedeni",
+            "deger": "Zayıf şah mı, köklü sorunlar mı?",
+            "not": "Eski yazarlar şahın karakterini suçladı. Yeni araştırmalar para darlığını, ihmal edilen orduyu ve bozulan uzlaşmaları öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Meclisî’nin payı",
+            "deger": "Bağnazlık mı ülkeyi böldü?",
+            "not": "Azınlıklara baskı gerçekti. Bunun çöküşteki ağırlığı tartışılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İpek hâlâ en değerli maldı. Ermeni tüccarlar onu İzmir ve Halep üzerinden Avrupa’ya taşırdı. Ama gümüş ülkede kalmıyor, Hindistan’dan alınan kumaş ve baharata gidiyordu.",
+          "Para azaldıkça vergiler arttı. 1712’de şah, sefer için tüccarlardan zorla 14 bin tümen topladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "İpek",
+            "deger": "Hazar kıyısından",
+            "not": "Üretim Gilan ve çevresindeydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kervansaraylar",
+            "deger": "Yollar boyunca güvenli konaklar",
+            "not": "Yüzyıl sonunda haydutluk arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Abbasi parası",
+            "deger": "7,39 gramdan 4,61 grama indi",
+            "not": "En düşük değer 1722 kuşatmasında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Meclisî halkın anlayacağı Farsça kitaplar yazarak Şiî inancını yaydı. Bu dönemde tasavvuf toplantıları kapatıldı, içki yasaklandı.",
+          "Zerdüştler zorla Müslüman edildi, Yahudi ve Hristiyanlardan cizye istendi. Zengin Ermeniler paralarını Venedik’e taşımaya başladı. Yine de şahın Hristiyanları koruyan buyrukları da vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yeni Culfa",
+            "deger": "Ermeni mahallesi",
+            "not": "Çin’den Amsterdam’a uzanan ticaret ağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Harem siyasette etkiliydi",
+            "not": "Şahın büyük halası Meryem Begüm sözü geçen biriydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mimari",
+            "deger": "Çaharbağ Medresesi",
+            "not": "Bir kervansaray ve çarşıyla birlikte yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kahvehanelerde nargile içilir, Şehnâme okunurdu. Akşamları halk Zâyenderûd üstündeki köprülerin serin kemerlerinde otururdu.",
+          "Pilav, yoğurt, nar ve kavun sofranın gözdesiydi. Muharrem ayında bütün şehir yas alayları için sokağa çıkardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İran bugünkünden genişti. Azerbaycan, Doğu Gürcistan, Ermenistan’ın bir bölümü ve Kandehar da Safevîlere bağlıydı. Haritadaki batı sınırı yaklaşıktır ve Tebriz çevresini dışarıda bırakır, oysa şehir 1700’de Safevîlerindi. İçerideki çöl, şehirleri birbirinden uzak tutardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "İsfahan",
+            "deger": "Saray, meydan ve zanaat",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gilan ve Mazenderan",
+            "deger": "İpek, pirinç ve orman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Azerbaycan ve Gürcistan",
+            "deger": "Asker, ticaret ve Osmanlı sınırı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kandehar",
+            "deger": "Hindistan yolu, ayaklanmanın başladığı yer",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Soltan Hoseyn",
+      "not": "Şahın kişiliği, din siyaseti, para, Afgan ayaklanması ve kuşatma",
+      "adres": "https://en.wikipedia.org/wiki/Soltan_Hoseyn",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kasrışirin, 1736, ipek yolu, Yeni Culfa, Meryem Begüm ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

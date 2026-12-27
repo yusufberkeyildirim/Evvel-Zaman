@@ -1,0 +1,275 @@
+{
+  "yil": 1700,
+  "ad": "Hollanda Cumhuriyeti",
+  "altBaslik": "Kralsız yönetilen, denizin altındaki topraklarını setlerle koruyan ve dünya ticaretini finanse eden yedi il",
+  "konum": [5.6, 52.4],
+  "baskent": {
+    "ad": "Amsterdam",
+    "konum": [4.9, 52.37]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hollanda küçük ama çok zengindi. Yedi il bir araya gelmiş, bir kral olmadan cumhuriyet kurmuştu. Gemileri Baltık’tan Endonezya’ya kadar her denizdeydi.",
+          "1700’de en güçlü kişi III. Willem’di. Hem Hollanda’nın askerî önderi hem de İngiltere kralıydı. Hayatını Fransa’nın büyümesini durdurmaya adamıştı.",
+          "Altın Çağ artık geride kalıyordu. Savaşlar borcu büyütmüş, Londra ticarette yetişmeye başlamıştı. Yine de sıradan insanın yaşamı Avrupa’nın çoğundan iyiydi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Stathouder, 1672–1702",
+            "deger": "III. Willem",
+            "not": "Aynı zamanda İngiltere kralı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus",
+            "deger": "1,5–2 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Şirketin (VOC) kuruluşu",
+            "deger": "1602",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yönetim merkezi",
+            "deger": "Lahey",
+            "not": "En büyük şehir Amsterdam’dı, meclis ise Lahey’de toplanırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1648",
+            "metin": "İspanya bağımsızlığı tanıdı"
+          },
+          {
+            "tarih": "1672",
+            "metin": "Felaket Yılı: Fransa ve İngiltere saldırdı"
+          },
+          {
+            "tarih": "1678",
+            "metin": "Fransa ile barış"
+          },
+          {
+            "tarih": "1685",
+            "metin": "Fransa’dan kaçan Protestanlar geldi"
+          },
+          {
+            "tarih": "1688",
+            "metin": "Willem İngiltere’ye çıkarma yaptı"
+          },
+          {
+            "tarih": "1697",
+            "metin": "Dokuz Yıl Savaşı bitti"
+          },
+          {
+            "tarih": "1702",
+            "metin": "Willem öldü, beş ilde makam boş kaldı"
+          },
+          {
+            "tarih": "1713",
+            "metin": "Utrecht Barışı imzalandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Egemenlik illerdeydi. Her il Lahey’deki Genel Meclis’e temsilci gönderirdi, büyük kararlarda uzlaşma aranırdı. Verginin yarıdan fazlasını ödeyen Holland ili çoğu zaman belirleyiciydi.",
+          "Şehirleri birbiriyle akraba zengin aileler yönetiyordu. Bir taraf güçlü bir stathouder, öteki taraf ise onsuz bir cumhuriyet istiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Stathouder",
+            "deger": "III. Willem",
+            "not": "Ordu ve donanmanın başı"
+          },
+          {
+            "ad": "Genel Meclis",
+            "deger": "Yedi ilin temsilcileri",
+            "not": "Savaş, barış ve dış siyaset"
+          },
+          {
+            "ad": "Başkâtip",
+            "deger": "Anthonie Heinsius",
+            "not": "Holland ilinin sözcüsü, dış siyaseti yürütür"
+          },
+          {
+            "ad": "Kent ileri gelenleri",
+            "deger": "Kapalı bir zengin çevre",
+            "not": "Belediyeler onların elinde"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Gerileme",
+            "deger": "Gerçek mi, göreli mi?",
+            "not": "Ülke yoksullaşmadı, komşuları hızla büyüdü. Yine de sanayi 18. yüzyılda daraldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hoşgörü",
+            "deger": "İlke mi, iş bilirlik mi?",
+            "not": "Başka inançlara göz yumulurdu, ama Katolikler kamu görevi alamazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Amsterdam’da borsa, sigorta ve güvenilir bir banka vardı. Avrupa devletleri savaş için buradan borç alırdı. Baltık tahılı, Norveç kerestesi ve Asya baharatı aynı depolarda dururdu.",
+          "Bu zenginliğin karanlık bir yüzü vardı. Doğu Hindistan Şirketi Endonezya’daki adaları silahla denetledi. Batı Hindistan Şirketi ise Afrikalıları köle olarak Amerika’ya taşıdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Hisse senedi",
+            "deger": "Herkes şirkete ortak olabilirdi",
+            "not": "Hizmetçiler bile küçük paylar almıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Polder",
+            "deger": "Göller yel değirmenleriyle kurutuldu",
+            "not": "Su kurulları setlerden sorumluydu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ringa ve peynir",
+            "deger": "Büyük dışsatım malları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çok büyük bölümü şehirde yaşardı. 1675’te Holland ilinde bu oran yüzde 61 dolayındaydı. Okuma yazma yaygındı ve başka ülkelerde yasaklanan kitaplar burada basılırdı.",
+          "Portekiz’den kaçan Yahudiler, Fransız Protestanlar ve Alman işçiler şehirleri büyüttü. Amsterdam’daki büyük sinagog 1675’te açıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Amsterdam",
+            "deger": "200 bin dolayında kişi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Leeuwenhoek mikroskopla bakterileri gördü",
+            "not": "Aslında kumaş tüccarıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yoksullar",
+            "deger": "Şehir ve kilise yardımı",
+            "not": "Çalışabilenler ıslahevine kapatılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler dar ve yüksekti. Eşya çatıdaki kancayla pencereden çekilirdi. Temizlik ünlüydü, kadınlar kapı önünü her sabah ovardı.",
+          "Kahvaltıda ekmek, peynir ve bira olurdu. Kışın kanallar donunca zengin yoksul herkes paten kayardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin büyük bölümü deniz düzeyinin altında ya da ona çok yakındı. Setler, kanallar ve değirmenler olmadan yaşamak olanaksızdı. Kanal tekneleri saatinde kalkar, şehirleri birbirine bağlardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Holland",
+            "deger": "Amsterdam, Rotterdam, para ve ticaret",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Zeeland",
+            "deger": "Gemiciler ve Batı Hindistan ticareti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Friesland",
+            "deger": "Süt, tereyağı ve kendi dili",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Hindistan",
+            "deger": "Batavya’dan yönetilen adalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Dutch Republic",
+      "not": "Yönetim, Willem, savaşlar, nüfus, ticaret, din ve gerileme",
+      "adres": "https://en.wikipedia.org/wiki/Dutch_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Heinsius, banka, köle ticareti, polderler, Leeuwenhoek, sinagog ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

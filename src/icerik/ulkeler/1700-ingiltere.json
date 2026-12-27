@@ -1,0 +1,282 @@
+{
+  "yil": 1700,
+  "ad": "İngiltere ve İrlanda",
+  "altBaslik": "Kralın yetkisini yasayla sınırlayan ve Londra’yı dünya ticaretinin merkezine taşıyan ada ülkesi",
+  "konum": [-2, 52.6],
+  "baskent": {
+    "ad": "Londra",
+    "konum": [-0.12, 51.5]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1688’de İngiltere’de büyük bir değişim oldu. Parlamentodaki önderler Katolik kral II. James’e karşı damadı Hollandalı Willem’i çağırdı. James kaçtı, Willem ve eşi Mary birlikte tahta geçti.",
+          "Yeni düzende kral artık parlamento olmadan vergi koyamıyor, yasaları askıya alamıyordu. Meclis her yıl toplanmaya başladı.",
+          "İrlanda için aynı olay yenilgi demekti. Katolik halk James’i desteklemişti. Savaşı kaybedince toprağının ve haklarının büyük bölümünü yitirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1689–1702",
+            "deger": "III. William",
+            "not": "Mary 1694’te öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Haklar Bildirgesi",
+            "deger": "1689",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İngiltere Bankası",
+            "deger": "1694",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus",
+            "deger": "İngiltere’de 5 milyon dolayı",
+            "not": "İrlanda’da 2 milyon kadar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1688",
+            "metin": "William çıkarma yaptı, James kaçtı"
+          },
+          {
+            "tarih": "1689",
+            "metin": "Haklar Bildirgesi"
+          },
+          {
+            "tarih": "1 Temmuz 1690",
+            "metin": "İrlanda’da Boyne Savaşı"
+          },
+          {
+            "tarih": "1692",
+            "metin": "İskoçya’da Glencoe katliamı"
+          },
+          {
+            "tarih": "1694",
+            "metin": "İngiltere Bankası kuruldu"
+          },
+          {
+            "tarih": "1695",
+            "metin": "Basın sansürü yasası yenilenmedi"
+          },
+          {
+            "tarih": "1697",
+            "metin": "Fransa ile barış"
+          },
+          {
+            "tarih": "1701",
+            "metin": "Veraset Yasası tahtı Protestanlara ayırdı"
+          },
+          {
+            "tarih": "1702",
+            "metin": "William öldü, Anne kraliçe oldu"
+          },
+          {
+            "tarih": "1707",
+            "metin": "İngiltere ve İskoçya birleşti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Parlamentoda iki grup belirdi. Whigler sınırlı krallığı ve Fransa’yla savaşı, Tory’ler ise kiliseyi ve toprak sahiplerini savunurdu. Bugünkü partilerin ataları sayılırlar.",
+          "İskoçya ayrı bir krallıktı, yalnızca kralı ortaktı. Panama’daki Darien kolonisi 1700’de çökünce İskoçya büyük para kaybetti ve birleşme tartışması hızlandı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "III. William",
+            "not": "Orduyu ve dış siyaseti yönetir"
+          },
+          {
+            "ad": "Parlamento",
+            "deger": "Lordlar ve Avam kamaraları",
+            "not": "Parayı ve yasaları denetler"
+          },
+          {
+            "ad": "Seçmenler",
+            "deger": "Mülk sahibi erkekler",
+            "not": "Halkın küçük bir bölümü"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "İngiltere Kilisesi",
+            "not": "Katoliklere görev kapalı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1688",
+            "deger": "Şanlı Devrim mi, yabancı işgali mi?",
+            "not": "İngiltere’de neredeyse kansız geçti. İrlanda ve İskoçya’da ise binlerce kişi öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kral William",
+            "deger": "Kurtarıcı mı, fatih mi?",
+            "not": "Kuzey İrlanda’da Protestanlar Boyne’u her temmuzda kutlar, Katoliklerin çoğu ise acıyla anar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1694’te kurulan banka hükümete borç verdi. Parlamento geri ödemeye kefil olduğu için faiz düştü. İngiltere böylece kendisinden kalabalık Fransa ile savaşabildi.",
+          "Şeker, tütün ve Hint kumaşı Londra’ya akıyordu. Bu ticaretin temelinde köle emeği vardı. 1698’de Afrika ticareti tek şirketin elinden alınınca köle taşıyan gemiler hızla çoğaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yeniden para basımı, 1696",
+            "deger": "Kenarı kırpılmış gümüşler toplandı",
+            "not": "Darphanede görevli olan kişi Isaac Newton’dı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Denizcilik yasaları",
+            "deger": "Koloni malı İngiliz gemisiyle taşınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kahvehaneler",
+            "deger": "Sigorta ve borsa buralarda doğdu",
+            "not": "Lloyd’s adını bir kahvehaneden alır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Londra yarım milyonu aşan nüfusuyla Batı Avrupa’nın en büyük şehirlerindendi. 1666 yangınından sonra tuğladan yeniden yapılmıştı. Aziz Paul Katedrali hâlâ inşaat hâlindeydi.",
+          "İrlanda’da 1695’ten sonra çıkan yasalar Katoliklerin silah taşımasını, okul açmasını ve toprak almasını yasakladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Basın",
+            "deger": "1695’ten sonra gazeteler çoğaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Newton’ın büyük kitabı 1687’de çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Evlenince mal kocaya geçerdi",
+            "not": "Yazar Mary Astell 1690’larda kadınlar için okul istedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sabah içilen şey çoğu evde hâlâ hafif biraydı. Çay pahalıydı ve kilitli kutuda saklanırdı. Pazar günü sofraya et koyabilmek gurur kaynağıydı.",
+          "Londra sokakları kömür dumanı kokardı. Akşamları fener taşıyan çocuklar para karşılığı yol gösterirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Haritada İngiltere, Galler ve İrlanda birlikte görünür. İskoçya’nın ayrı parlamentosu ve yasaları vardı. Kuzey Amerika’daki koloniler de ayrı adlarla yazılır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Londra",
+            "deger": "Liman, saray ve para",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey ve Midlands",
+            "deger": "Kömür, yün ve demir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İrlanda",
+            "deger": "Sığır, keten ve el konan topraklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Koloniler",
+            "deger": "Karayip şekeri ve Virginia tütünü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), William III of England",
+      "not": "1688, Haklar Bildirgesi, Boyne, Glencoe, banka, Darien ve veraset",
+      "adres": "https://en.wikipedia.org/wiki/William_III_of_England",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Nüfus, köle ticareti, para basımı, basın, İrlanda yasaları, bilim ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
