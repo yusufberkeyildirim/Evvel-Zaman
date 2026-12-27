@@ -267,7 +267,8 @@ export class Adlar {
     };
 
     const yazi = ulkeYazisiBul(yil, secili);
-    if (yazi && iz.bakis.k > 1.25) noktayla('baskent', yazi.baskent.ad, yazi.baskent.konum, 16, 'sehir', true);
+    const baskent = yazi?.baskent;
+    if (baskent && iz.bakis.k > 1.25) noktayla('baskent', baskent.ad, baskent.konum, 16, 'sehir', true);
     const seciliUlke = harita.buyuktenKucuge.find((u) => u.ad === secili);
     if (seciliUlke) ulkeAdi(seciliUlke, true);
     const genisler = (enAz: number) => harita.buyuktenKucuge.filter((u) => Math.sqrt(u.alan) * iz.yaricap >= enAz);
@@ -289,7 +290,7 @@ export class Adlar {
     for (const [ad, lon, lat, esik] of doga.deniz) {
       if (yakinlik >= esik + 0.3) ortala('deniz' + ad, ad, lon, lat, yakinlik > esik + 1.4 ? 18 : 16, 'deniz');
     }
-    const yazilan = new Set(yazi ? [yazi.baskent.ad] : []);
+    const yazilan = new Set(baskent ? [baskent.ad] : []);
     const sehir = (ad: string, konum: Konum, baskent: boolean) => {
       if (!yazilan.has(ad) && noktayla('sehir' + ad, ad, konum, baskent ? 16 : 15, 'yer', baskent)) yazilan.add(ad);
     };
