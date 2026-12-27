@@ -1,0 +1,277 @@
+{
+  "yil": 1815,
+  "ad": "Bavyera",
+  "altBaslik": "Napolyon’un müttefikiyken doğru anda taraf değiştiren ve modern bir devlet kuran güney Alman krallığı",
+  "konum": [11.6, 48.9],
+  "baskent": {
+    "ad": "Münih",
+    "konum": [11.58, 48.14]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bavyera 1806’da Napolyon’un desteğiyle krallık oldu. 1813’te Leipzig Savaşı’ndan birkaç gün önce taraf değiştirdi. Böylece hem tacını hem topraklarının çoğunu korudu.",
+          "Tirol’ü Avusturya’ya geri verdi. Karşılığında Würzburg, Aschaffenburg ve Ren’in batısındaki Pfalz geldi.",
+          "Kral I. Maximilian Joseph sokakta halkla konuşan, sevilen biriydi. Ülkeyi asıl değiştiren ise bakanı Montgelas’tı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1806–1825",
+            "deger": "I. Maximilian Joseph",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ried Antlaşması",
+            "deger": "8 Ekim 1813",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1818",
+            "deger": "3.707.966",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Münih",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1 Ocak 1806",
+            "metin": "Bavyera krallık oldu"
+          },
+          {
+            "tarih": "1808",
+            "metin": "İlk anayasa, serfliğin kalıntıları kaldırıldı"
+          },
+          {
+            "tarih": "1809",
+            "metin": "Tirol’de Andreas Hofer ayaklanması"
+          },
+          {
+            "tarih": "1810",
+            "metin": "İlk Oktoberfest, veliahtın düğünü"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Rusya seferinde büyük kayıp"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Napolyon’a karşı tarafa geçiş"
+          },
+          {
+            "tarih": "1814–1816",
+            "metin": "Tirol verildi, Würzburg ve Pfalz alındı"
+          },
+          {
+            "tarih": "1817",
+            "metin": "Montgelas görevden alındı"
+          },
+          {
+            "tarih": "26 Mayıs 1818",
+            "metin": "İki meclisli anayasa"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Montgelas ülkeyi eşit ilçelere böldü, memurluğu sınava ve maaşa bağladı. Protestanlara ve Katoliklere eşit hak tanındı.",
+          "Veliaht Ludwig onu fazla Fransız yanlısı buluyordu ve 1817’de görevden aldırdı. Ertesi yılki anayasa ile meclisin onayı olmadan yasa ve vergi çıkamaz oldu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Maximilian Joseph",
+            "not": "Reformları destekledi"
+          },
+          {
+            "ad": "Bakan",
+            "deger": "Montgelas",
+            "not": "1817’ye kadar asıl yönetici"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "1818’den sonra iki kamara",
+            "not": "Vergi ve yasaya onay verir"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Mallarına el kondu",
+            "not": "1817’de papayla antlaşma yapıldı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Montgelas",
+            "deger": "Aydın kurucu mu, tepeden inmeci mi?",
+            "not": "Bugünkü yönetimin temelini attı. Köy geleneklerini ve belediyeleri ise hiçe saydığı söylenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Manastırların kapatılması",
+            "deger": "Yenilik mi, kültür kaybı mı?",
+            "not": "Kitaplıklar Münih’te toplandı. Birçok yapı ve eser ise yok oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bavyera tarım ülkesiydi. Tahıl, şerbetçiotu, sığır ve kereste üretirdi. 1803’te kapatılan manastırların toprakları satıldı ya da devlet ormanı oldu.",
+          "Savaşlar büyük borç bırakmıştı. İç gümrükler kaldırılınca ülke tek pazar hâline geldi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Bira",
+            "deger": "Köylü ve kentlinin günlük içkisi",
+            "not": "Fiyatını devlet belirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nürnberg",
+            "deger": "Oyuncak, metal ve kalem",
+            "not": "1806’da Bavyera’ya katıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Optik",
+            "deger": "Fraunhofer’in mercekleri",
+            "not": "1814’te Güneş ışığındaki karanlık çizgileri inceledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Eski Bavyera Katolik, yeni katılan Franken’in bir bölümü ise Protestandı. Tek bir ülke duygusu ortak okul, ordu ve bayramlarla yaratılmaya çalışıldı.",
+          "1802’den beri okula gitmek zorunluydu. Yahudilere 1813’te vatandaşlık verildi, ama oturabilecekleri aile sayısı sınırlı tutuldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Rusya seferi",
+            "deger": "30 binden çok asker gitti",
+            "not": "Çok azı döndü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "1816–1817 kıtlığı",
+            "deger": "Yazsız yıl",
+            "not": "Tahıl fiyatı katlandı, göç başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Oktoberfest",
+            "deger": "At yarışıyla başladı",
+            "not": "Sonra tarım fuarı ve bira şenliği eklendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köy evinde büyük bir ocak ve oyma dolaplar bulunurdu. Un yemekleri, lahana ve çorba yenir, et bayrama saklanırdı.",
+          "Mayısta köy meydanına süslü bir direk dikilirdi. Komşu köyün direğini gece gizlice çalmak eski bir şakaydı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Güneyde Alpler, ortada Tuna, kuzeyde Franken tepeleri vardı. Pfalz ise ana ülkeden kopuk bir parçaydı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Eski Bavyera",
+            "deger": "Münih, çiftlikler ve Katolik gelenek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Franken",
+            "deger": "Nürnberg, Würzburg ve şarap",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Schwaben",
+            "deger": "Augsburg ve dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pfalz",
+            "deger": "Ren’in batısı, Fransız yasalarını korudu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Bavaria",
+      "not": "Krallık, Montgelas, Ried, topraklar, 1818 anayasası ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Bavaria",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Oktoberfest, Rusya seferi, manastırlar, Fraunhofer, Yahudi yasası, kıtlık ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

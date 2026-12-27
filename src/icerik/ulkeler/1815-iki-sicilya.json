@@ -1,0 +1,285 @@
+{
+  "yil": 1815,
+  "ad": "İki Sicilya Krallığı",
+  "altBaslik": "Napoli ile Sicilya’yı yeniden Bourbon tacı altında toplayan, İtalya’nın en kalabalık krallığı",
+  "konum": [16, 39.8],
+  "baskent": {
+    "ad": "Napoli",
+    "konum": [14.25, 40.85]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Napoli’yi on yıl boyunca Napolyon’un ailesi yönetti. Son kral, süvari komutanı Joachim Murat’ydı. Mayıs 1815’te yenildi ve eski Bourbon kralı Ferdinando geri döndü.",
+          "Murat birkaç ay sonra tahtını geri almak için küçük bir grupla kıyıya çıktı. Yakalanıp kurşuna dizildi.",
+          "Resmî ad 8 Aralık 1816’da kondu. Ferdinando Napoli ile Sicilya’yı birleştirdi ve Sicilya’nın 1812 anayasasını kaldırdı. Sicilyalılar bunu hiç unutmadı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Ferdinando",
+            "not": "1816’dan önce Napoli’de IV. Ferdinando",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Birleşme",
+            "deger": "8 Aralık 1816",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1819",
+            "deger": "5,73 milyon",
+            "not": "Yalnız anakara",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Napoli",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1799",
+            "metin": "Kısa ömürlü Napoli Cumhuriyeti"
+          },
+          {
+            "tarih": "1806",
+            "metin": "Fransızlar geldi, kral Sicilya’ya geçti"
+          },
+          {
+            "tarih": "1808",
+            "metin": "Murat kral oldu"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Sicilya’da İngiliz etkisiyle anayasa"
+          },
+          {
+            "tarih": "Mayıs 1815",
+            "metin": "Murat, Tolentino’da yenildi, Bourbonlar döndü"
+          },
+          {
+            "tarih": "Ekim 1815",
+            "metin": "Murat kurşuna dizildi"
+          },
+          {
+            "tarih": "1816",
+            "metin": "İki krallık birleştirildi"
+          },
+          {
+            "tarih": "1820–1821",
+            "metin": "Carbonari devrimi, Avusturya bastırdı"
+          },
+          {
+            "tarih": "1839",
+            "metin": "İtalya’nın ilk demiryolu"
+          },
+          {
+            "tarih": "1860–1861",
+            "metin": "Garibaldi geldi, krallık İtalya’ya katıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral Fransız döneminin mahkemelerini, vergi düzenini ve birçok memurunu yerinde bıraktı. Ama güvenliği Avusturya askerlerine dayanıyordu.",
+          "Gizli dernek Carbonari subaylar ve küçük toprak sahipleri arasında yayıldı. 1820’de kral anayasayı kabul etmek zorunda kaldı. Ertesi yıl Avusturya ordusuyla geri aldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Ferdinando",
+            "not": "Halk ağzıyla konuşurdu, avı severdi"
+          },
+          {
+            "ad": "Bakan",
+            "deger": "Luigi de’ Medici",
+            "not": "Eski ve yeni düzeni uzlaştırmaya çalıştı"
+          },
+          {
+            "ad": "Baronlar",
+            "deger": "Feodal haklarını yitirdiler",
+            "not": "Topraklarının çoğunu ise korudular"
+          },
+          {
+            "ad": "Carbonari",
+            "deger": "Gizli dernek",
+            "not": "Anayasa ister"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Güney geri miydi?",
+            "deger": "Bourbonlar mı, birleşme mi geri bıraktı?",
+            "not": "Bir görüş okuryazarlık ve yol azlığını gösterir. Öteki, dolu hazineyi ve sanayiyi hatırlatıp 1861 sonrasını suçlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Sicilya ve Napoli",
+            "deger": "Tek krallık mı, ada üzerinde baskı mı?",
+            "not": "1820 ve 1848’de Sicilya ayrılmak için ayaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Zeytinyağı, buğday, şarap ve ipek satılırdı. Sicilya’nın kükürdü sanayi ülkeleri için vazgeçilmezdi. Çocuklar da madenlerde yük taşırdı.",
+          "Feodal düzen 1806’da kaldırılmış, ama ortak toprakların çoğu zengin alıcıların eline geçmişti. Köylü yine topraksız kaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Büyük çiftlikler",
+            "deger": "Sahibi şehirde yaşardı",
+            "not": "Kâhyalar köylüyü denetlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kükürt",
+            "deger": "Sicilya madenleri",
+            "not": "İlerleyen yıllarda dünya üretiminin çoğu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gemicilik",
+            "deger": "Büyük ticaret filosu",
+            "not": "Çoğu küçük kıyı teknesiydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Napoli İtalya’nın en büyük şehriydi. San Carlo Operası 1816’da yandı ve on ay içinde yeniden açıldı. Genç Rossini burada besteler yaptı.",
+          "“Lazzaroni” denen yoksullar günlük işlerle geçinirdi. Birçoğu 1799’da cumhuriyete karşı kralı savunmuştu. Taşrada ise yol kesen çeteler yaygındı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuryazarlık, 1861",
+            "deger": "Yüzde 14,4",
+            "not": "1815’te daha düşük olmalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pompei",
+            "deger": "Kazılar sürüyordu",
+            "not": "Avrupalı gezginlerin gözde durağıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1816–1817",
+            "deger": "Kıtlık ve tifüs",
+            "not": "Bütün Avrupa’yı vuran soğuk yazdan sonra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Napoli sokaklarında makarna büyük kazanlarda pişer, elle yenirdi. Üzerine peynir serpilirdi, domates sosu henüz yaygın değildi.",
+          "Her mahallenin bir azizi vardı. San Gennaro’nun kanı sıvılaşınca halk sevinir, sıvılaşmazsa felaket beklerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Krallık İtalya çizmesinin güney yarısını ve Sicilya’yı kapsıyordu. Dağlar yolları zorlaştırır, bu yüzden malların çoğu denizden taşınırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Napoli ve Campania",
+            "deger": "Başkent, Vezüv ve verimli toprak",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Puglia",
+            "deger": "Buğday, zeytin ve koyun yolları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Calabria",
+            "deger": "Dağ köyleri ve ipek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sicilya",
+            "deger": "Palermo, kükürt ve narenciye",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of the Two Sicilies",
+      "not": "Kuruluş, 1820, nüfus, tarım, kükürt, demiryolu, okuryazarlık ve 1860",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Murat’nın sonu, Tolentino, de’ Medici, San Carlo, 1816 kıtlığı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

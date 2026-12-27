@@ -1,0 +1,278 @@
+{
+  "yil": 1815,
+  "ad": "İran",
+  "altBaslik": "Kaçar şahının görkemli sarayı altında Kafkasya’yı Rusya’ya kaptırmaya başlayan ülke",
+  "konum": [54.5, 32.8],
+  "baskent": {
+    "ad": "Tahran",
+    "konum": [51.42, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İran 18. yüzyılı iç savaşlarla geçirmişti. Kaçar ailesi ülkeyi yeniden birleştirdi ve küçük bir kasaba olan Tahran’ı başkent yaptı.",
+          "Feth Ali Şah uzun kara sakalı, mücevherli tacı ve çok kalabalık ailesiyle ünlüydü. Kaya kabartmaları yaptırarak kendini eski Pers krallarının ardılı gibi gösterdi.",
+          "Kuzeyde ise Rusya ilerliyordu. 1813’teki Gülistan Antlaşması ile Gürcistan, Dağıstan ve bugünkü Azerbaycan’ın çoğu elden çıktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şah, 1797–1834",
+            "deger": "Feth Ali Şah",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gülistan Antlaşması",
+            "deger": "24 Ekim 1813",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Veliaht ve ordu komutanı",
+            "deger": "Abbas Mirza",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tahran",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1797",
+            "metin": "Feth Ali Şah başa geçti"
+          },
+          {
+            "tarih": "1804",
+            "metin": "Rusya ile ilk savaş"
+          },
+          {
+            "tarih": "1807",
+            "metin": "Napolyon’la kısa süreli ittifak"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Gülistan Antlaşması"
+          },
+          {
+            "tarih": "1814",
+            "metin": "İngiltere ile Tahran Antlaşması"
+          },
+          {
+            "tarih": "1821–1823",
+            "metin": "Osmanlı ile savaş, Erzurum Antlaşması"
+          },
+          {
+            "tarih": "1826–1828",
+            "metin": "Rusya ile ikinci savaş"
+          },
+          {
+            "tarih": "1828",
+            "metin": "Türkmençay: Revan ve Nahçıvan da yitirildi"
+          },
+          {
+            "tarih": "1829",
+            "metin": "Rus elçisi Griboyedov Tahran’da öldürüldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şah oğullarını eyaletlere vali yaptı. Her birinin kendi sarayı ve askeri vardı. Bu düzen aileyi güçlendirdi, ama devleti parçalı bıraktı.",
+          "Tebriz’deki veliaht Abbas Mirza yenilgilerden ders almak istedi. Avrupalı subaylarla yeni bir ordu kurdu ve 1811 ile 1815’te öğrencileri Londra’ya gönderdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Şah",
+            "deger": "Feth Ali",
+            "not": "Törene ve şiire düşkün"
+          },
+          {
+            "ad": "Veliaht",
+            "deger": "Abbas Mirza",
+            "not": "Tebriz’den kuzeyi yönetir"
+          },
+          {
+            "ad": "Din bilginleri",
+            "deger": "Halkın saygı duyduğu ulema",
+            "not": "Savaş çağrısında etkili oldular"
+          },
+          {
+            "ad": "Aşiretler",
+            "deger": "Göçebe topluluklar",
+            "not": "Ordunun atlıları onlardan gelir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Feth Ali Şah",
+            "deger": "Zayıf ve cimri mi, düzen kurucu mu?",
+            "not": "İranlılar onu çoğunlukla toprak kaybıyla anar. Bazı tarihçiler birliği ve sanatı yeniden canlandırdığını hatırlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "İngiltere’nin payı",
+            "deger": "Dost mu, çıkarcı arabulucu mu?",
+            "not": "Gülistan görüşmelerine İngiliz elçisi aracılık etti. Söz verilen yardımın kesilmesi güvensizlik yarattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet gelirinin çoğu topraktan alınırdı. Vali olmak isteyen şaha hediye verir, sonra bunu halktan çıkarırdı.",
+          "Halı, ipek, kuru meyve ve şal satılırdı. İngiliz kumaşı ise Buşehr ve Tebriz üzerinden pazara girmeye başlamıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Vergi",
+            "deger": "Ürünün bir bölümü",
+            "not": "Kıtlıkta bile istenirse köyler boşalırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çarşı",
+            "deger": "Tüccar, lonca ve ulema iç içe",
+            "not": "Bağışlarla cami ve okul yaşatılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nevruz armağanı",
+            "deger": "Valiler şaha para sunardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın üçte bire varan bölümü göçebeydi. Farsça, Azerbaycan Türkçesi, Kürtçe, Lurca ve Arapça konuşulurdu. Sarayda Türkçe de çok kullanılırdı.",
+          "Ressamlar şahı ince belli, uzun sakallı ve mücevherler içinde çizdi. Bu Kaçar portreleri bugün müzelerin gözdesidir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Harem",
+            "deger": "Şahın yüzden çok çocuğu oldu",
+            "not": "Sayılar kaynağa göre değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Saray işlerinde söz sahibi olanlar vardı",
+            "not": "Bazı kızları şiir ve hat sanatıyla tanındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Azınlıklar",
+            "deger": "Ermeni, Yahudi ve Zerdüştler",
+            "not": "1828’den sonra birçok Ermeni Rus tarafına taşındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler yüksek duvarların ardında, havuzlu avluların çevresindeydi. Kış geceleri mangalın üstüne yorgan örtülür, aile altında ısınır, Hafız’dan fal bakılırdı.",
+          "Çarşıda ekmek, koyun yoğurdu ve nar satılırdı. Muharrem’de Kerbelâ olayını canlandıran oyunlar oynanırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dağlar ve iki büyük tuz çölü şehirleri ayırırdı. Kervanla Tahran’dan Şiraz’a gitmek haftalar sürerdi. Kafkasya’daki sınır Aras Irmağı’na doğru geriliyordu. Haritada Bakü ve Şirvan hâlâ İran’da görünür, oysa bu yerler 1813’te Rusya’ya bırakılmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tahran",
+            "deger": "Yeni başkent ve saray",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Azerbaycan",
+            "deger": "Tebriz, veliaht ve ordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fars",
+            "deger": "Şiraz ve göçebe aşiretler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Horasan",
+            "deger": "Meşhed, Türkmen akınları ve ayaklanmalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Fath-Ali Shah Qajar",
+      "not": "Savaşlar, antlaşmalar, Abbas Mirza, saray, çocuklar, Griboyedov ve değerlendirme",
+      "adres": "https://en.wikipedia.org/wiki/Fath-Ali_Shah_Qajar",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Fransız ve İngiliz antlaşmaları, Osmanlı savaşı, öğrenciler, vergiler, göçebeler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

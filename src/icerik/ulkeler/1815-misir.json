@@ -1,0 +1,279 @@
+{
+  "yil": 1815,
+  "ad": "Mısır",
+  "altBaslik": "Osmanlı valisi Mehmed Ali Paşa’nın ordu, tarla ve ticareti kendi elinde topladığı yarı bağımsız ülke",
+  "konum": [30.5, 27],
+  "baskent": {
+    "ad": "Kahire",
+    "konum": [31.24, 30.04]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mehmed Ali Paşa Kavala’dan küçük bir birlikle gelmiş bir askerdi. Fransızların çekilmesinden sonraki karışıklıkta Kahire’nin ileri gelenlerini yanına aldı ve 1805’te vali oldu.",
+          "1811’de eski güç sahipleri olan Memlûk beylerini Kale’de bir törene çağırdı ve öldürttü. Artık karşısında kimse kalmamıştı.",
+          "Padişaha bağlıydı, ama kendi devletini kuruyordu. 1815’te askerleri Arabistan’da Suudilerle savaşıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Vali, 1805–1848",
+            "deger": "Mehmed Ali Paşa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Memlûk beylerinin öldürülmesi",
+            "deger": "1 Mart 1811",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bağlı olduğu devlet",
+            "deger": "Osmanlı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Merkez",
+            "deger": "Kahire",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1798–1801",
+            "metin": "Fransız işgali"
+          },
+          {
+            "tarih": "1805",
+            "metin": "Mehmed Ali vali oldu"
+          },
+          {
+            "tarih": "1811",
+            "metin": "Memlûk beyleri öldürüldü"
+          },
+          {
+            "tarih": "1812–1813",
+            "metin": "Medine ve Mekke geri alındı"
+          },
+          {
+            "tarih": "1818",
+            "metin": "İbrahim Paşa ilk Suudi devletini yıktı"
+          },
+          {
+            "tarih": "1820",
+            "metin": "Sudan seferi başladı"
+          },
+          {
+            "tarih": "1820 dolayı",
+            "metin": "Bulak Matbaası kuruldu"
+          },
+          {
+            "tarih": "1827",
+            "metin": "Navarin’de donanma yakıldı"
+          },
+          {
+            "tarih": "1840–1841",
+            "metin": "Mısır valiliği aileye miras kaldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Paşa bütün kararları kendisi verirdi. Oğullarını ordunun başına, Türkçe konuşan adamlarını illere koydu. Onu vali yapan din adamları ise kısa sürede gücünü kaybetti.",
+          "İstanbul ondan hem çekiniyor hem yararlanıyordu. Hicaz’a ve sonra Yunanistan’a asker göndermesini istedi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Vali",
+            "deger": "Mehmed Ali Paşa",
+            "not": "Asker, tüccar ve toprak sahibi"
+          },
+          {
+            "ad": "Ailesi",
+            "deger": "Tosun ve İbrahim Paşa",
+            "not": "Seferleri yönetirler"
+          },
+          {
+            "ad": "Memurlar",
+            "deger": "Türk, Çerkes, Ermeni ve Kıptî",
+            "not": "Vergi ve yazışma"
+          },
+          {
+            "ad": "Ulema",
+            "deger": "Ezher bilginleri",
+            "not": "Vakıf gelirleri ellerinden alındı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Mehmed Ali Paşa",
+            "deger": "Modern Mısır’ın kurucusu mu, sert bir fatih mi?",
+            "not": "Birçok tarihçi kurduğu devleti öne çıkarır. Bir kısmı bu düzenin köylünün sırtına bindiğini ve hanedan için kurulduğunu vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ölen Memlûk sayısı",
+            "deger": "74 ile 500 arasında",
+            "not": "Kaynaklar çok farklı sayı verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Paşa mültezimleri kaldırıp vergiyi doğrudan toplattı ve vakıf topraklarını da vergiye bağladı. Köylü ürününü devlete, devletin fiyatıyla satmak zorundaydı.",
+          "Napolyon savaşları sırasında buğdayı İngilizlere pahalıya sattı. 1820’lerden sonra uzun lifli pamuk ülkenin en değerli ürünü oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tekel",
+            "deger": "Buğday, pirinç, şeker, sonra pamuk",
+            "not": "Aradaki kâr hazineye kalırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Angarya",
+            "deger": "Kanallar köylü emeğiyle kazıldı",
+            "not": "Mahmudiye Kanalı’nda binlerce kişi öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprak ölçümü",
+            "deger": "1813–1815",
+            "not": "Her köyün tarlası yeniden yazıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çok büyük bölümü Nil köylüsüydü. Kahire’de Arap, Türk, Kıptî, Yahudi, Rum ve Suriyeliler kendi mahallelerinde yaşardı.",
+          "1820’lerde başlayan zorunlu askerlik köyleri sarstı. Kaçanlar, hatta askere gitmemek için kendini sakatlayanlar oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Hastalık",
+            "deger": "Veba ve göz hastalığı yaygındı",
+            "not": "Bilharzia da köylüyü zayıf düşürürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kölelik",
+            "deger": "Sudan’dan getirilenler",
+            "not": "Evlerde ve sonra orduda kullanıldılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarihçi Ceberti",
+            "deger": "Dönemin tanığı",
+            "not": "Paşayı açıkça eleştirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylü evi kerpiçtendi ve hayvanlarla paylaşılırdı. Bakla, soğan, mısır ekmeği ve hurma günlük yiyecekti. Kadınlar suyu Nil’den testiyle taşırdı.",
+          "Nil yükselince Kahire’de şenlik yapılır, kanalın ağzı törenle açılırdı. Kahvelerde Ebu Zeyd destanı anlatılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mısır’ın yaşanan bölümü ince bir yeşil şerittir. Geri kalanı çöldür. Taşkın iyi gelirse bolluk, az ya da çok gelirse kıtlık olurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kahire",
+            "deger": "Kale, çarşılar ve Ezher",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Delta",
+            "deger": "Pirinç, buğday ve sonra pamuk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yukarı Mısır",
+            "deger": "Şeker kamışı ve Sudan yolu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İskenderiye",
+            "deger": "Küçük bir kasabadan büyük limana",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Muhammad Ali of Egypt",
+      "not": "Yükseliş, 1811, toprak ve tekel, Hicaz, Sudan, askerlik, matbaa ve değerlendirme",
+      "adres": "https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Toprak ölçümü, Mahmudiye Kanalı, hastalıklar, Ceberti ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
