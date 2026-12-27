@@ -1,0 +1,274 @@
+{
+  "yil": 100,
+  "ad": "Kuşan İmparatorluğu",
+  "altBaslik": "Bozkırdan gelip Çin, İran, Hindistan ve Roma arasındaki yolların efendisi olan devlet",
+  "konum": [70.5, 34.5],
+  "baskent": {
+    "ad": "Kapisa",
+    "konum": [69.3, 34.95]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuşanlar, Çin’in batısından göç eden Yüeçilerin bir koluydu. Birkaç kuşak içinde bugünkü Afganistan’dan Kuzey Hindistan’a uzanan bir imparatorluk kurdular.",
+          "100 yılında tahtta büyük olasılıkla Vima Takto vardı. Hanedanın en ünlü hükümdarı Kanişka ise bir kuşak sonra, 127 dolayında başa geçecekti.",
+          "Kuşan ülkesinde Yunan harfleri, İran tanrıları, Hint inançları ve bozkır kıyafetleri yan yanaydı. Buda’nın insan biçimindeki ilk heykellerinin bir bölümü burada yapıldı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar, yaklaşık 90–113",
+            "deger": "Vima Takto",
+            "not": "Tarihler sikke ve yazıtlardan hesaplanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Sonraki hükümdar",
+            "deger": "Vima Kadphises",
+            "not": "113–127 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kanişka’nın başlangıcı",
+            "deger": "127",
+            "not": "Eskiden 78 ile 144 arasında tarihler de önerilmişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Merkezler",
+            "deger": "Kapisa ve Puşkalavati",
+            "not": "Sonra Peşaver ve Mathura öne çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 2. yüzyıl",
+            "metin": "Yüeçiler Hiung-nulardan kaçıp batıya göçtü"
+          },
+          {
+            "tarih": "MS 1. yüzyıl",
+            "metin": "Kujula Kadphises kabileleri birleştirdi"
+          },
+          {
+            "tarih": "90",
+            "metin": "Han komutanı Ban Çao Kuşan ordusunu geri çevirdi"
+          },
+          {
+            "tarih": "113 dolayı",
+            "metin": "Vima Kadphises başa geçti"
+          },
+          {
+            "tarih": "127 dolayı",
+            "metin": "Kanişka hükümdar oldu"
+          },
+          {
+            "tarih": "230 dolayı",
+            "metin": "İmparatorluk bölündü, batısını Sâsânîler aldı"
+          },
+          {
+            "tarih": "4. yüzyıl",
+            "metin": "Son Kuşan hükümdarları"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuşan kralları kendilerine “kralların kralı” ve “tanrının oğlu” gibi İran, Hint ve Çin unvanlarını birlikte verdi.",
+          "Uzak bölgeleri satrap denen valiler ve bağlı krallar yönetirdi. Merkez bağlılık ve vergi ister, yerel düzene pek karışmazdı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Kuşan hanedanı",
+            "not": "Sikkelerde bozkır kaftanı ve çizmeyle görünür"
+          },
+          {
+            "ad": "Satraplar",
+            "deger": "Bölge valileri",
+            "not": "Mathura ve Gandhara gibi yerleri yönetir"
+          },
+          {
+            "ad": "Tapınaklar",
+            "deger": "Budist, Hindu ve İran inançları",
+            "not": "Bağış alır, okul ve konak işletir"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Sogd, Hint ve Baktriyalı",
+            "not": "Yolların güvenliği onları saraya bağlar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tarihleme",
+            "deger": "Yüzyıllık bir bilmece",
+            "not": "Yazıtlar yıl verir, ama hangi başlangıca göre olduğu açık değildir. Bugün çoğunluk Kanişka için 127’yi kullanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yüeçiler kimdi?",
+            "deger": "Kökenleri kesin değil",
+            "not": "Hangi dili konuştukları tartışılır. Devlette önce Yunanca, sonra Baktriya dili kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuşanlar altın sikke bastı. Bu sikkeler Roma altınına yakın ağırlıktaydı. Üzerlerinde Yunan, İran ve Hint tanrıları bir arada görünür.",
+          "Çin ipeği, Hint baharatı ve fildişi, Roma camı ve şarabı bu ülkenin pazarlarından geçerdi. Kapisa’daki Begram kazılarında bu malların hepsi aynı depoda bulundu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Altın dinar",
+            "deger": "Uzak ticaretin parası",
+            "not": "Yaygın altın sikkeyi Vima Kadphises başlattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İpek Yolu",
+            "deger": "Dağ geçitleri ve İndus limanları",
+            "not": "Mallar İran’dan geçmeden denizle Mısır’a gidebilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarım",
+            "deger": "Amuderya ve İndus boyunda sulama",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirlerde çok sayıda dil duyulurdu. Aynı sokakta bir Buda tapınağı, bir ateş sunağı ve Şiva’ya adanmış bir yer bulunabilirdi.",
+          "Gandhara ustaları Buda’yı Yunan giysisine benzeyen kıvrımlı bir örtüyle yonttu. Budist rahipler kervanlarla Çin’e gitmeye bu çağda başladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Hoşgörülü bir karışım",
+            "not": "İlk krallar Şiva’ya yakındı, Budizmi sonrakiler de destekledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kafa biçimlendirme",
+            "deger": "Soylular arasında yaygındı",
+            "not": "Bebeklerin başı bezle sarılırdı, bozkır kökenli bir gelenekti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yazı",
+            "deger": "Yunan ve Kharosthi harfleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Erkekler pantolon, uzun kaftan ve keçe çizme giyerdi. Ova şehirlerinde ise ince pamuklu Hint kumaşları vardı. Taş kabartmalarda çalgıcılar, şarap içenler ve düğünler görülür.",
+          "Manastırlar yolculara yatak ve çorba verirdi. Bir tüccar için burası hem dua yeri hem haber merkezi demekti."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Hindukuş Dağları’nın iki yanına yayılıyordu. Kuzeyde Baktriya ovası, güneyde Kabil vadisi ve İndus vardı. Dağ geçitlerini tutan, ticareti de tutuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Baktriya",
+            "deger": "Amuderya boyunda eski Yunan şehirleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kapisa ve Kabil",
+            "deger": "Yazlık merkez",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gandhara",
+            "deger": "Peşaver çevresi, taş ustaları ve manastırlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Hindistan",
+            "deger": "Mathura’ya kadar uzanan genişleme",
+            "not": "Hangi yıl nereye ulaşıldığı kesin değildir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kushan Empire",
+      "not": "Hükümdarlar, tarih tartışması, merkezler, sikkeler, din ve sanat",
+      "adres": "https://en.wikipedia.org/wiki/Kushan_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ban Çao ile savaş, Begram buluntuları, unvanlar, Yüeçi göçü ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "yil": 1000,
+  "ad": "Kutsal Roma İmparatorluğu",
+  "altBaslik": "Yirmi yaşındaki imparatorun Roma’yı yeniden dünyanın merkezi yapmayı düşlediği Alman ve İtalyan imparatorluğu",
+  "konum": [10.5, 49.5],
+  "baskent": {
+    "ad": "Aachen",
+    "konum": [6.08, 50.78]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1000 yılında imparator III. Otto yirmi yaşındaydı. Üç yaşında Alman kralı olmuş, çocukluğunda ülkeyi Bizanslı annesi Theophanu ve büyükannesi Adelheid yönetmişti.",
+          "Otto, Roma’yı yeniden imparatorluğun merkezi yapmak istiyordu. O yıl Polonya’nın Gniezno şehrine gitti, dostu Bolesław’ı onurlandırdı. Aachen’de de Büyük Karl’ın mezarını açtırdı.",
+          "Hayali kısa sürdü. Romalılar 1001’de ayaklanıp onu şehirden çıkardı. Ertesi yıl 21 yaşında hastalıktan öldü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 996–1002",
+            "deger": "III. Otto",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sonraki kral",
+            "deger": "II. Heinrich",
+            "not": "1002’de seçildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İmparatorluğun başlangıcı",
+            "deger": "962",
+            "not": "I. Otto’nun taç giymesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Alman kralları Aachen’de taç giyer, sonra saraydan saraya dolaşırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "962",
+            "metin": "I. Otto Roma’da imparator oldu"
+          },
+          {
+            "tarih": "983",
+            "metin": "Üç yaşındaki Otto kral olarak taç giydi"
+          },
+          {
+            "tarih": "991",
+            "metin": "Naip Theophanu öldü"
+          },
+          {
+            "tarih": "21 Mayıs 996",
+            "metin": "Otto imparator oldu, kuzenini papa yaptırdı"
+          },
+          {
+            "tarih": "1000",
+            "metin": "Gniezno ziyareti"
+          },
+          {
+            "tarih": "1000 sonu",
+            "metin": "Macar kralı Stephen’in taç giymesi"
+          },
+          {
+            "tarih": "1001",
+            "metin": "Roma ayaklandı"
+          },
+          {
+            "tarih": "Ocak 1002",
+            "metin": "Otto öldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral büyük soyluların desteğiyle seçilirdi. Dükler kendi bölgelerinde neredeyse kral gibiydi. Otto’lar bu yüzden piskoposlara dayandı. Piskoposun yasal çocuğu olmadığı için verilen toprak aileye kalmazdı.",
+          "Saray sürekli yoldaydı. Kral bir malikâneden ötekine gider, yargılar, yer içer ve bağlılıkları tazelerdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "İmparator",
+            "deger": "III. Otto",
+            "not": "Papayı bile seçtirebilir"
+          },
+          {
+            "ad": "Dükler",
+            "deger": "Saksonya, Bavyera, Svabya…",
+            "not": "Bölgelerini ve ordularını yönetir"
+          },
+          {
+            "ad": "Piskoposlar",
+            "deger": "İmparatorun güvendiği yöneticiler",
+            "not": "Yazı bilen azınlık onların çevresindedir"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Theophanu ve Adelheid",
+            "not": "Naip olarak devleti yönettiler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "III. Otto",
+            "deger": "Hayalperest mi, ileri görüşlü mü?",
+            "not": "19. yüzyıl tarihçileri onu gerçeklerden kopuk buldu. Yeni araştırmalar daha olumlu bakar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ne zaman “kutsal” oldu?",
+            "deger": "Ad daha sonradır",
+            "not": "Devlet o yıllarda Roma İmparatorluğu diye anılırdı. “Kutsal” sözü 12. yüzyılda eklendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hemen herkes tarımla geçinirdi. Ormanlar açılıyor, köyler çoğalıyordu. Ağır saban ve üç tarlalı ekim bazı bölgelerde verimi artırdı.",
+          "Harz Dağları’ndaki gümüş madenleri para basmaya yaradı. İtalya’nın kuzeyinde Pavia ve Venedik üzerinden Doğu’nun malları gelirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Köylü yükümlülükleri",
+            "deger": "Ürün payı ve iş günü",
+            "not": "Birçok köylü toprağa bağlıydı, özgür olanlar da vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gezici saray",
+            "deger": "Vergi yerine konaklama",
+            "not": "Malikâneler kralı ve yüzlerce adamını beslerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pazar hakkı",
+            "deger": "İmparator verirdi",
+            "not": "Piskopos şehirleri böyle büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde Almanca lehçeleri, güneyde İtalyanca lehçeleri, doğuda Slav dilleri konuşulurdu. Okuryazarlar Latince yazardı.",
+          "Manastırlar altın yaldızlı kitaplar hazırlıyordu. Bu canlanmaya Otto Rönesansı denir. Rahibe Hrotsvit Latince oyunlar yazmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "1000 yılı korkusu",
+            "deger": "Büyük olasılıkla abartılı",
+            "not": "Dünyanın sonunun beklendiği anlatısı sonraki yüzyıllarda büyütüldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yahudiler",
+            "deger": "Mainz ve Worms’ta canlı topluluklar",
+            "not": "Ticaret ve bilginlikle tanınırlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Slavlar",
+            "deger": "Elbe’nin doğusu 983’te ayaklandı",
+            "not": "Hristiyanlığa ve Alman beylerine karşıydılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylü ailesi hayvanlarıyla aynı çatı altında uyurdu. Yemek çoğu zaman tahıl lapası, lahana ve bezelyeydi. Et ancak bayramda görülürdü.",
+          "Yılın düzenini kilise çanı ve oruç günleri belirlerdi. Kötü bir hasat bütün köyü aç bırakabilirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Kuzey Denizi’nden Orta İtalya’ya uzanıyordu. İki yarısını Alplerin geçitleri birbirine bağlardı. Bu yolculuk haftalar sürerdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Saksonya",
+            "deger": "Hanedanın yurdu ve gümüş madenleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ren boyu",
+            "deger": "Eski Roma şehirleri ve bağlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bavyera ve Svabya",
+            "deger": "Alp geçitlerinin kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey İtalya",
+            "deger": "Kalabalık ve zengin şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Otto III",
+      "not": "Naiplik, taç, Gniezno, Aachen, Roma ayaklanması ve değerlendirmeler",
+      "adres": "https://en.wikipedia.org/wiki/Otto_III",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Holy Roman Empire",
+      "not": "962, kilise düzeni ve gezici saray",
+      "adres": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "“Kutsal” adı, tarım, madenler, Hrotsvit, 983 ayaklanması, 1000 yılı korkusu ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

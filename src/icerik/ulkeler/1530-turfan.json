@@ -1,0 +1,245 @@
+{
+  "yil": 1530,
+  "ad": "Turfan Hanlığı",
+  "altBaslik": "Çin’e giden kervan yolunun kapısında, Mansur Han’ın yönettiği vaha devleti",
+  "konum": [88.5, 42.8],
+  "baskent": {
+    "ad": "Turfan",
+    "konum": [89.18, 42.95]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Turfan, İpek Yolu’nun Çin’e açılan son büyük vahalarından biriydi. 1530’da burayı Mansur Han yönetiyordu. O da Yarkent’teki kardeşi Said gibi Çağatay soyundandı.",
+          "İki kardeş önce savaşmış, sonra barışmıştı. Mansur bundan sonra yönünü doğuya çevirdi. 1513’te Hami’yi almış, Ming Çin’i ile yıllarca savaşmıştı.",
+          "Hami’nin Budist halkından birçok kişi Çin topraklarına göç etti. Turfan böylece adım adım Müslüman bir ülke oldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kuruluş",
+            "deger": "1487",
+            "not": "Ahmed Alak Han ağabeyinden ayrıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Han, 1503–1543",
+            "deger": "Mansur Han",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hami’nin alınması",
+            "deger": "1513",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Turfan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1487",
+            "metin": "Hanlık kuruldu"
+          },
+          {
+            "tarih": "1503",
+            "metin": "Mansur babasının yerine geçti"
+          },
+          {
+            "tarih": "1513",
+            "metin": "Hami alındı"
+          },
+          {
+            "tarih": "1514",
+            "metin": "Kardeşi Said batıda ayrı bir hanlık kurdu"
+          },
+          {
+            "tarih": "1543",
+            "metin": "Mansur öldü"
+          },
+          {
+            "tarih": "1570",
+            "metin": "Yarkent Hanlığı Turfan’ı aldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mansur Han savaşı ve elçiliği birlikte kullandı. Ming sarayına haraç adı altında ticaret kervanları gönderir, izin verilmeyince sınır kalelerine saldırırdı.",
+          "Doğudaki Moğollar ve Oyratlar da bu yolun gelirini istiyordu. Küçük hanlık bu yüzden hep dengede durmak zorundaydı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Han",
+            "deger": "Mansur",
+            "not": "Kırk yıl hüküm sürdü"
+          },
+          {
+            "ad": "Beyler",
+            "deger": "Şehirleri ve atlıları yönetir"
+          },
+          {
+            "ad": "Hocalar",
+            "deger": "16. yüzyılda etkileri arttı",
+            "not": "Eski Duğlat beylerinin yerini aldılar"
+          },
+          {
+            "ad": "Ming",
+            "deger": "Kervanlara izin verir ya da kapatır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hami savaşları",
+            "deger": "Din savaşı mı, ticaret kavgası mı?",
+            "not": "Mirza Haydar bunları kutsal savaş diye anlatır. Hami aynı zamanda Çin ticaretinin kapısıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Turfan’da neredeyse hiç yağmur yağmaz. Halk “karez” denen yer altı kanallarıyla dağ suyunu tarlalara getirir. Üzüm, kavun ve pamuk bu suyla yetişir.",
+          "Karezlerin ne zaman yapılmaya başlandığı tartışılır. Bazı araştırmacılar onları çok eski sayar, bazıları ise çoğunu daha sonraki yüzyıllara tarihler."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Elçi kervanları",
+            "deger": "Ticaretin resmî yolu",
+            "not": "At, yeşim ve kuru üzüm gider, ipek ve porselen gelirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hami",
+            "deger": "Vergi ve denetim noktası",
+            "not": "Kim tutarsa kervanlardan pay alırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bölge yüzyıllarca Budist Uygurların, Manihaistlerin ve Doğu Hristiyanlarının ülkesiydi. İslam 15. yüzyılda yayıldı ve Mansur zamanında baskın hâle geldi.",
+          "Dağın yamacındaki mağara tapınakları ve yazmalar bu eski dünyanın izleridir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Sünni İslam",
+            "not": "Hami’deki Budistlerin bir bölümü Çin’e göç etti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Türkçe",
+            "not": "Çin sınırında çevirmenler çok aranırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Öğle sıcağında sokaklar boşalır, herkes toprağın altındaki serin odalara çekilirdi. İş sabah erken ve akşamüstü yapılırdı.",
+          "Üzümler delikli kerpiç odalarda sıcak rüzgârla kurutulurdu. Bu kuru üzüm yolcunun en iyi azığıydı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Turfan çukuru deniz seviyesinin yaklaşık 150 metre altındadır. Yazları çok sıcak, kışları sert geçer. Kuzeyde Tanrı Dağları karlı doruklarıyla suyun kaynağıdır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Turfan çukuru",
+            "deger": "Başkent, bağlar ve pazar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hami",
+            "deger": "Çin’e açılan doğu kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Karaşar ve Kuça",
+            "deger": "Batıdaki vahalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Turpan Khanate",
+      "not": "Kuruluş, Mansur Han, Hami, din ve son",
+      "adres": "https://en.wikipedia.org/wiki/Turpan_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Yarkent Khanate",
+      "not": "Said Han ve 1514",
+      "adres": "https://en.wikipedia.org/wiki/Yarkent_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Karezler, mallar, eski dinler, iklim ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
