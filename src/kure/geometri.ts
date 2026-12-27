@@ -10,6 +10,25 @@ export interface Bakis {
   k: number;
 }
 
+/** Küre yüzeyindeki noktaları içine alan top. */
+export interface Kapsam {
+  orta: [number, number, number];
+  yaricap: number;
+}
+
+/** Kapsamın ekrana düşüp düşmediği. Görünmeyen yerler hiç çizilmez. */
+export function gorunurMu(
+  g: { matris: number[]; cx: number; cy: number; yaricap: number; en: number; boy: number },
+  { orta: [a, b, c], yaricap }: Kapsam
+): boolean {
+  const m = g.matris;
+  if (m[6] * a + m[7] * b + m[8] * c < -yaricap) return false; // kürenin arkasında
+  const x = g.cx + (m[0] * a + m[1] * b + m[2] * c) * g.yaricap;
+  const y = g.cy - (m[3] * a + m[4] * b + m[5] * c) * g.yaricap;
+  const r = yaricap * g.yaricap + 4;
+  return x + r > 0 && x - r < g.en && y + r > 0 && y - r < g.boy;
+}
+
 export function sinirla(deger: number, enAz: number, enCok: number): number {
   return Math.max(enAz, Math.min(enCok, deger));
 }

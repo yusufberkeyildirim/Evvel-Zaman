@@ -197,3 +197,9 @@ it('listedeki her kabartma karosunun dosyası var', () => {
   });
   expect(eksik).toEqual([]);
 });
+
+it('kıyı çizgileri dolu ve dünya üzerinde', () => {
+  const kiyi = veri('kiyi.json') as number[][];
+  expect(kiyi.length).toBeGreaterThan(500);
+  expect(kiyi.every((c) => c[0] === 1 && c.length > 4 && c.slice(1).every((s, i) => Math.abs(s) <= (i % 2 ? 9000 : 18000)))).toBe(true);
+});

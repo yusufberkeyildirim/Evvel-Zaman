@@ -212,6 +212,11 @@ export class Adlar {
   }
 
   /** Önemli olandan başlayarak sığan adları seçer. */
+  /** Ülkenin adı şu an haritada yazıyor mu? */
+  yaziyorMu(u: HaritaUlkesi): boolean {
+    return this.gorunen.has(u.ad + u.i);
+  }
+
   private sec(iz: Izdusum, sahne: YaziSahnesi, yer: YerTutucu): Map<string, Yazi> {
     const { harita, doga, secili } = sahne;
     const { yil } = harita;

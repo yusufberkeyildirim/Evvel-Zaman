@@ -1,7 +1,7 @@
 /* Site telefona uygulama gibi kurulunca internetsiz de açılsın diye dosyaların kopyasını saklar.
    Sayfa her açılışta internetten istenir, yani güncelleme hemen görünür. İnternet yoksa kopya açılır.
    Haritalar ve yazı tipleri önce kopyadan gelir, yenisi arka planda iner. */
-const DEPO = 'evvel-zaman-v1';
+const DEPO = 'evvel-zaman-v2';
 const YAZI_TIPLERI = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
 self.addEventListener('install', (olay) => {
@@ -12,9 +12,7 @@ self.addEventListener('install', (olay) => {
       const html = await sayfa.clone().text();
       await depo.put('./', sayfa);
       const dosyalar = [...html.matchAll(/(?:href|src)="(\.\/[^"]+)"/g)].map((m) => m[1]);
-      // Uygulama açılışta bunları ister. Öteki dönemler gezildikçe saklanır.
-      const acilis = ['veri/2026.json', 'veri/2026.webp', 'veri/2026.id.webp', 'veri/yer.json', 'veri/iller.json'];
-      await Promise.allSettled([...dosyalar, ...acilis].map((dosya) => depo.add(dosya)));
+      await Promise.allSettled(dosyalar.map((dosya) => depo.add(dosya)));
       await self.skipWaiting();
     })()
   );
@@ -40,14 +38,14 @@ self.addEventListener('fetch', (olay) => {
 async function sayfayiGetir(istek) {
   const depo = await caches.open(DEPO);
   try {
-    const yanit = await fetch(istek);
+    const yanit = await fetch(istek.url, { cache: 'no-cache' }); // yoksa tarayıcı on dakikaya kadar eski sayfayı gösterir
     if (yanit.ok) {
       await depo.put('./', yanit.clone());
       await eskiSurumuSil(depo, await yanit.clone().text());
     }
     return yanit;
   } catch (hata) {
-    const kopya = await depo.match('./');
+    const kopya = await depo.match('./', { ignoreVary: true });
     if (kopya) return kopya;
     throw hata;
   }
@@ -55,17 +53,25 @@ async function sayfayiGetir(istek) {
 
 async function dosyayiGetir(olay) {
   const depo = await caches.open(DEPO);
-  const kopya = await depo.match(olay.request);
-  // assets içindekilerin adı her sürümde değişir, dağ kabartması ise hiç değişmez: kopyası varsa yeniden istemek gerekmez.
-  // Kabartma yeniden üretilirse klasörünün adı da değişmeli.
-  if (kopya && /\/(assets|kabartma)\//.test(olay.request.url)) return kopya;
+  const kopya = await depo.match(olay.request, { ignoreVary: true });
+  // Bunların adresi içerikleri değişince değişir, kopyası varsa yeniden istemek gerekmez
+  if (kopya && /\/assets\/|\?v=/.test(olay.request.url)) return kopya;
   const yeni = fetch(olay.request).then(async (yanit) => {
-    if (yanit.ok) await depo.put(olay.request, yanit.clone());
+    if (yanit.ok) {
+      await depo.put(olay.request, yanit.clone());
+      await oncekiniSil(depo, olay.request.url);
+    }
     return yanit;
   });
   if (!kopya) return yeni;
   olay.waitUntil(yeni.catch(() => {}));
   return kopya;
+}
+
+/** Aynı dosyanın önceki sürümü yer kaplamasın. */
+async function oncekiniSil(depo, adres) {
+  if (!adres.includes('?v=')) return;
+  for (const istek of await depo.keys(adres, { ignoreSearch: true })) if (istek.url !== adres) await depo.delete(istek);
 }
 
 /** Her sürümde kod dosyalarının adı değişir. Sayfada artık geçmeyenler yer kaplamasın. */

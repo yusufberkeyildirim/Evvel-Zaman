@@ -19,6 +19,7 @@ import {
   dogaAl,
   haritaAl,
   ilAl,
+  ACIK_DENIZ,
   kimlikAl,
   kimlikYeri,
   kiyiAl,
@@ -286,7 +287,8 @@ export class Kure {
 
   /** Kara olduğu hâlde bu yılın haritasında hiçbir devlete ait değil mi? */
   adsizMi(nokta: Konum): boolean {
-    return !!this.kara?.[kimlikYeri(...nokta)] && !this.bul(nokta);
+    const kara = this.kara?.[kimlikYeri(...nokta)] ?? 0;
+    return kara > 0 && kara < ACIK_DENIZ && !this.bul(nokta);
   }
 
   uc(hedef: Bakis, sure?: number): void {
@@ -612,7 +614,7 @@ export class Kure {
     if (!this.harita) return;
     this.sinirTemizle();
     if (this.savasiKartCizer) return;
-    cizgileriCiz(this.sinirC, this.iz, this.cizgiSahnesi(), this.en, this.boy, this.olcek);
+    cizgileriCiz(this.sinirC, this.iz, this.cizgiSahnesi(), this.en, this.boy, this.olcek, this.ressam.incelik(this.iz));
   }
 
   // ---------- Yazılar ve savaş okları ----------
@@ -647,7 +649,8 @@ export class Kure {
     };
     if (this.adlar.ciz(c, this.iz, sahne, yer, dt, this.azHareket)) suruyor = true;
 
-    if (this.ustunde && this.fare && !this.tutuluyor && !hareketVar) {
+    // Adı haritada zaten yazan ülkenin adı farenin yanında yinelenmez
+    if (this.ustunde && this.fare && !this.tutuluyor && !hareketVar && !this.adlar.yaziyorMu(this.ustunde)) {
       const { tuval, w, h } = this.depo.al(this.ustunde.ad, 16, 'ipucu');
       c.drawImage(tuval, sinirla(this.fare[0] + 12, 0, yer.en - w - 6), Math.min(yer.boy - h, this.fare[1] + 14), w, h);
     }

@@ -34,6 +34,8 @@ export interface Ressam {
   hazirla(yil: number): Promise<void>;
   /** Birazdan istenebilecek yılı, ekrandaki hareketi takmadan elden geldiğince hazırlar. */
   onHazirla(yil: number): Promise<unknown>;
+  /** Kıyıları ve gölleri ince karoların ne kadar çizdiği, 0 ile 1 arası. 1 ise ayrıca çizgi gerekmez. */
+  incelik(g: Pick<Gorunum, 'yaricap'>): number;
   /** Yaklaşınca gereken ayrıntıyı boş anda hazırlar. */
   yakiniHazirla?(): void;
   /** Hazırlanmış yılı gösterir. Yumuşak geçiş yapılacaksa true döner. */
