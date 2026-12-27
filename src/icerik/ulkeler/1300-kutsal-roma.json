@@ -1,0 +1,276 @@
+{
+  "yil": 1300,
+  "ad": "Kutsal Roma İmparatorluğu",
+  "altBaslik": "İmparatoru olmayan, prenslerin seçtiği kralların kendi ailesi için toprak topladığı büyük birlik",
+  "konum": [10.8, 50],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1300’de imparatorluğun başında imparator yoktu. Habsburg ailesinden I. Albrecht Alman kralıydı, ama Roma’da taç giymemişti. İmparator unvanı yarım yüzyıldır boştu.",
+          "Albrecht tahtı savaşarak aldı. 1298’de rakibi kral Adolf’u Göllheim’da yendi ve Adolf savaş alanında öldü.",
+          "Gerçek güç prenslerdeydi. Güçlü bir aileden art arda kral seçmek istemiyorlardı. Bu yüzden taht bir aileden ötekine geçip duruyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1298–1308",
+            "deger": "I. Albrecht (Habsburg)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göllheim Savaşı",
+            "deger": "Temmuz 1298",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Papanın tanıması",
+            "deger": "1303",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Kral seçimi Frankfurt’ta, taç giyme Aachen’de olurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1250",
+            "metin": "Son büyük Hohenstaufen imparatoru II. Friedrich öldü"
+          },
+          {
+            "tarih": "1273",
+            "metin": "İlk Habsburg kralı Rudolf seçildi"
+          },
+          {
+            "tarih": "1291",
+            "metin": "Üç İsviçre vadisi birlik belgesi yazdı"
+          },
+          {
+            "tarih": "1298",
+            "metin": "Albrecht kral oldu"
+          },
+          {
+            "tarih": "1301",
+            "metin": "Ren gümrükleri yüzünden prenslerle savaş"
+          },
+          {
+            "tarih": "1306",
+            "metin": "Oğlu Rudolf Bohemya kralı oldu"
+          },
+          {
+            "tarih": "1 Mayıs 1308",
+            "metin": "Albrecht yeğeni tarafından öldürüldü"
+          },
+          {
+            "tarih": "1312",
+            "metin": "VII. Heinrich Roma’da imparator oldu"
+          },
+          {
+            "tarih": "1356",
+            "metin": "Altın Mühür seçim kurallarını yazdı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kralı yedi büyük prens seçiyordu. Üçü başpiskopos, dördü dünyevi beydi. Seçilen kral onlara ayrıcalık ve toprak sözü verirdi.",
+          "Albrecht buna direndi. Ren üzerindeki yeni gümrükleri kaldırdı, şehirlerin yardımıyla prensleri yendi. Yeğeninin mirasını vermeyince onun tarafından öldürüldü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Albrecht",
+            "not": "Gücü kendi aile topraklarından gelir"
+          },
+          {
+            "ad": "Seçiciler",
+            "deger": "Yedi prens",
+            "not": "Kralı seçer ve pazarlık yapar"
+          },
+          {
+            "ad": "Şehirler",
+            "deger": "Köln, Nürnberg, Lübeck",
+            "not": "Kimi doğrudan krala bağlı ve özgürdür"
+          },
+          {
+            "ad": "Papa",
+            "deger": "VIII. Bonifatius",
+            "not": "Tanımak için üstünlük ister"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Zayıf mı, farklı mı?",
+            "deger": "Eski görüş artık sorgulanıyor",
+            "not": "İmparatorluk uzun süre başarısız bir devlet sayıldı. Yeni araştırmalar onu gücün paylaşıldığı bir düzen olarak görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Wilhelm Tell",
+            "deger": "Büyük olasılıkla efsane",
+            "not": "Oğlunun başındaki elmayı vuran okçunun öyküsü, olaylardan çok sonra yazıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde Lübeck ve Hamburg’un tüccarları Hansa birliğini büyütüyordu. Balık, tahıl, kürk ve kereste Baltık’tan Londra’ya taşınırdı.",
+          "Güneyde Nürnberg ve Augsburg metal işleriyle, Alp geçitleri İtalya ticaretiyle canlanıyordu. Tirol ve Bohemya’da gümüş çıkarılırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ren gümrükleri",
+            "deger": "Her bey geçen gemiden para isterdi",
+            "not": "Albrecht 1250’den sonra konanları kaldırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kutná Hora gümüşü",
+            "deger": "1300’de yeni para basıldı",
+            "not": "Prag groşeni bütün bölgede kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğuya göç",
+            "deger": "Alman köylüler Elbe’nin ötesine yerleşti",
+            "not": "Slav topluluklarıyla karıştılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirde bir yıl ve bir gün yaşayan köylü çoğu yerde özgür sayılırdı. “Şehir havası özgür kılar” sözü buradan gelir. Loncalar kent yönetiminde yer istemeye başlamıştı.",
+          "1298’de Franken bölgesinde Rintfleisch adlı bir kişinin kışkırttığı kalabalıklar binlerce Yahudi’yi öldürdü. Albrecht sonradan suçluları cezalandırmaya çalıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Minnesang",
+            "deger": "Aşk şarkıları söyleyen şövalyeler",
+            "not": "Büyük şarkı kitabı bu yıllarda Zürih’te hazırlanıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Mistik yazarlar",
+            "not": "Magdeburglu Mechthild’in kitabı elden ele dolaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yargı",
+            "deger": "Kan davası yasaldı",
+            "not": "Ama önceden haber vermek gerekirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kentli evlerin alt katı dükkân, üst katı evdi. Çavdar ekmeği, bira, lahana ve tuzlu ringa her sofrada vardı.",
+          "Köyde herkes ortak merayı kullanırdı. Kış gecelerinde komşular tek ateşin başında toplanıp yün eğirirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Kuzey Denizi’nden Toskana’ya uzanıyordu, ama İtalya’daki şehirler artık kendi yolundaydı. İçerisi yüzlerce prenslik, piskoposluk ve özgür şehirle doluydu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ren boyu",
+            "deger": "Şarap, gümrük ve büyük katedraller",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bohemya",
+            "deger": "Prag, gümüş ve güçlü krallık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Avusturya",
+            "deger": "Habsburgların yeni aile toprağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Alpler",
+            "deger": "İsviçre vadileri ve geçitler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Albert I of Germany",
+      "not": "Seçim, Göllheim, papa, gümrükler, Bohemya, Tell ve ölüm",
+      "adres": "https://en.wikipedia.org/wiki/Albert_I_of_Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1291, 1312 ve 1356, Hansa, gümüş, Rintfleisch olayları ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

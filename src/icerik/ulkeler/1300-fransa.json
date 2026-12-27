@@ -1,0 +1,279 @@
+{
+  "yil": 1300,
+  "ad": "Fransa",
+  "altBaslik": "Güzel Philippe’in hukukçuları ve vergileriyle papaya bile meydan okuduğu, Avrupa’nın en kalabalık krallığı",
+  "konum": [2.3, 47],
+  "baskent": {
+    "ad": "Paris",
+    "konum": [2.35, 48.86]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1300’de Fransa Batı Avrupa’nın en kalabalık ve en güçlü ülkesiydi. Paris, üniversitesi ve büyük pazarıyla kıtanın en büyük şehirlerinden biriydi.",
+          "Kral IV. Philippe, “Güzel” lakabıyla tanınırdı. Kilise adamlarını vergiye bağlayınca Papa Bonifatius ile amansız bir kavgaya girdi. 1303’te adamları papayı sarayında kuşattı.",
+          "Savaşlar pahalıydı. Kral para bulmak için sikkenin değerini düşürdü, Yahudileri sürüp mallarına el koydu ve borçlu olduğu Tapınak Şövalyeleri’ni yok etti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1285–1314",
+            "deger": "IV. Philippe (Güzel)",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Papa ile çatışmanın doruğu",
+            "deger": "1302–1303",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tapınakçıların tutuklanması",
+            "deger": "13 Ekim 1307",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Paris",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1296",
+            "metin": "Papa, din adamlarının izinsiz vergilenmesini yasakladı"
+          },
+          {
+            "tarih": "1302",
+            "metin": "Papaya karşı üç zümre toplantısı"
+          },
+          {
+            "tarih": "11 Temmuz 1302",
+            "metin": "Flaman halk ordusu Altın Mahmuzlar Savaşı’nı kazandı"
+          },
+          {
+            "tarih": "Eylül 1303",
+            "metin": "Anagni’de papa baskını"
+          },
+          {
+            "tarih": "1306",
+            "metin": "Yahudiler sürüldü, Paris’te para ayaklanması çıktı"
+          },
+          {
+            "tarih": "13 Ekim 1307",
+            "metin": "Tapınak Şövalyeleri tutuklandı"
+          },
+          {
+            "tarih": "1309",
+            "metin": "Papalık Avignon’a yerleşti"
+          },
+          {
+            "tarih": "Mart 1314",
+            "metin": "Tapınakçıların başı Jacques de Molay yakıldı"
+          },
+          {
+            "tarih": "1337",
+            "metin": "İngiltere ile Yüzyıl Savaşı başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Philippe soylulardan çok, hukuk okumuş danışmanlara güvendi. Bu kişiler kralın kendi ülkesinde kimseye bağlı olmadığını savundu. Böylece modern devlet düşüncesinin ilk adımlarından biri atıldı.",
+          "Papaya karşı destek bulmak için din adamlarını, soyluları ve şehirlileri birlikte topladı. Bu toplantı sonraki Genel Meclislerin (États généraux) öncüsü sayılır."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "IV. Philippe",
+            "not": "Az konuşur, danışmanlarını öne sürer"
+          },
+          {
+            "ad": "Hukukçular",
+            "deger": "Nogaret ve Marigny",
+            "not": "Papaya ve Tapınakçılara karşı işleri yürüttüler"
+          },
+          {
+            "ad": "Prensler",
+            "deger": "Flandre, Gaskonya, Bretanya",
+            "not": "Gaskonya’nın dükü aynı zamanda İngiltere kralıdır"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Zengin ve bölünmüş",
+            "not": "Çoğu piskopos kralın yanında yer aldı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tapınakçılar suçlu muydu?",
+            "deger": "Kanıtlar işkenceyle alındı",
+            "not": "Çoğu tarihçi asıl nedenin para ve güç olduğunu düşünür. Philippe’in suçlamalara gerçekten inandığını savunanlar da var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kral mı yönetti, danışmanları mı?",
+            "deger": "Çağdaşları bile kararsızdı",
+            "not": "Bir piskopos onu insan değil heykel olarak anlatmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Üç yüz yıllık büyüme sona yaklaşıyordu. Ekilebilir toprak dolmuş, köyler kalabalıklaşmıştı. Bir kötü yaz artık herkesi aç bırakabilirdi. Nitekim 1315’te büyük bir kıtlık başladı.",
+          "Flandre’ın yünlü kumaşı ve Champagne panayırları ülkeyi zengin etmişti. İtalyan bankacılar hem tüccara hem krala borç veriyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Paranın değeri",
+            "deger": "1303’te üçte ikisini yitirmişti",
+            "not": "Kral gümüşü azaltarak savaş masrafını karşıladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1306 düzeltmesi",
+            "deger": "Eski ayara dönüldü",
+            "not": "Kiralar bir gecede üç kat arttı, Paris ayaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yahudilerin sürülmesi",
+            "deger": "Kral en az 140 bin livre elde etti",
+            "not": "1315’te geri çağrıldılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Paris Üniversitesi’ne bütün Avrupa’dan öğrenci gelirdi. Dersler Latinceydi. Fransızca ise İngiltere’den Kıbrıs’a kadar soyluların diliydi.",
+          "Yeni Gotik katedraller şehirlerin üstünde yükseliyordu. Cüzamlılar, dilenciler ve Yahudiler ise işler kötü gidince ilk suçlananlardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Şehirler",
+            "deger": "Loncalar mesleği düzenlerdi",
+            "not": "Çıraklık yıllarca sürerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Paris’te ipekçi ve biracı loncaları vardı",
+            "not": "1316’dan sonra kızların tahta geçmesi engellendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Beginler",
+            "deger": "Manastıra girmeden dindar yaşayan kadınlar",
+            "not": "1310’da Marguerite Porete kitabı yüzünden yakıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sokaklar sabah çan sesiyle uyanırdı. Kasap, fırıncı ve terzi aynı işi yapanlarla aynı sokakta otururdu. Kap kacak satan çığırtkanlar evden eve gezerdi.",
+          "Köylü sofrasında ekmek, soğan, bakla ve şarap vardı. Büyük bayramlarda kilise önünde kutsal oyunlar sahnelenirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Krallık doğuda Rhône ve Saône ırmaklarında bitiyordu. Lyon ancak 1312’de Fransa’ya katıldı. Güneybatıdaki Gaskonya İngiliz kralının elindeydi ve kavganın hiç bitmeyen konusuydu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Paris çevresi",
+            "deger": "Yönetim, üniversite ve tahıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Flandre",
+            "deger": "Kumaş şehirleri, krala karşı isyan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Champagne",
+            "deger": "Uluslararası panayırlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Languedoc",
+            "deger": "Güneyin kendi dili ve hukuku",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Philip IV of France",
+      "not": "Papa, 1302, Tapınakçılar, Yahudiler, para ve Avignon",
+      "adres": "https://en.wikipedia.org/wiki/Philip_IV_of_France",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kıtlık, üniversite, loncalar, kadınlar, Lyon ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

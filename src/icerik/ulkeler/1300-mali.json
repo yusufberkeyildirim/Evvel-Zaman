@@ -1,0 +1,272 @@
+{
+  "yil": 1300,
+  "ad": "Mali",
+  "altBaslik": "Altını, tüccarları ve ozanlarıyla Batı Afrika’nın en büyük devletine dönüşen Mandinka imparatorluğu",
+  "konum": [-7, 13.2],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mali’yi 13. yüzyılda Sundiata Keita kurdu. Onun öyküsünü ozanlar bugün de anlatır. Yürüyemeyen bir çocuğun ayağa kalkıp halkını zalim bir kraldan kurtarması, bu destanın özüdür.",
+          "1300 dolayında imparatorluk hızla büyüyordu. Hanedandan olmayan komutan Sakura tahta geçmiş ve sınırları genişletmişti. Hacdan dönerken öldürüldüğü anlatılır.",
+          "En ünlü hükümdar Mansa Musa ise birkaç yıl sonra gelecekti. 1324’teki hac yolculuğunda Kahire’de o kadar çok altın dağıttı ki altının değeri düştü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kurucu, 1235–1255 dolayı",
+            "deger": "Sundiata Keita",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1285’te tahta geçen",
+            "deger": "Sakura",
+            "not": "Hanedandan değildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Mansa Musa’nın haccı",
+            "deger": "1324–1326",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yeri tartışmalı",
+            "not": "Uzun süre Niani düşünüldü, kazılar bunu desteklemedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1235 dolayı",
+            "metin": "Sundiata, Sosso kralını yendi"
+          },
+          {
+            "tarih": "1285 dolayı",
+            "metin": "Sakura tahta geçti"
+          },
+          {
+            "tarih": "1300 dolayı",
+            "metin": "Mansa Gao başa geçti"
+          },
+          {
+            "tarih": "1312 dolayı",
+            "metin": "Mansa Musa hükümdar oldu"
+          },
+          {
+            "tarih": "1324",
+            "metin": "Musa hacca çıktı"
+          },
+          {
+            "tarih": "1327 dolayı",
+            "metin": "Timbuktu’da Djinguereber Camisi"
+          },
+          {
+            "tarih": "1352–1353",
+            "metin": "İbn Battuta ülkeyi gezdi"
+          },
+          {
+            "tarih": "15. yüzyıl",
+            "metin": "Songay yükseldi, Mali küçüldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "“Mansa” hükümdar demektir. Çekirdek bölge doğrudan yönetilir, uzak ülkeler kendi krallarını koruyup vergi verirdi.",
+          "Sözlü geleneğe göre Sundiata, soyların temsilcilerini Kurukan Fuga’da topladı ve ortak kurallar koydu. Bu kurallar tutsaklara kötü davranılmasını da yasaklıyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Mansa",
+            "deger": "Keita ailesi",
+            "not": "Yargıç, komutan ve altının sahibi"
+          },
+          {
+            "ad": "Soylar",
+            "deger": "Büyük aileler",
+            "not": "Meclise ve orduya katılırlar"
+          },
+          {
+            "ad": "Ozanlar",
+            "deger": "Griot ya da jeli",
+            "not": "Tarihi ezberler, krala öğüt verirler"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Wangara ağı",
+            "not": "İslam’ı ve malları birlikte taşırlar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kurukan Fuga",
+            "deger": "13. yüzyıldan kalma bir anayasa mı?",
+            "not": "UNESCO onu insanlığın mirası olarak tanıdı. Bazı tarihçiler bugünkü metnin yakın zamanda düzenlendiğini söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Atlantik yolculuğu",
+            "deger": "Musa’dan önceki hükümdar denize açıldı mı?",
+            "not": "Musa bunu Kahire’de anlatmış. Amerika’ya ulaşıldığını gösteren kanıt yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bambuk ve Bure’nin altını kuzeye, Sahra’nın tuzu güneye giderdi. Mali iki yönde de geçen mallardan vergi alırdı. Avrupa ve Mısır’ın altın parasının önemli bir bölümü bu topraklardan geliyordu.",
+          "Ama halkın gerçek zenginliği tarlaydı. Darı, sorgum, pirinç ve pamuk yetişir, Nijer’de balık tutulurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Altın tozu ve deniz kabuğu",
+            "not": "Pazarda tuz parçası da geçerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bakır",
+            "deger": "Takedda’dan güneye satılırdı",
+            "not": "Güneyde altından bile çok istenirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "En parlak döneminde 100 bin kişi",
+            "not": "10 bini atlı, kaynakların verdiği üst sayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Tüccarlar ve saray Müslümandı. Köylerde ise atalara ve doğa ruhlarına saygı sürüyordu. İkisi çoğu zaman çatışmadan yan yana yaşadı.",
+          "Demirciler, dokumacılar ve ozanlar kendi soylarından yetişirdi. Savaş tutsakları köle olur, tarlada, sarayda ve orduda çalıştırılırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "İbn Battuta’nın gözlemi",
+            "deger": "Yollar güvenli, adalet güçlü",
+            "not": "Kadınların özgürlüğüne ise şaşırmıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Soy",
+            "deger": "Bazı krallarda anneden geçerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Miras",
+            "deger": "Sundiata destanı bugün de okunur",
+            "not": "Kora ve balafon eşliğinde söylenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde evler yuvarlak, damlar sazdandı. Gün, darı döven kadınların havan sesiyle başlardı. Akşam baobab ağacının altında oturulur, ozan dinlenirdi.",
+          "Cuma günleri şehirde herkes tertemiz beyaz giysi giymeye çalışırdı. İbn Battuta, tek gömleği olanın bile onu yıkayıp gittiğini yazar."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Atlas Okyanusu’na yakın Gambiya’dan Nijer kıvrımına doğru uzanıyordu. Güneyde orman, kuzeyde çöl vardı. Haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Manden",
+            "deger": "Yukarı Nijer, hanedanın yurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bambuk ve Bure",
+            "deger": "Altın yatakları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cenne ve Timbuktu",
+            "deger": "Irmak ve çöl ticaretinin şehirleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Senegambiya",
+            "deger": "Batı eyaletleri, tuz ve deniz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Mali Empire",
+      "not": "Hükümdarlar, başkent tartışması, hac, ordu, para ve Kurukan Fuga",
+      "adres": "https://en.wikipedia.org/wiki/Mali_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sakura’nın ölümü, İbn Battuta, Atlantik anlatısı, UNESCO, bakır ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

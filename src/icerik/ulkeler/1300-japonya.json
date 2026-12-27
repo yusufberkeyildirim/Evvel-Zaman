@@ -1,0 +1,275 @@
+{
+  "yil": 1300,
+  "ad": "Japonya (Kamakura)",
+  "altBaslik": "Moğol donanmalarını durduran, ama zaferin bedelini ödeyemeyen savaşçı yönetimi",
+  "konum": [137, 36],
+  "baskent": {
+    "ad": "Kamakura",
+    "konum": [139.55, 35.32]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Japonya’da iki merkez vardı. İmparator Kyoto’da oturuyor, ülkeyi ise doğudaki Kamakura’dan savaşçılar yönetiyordu. Bu düzene şogunluk denir.",
+          "Aslında şogun da simgeydi. Gerçek güç onun adına karar veren Hōjō ailesindeydi. 1300’de ailenin başında Hōjō Sadatoki vardı.",
+          "Moğollar 1274’te ve 1281’de büyük donanmalarla saldırmış, savunma ve fırtınalar onları durdurmuştu. Ama alınan toprak yoktu. Savaşan samuraylar ödül alamayınca hoşnutsuzluk büyüdü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Naip, 1284–1301",
+            "deger": "Hōjō Sadatoki",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Moğol saldırıları",
+            "deger": "1274 ve 1281",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yönetim merkezi",
+            "deger": "Kamakura",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şogunluğun sonu",
+            "deger": "1333",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1185–1192",
+            "metin": "Minamoto Yoritomo savaşçı yönetimini kurdu"
+          },
+          {
+            "tarih": "1274",
+            "metin": "İlk Moğol saldırısı"
+          },
+          {
+            "tarih": "1281",
+            "metin": "İkinci saldırı, büyük fırtına"
+          },
+          {
+            "tarih": "1293",
+            "metin": "Kamakura depremi"
+          },
+          {
+            "tarih": "1297",
+            "metin": "Samurayların borçlarını silen buyruk"
+          },
+          {
+            "tarih": "1301",
+            "metin": "Sadatoki görevi bıraktı"
+          },
+          {
+            "tarih": "1333",
+            "metin": "Kamakura düştü, Hōjō ailesi yok oldu"
+          },
+          {
+            "tarih": "1336",
+            "metin": "Aşikaga yönetimi Kyoto’da kuruldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şogun samuraylara toprak hakkı verir, onlar da çağrılınca savaşırdı. Buna “iyilik ve hizmet” denirdi. Moğol savaşları bu dengeyi bozdu, çünkü dağıtılacak toprak kalmamıştı.",
+          "Sadatoki yetkiyi kendi ailesinde topladı. Öteki savaşçı aileler kararların dışında kaldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Naip",
+            "deger": "Hōjō Sadatoki",
+            "not": "Asıl karar verici"
+          },
+          {
+            "ad": "Şogun",
+            "deger": "İmparator ailesinden bir prens",
+            "not": "Törensel"
+          },
+          {
+            "ad": "İmparator",
+            "deger": "Kyoto’da",
+            "not": "İki kol tahta sırayla çıkıyordu"
+          },
+          {
+            "ad": "Samuraylar",
+            "deger": "Toprak görevlileri",
+            "not": "Köyden vergi alır, savaşa gider"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kamikaze",
+            "deger": "Japonya’yı rüzgâr mı kurtardı?",
+            "not": "Tapınaklar zaferi dualarına bağladı. 1274’teki fırtına kuşkulu, 1281’deki ise iyi belgelenmiş. Kıyıdaki taş duvarın ve savaşçıların payı büyüktü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Zen ve samuray",
+            "deger": "Ne kadar bağlıydılar?",
+            "not": "Hōjō ailesi Zen’i destekledi. Savaşçıların çoğu ise Amida’ya dua ediyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylerde aynı tarladan yılda iki ürün almak yaygınlaşıyordu. Demir aletler ve öküz kullanımı arttı. Ayda üç gün kurulan pazarlar çoğaldı.",
+          "Çin’den gelen bakır paralar pirincin yerini almaya başladı. Paraya alışan samuraylar borçlandı, topraklarını tefecilere kaptırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "1297 buyruğu",
+            "deger": "Satılan samuray toprakları geri verildi",
+            "not": "Kimse onlara borç vermek istemedi ve buyruk kısa sürede geri çekildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çin ticareti",
+            "deger": "Savaşa rağmen sürdü",
+            "not": "Tapınaklar kendi gemilerini gönderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hakata duvarı",
+            "deger": "Kıyı boyunca taş set",
+            "not": "Bir bölümü bugün de duruyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeni Budist okullar halka seslendi. Hōnen ve Şinran’ın izleyicileri yalnızca Amida’nın adını söylemenin yeteceğini öğretti. Niçiren ise Lotus Sutra’yı tek yol saydı.",
+          "Kadınlar toprak miras alabilir, hatta samuray görevini üstlenebilirdi. Topraklar bölündükçe bu hak yavaş yavaş kısıtlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Gezgin keşişler",
+            "deger": "Ippen dans ederek dua yaydı",
+            "not": "Hayatını anlatan resimli rulo 1299’da tamamlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kılıç",
+            "deger": "Ustalar altın çağındaydı",
+            "not": "Masamune bu dönemde çalıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Edebiyat",
+            "deger": "Heike’nin Öyküsü",
+            "not": "Kör ozanlar biva çalarak anlatırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Samuray evi süssüzdü. Sabah at binme ve okçulukla geçer, akşam sade pirinç, balık ve turşu yenirdi.",
+          "Köylü darı ve arpa yer, pirinci vergiye ayırırdı. Pazar günlerinde maymun oynatan gezginler ve kâğıt satıcıları kalabalık toplardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kamakura üç yanı tepe, bir yanı deniz olan korunaklı bir kasabaydı. Büyük Buda heykeli 13. yüzyılda burada döküldü. Kuzeydeki Hokkaidō’da Aynular kendi yaşamını sürdürüyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kantō",
+            "deger": "Savaşçıların toprakları ve Kamakura",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kyoto",
+            "deger": "Saray, tapınaklar ve zanaat",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kyushu",
+            "deger": "Moğollara karşı nöbet tutulan kıyı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey",
+            "deger": "Atlar ve Aynularla ticaret",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kamakura shogunate",
+      "not": "Naipler, Moğol saldırıları, duvar, hoşnutsuzluk ve 1333",
+      "adres": "https://en.wikipedia.org/wiki/Kamakura_shogunate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1297 buyruğu, tarım, yeni Budizm, kadınların mirası, Ippen, Masamune ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "yil": 1300,
+  "ad": "Çağatay Hanlığı",
+  "altBaslik": "Bozkır çadırı ile Semerkant bahçeleri arasında bölünen Orta Asya Moğol devleti",
+  "konum": [71.5, 42.5],
+  "baskent": {
+    "ad": "Almalık",
+    "konum": [80.9, 44.2]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Cengiz Han’ın ikinci oğlu Çağatay’ın payına Orta Asya düşmüştü. Hanlık İli Vadisi’nden Semerkant ve Buhara’ya uzanıyordu.",
+          "1300’de asıl güç Çağatay soyunda değildi. Büyük Han Ögeday’ın torunu Kaydu, Çin’deki Kubilay’a ve ardıllarına otuz yıldır meydan okuyordu. Çağatay hanı Duva onun ortağıydı.",
+          "Kaydu 1301’deki büyük savaştan sonra öldü. Duva Çin’le barıştı, Kaydu’nun oğullarını saf dışı bıraktı ve hanlığı yeniden kendi ailesinin yaptı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Han",
+            "deger": "Duva",
+            "not": "Barak Han’ın oğlu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Asıl önder, 1301’e kadar",
+            "deger": "Kaydu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yuan’ın tanınması",
+            "deger": "1303",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Merkez",
+            "deger": "Almalık",
+            "not": "Batıda Karşı da kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1227",
+            "metin": "Çağatay hanlığın ilk hükümdarı oldu"
+          },
+          {
+            "tarih": "1269",
+            "metin": "Kaydu, Talas’ta prensleri topladı"
+          },
+          {
+            "tarih": "1297",
+            "metin": "Duva’nın ordusu Pencap’a girdi"
+          },
+          {
+            "tarih": "1301",
+            "metin": "Kaydu öldü"
+          },
+          {
+            "tarih": "1303",
+            "metin": "Duva ve Çapar Yuan’ı tanıdı, Delhi kuşatıldı"
+          },
+          {
+            "tarih": "1306",
+            "metin": "Duva, Çapar’ın topraklarını aldı"
+          },
+          {
+            "tarih": "1326",
+            "metin": "İslam resmî din oldu"
+          },
+          {
+            "tarih": "1340’lar",
+            "metin": "Hanlık doğu ve batı olarak bölündü"
+          },
+          {
+            "tarih": "1370",
+            "metin": "Timur batıda gücü ele geçirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hanlıkta iki ayrı düşünce çarpışıyordu. Bir kesim bozkırda kalıp eski töreye bağlı yaşamak istiyordu. Ötekiler zengin şehirlere yaklaşmaktan yanaydı.",
+          "Şehirleri han adına Mesud Bey gibi Müslüman yöneticiler idare ederdi. Talas’taki toplantıda prensler çiftçileri yağmalamamaya söz vermişti, ama söz sık sık bozuldu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Han",
+            "deger": "Duva",
+            "not": "Kaydu’dan sonra tek başına güçlü"
+          },
+          {
+            "ad": "Prensler",
+            "deger": "Cengiz soyundan aileler",
+            "not": "Otlak ve ordu payı ister"
+          },
+          {
+            "ad": "Şehirliler",
+            "deger": "Müslüman yöneticiler ve tüccarlar",
+            "not": "Vergiyi toplar ve düzeni kurar"
+          },
+          {
+            "ad": "Yuan",
+            "deger": "Çin’deki büyük han",
+            "not": "1303’ten sonra kâğıt üzerinde üst"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kaydu kimdi?",
+            "deger": "Töre savunucusu mu, güç arayan prens mi?",
+            "not": "Uzun süre göçebe geleneğin savunucusu olarak anlatıldı. Şehirleri onartması bu resmi karmaşıklaştırır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Dördüncü hanlık",
+            "deger": "Ne kadar devletti?",
+            "not": "Kendi tarih yazarı olmadığı için bilgimiz komşularının anlattıklarına dayanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bozkırda at ve koyun, vahalarda buğday, pamuk ve meyve vardı. Buhara 1270’lerde İlhanlı baskınıyla yıkılmıştı. Kaydu ve Duva yönetiminde Fergana’da Andican şehri canlandırıldı.",
+          "Barış gelince kervanlar yeniden Çin ile Karadeniz arasında gidip gelmeye başladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Şehir vergileri",
+            "deger": "Han ailesi arasında paylaşılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para düzeni",
+            "deger": "1270’lerden sonra düzenli gümüş",
+            "not": "Mesud Bey’in reformu olarak bilinir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hindistan akınları",
+            "deger": "Köle, at ve altın için",
+            "not": "1303’te Delhi sultanı büyük baskı yaşadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Göçebeler arasında Tengri inancı ve Budizm, şehirlerde İslam yaygındı. Doğu Hristiyanlarının mezar taşları da bugünkü Kırgızistan’da bulundu.",
+          "Moğolca yavaş yavaş yerini Türkçeye bırakıyordu. Bu topraklarda doğan Çağatay Türkçesi sonra Ali Şîr Nevâî ve Babür’ün dili oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Birkaç inanç yan yana",
+            "not": "Hükümdarlar 1326’dan sonra Müslüman oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Moğolcadan Türkçeye geçiş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Kaydu’nun kızı Hutulun",
+            "not": "Güreşte yenilmediği anlatılır. Turandot öyküsüne esin verdiği söylenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Yazın çadırlar yüksek yaylalara kurulur, kışın ırmak kıyısına inilirdi. Kımız mayalamak ve keçe basmak bütün ailenin işiydi.",
+          "Semerkantlı ise bağ evine çıkar, pazarda kâğıt, kumaş ve kuru kayısı satardı. İki dünya pazar günü buluşurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Ortada Tanrı Dağları vardı. Kuzeyi otlak, güneyi vaha ve çöldü. Bu ayrım sonunda hanlığı da ikiye böldü."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "İli Vadisi",
+            "deger": "Hanın otağı ve Almalık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Maveraünnehir",
+            "deger": "Semerkant, Buhara ve bahçeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fergana",
+            "deger": "Andican ve atlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kaşgar çevresi",
+            "deger": "Çöl kıyısındaki vahalar, Yuan’la çekişme",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Chagatai Khanate",
+      "not": "Kaydu, Duva, 1301–1306, din, merkezler ve bölünme",
+      "adres": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Talas toplantısı, Mesud Bey, Andican, Hutulun, para düzeni ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "yil": 1300,
+  "ad": "Bizans İmparatorluğu",
+  "altBaslik": "Başkentini geri alan, ama Anadolu’yu Türk beyliklerine kaptırmaya başlayan küçülmüş imparatorluk",
+  "konum": [25.5, 40.8],
+  "baskent": {
+    "ad": "Konstantinopolis",
+    "konum": [28.98, 41.01]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bizanslılar 1261’de Konstantinopolis’i Latinlerden geri almıştı. Ama şehir yoksullaşmış, imparatorluk küçülmüştü. 1300’de tahtta II. Andronikos vardı.",
+          "Para yetmeyince donanma dağıtıldı. Ülke denizde Cenova’ya ve Venedik’e muhtaç kaldı. Anadolu’daki sınır da boşaldı.",
+          "Bu boşlukta küçük bir uç beyi yükseldi. Osman Bey 1302’de Bafeus’ta Bizans ordusunu yendi. Kimse o gün bunun nereye varacağını bilmiyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "İmparator, 1282–1328",
+            "deger": "II. Andronikos",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Donanmanın dağıtılması",
+            "deger": "1285",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bafeus yenilgisi",
+            "deger": "1302",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Konstantinopolis",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1261",
+            "metin": "Konstantinopolis Latinlerden geri alındı"
+          },
+          {
+            "tarih": "1282",
+            "metin": "Andronikos tahta çıktı, Roma kilisesiyle birliği reddetti"
+          },
+          {
+            "tarih": "1285",
+            "metin": "Donanma dağıtıldı"
+          },
+          {
+            "tarih": "1302",
+            "metin": "Osman Bey Bafeus’ta kazandı"
+          },
+          {
+            "tarih": "1303",
+            "metin": "Katalan paralı askerler geldi"
+          },
+          {
+            "tarih": "1305",
+            "metin": "Önderleri öldürülünce Katalanlar Trakya’yı yağmaladı"
+          },
+          {
+            "tarih": "1326",
+            "metin": "Bursa Osmanlılara geçti"
+          },
+          {
+            "tarih": "1328",
+            "metin": "Torunu Andronikos’u tahttan indirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Andronikos’un babası, Batı’nın saldırısından korunmak için papayla birleşmeyi kabul etmişti. Halk ve keşişler buna çok kızmıştı. Yeni imparator ilk iş olarak birliği bozdu.",
+          "Osmanlılara karşı tutulan Katalan askerler başta başarılı oldu. Komutanları Roger de Flor öldürülünce ülkeye döndüler ve yıllarca yıkım getirdiler."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "İmparator",
+            "deger": "II. Andronikos",
+            "not": "Dindar ve eğitimli, askerî işlerde talihsiz"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Büyük toprak sahipleri",
+            "not": "Vergi bağışıklığı isterler"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Patrik ve keşişler",
+            "not": "Halkın gözünde devletten güçlü olabilir"
+          },
+          {
+            "ad": "Yabancılar",
+            "deger": "Cenova, Venedik, paralı askerler",
+            "not": "Ticaret ve savunma onların elinde"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Anadolu neden kaybedildi?",
+            "deger": "İhmal mi, kaçınılmaz mı?",
+            "not": "Bazı tarihçiler Batı’ya ağırlık verilmesini ve asker maaşlarının kesilmesini suçlar. Moğollardan kaçan Türkmen göçünün baskısı da çok büyüktü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bafeus",
+            "deger": "Osmanlı’nın doğum günü mü?",
+            "not": "Osman’ın adı ilk kez bu savaşla çağdaş bir kaynakta geçer. Devletin kuruluşu için 1299 ise sonraki geleneğe dayanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bizans altını hyperpyron sürekli değer yitirdi. İtalyan tüccarlar gümrük ödemediği için ticaretin kazancı onlara gidiyordu. Haliç’in karşısındaki Ceneviz Galatası hızla büyüyordu ve sonraki on yıllarda gümrükte başkenti geride bırakacaktı.",
+          "İmparator vergileri artırdı ve bağışıklıkları kıstı. 1321 bütçesi yaklaşık bir milyon altındı, bu eski günlerin çok küçük bir parçasıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Hazine geliri",
+            "deger": "Eskinin yedide birinden az",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Pronoia",
+            "deger": "Hizmet karşılığı toprak geliri",
+            "not": "Giderek miras kalan mülke dönüştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tahıl",
+            "deger": "Trakya ve Karadeniz’den",
+            "not": "Yol kapanınca başkentte kıtlık olurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Başkentin surları içinde artık tarlalar ve boş mahalleler vardı. Anadolu’dan kaçan köylüler sokaklarda yatıyordu.",
+          "Buna karşın bilim ve sanat çok parlaktı. Bugün Kariye denen Khora Kilisesi’nin mozaikleri 1315–1321 arasında yapıldı. Bunları yaptıran devlet adamı Metokhites aynı zamanda gökbilimciydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Ortodoks Hristiyanlık",
+            "not": "Aynaroz manastırları çok etkiliydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "İmparatorun kuzeni Theodora Raulaina bilgin ve kopyacıydı",
+            "not": "Kendi kitaplığı vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kimlik",
+            "deger": "Kendilerine Romalı derlerdi",
+            "not": "“Bizans” adını sonraki yüzyılların tarihçileri verdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Halk ekmek, zeytin, peynir, balık ve sulandırılmış şarapla yaşardı. Büyük yortularda alaylar surlardan Ayasofya’ya yürürdü.",
+          "Şehri boydan boya geçen ana caddenin iki yanında dükkânlar sıralanırdı. Bir zamanlar yarışların yapıldığı Hipodrom ise yarı yıkıktı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İmparatorluk Trakya, Makedonya, Mora’nın bir parçası ve Batı Anadolu’daki son kalelerden oluşuyordu. Haritadaki sınır, her yıl gerileyen bir çizginin anlık görüntüsüdür."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Konstantinopolis",
+            "deger": "Saray, patriklik ve boğaz ticareti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Selanik",
+            "deger": "İkinci büyük şehir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bitinya",
+            "deger": "İznik ve Bursa çevresi, Osman Bey’in komşusu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mora",
+            "deger": "Mistra çevresinde yeniden güçlenen eyalet",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Andronikos II Palaiologos",
+      "not": "Donanma, 1302, Katalanlar, kilise birliği, vergi ve 1328",
+      "adres": "https://en.wikipedia.org/wiki/Andronikos_II_Palaiologos",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Galata gelirleri, Khora, Metokhites, Bursa, ad tartışması ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
