@@ -1,0 +1,280 @@
+{
+  "yil": 1960,
+  "ad": "İtalya",
+  "altBaslik": "Vespa, sinema ve fabrikalarla hızla zenginleşen, milyonların güneyden kuzeye göç ettiği cumhuriyet",
+  "konum": [12.4, 43],
+  "baskent": {
+    "ad": "Roma",
+    "konum": [12.48, 41.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960 yazında Roma’da olimpiyatlar vardı. Maratonu Etiyopyalı Abebe Bikila çıplak ayakla kazandı. İtalya dünyaya yeni yüzünü gösteriyordu.",
+          "Ülke on yılda tarım toplumundan sanayi toplumuna geçti. Buzdolabı, motosiklet ve küçük Fiatlar aile hayatını değiştirdi.",
+          "Aynı yaz siyaset gergindi. Hükümet yeni faşistlerin oyuyla ayakta kalınca Cenova’da ve başka şehirlerde büyük gösteriler çıktı. Polis ateş açtı, on kadar kişi öldü ve hükümet düştü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Giovanni Gronchi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyüme, 1951–1963",
+            "deger": "Yılda ortalama yüzde 5,8",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bölgeler arası göç",
+            "deger": "9 milyon dolayında",
+            "not": "1955–1971",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Roma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1946",
+            "metin": "Halk oylamasıyla cumhuriyet"
+          },
+          {
+            "tarih": "1948",
+            "metin": "Anayasa, Hristiyan Demokratların zaferi"
+          },
+          {
+            "tarih": "1954",
+            "metin": "Televizyon yayını başladı"
+          },
+          {
+            "tarih": "1957",
+            "metin": "Roma Antlaşması, Avrupa topluluğu"
+          },
+          {
+            "tarih": "Temmuz 1960",
+            "metin": "Tambroni hükümeti gösterilerle düştü"
+          },
+          {
+            "tarih": "Ağustos 1960",
+            "metin": "Roma Olimpiyatları"
+          },
+          {
+            "tarih": "1962",
+            "metin": "Petrol yöneticisi Mattei uçak kazasında öldü"
+          },
+          {
+            "tarih": "1963",
+            "metin": "Vajont Barajı felaketi, sosyalistler hükümette"
+          },
+          {
+            "tarih": "1969",
+            "metin": "Sıcak Sonbahar grevleri"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hristiyan Demokratlar 1945’ten beri her hükümetin merkezindeydi. Hükümetler sık değişir, ama aynı kişiler geri dönerdi. 1960’ta başa geçen Amintore Fanfani sola açılmaktan yanaydı.",
+          "İtalyan Komünist Partisi Batı Avrupa’nın en büyüğüydü. Soğuk Savaş yüzünden hükümete alınmıyor, ama birçok belediyeyi yönetiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hristiyan Demokratlar",
+            "deger": "Fanfani ve Moro",
+            "not": "Kilise, köylü ve orta sınıf"
+          },
+          {
+            "ad": "Komünistler",
+            "deger": "Palmiro Togliatti",
+            "not": "İşçiler ve kızıl belediyeler"
+          },
+          {
+            "ad": "Sosyalistler",
+            "deger": "Pietro Nenni",
+            "not": "Hükümete yaklaşıyor"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Papa XXIII. Ioannes",
+            "not": "Yeni bir konsil hazırlıyor"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Mucize kime yaradı?",
+            "deger": "Refah mı, yeni eşitsizlik mi?",
+            "not": "Gelir hızla arttı. Pasolini gibi yazarlar tüketimin halk kültürünü yok ettiğini savundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Mattei’nin ölümü, 1962",
+            "deger": "Kaza mı, suikast mı?",
+            "not": "İlk soruşturma kaza dedi. Sonraki inceleme uçakta patlama izi buldu, sorumlu bulunamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Torino, Milano ve Cenova “sanayi üçgeni” diye anılıyordu. Fiat’ın iç satışı 1955’te 230 binken 1962’de 877 bine çıktı. Ucuz iş gücü, yeni enerji ve ortak pazar büyümeyi taşıdı.",
+          "Güney için özel bir devlet fonu kuruldu. Barajlar ve yollar yapıldı, ama iş yeterli olmadı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Buzdolabı",
+            "deger": "1955’te evlerin yüzde 3’ünde",
+            "not": "1975’te yüzde 94",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güneş Otoyolu",
+            "deger": "Milano–Napoli",
+            "not": "1956–1964 arasında yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Olivetti",
+            "deger": "Yazı makinesi ve erken bilgisayar",
+            "not": "Tasarımıyla ünlendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Güneyden gelen aileler Torino’da kiralık ev bulmakta zorlanır, bazı ilanlarda “güneylilere verilmez” yazardı. Çocuklar yeni bir lehçe öğrenirdi.",
+          "Fellini’nin Tatlı Hayat filmi 1960’ta gösterime girdi. Kilise öfkelendi, gişede kuyruk oluştu. Boşanmak hâlâ yasaktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Televizyon",
+            "deger": "Ortak bir İtalyancayı evlere taşıdı",
+            "not": "Okuma yazma dersi de yayımlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "1963’ten sonra yargıç olabildiler",
+            "not": "Ücret eşitliği anlaşması 1960’ta yapıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mafya",
+            "deger": "Sicilya’da inşaat ve pazar",
+            "not": "Palermo’nun eski villaları yıkıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Akşam televizyonu olan bara gidilir, bütün mahalle aynı yarışmayı izlerdi. Pazar günü makarna, ardından futbol ve gezinti vardı.",
+          "Aile, taksitle alınan Fiat 500 ya da Vespa ile denize iner, transistörlü radyodan Mina dinlerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Uzun bir çizme biçimindeki ülkede kuzey ile güney arasındaki fark yolculuk eden herkesin gözüne çarpardı. Gece trenleri karton bavullu işçilerle doluydu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzeybatı",
+            "deger": "Torino, Milano, Cenova ve sanayi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orta",
+            "deger": "Roma, Floransa ve kooperatifler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Köyler, toprak reformu ve göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sicilya ve Sardinya",
+            "deger": "Petrol rafinerisi, çobanlık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Italian economic miracle",
+      "not": "Büyüme, göç, televizyon, ev eşyası, Fiat, Marshall Planı ve eleştiriler",
+      "adres": "https://en.wikipedia.org/wiki/Italian_economic_miracle",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1960 gösterileri, olimpiyatlar, Mattei, partiler, Tatlı Hayat ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "yil": 1960,
+  "ad": "Batı Almanya",
+  "altBaslik": "Yıkıntıdan sanayi devine dönüşen, demokrasiyi öğrenirken geçmişiyle yüzleşmeyi erteleyen ülke",
+  "konum": [9.4, 50.6],
+  "baskent": {
+    "ad": "Bonn",
+    "konum": [7.1, 50.73]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaştan on beş yıl sonra Batı Almanya yeniden Avrupa’nın en güçlü ekonomisiydi. Şehirler tuğla tuğla yapılmış, dükkânlar dolmuştu. Buna “ekonomik mucize” dendi.",
+          "Başbakan Konrad Adenauer 84 yaşındaydı. Ülkeyi Fransa ile barıştırdı, 1955’te NATO’ya soktu. Doğu Almanya’yı ise ayrı bir devlet olarak tanımadı.",
+          "Başkent Bonn’du. Berlin, Doğu Almanya’nın ortasında kalan bölünmüş bir şehirdi. Her gün yüzlerce insan oradan Batı’ya geçiyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başbakan, 1949–1963",
+            "deger": "Konrad Adenauer",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1960",
+            "deger": "55,96 milyon",
+            "not": "Batı Berlin hesaba göre değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "NATO üyeliği",
+            "deger": "Mayıs 1955",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Bonn",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1948",
+            "metin": "Yeni para, Alman markı"
+          },
+          {
+            "tarih": "1949",
+            "metin": "Federal Cumhuriyet kuruldu"
+          },
+          {
+            "tarih": "1952",
+            "metin": "İsrail’e tazminat antlaşması"
+          },
+          {
+            "tarih": "1955",
+            "metin": "NATO üyeliği"
+          },
+          {
+            "tarih": "1957",
+            "metin": "Avrupa Ekonomik Topluluğu’nun kurucularından"
+          },
+          {
+            "tarih": "1959",
+            "metin": "Sosyal Demokratlar Marksizmi programdan çıkardı"
+          },
+          {
+            "tarih": "1960",
+            "metin": "İspanya ve Yunanistan’la işçi anlaşmaları"
+          },
+          {
+            "tarih": "Ağustos 1961",
+            "metin": "Berlin Duvarı yapıldı"
+          },
+          {
+            "tarih": "Ekim 1961",
+            "metin": "Türkiye ile işçi anlaşması"
+          },
+          {
+            "tarih": "1963",
+            "metin": "Adenauer görevi bıraktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeni anayasa 1930’lardaki hataları önlemek için yazılmıştı. Eyaletler güçlüydü, küçük partiler için yüzde 5 barajı vardı ve Anayasa Mahkemesi yasaları denetliyordu.",
+          "Komünist Parti 1956’da kapatıldı. Eski Nazilerin birçoğu ise görevine dönmüştü. 1957’de Adalet Bakanlığı üst yöneticilerinin yüzde 77’si eski parti üyesiydi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başbakan",
+            "deger": "Konrad Adenauer",
+            "not": "Yaşlı, inatçı ve çok etkili"
+          },
+          {
+            "ad": "Ekonomi",
+            "deger": "Ludwig Erhard",
+            "not": "“Herkese refah” sözünün sahibi"
+          },
+          {
+            "ad": "Muhalefet",
+            "deger": "Willy Brandt ve SPD",
+            "not": "Berlin belediye başkanı yükseliyor"
+          },
+          {
+            "ad": "Müttefikler",
+            "deger": "ABD, Britanya, Fransa",
+            "not": "Berlin üzerinde hâlâ hak sahibi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Mucizeyi ne yarattı?",
+            "deger": "Marshall Planı mı, pazar mı, işçiler mi?",
+            "not": "Tarihçiler para reformunu, dünya ticaretinin büyümesini ve göçmenlerin emeğini farklı ağırlıkta görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Suskunluk yılları",
+            "deger": "İstikrar için gerekli miydi?",
+            "not": "Eski görevlileri kazanmak devleti yürüttü, kurbanların adaletini geciktirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Volkswagen, Siemens ve Krupp yeniden çalışıyordu. İşsizlik 1960’ta yüzde 1 dolayına indi. Fabrikalar işçi bulamadığı için Güney Avrupa’dan “konuk işçi” çağrıldı.",
+          "Sekiz milyon kadar sürgün ve sığınmacı da burada yaşıyordu. Başta yük sanılan bu insanlar büyümenin gücü oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Büyüme",
+            "deger": "1962’de yüzde 4,7",
+            "not": "1950’lerde bundan da hızlıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Birlikte yönetim",
+            "deger": "İşçi temsilcileri kurullarda",
+            "not": "Kömür ve çelikte 1951’den beri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Emeklilik",
+            "deger": "1957’de ücrete bağlandı",
+            "not": "Yaşlıların durumu düzeldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1961’de halkın yüzde 51,1’i Protestan, yüzde 45,5’i Katolikti. Toplum düzenli ve muhafazakârdı. Evli kadın 1977’ye kadar yasada ev işinden sorumlu sayıldı.",
+          "Gençler Amerikan müziği dinleyip motosiklete biniyordu. Yazar Heinrich Böll ve Günter Grass savaşın üstünü örten bu yeni zenginliği sorguladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Yahudiler",
+            "deger": "Çok küçük bir topluluk kaldı",
+            "not": "Soykırım davaları 1958’den sonra hızlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Televizyon",
+            "deger": "1960’ta 4 milyondan çok alıcı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Futbol",
+            "deger": "1954 dünya şampiyonluğu",
+            "not": "“Yine biriyiz” duygusu yarattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Pazar kahvesi pasta ve iyi porselenle içilirdi. İlk araba çoğu zaman bir Volkswagen kaplumbağaydı ve yazın İtalya’ya sürülürdü.",
+          "Cumartesi sokağı süpürmek komşuluk göreviydi. Kızarmış tavuk ve İtalyan dondurması modaydı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke eski Almanya’nın batısı ve güneyiydi. Doğu sınırı dikenli tel ve mayınla kapanmıştı. Batı Berlin, 170 kilometre içeride bir adaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ruhr",
+            "deger": "Kömür, çelik ve kalabalık şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bavyera",
+            "deger": "Tarım ve yeni sanayi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hamburg",
+            "deger": "Liman ve basın",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı Berlin",
+            "deger": "Üç müttefikin askerî denetiminde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), West Germany",
+      "not": "Adenauer, Erhard, büyüme, NATO, sürgünler, konuk işçiler, Berlin, nüfus ve din",
+      "adres": "https://en.wikipedia.org/wiki/West_Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "SPD programı, işçi anlaşmaları, birlikte yönetim, televizyon ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

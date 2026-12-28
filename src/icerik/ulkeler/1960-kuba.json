@@ -1,0 +1,282 @@
+{
+  "yil": 1960,
+  "ad": "Küba",
+  "altBaslik": "Bir yıllık devrimin şirketleri devletleştirip Amerika’dan koptuğu ve Moskova’ya yaklaştığı ada",
+  "konum": [-79, 21.9],
+  "baskent": {
+    "ad": "Havana",
+    "konum": [-82.37, 23.11]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1 Ocak 1959’da diktatör Batista kaçtı. Dağlardan inen genç devrimciler Havana’da çiçeklerle karşılandı. Önderleri Fidel Castro 32 yaşındaydı.",
+          "1960’ta olaylar hızlandı. ABD şeker alımını kesti, Küba Amerikan rafinerilerini, şeker fabrikalarını ve bankalarını devletleştirdi. Ekimde ABD dışsatımın çoğunu yasakladı.",
+          "Boşluğu Sovyetler Birliği doldurdu. Şeker aldı, petrol verdi. Karayip’teki bu ada birdenbire Soğuk Savaş’ın merkezine yerleşti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başbakan",
+            "deger": "Fidel Castro",
+            "not": "16 Şubat 1959’dan beri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Devrimin zaferi",
+            "deger": "1 Ocak 1959",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amerikan mallarına el konması",
+            "deger": "Ağustos 1960",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Havana",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "10 Mart 1952",
+            "metin": "Batista darbe yaptı"
+          },
+          {
+            "tarih": "26 Temmuz 1953",
+            "metin": "Moncada Kışlası baskını"
+          },
+          {
+            "tarih": "2 Aralık 1956",
+            "metin": "Granma teknesi kıyıya ulaştı"
+          },
+          {
+            "tarih": "1 Ocak 1959",
+            "metin": "Batista kaçtı"
+          },
+          {
+            "tarih": "Mayıs 1959",
+            "metin": "Toprak reformu"
+          },
+          {
+            "tarih": "Mart 1960",
+            "metin": "La Coubre gemisi Havana’da patladı"
+          },
+          {
+            "tarih": "Ağustos 1960",
+            "metin": "ABD şirketleri devletleştirildi"
+          },
+          {
+            "tarih": "Nisan 1961",
+            "metin": "Domuzlar Körfezi çıkarması"
+          },
+          {
+            "tarih": "1961",
+            "metin": "Okuma yazma seferberliği"
+          },
+          {
+            "tarih": "Ekim 1962",
+            "metin": "Füze Krizi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Castro seçim sözü vermişti, ama seçimleri 1959’da erteledi ve bir daha yapmadı. Ilımlı bakanlar istifa etti. Bağımsız gazeteler 1960’ta kapandı ya da devlete geçti.",
+          "Batista’nın işkenceci sayılan adamları kısa davalardan sonra kurşuna dizildi. Mahalle komiteleri Eylül 1960’ta kuruldu. Görevleri hem yardım hem gözetimdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başbakan",
+            "deger": "Fidel Castro",
+            "not": "Saatlerce süren konuşmalar"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Raúl Castro",
+            "not": "Silahlı kuvvetler bakanı"
+          },
+          {
+            "ad": "Ekonomi",
+            "deger": "Che Guevara",
+            "not": "Merkez bankasının başında"
+          },
+          {
+            "ad": "ABD",
+            "deger": "Eisenhower yönetimi",
+            "not": "CIA gizlice sürgünleri eğitiyor"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Castro baştan komünist miydi?",
+            "deger": "Plan mı, ABD ile kavganın sonucu mu?",
+            "not": "Kendisi 1961’de Marksist olduğunu söyledi. Tarihçiler dönüşün ne zaman başladığını tartışır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Devrimin bilançosu",
+            "deger": "Adalet mi, diktatörlük mü?",
+            "not": "Okul ve sağlık herkese ulaştı. Muhalifler hapse atıldı, yüz binler ülkeden ayrıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Küba’nın kazancı şekerdi. Devrimden önce büyük fabrikaların, elektriğin ve telefonun çoğu Amerikan şirketlerinindi. Şubat 1960’ta Sovyetler 5 yıl boyunca şeker almaya söz verdi.",
+          "Toprak reformu 400 hektardan büyük mülkleri böldü. Topraklar aile çiftliklerine ve sonra devlet çiftliklerine gitti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Şeker hasadı",
+            "deger": "Birkaç ay yoğun iş",
+            "not": "Kalan aylara “ölü zaman” denirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kiralar",
+            "deger": "1959’da yarıya kadar indirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kumarhaneler",
+            "deger": "Kapatıldı",
+            "not": "Havana’nın mafya otelleri devlete geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirle köy arasında uçurum vardı. Havana’da televizyon ve özel hastane, köyde ise toprak tabanlı kulübeler bulunurdu. 1961’de 100 bin kadar genç köylere okuma yazma öğretmeye gitti.",
+          "Irk ayrımı yapan kulüpler ve plajlar 1959’da herkese açıldı. Zengin ve orta sınıftan aileler ise Miami’ye gitmeye başladı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Küba Kadınlar Federasyonu",
+            "not": "Ağustos 1960’ta kuruldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çocukların gönderilmesi",
+            "deger": "14 bin kadar çocuk ABD’ye",
+            "not": "1960–1962, ailelerinden ayrı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Göç",
+            "deger": "İlk üç yılda 200 bin kadar kişi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Malecón boyunca akşam yürüyüşü yapılır, köşede kahve içilir, radyodan son çalardı. Fasulyeli pilav ve kızarmış muz her evde bulunurdu.",
+          "1960’ta evlere devrimci milis üniformaları girdi. Komşular geceleri iş yerlerini silahla bekliyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ada Florida’ya yalnızca 150 kilometre uzaktadır. Bu yakınlık hem turisti hem gerilimi taşırdı. Guantánamo Koyu’ndaki Amerikan üssü devrimden sonra da kaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Havana",
+            "deger": "Yönetim, liman ve gece hayatı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orta bölge",
+            "deger": "Şeker ovaları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pinar del Río",
+            "deger": "Tütün",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Oriente",
+            "deger": "Sierra Maestra ve devrimin çıkış yeri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Cuban Revolution",
+      "not": "Batista, Moncada, Granma, 1959, idamlar, devletleştirme, ambargo, 1961 ve göç",
+      "adres": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sovyet anlaşması, toprak reformu, kadın birliği, çocukların gönderilmesi ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
