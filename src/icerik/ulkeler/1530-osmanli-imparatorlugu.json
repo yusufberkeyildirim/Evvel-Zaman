@@ -279,18 +279,18 @@
       },
       {
         "tur": "satir",
-        "baslik": "Haritayla ilgili not",
+        "baslik": "Henüz Osmanlı olmayan komşular",
         "satirlar": [
           {
             "ad": "Irak",
-            "deger": "Harita düzeltilecek",
-            "not": "Harita Bağdat’ı Osmanlı’da gösteriyor. Şehir 1534’te alındı",
-            "kaynak": "Harita verisi",
-            "kesinlik": "tartismali"
+            "deger": "Bağdat Safevîlerdeydi",
+            "not": "Süleyman şehri 1534’te aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
           },
           {
             "ad": "Macaristan",
-            "deger": "Harita olduğundan geniş gösteriyor",
+            "deger": "İki kral arasında bölünmüştü",
             "not": "1530’da doğu ve Budin, Süleyman’a bağlılık yemini eden Kral János’undu. Batıda ve kuzeyde ise Habsburglu Ferdinand güçlüydü. Orta Macaristan’da doğrudan Osmanlı yönetimi 1541’de başladı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
