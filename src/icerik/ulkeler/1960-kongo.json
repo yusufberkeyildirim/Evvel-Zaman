@@ -1,0 +1,283 @@
+{
+  "yil": 1960,
+  "ad": "Kongo (Léopoldville)",
+  "altBaslik": "Haziranda bağımsız olan, bir hafta sonra dağılmaya başlayan maden zengini dev ülke",
+  "konum": [23.5, -3],
+  "baskent": {
+    "ad": "Léopoldville",
+    "konum": [15.31, -4.32]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Belçika, Kongo’dan birkaç ay içinde çekilmeye karar verdi. 30 Haziran 1960’ta kral sömürge dönemini övdü. Genç başbakan Patrice Lumumba ise aynı törende halkın çektiği aşağılanmayı anlattı.",
+          "Beş gün sonra askerler Belçikalı subaylarına karşı ayaklandı. Belçika paraşütçü gönderdi. Zengin maden bölgesi Katanga ayrıldığını duyurdu.",
+          "Lumumba BM’den, sonra Sovyetler’den yardım istedi. Eylülde görevden alındı. Aralıkta yakalandı ve 17 Ocak 1961’de Katanga’da öldürüldü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Joseph Kasa-Vubu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, Haziran–Eylül",
+            "deger": "Patrice Lumumba",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Krizde ölenler, 1960–1965",
+            "deger": "100 bin dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Léopoldville",
+            "not": "Bugünkü Kinşasa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1908",
+            "metin": "Kongo, kralın mülkünden Belçika sömürgesine geçti"
+          },
+          {
+            "tarih": "Ocak 1959",
+            "metin": "Léopoldville’de ayaklanma"
+          },
+          {
+            "tarih": "30 Haziran 1960",
+            "metin": "Bağımsızlık"
+          },
+          {
+            "tarih": "5 Temmuz 1960",
+            "metin": "Ordu ayaklandı"
+          },
+          {
+            "tarih": "11 Temmuz 1960",
+            "metin": "Katanga ayrıldığını ilan etti"
+          },
+          {
+            "tarih": "14 Temmuz 1960",
+            "metin": "BM gücü kararı"
+          },
+          {
+            "tarih": "Eylül 1960",
+            "metin": "Lumumba görevden alındı, Mobutu darbesi"
+          },
+          {
+            "tarih": "17 Ocak 1961",
+            "metin": "Lumumba öldürüldü"
+          },
+          {
+            "tarih": "Ocak 1963",
+            "metin": "Katanga’nın ayrılığı bitti"
+          },
+          {
+            "tarih": "1965",
+            "metin": "Mobutu iktidarı aldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kongo’da ülke çapında tek parti neredeyse yalnız Lumumba’nınkiydi. Ötekiler bölgelere ve halklara dayanıyordu. Kasa-Vubu federasyon, Lumumba güçlü bir merkez istiyordu.",
+          "Genelkurmay başkanı Mobutu 14 Eylül’de siyasetçileri “etkisizleştirdiğini” duyurdu. ABD onu destekledi. Doğuda Lumumba yanlıları ayrı bir hükümet kurdu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Joseph Kasa-Vubu"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Joseph Mobutu",
+            "not": "Eylülden sonra asıl güç"
+          },
+          {
+            "ad": "Katanga",
+            "deger": "Moïse Tshombe",
+            "not": "Belçikalı şirket ve askerlerin desteği"
+          },
+          {
+            "ad": "Birleşmiş Milletler",
+            "deger": "20 bine yakın asker",
+            "not": "1961’de, taraf olmakla suçlandı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Lumumba’yı kim öldürdü?",
+            "deger": "Sorumluluk paylaşılıyor",
+            "not": "Onu Katangalılar Belçikalıların katılımıyla kurşuna dizdi. Belçika sonradan ahlaki sorumluluğunu kabul edip özür diledi. CIA’in de öldürme planı olduğu ortaya çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kriz neden çıktı?",
+            "deger": "Hazırlıksız bağımsızlık mı, dış müdahale mi?",
+            "not": "Belçika yönetici yetiştirmemişti. Maden çıkarları ve Soğuk Savaş yangını büyüttü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin bakırı, kobaltı, elması ve uranyumu vardı. Katanga ve Güney Kasai’nin ayrılması hükümetin gelirinin yüzde 40 kadarını götürdü.",
+          "Belçikalı memurların çoğu birkaç hafta içinde kaçtı. Posta, hastane ve maaşlar aksadı. BM uzmanları geçici olarak görev aldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Union Minière",
+            "deger": "Katanga’nın maden devi",
+            "not": "Vergisini Tshombe’ye ödedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Plantasyonlar",
+            "deger": "Palmiye yağı, pamuk ve kahve",
+            "not": "Sömürgede zorunlu ekim vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ulaşım",
+            "deger": "Irmak ve demiryolu",
+            "not": "Kongo Irmağı en önemli yoldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bağımsızlıkta üniversite mezunu Kongolu sayısı otuz kadardı. Subay ve doktor yoktu. İlkokul ise misyonerler sayesinde oldukça yaygındı.",
+          "Sömürge şehirlerinde beyaz ve siyah mahalleler ayrıydı. “Gelişmiş” sayılan az sayıda Kongoluya özel belge verilirdi. Bu düzen büyük öfke yaratmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "14–15 milyon",
+            "not": "200’den çok dil konuşulurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kasai açlığı",
+            "deger": "1960 sonunda on binler yerinden oldu",
+            "not": "Çocukların durumu dünyayı sarstı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "Katolik, Protestan ve Kimbangist",
+            "not": "Kimbangu Kilisesi 1959’da tanındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Léopoldville’in Cité mahallesinde geceler rumba ile dolardı. Grand Kallé’nin “Indépendance Cha Cha” şarkısı 1960’ta bütün Afrika’da çalındı.",
+          "Manyok, palmiye yağı ve ırmak balığı günlük yemekti. Pazarı kadınlar yönetirdi, haberler davulla ve radyoyla yayılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Batı Avrupa kadar geniştir. Ortasında dev yağmur ormanı, güneyinde maden yaylaları vardır. Irmağın karşı kıyısındaki öteki Kongo ise Fransa’dan aynı yıl bağımsız oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Léopoldville",
+            "deger": "Yönetim, liman yolu ve müzik",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Katanga",
+            "deger": "Bakır, kobalt ve ayrılıkçı hükümet",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kasai",
+            "deger": "Elmas ve iç göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu",
+            "deger": "Stanleyville, Lumumba’nın dayanağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Congo Crisis",
+      "not": "Bağımsızlık, ordu ayaklanması, Katanga, BM, Lumumba, Mobutu, gelir kaybı ve ölümler",
+      "adres": "https://en.wikipedia.org/wiki/Congo_Crisis",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tören konuşması, CIA planı, eğitim, nüfus, Kasai, müzik ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "yil": 1960,
+  "ad": "Endonezya",
+  "altBaslik": "Sukarno’nun “Güdümlü Demokrasi” ile ordu, din ve komünistleri aynı anda dengelemeye çalıştığı ada ülkesi",
+  "konum": [113, -2],
+  "baskent": {
+    "ad": "Cakarta",
+    "konum": [106.85, -6.2]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Endonezya dört yıl savaştıktan sonra 1949’da Hollanda’dan bağımsız oldu. Binlerce adada yüzlerce dil konuşan insanı bir arada tutmak zordu. Kısa ömürlü hükümetler birbirini izledi.",
+          "Cumhurbaşkanı Sukarno 5 Temmuz 1959’da 1945 Anayasası’nı geri getirdi ve kurucu meclisi dağıttı. 1960’ta seçilmiş meclisi de kapatıp yenisini kendisi atadı.",
+          "Sukarno milliyetçiliği, dini ve komünizmi tek bir düşüncede toplamak istedi. Karşısında iki rakip güç büyüyordu: ordu ve Komünist Parti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı, 1945–1967",
+            "deger": "Sukarno",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güdümlü Demokrasi",
+            "deger": "5 Temmuz 1959",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Komünist Parti üyesi, 1962",
+            "deger": "2 milyondan çok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Cakarta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "17 Ağustos 1945",
+            "metin": "Bağımsızlık ilanı"
+          },
+          {
+            "tarih": "1949",
+            "metin": "Hollanda bağımsızlığı tanıdı"
+          },
+          {
+            "tarih": "1955",
+            "metin": "Bandung Konferansı ve ilk genel seçim"
+          },
+          {
+            "tarih": "1957",
+            "metin": "Hollanda şirketlerine el kondu, sıkıyönetim"
+          },
+          {
+            "tarih": "1958",
+            "metin": "Sumatra ve Sulawesi’de isyan"
+          },
+          {
+            "tarih": "1959",
+            "metin": "1945 Anayasası geri geldi"
+          },
+          {
+            "tarih": "Ağustos 1960",
+            "metin": "Hollanda ile ilişkiler kesildi"
+          },
+          {
+            "tarih": "1962",
+            "metin": "Batı Yeni Gine için antlaşma"
+          },
+          {
+            "tarih": "1965–1966",
+            "metin": "Darbe girişimi, toplu öldürmeler, Suharto’nun yükselişi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sukarno büyük bir konuşmacıydı. Stadyumları doldurur, bağımsızlığın heyecanını canlı tutardı. 1960’ta karşı çıkan Masyumi ve Sosyalist partileri kapattı.",
+          "1958’deki isyanı destekleyen CIA’in bir pilotu yakalanmıştı. Bu olay ABD’ye güveni sarstı. Endonezya silahını Sovyetler Birliği’nden aldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Sukarno",
+            "not": "Rakipler arasında denge kurar"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "General Nasution",
+            "not": "Şirketleri ve illeri yönetir"
+          },
+          {
+            "ad": "Komünistler",
+            "deger": "D. N. Aidit",
+            "not": "Köylü ve işçi örgütleri"
+          },
+          {
+            "ad": "Müslümanlar",
+            "deger": "Nahdlatul Ulama",
+            "not": "Sukarno ile çalışmayı seçti"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Güdümlü Demokrasi",
+            "deger": "Birliğin çaresi mi, diktatörlük mü?",
+            "not": "Destekçileri Batı tarzı meclisin ülkeyi böldüğünü söyledi. Karşıtları seçimlerin ve basının yok edildiğini vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Sukarno",
+            "deger": "Ulusun babası mı, ekonomiyi batıran adam mı?",
+            "not": "Bağımsızlığın simgesi olarak saygı görür. Son yıllarındaki pahalılık ise ağır eleştirilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kauçuk, petrol, kalay ve kopra satılırdı. 1957’de el konan Hollanda şirketlerini subaylar yönetmeye başladı. Ordu böylece büyük bir ekonomik güç oldu.",
+          "Ağustos 1959’da paranın değeri yüzde 75 düşürüldü. 1960’ta yıllık enflasyon yüzde 100’e ulaştı. Memurlar ikinci bir işle geçinmeye çalıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Pirinç",
+            "deger": "Cava’nın kalabalık tarlaları",
+            "not": "Yetmediği için dışarıdan alınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1960 Toprak Yasası",
+            "deger": "Büyük mülke sınır",
+            "not": "Uygulaması köylerde kavga çıkardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kaçakçılık",
+            "deger": "Adalar Singapur ile doğrudan ticaret yapardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1961 sayımında 97 milyon insan vardı ve üçte ikisi Cava’da yaşıyordu. Hollandaca yerine Endonezce ortak dil oldu. Okuma yazma hızla yayıldı.",
+          "1959’daki bir kararla Çinli esnafın köylerde dükkân açması yasaklandı. 1960’ta yüz bine yakın Çinli ülkeden ayrıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Din",
+            "deger": "Çoğunluk Müslüman",
+            "not": "Bali’de Hindu, doğuda Hristiyan topluluklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Gerwani örgütü",
+            "not": "Okuma yazma dersleri ve kreşler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Edebiyat",
+            "deger": "Pramoedya Ananta Toer",
+            "not": "1960’ta Çinlileri savunan kitabı yüzünden tutuklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde gün tarlaya su vermekle başlar, gece gölge oyunu wayang sabaha kadar sürerdi. Pirinç, tempeh ve acı sambal sofranın temeliydi.",
+          "Cakarta’da üç tekerlekli becakların sayısı arabalardan çoktu. Radyoda Sukarno konuşurken warung denen küçük lokantalar dolardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke üç zaman dilimine yayılan binlerce adadan oluşur. Adalar arasında gemi az olduğu için uzak yerler kendi başına yaşardı. Batı Yeni Gine hâlâ Hollanda’daydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Cava",
+            "deger": "Yönetim, pirinç ve kalabalık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sumatra",
+            "deger": "Petrol, kauçuk ve 1958 isyanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kalimantan ve Sulawesi",
+            "deger": "Orman, baharat ve bağımsız ruhlu komutanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bali ve doğu adaları",
+            "deger": "Tapınaklar, çeltik terasları ve balıkçılık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Guided Democracy in Indonesia",
+      "not": "1959 kararı, Nasakom, ordu, PKI, isyan, enflasyon, şirketler ve 1965",
+      "adres": "https://en.wikipedia.org/wiki/Guided_Democracy_in_Indonesia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Bandung, kapatılan partiler, 1961 sayımı, Çinliler, Pramoedya ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

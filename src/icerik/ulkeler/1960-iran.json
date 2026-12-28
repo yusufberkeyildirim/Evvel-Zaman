@@ -1,0 +1,282 @@
+{
+  "yil": 1960,
+  "ad": "İran",
+  "altBaslik": "1953 darbesinden sonra gücünü artıran şahın petrol, polis ve Amerikan desteğiyle yönettiği ülke",
+  "konum": [54, 32.5],
+  "baskent": {
+    "ad": "Tahran",
+    "konum": [51.42, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Başbakan Musaddık 1951’de petrolü millîleştirmişti. 1953’te Amerikan ve İngiliz gizli servislerinin düzenlediği darbeyle devrildi. Bu olay İranlıların belleğinden hiç silinmedi.",
+          "Şah Muhammed Rıza Pehlevi artık daha güçlüydü. 1957’de SAVAK adlı gizli polisi kurdu. Muhalifler izleniyor, hapsediliyordu.",
+          "31 Ekim 1960’ta beklenen veliaht doğdu ve şehirler süslendi. Aynı yılın hileli seçimi ise öyle tepki gördü ki şah sonuçları geçersiz saydırdı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şah, 1941–1979",
+            "deger": "Muhammed Rıza Pehlevi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Veliahtın doğumu",
+            "deger": "31 Ekim 1960",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Musaddık’ın devrilmesi",
+            "deger": "Ağustos 1953",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tahran",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1951",
+            "metin": "Petrol millîleştirildi"
+          },
+          {
+            "tarih": "Ağustos 1953",
+            "metin": "Musaddık darbeyle devrildi"
+          },
+          {
+            "tarih": "1954",
+            "metin": "Petrol için yeni ortaklık antlaşması"
+          },
+          {
+            "tarih": "1957",
+            "metin": "SAVAK kuruldu"
+          },
+          {
+            "tarih": "1959",
+            "metin": "Şah, Farah Diba ile evlendi"
+          },
+          {
+            "tarih": "Yaz 1960",
+            "metin": "Seçim hile yüzünden iptal edildi"
+          },
+          {
+            "tarih": "Eylül 1960",
+            "metin": "OPEC Bağdat’ta kuruldu"
+          },
+          {
+            "tarih": "Mayıs 1961",
+            "metin": "50 bin öğretmenin grevi"
+          },
+          {
+            "tarih": "1963",
+            "metin": "Ak Devrim ve Humeyni yanlısı gösteriler"
+          },
+          {
+            "tarih": "1979",
+            "metin": "İslam Devrimi, şahlık bitti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şah iki parti kurdurdu. Halk onlara “evet” ve “evet efendim” partileri diye takıldı. Ulusal Cephe üyeleri ve komünist Tudeh Partisi ise baskı altındaydı.",
+          "Ülke Britanya, Türkiye ve Pakistan’la CENTO ittifakındaydı. ABD silah ve para yardımı veriyor, ama reform yapılmasını da istiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Şah",
+            "deger": "Muhammed Rıza",
+            "not": "Orduyu kendisi yönetir"
+          },
+          {
+            "ad": "SAVAK",
+            "deger": "Teymur Bahtiyar",
+            "not": "1961’de görevden alındı"
+          },
+          {
+            "ad": "Toprak sahipleri",
+            "deger": "Meclisin çoğu",
+            "not": "Toprak dağıtımına karşı"
+          },
+          {
+            "ad": "Ulema",
+            "deger": "Ayetullah Burucerdi",
+            "not": "1961’deki ölümünden sonra Humeyni öne çıktı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1953’te ne belirleyici oldu?",
+            "deger": "Dış müdahale mi, iç bölünme mi?",
+            "not": "CIA ve Britanya’nın payı belgelerle ortada. Kimi tarihçi din adamlarının ve ordunun Musaddık’tan kopmasını da vurgular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Muhammed Rıza Şah",
+            "deger": "Modernleştirici mi, diktatör mü?",
+            "not": "Okul, yol ve gelir arttı. Siyasi özgürlük ise daraldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1954’te yabancı şirketler ortaklığı petrolü işletmeye başladı. Kazanç yarı yarıya paylaşılıyordu. Gelir barajlara, yollara ve orduya gitti.",
+          "Hızlı harcama 1960’ta tıkandı. Fiyatlar arttı, hükümet kemer sıkmak zorunda kaldı. Bu sıkıntı öğretmenleri ve öğrencileri sokağa döktü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Plan Örgütü",
+            "deger": "Petrol parasını yatırıma çevirirdi",
+            "not": "Dez ve Kerec barajları yapılıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprak ağaları",
+            "deger": "Bazılarının onlarca köyü vardı",
+            "not": "1962’den sonra dağıtım başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çarşı",
+            "deger": "Tahran Kapalıçarşısı",
+            "not": "Tüccarlar hem borç verir hem siyaseti etkilerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yirmi bir milyon kadar kişinin üçte ikisi köydeydi. Tahran hızla büyüyor, güneyindeki yoksul mahalleler köyden gelenlerle doluyordu.",
+          "Kadınlar üniversitede ve bürolarda görünürdü, oy hakkı ise 1963’te geldi. Füruğ Ferruhzad’ın şiirleri cesaretiyle büyük tartışma yaratıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuryazarlık",
+            "deger": "Yaklaşık yüzde 15",
+            "not": "1956 sayımı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Güreş",
+            "deger": "Gulamrıza Tahti",
+            "not": "1956 olimpiyat şampiyonu, halkın sevgilisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Televizyon",
+            "deger": "İlk özel kanal 1958’de",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Tahran’ın kuzeyinde kafeler, sinemalar ve Amerikan arabaları vardı. Güneyde aileler tek odada yaşar, suyu sokaktaki musluktan alırdı.",
+          "Akşam pilav ya da âbguşt yenirdi. Perşembe gecesi Kum ve Meşhed yolunda otobüsler ziyaretçiyle dolardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Sovyetler Birliği ile iki bin kilometrelik sınıra sahipti. Bu yüzden Soğuk Savaş’ın ön cephesi sayılıyordu. Güneydeki petrol yatakları ise dünyanın gözündeydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tahran",
+            "deger": "Saray, bürokrasi ve göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Huzistan",
+            "deger": "Abadan, o zaman dünyanın en büyük rafinerilerinden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Azerbaycan ve Kürdistan",
+            "deger": "1946’daki kısa özerklik dönemlerinin izleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hazar kıyısı",
+            "deger": "Pirinç, çay ve havyar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Mohammad Reza Pahlavi",
+      "not": "1953, evlilik, veliaht, 1961 grevi, SAVAK, Ak Devrim, Humeyni ve değerlendirme",
+      "adres": "https://en.wikipedia.org/wiki/Mohammad_Reza_Pahlavi",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1960 seçimi, partiler, OPEC, plan, nüfus, Ferruhzad, Tahti ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

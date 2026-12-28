@@ -1,0 +1,282 @@
+{
+  "yil": 1960,
+  "ad": "Doğu Almanya",
+  "altBaslik": "İşçi devleti olduğunu söyleyen, ama insanlarını içeride tutmakta zorlanan sosyalist Almanya",
+  "konum": [12.4, 52.1],
+  "baskent": {
+    "ad": "Berlin",
+    "konum": [13.4, 52.52]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Doğu Almanya 1949’da Sovyet bölgesinde kuruldu. Kendini savaşa ve faşizme karşı yeni bir Almanya diye tanıttı. Yönetim tek partinin, SED’in elindeydi.",
+          "1960’ta köylülerin toprakları baskıyla kooperatiflere katıldı. Devlet bunu başarı diye duyurdu, on binlerce çiftçi ise Batı’ya kaçtı.",
+          "1945–1961 arasında 3,8 milyon kişi doğudan batıya geçti. Aralarında çok sayıda doktor, mühendis ve genç işçi vardı. Ertesi yıl duvar yapılmasının asıl nedeni buydu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Parti önderi, 1950–1971",
+            "deger": "Walter Ulbricht",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1960",
+            "deger": "17,19 milyon",
+            "not": "1950’de 18,39 milyondu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı’ya geçenler",
+            "deger": "3,8 milyon",
+            "not": "1945–1961",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Doğu Berlin",
+            "not": "Bölünmüş şehrin Sovyet kesimi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1949",
+            "metin": "Demokratik Almanya Cumhuriyeti kuruldu"
+          },
+          {
+            "tarih": "17 Haziran 1953",
+            "metin": "İşçi ayaklanması, Sovyet tankları bastırdı"
+          },
+          {
+            "tarih": "1955",
+            "metin": "Varşova Paktı’na katıldı"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Ulusal ordu kuruldu"
+          },
+          {
+            "tarih": "Bahar 1960",
+            "metin": "Tarımda zorunlu kooperatifler"
+          },
+          {
+            "tarih": "Eylül 1960",
+            "metin": "Ulbricht devlet konseyi başkanı oldu"
+          },
+          {
+            "tarih": "12–13 Ağustos 1961",
+            "metin": "Berlin Duvarı yapımı başladı"
+          },
+          {
+            "tarih": "1971",
+            "metin": "Ulbricht’in yerine Honecker geçti"
+          },
+          {
+            "tarih": "1989–1990",
+            "metin": "Duvar yıkıldı, Almanya birleşti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mecliste başka partiler de vardı, ama hepsi tek listede SED’in öncülüğünü kabul ederdi. Seçimlerde katılım yüzde 99’a yakın açıklanırdı.",
+          "Devlet Güvenlik Bakanlığı, yani Stasi, komşu ve iş arkadaşlarından bilgi topladı. Batı’ya kaçmak 1957’den sonra suç sayıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Parti",
+            "deger": "Walter Ulbricht ve SED",
+            "not": "Bütün önemli kararlar"
+          },
+          {
+            "ad": "Stasi",
+            "deger": "Erich Mielke",
+            "not": "Gizli polis ve muhbirler"
+          },
+          {
+            "ad": "Sovyetler",
+            "deger": "Yüz binlerce asker",
+            "not": "Rejimin güvencesi"
+          },
+          {
+            "ad": "Kiliseler",
+            "deger": "Protestan çoğunluk",
+            "not": "Az sayıdaki bağımsız kurumdan biri"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Doğu Almanya neydi?",
+            "deger": "Baskı devleti mi, toplumsal deney mi?",
+            "not": "Bir görüş Stasi’yi ve kaçışları öne çıkarır. Öteki, iş güvencesi ve ucuz kirayı da anlatmak ister",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Duvarın kararı",
+            "deger": "Berlin mi istedi, Moskova mı?",
+            "not": "Belgeler Ulbricht’in ısrar ettiğini, son sözün Kruşçev’de olduğunu gösterir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin kömürü ve çeliği azdı. Sovyetler savaş tazminatı olarak fabrikaların bir bölümünü sökmüştü. Buna rağmen kişi başına üretim 1945–1960 arasında yılda yüzde 6,2 arttı.",
+          "Plan ağır sanayiye öncelik verdi. Bu yüzden kahve, meyve ve iyi ayakkabı bulmak zordu. Karne ancak 1958’de kalktı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Devlet işletmeleri",
+            "deger": "Sanayinin neredeyse tamamı",
+            "not": "Fiyatları plan belirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kooperatifler",
+            "deger": "1960 sonunda tarlaların büyük bölümü",
+            "not": "Üretim ilk yıllarda düştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kimya",
+            "deger": "Leuna ve Buna fabrikaları",
+            "not": "Trabant’ın plastik gövdesi de buradan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kadınların işe girmesi desteklenir, kreş yaygınlaşırdı. 1959’da on yıllık ortak okul zorunlu oldu. İşçi çocukları üniversiteye öncelikle alınırdı.",
+          "Din adamlarının ve din dersi isteyen ailelerin çocukları ise zorluk yaşardı. Kiliseden geçişin yerine devletin “gençlik töreni” kondu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Sanat",
+            "deger": "Brecht’in Berliner Ensemble tiyatrosu",
+            "not": "Brecht 1956’da öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ortak takım",
+            "deger": "1960 Olimpiyatları’na iki Almanya birlikte katıldı",
+            "not": "Marş olarak Beethoven çalındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Konut",
+            "deger": "Stalinallee işçi sarayları",
+            "not": "Ardından ucuz beton bloklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Doğu Berlinli, iş çıkışı metroya binip Batı’da sinemaya gidebiliyordu. Bir yıl sonra bu yol bir gecede kapandı.",
+          "Alışverişte sıra beklemek olağandı. Televizyonda “Kum Adam” 1959’da başladı ve çocukların uyku saati oldu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin ortasında Berlin vardı. Şehrin batı yarısı ayrı bir dünyaydı. Doğu sınırı Oder ve Neisse ırmaklarıydı, ötesi savaştan sonra Polonya’ya verilmişti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Saksonya",
+            "deger": "Leipzig fuarı, makine ve dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Halle çevresi",
+            "deger": "Kimya sanayisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey",
+            "deger": "Tarım ve Rostock limanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Berlin",
+            "deger": "Yönetim, tiyatro ve açık sınır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), East Germany",
+      "not": "Ulbricht, SED, göç, duvar, 1953, Stasi, büyüme ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/East_Germany",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kooperatifler, 1957 yasası, okul, Brecht, 1960 takımı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
