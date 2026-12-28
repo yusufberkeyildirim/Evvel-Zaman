@@ -74,4 +74,3 @@ Yeni bir **yıl** eklemek için o yılın harita resimleri de gerekir, bu yalnı
 - Tarih yazıları, savaş evreleri ve oklar henüz kitaplardan kontrol edilmedi.
 - Eski sınırlar [historical-basemaps](https://github.com/aourednik/historical-basemaps) verisinden geliyor ve yaklaşıktır. Bu verinin lisansı GPL-3.0. Site herkese açılmadan önce koşullarına bakılmalı.
 - Bugünkü sınırlar, göller, nehirler ve şehirler Natural Earth (kamu malı), kıyılar GSHHG (LGPL), yakın plan kabartma Mapzen Terrain Tiles verisidir.
-- 1530 haritası Irak'ı Osmanlı'da gösteriyor, oysa Bağdat 1534'te alındı.
