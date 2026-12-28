@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { ayniYerleriBul } from '../src/model/ayniYer';
-import { donemler, savasBul, savasinYili, ulkeYazilari, ulkeYazisiBul } from '../src/model/depo';
+import { donemler, savasBul, savasinYili, savasListesi, ulkeYazilari, ulkeYazisiBul } from '../src/model/depo';
 import { savastanDevam, ulkedenDevam, type Devam } from '../src/model/devam';
 
 /** Bir köşesi verilen, onda bir derece ölçeğinde dikdörtgen ülke. */
@@ -65,6 +65,19 @@ describe('gerçek yazılar', () => {
       .find(({ yil, savas }) => savas.devletler.filter((ad) => ulkeYazisiBul(yil, ad)).length > 1)!;
     const ikinci = savas.devletler.filter((ad) => ulkeYazisiBul(yil, ad))[1];
     expect(savastanDevam(yil, savas, ikinci)[0].ad).toBe(ikinci);
+  });
+
+  it('savaştan savaşa geçen okur, ülkenin bütün savaşlarını dolaşır', () => {
+    const [yil, ulke] = [1530, 'Osmanlı İmparatorluğu'];
+    const butun = savasListesi(yil, ulke);
+    const gezilen = new Set<string>();
+    let savas = butun[0];
+    for (let i = 0; i < butun.length; i++) {
+      gezilen.add(savas.id);
+      const sonraki = savastanDevam(yil, savas, ulke).find((d) => d.tur === 'savas')!;
+      savas = butun.find((s) => s.ad === sonraki.ad)!;
+    }
+    expect(gezilen.size).toBe(butun.length);
   });
 
   it('Japonya’nın sayfası, işgal ettiği topraklar yüzünden Çin’e göndermez', () => {

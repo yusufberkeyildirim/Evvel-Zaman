@@ -9,10 +9,11 @@ export type Devam = { soz: string; ad: string } & ({ tur: 'ulke'; yil: number } 
 const EN_COK = 3;
 const yilda = (yil: number) => (yil === BUGUN ? 'bugün' : yilAdi(yil));
 
-/** Kaynağı yazılmış savaş öne geçer. */
+/** Kaynağı yazılmış savaş öne geçer. Bir savaş okunuyorsa ondan sonraki gelir, böylece okur iki savaş arasında dönüp durmaz. */
 function savasSec(yil: number, ulke: string, haric?: Savas): Devam[] {
-  const savaslar = savasListesi(yil, ulke).filter((s) => s.ad !== haric?.ad);
-  const savas = savaslar.find((s) => s.kaynaklar?.length) ?? savaslar[0];
+  const savaslar = savasListesi(yil, ulke).sort((a, b) => Number(!a.kaynaklar?.length) - Number(!b.kaynaklar?.length));
+  const sira = savaslar.findIndex((s) => s.ad === haric?.ad);
+  const savas = [...savaslar.slice(sira + 1), ...savaslar.slice(0, sira + 1)].find((s) => s.ad !== haric?.ad);
   return savas ? [{ tur: 'savas', soz: haric ? 'Başka bir savaş' : 'Savaş', ad: savas.ad, id: savas.id }] : [];
 }
 
@@ -36,5 +37,5 @@ export function savastanDevam(yil: number, savas: Savas, onceki: string | null):
   const ilk = ulkeler.find((ad) => ad === onceki) ?? ulkeler[0];
   if (!ilk) return [donemeGit(yil)];
   const sirali = [ilk, ...ulkeler.filter((ad) => ad !== ilk)].slice(0, EN_COK - 1);
-  return [...sirali.map((ad): Devam => ({ tur: 'ulke', soz: `Ülke, ${yilda(yil)}`, ad, yil })), ...savasSec(yil, ilk, savas)];
+  return [...sirali.map((ad): Devam => ({ tur: 'ulke', soz: `Ülke, ${yilda(yil)}`, ad, yil })), ...savasSec(yil, onceki ?? ilk, savas)];
 }
