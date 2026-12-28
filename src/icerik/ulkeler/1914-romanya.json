@@ -1,0 +1,276 @@
+{
+  "yil": 1914,
+  "ad": "Romanya",
+  "altBaslik": "Petrolü ve buğdayıyla iki tarafın da istediği, iki yıl bekleyip savaşa giren krallık",
+  "konum": [25.8, 45],
+  "baskent": {
+    "ad": "Bükreş",
+    "konum": [26.1, 44.43]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Romanya’nın Alman kökenli kralı I. Carol, Almanya ile gizli bir ittifak imzalamıştı. Halkın gönlü ise Fransa’daydı. Ağustos 1914’te devlet adamları kralı dinlemedi ve ülke tarafsız kaldı.",
+          "Carol ekimde öldü. Yeğeni Ferdinand tahta geçti. Eşi Kraliçe Marie İngiliz kökenliydi ve İtilaf Devletleri’nden yanaydı.",
+          "Romanya 1916’da Transilvanya’yı almak için savaşa girdi. Birkaç ayda Bükreş’i kaybetti. Ama savaşın sonunda ülke iki katından fazla büyüdü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 10 Ekim 1914’e kadar",
+            "deger": "I. Carol",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeni kral",
+            "deger": "I. Ferdinand",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1915",
+            "deger": "7,9 milyon dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Bükreş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1877–1878",
+            "metin": "Osmanlı’dan bağımsızlık savaşı"
+          },
+          {
+            "tarih": "1881",
+            "metin": "Romanya krallık oldu"
+          },
+          {
+            "tarih": "1907",
+            "metin": "Büyük köylü ayaklanması"
+          },
+          {
+            "tarih": "1913",
+            "metin": "İkinci Balkan Savaşı, Güney Dobruca alındı"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Tarafsızlık kararı"
+          },
+          {
+            "tarih": "Ağustos 1916",
+            "metin": "İtilaf tarafında savaşa giriş"
+          },
+          {
+            "tarih": "Aralık 1916",
+            "metin": "Bükreş işgal edildi"
+          },
+          {
+            "tarih": "1917",
+            "metin": "Mărășești savunması"
+          },
+          {
+            "tarih": "1 Aralık 1918",
+            "metin": "Transilvanya birleşme kararı aldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Liberal ve Muhafazakâr partiler sırayla yönetirdi. Seçim yasası oyları gruplara ayırıyordu. Köylüler nüfusun çoğunluğuydu, ama mecliste neredeyse sesleri yoktu.",
+          "Liberal başbakan Ion Brătianu iki tarafla da pazarlık etti. Savaşa girmenin karşılığını 1916’daki antlaşmada yazılı olarak aldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Carol, sonra Ferdinand"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Ion I. C. Brătianu",
+            "not": "Sabırlı pazarlıkçı"
+          },
+          {
+            "ad": "Boyarlar",
+            "deger": "Büyük toprak sahipleri",
+            "not": "Muhafazakârların dayanağı"
+          },
+          {
+            "ad": "Kraliçe Marie",
+            "deger": "Halkın sevdiği isim",
+            "not": "Savaşta hastanelerde çalıştı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1916 kararı",
+            "deger": "Büyük hata mı, doğru hesap mı?",
+            "not": "Ülke yıkıldı ve yüz binler öldü. Ama barışta istediği toprakları aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1907’de kaç köylü öldü?",
+            "deger": "Yüzlerle 11 bin arasında",
+            "not": "Resmî belgeler gizlendi, basın büyük sayılar yazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Romanya Avrupa’nın büyük tahıl satıcılarındandı. Ploiești çevresindeki petrol ise ülkeyi stratejik yapıyordu. İki savaşan taraf da bu malları satın almak için yarıştı.",
+          "1916’da Alman ordusu yaklaşınca İngiliz görevliler petrol kuyularını ve rafinerileri ateşe verdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak",
+            "deger": "Birkaç bin aile tarlaların yarısına yakınına sahipti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aracı kiracılar",
+            "deger": "Çiftliği kiralayıp köylüye yeniden kiralardı",
+            "not": "1907 öfkesinin önemli nedeniydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köstence",
+            "deger": "Tahıl ve petrol limanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Beş kişiden dördü köylüydü ve çoğu okuma yazma bilmiyordu. Mısır lapasına dayalı beslenme pellagra hastalığına yol açıyordu.",
+          "Yahudilerin çoğuna vatandaşlık verilmiyordu. Büyük devletlerin baskısıyla bu hak ancak savaştan sonra genel olarak tanındı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Bükreş",
+            "deger": "“Küçük Paris”",
+            "not": "Fransız tarzı yapılar ve elektrikli tramvay",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Romanlar",
+            "deger": "Kölelikleri 1856’da kaldırılmıştı",
+            "not": "Yoksulluk ve dışlanma sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sanat",
+            "deger": "Brâncuși ve Enescu",
+            "not": "Biri Paris’te heykeltıraş, öteki besteciydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde mămăligă denen mısır lapası peynir ya da soğanla yenirdi. Akşam kadınlar bir evde toplanıp işleme yapar, masal anlatırdı.",
+          "Bükreş’in ana caddesi Calea Victoriei’de faytonlar, pastaneler ve Fransızca gazeteler vardı. Köyle şehir iki ayrı dünya gibiydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1914’te ülke Karpatların güneyini ve doğusunu kapsardı. Dağların ötesindeki Transilvanya’da çok sayıda Romen yaşıyordu, ama orası Macaristan’a bağlıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Eflak",
+            "deger": "Bükreş, buğday ve petrol",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Boğdan",
+            "deger": "Yaş, büyük çiftlikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dobruca",
+            "deger": "Köstence limanı, Türk ve Tatar köyleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Karpatlar",
+            "deger": "Kereste ve çobanlık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Romania",
+      "not": "Krallar, 1913, 1916, nüfus, petrol ve 1918 birleşmeleri",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Romania",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Gizli ittifak, 1907, Brătianu, kuyuların yakılması, Yahudilerin durumu ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "yil": 1914,
+  "ad": "Belçika",
+  "altBaslik": "Tarafsızlığı 4 Ağustos’ta çiğnenen ve dört yıl işgal altında yaşayan küçük sanayi ülkesi",
+  "konum": [4.6, 50.6],
+  "baskent": {
+    "ad": "Brüksel",
+    "konum": [4.35, 50.85]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Belçika 1914’te küçük ama çok gelişmiş bir ülkeydi. Kömürü, çeliği, camı ve sık demiryollarıyla dünyanın önde gelen sanayi ülkeleri arasındaydı.",
+          "Büyük devletler 1839’da onun tarafsızlığına kefil olmuştu. Almanya 2 Ağustos’ta ordusuna yol istedi. Belçika ertesi gün reddetti ve 4 Ağustos’ta işgal başladı.",
+          "Kral I. Albert ordusuyla batıdaki küçük bir kıyı şeridinde kaldı. Ülkenin yüzde 95’inden çoğu dört yıl Alman yönetiminde yaşadı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1909–1934",
+            "deger": "I. Albert",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşgalin başlaması",
+            "deger": "4 Ağustos 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fransa ve Belçika’da öldürülen siviller",
+            "deger": "5.500–6.500",
+            "not": "Ağustos–Kasım 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Brüksel",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1839",
+            "metin": "Tarafsızlık antlaşması"
+          },
+          {
+            "tarih": "1908",
+            "metin": "Kongo kralın elinden alınıp devlete geçti"
+          },
+          {
+            "tarih": "4 Ağustos 1914",
+            "metin": "Alman ordusu sınırı geçti"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Liège kaleleri direndi, Leuven yakıldı"
+          },
+          {
+            "tarih": "Ekim 1914",
+            "metin": "Yser’de deniz kapakları açıldı, ilerleme durdu"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Hollanda sınırına elektrikli tel çekildi"
+          },
+          {
+            "tarih": "1916",
+            "metin": "İşçiler Almanya’ya götürülmeye başladı"
+          },
+          {
+            "tarih": "1917",
+            "metin": "Ypres yakınında Passchendaele"
+          },
+          {
+            "tarih": "Kasım 1918",
+            "metin": "Ülke kurtuldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaştan önce ülkeyi otuz yıldır Katolik Parti yönetiyordu. Varlıklı ve eğitimli erkeklerin birden çok oyu vardı. İşçiler 1913’te eşit oy için genel grev yaptı.",
+          "İşgalde ülkeyi bir Alman genel valisi yönetti. Flamanlara ayrıcalık vererek toplumu bölmeye çalıştı. Flamanların çoğu bu desteği reddetti, ama dil sorunu savaştan sonra da büyüdü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "I. Albert",
+            "not": "Cephede ordunun başında"
+          },
+          {
+            "ad": "Hükümet",
+            "deger": "Fransa’da Le Havre’da",
+            "not": "Savaş yıllarını sürgünde geçirdi"
+          },
+          {
+            "ad": "Alman valisi",
+            "deger": "Moritz von Bissing",
+            "not": "1914–1917"
+          },
+          {
+            "ad": "Kardinal Mercier",
+            "deger": "Direnişin sesi",
+            "not": "Mektupları kiliselerde okundu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Alman zulmü",
+            "deger": "Propaganda mı, gerçek mi?",
+            "not": "Savaştan sonra haberler abartı sayıldı. Alman belgelerine dayanan yeni araştırmalar geniş çaplı sivil öldürmeleri doğruladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kahraman Belçika ve Kongo",
+            "deger": "İki yüz bir arada nasıl anlatılmalı?",
+            "not": "Dünya küçük ülkeye acıdı. Aynı devletin Kongo’da yaşanan büyük zulümle yüzleşmesi ise çok geç başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Wallonie’nin kömür ocakları ve çelik fabrikaları ülkeyi zengin etmişti. İşgalde makineler sökülüp Almanya’ya götürüldü ve fabrikaların çoğu durdu.",
+          "Ülke yediği tahılın çoğunu dışarıdan alıyordu. Amerikalı Herbert Hoover’ın kurduğu yardım örgütü halkı açlıktan kurtardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yardım bütçesi",
+            "deger": "Ayda 11 milyon dolar dolayında",
+            "not": "Un, süt ve giysi dağıtıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Anvers",
+            "deger": "Avrupa’nın en büyük limanlarından",
+            "not": "Savaşta kapandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kongo",
+            "deger": "Bakır ve kauçuk",
+            "not": "Zorla çalıştırma sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bir milyondan çok insan ilk aylarda kaçtı. Çoğu Hollanda’ya, 200 binden fazlası Britanya’ya, 300 bin kadarı Fransa’ya gitti.",
+          "120 bin işçi Almanya’ya çalışmaya zorlandı. Gizli gazete La Libre Belgique ise yakalanma tehlikesine rağmen basılmaya devam etti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Flamanca, Fransızca ve az Almanca",
+            "not": "Mahkeme ve üniversite çoğunlukla Fransızcaydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Dantelciler ve gizli haber ağları",
+            "not": "Gabrielle Petit 1916’da kurşuna dizildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Elektrikli tel",
+            "deger": "2–3 bin ölü",
+            "not": "Hollanda’ya kaçmak isteyenler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Savaştan önce bisiklet yarışı, güvercin uçurma ve bando pazar günlerinin eğlencesiydi. Patates kızartması sokaklarda satılırdı.",
+          "İşgalde her aile un ve çorba için sıraya girdi. Amerikan un çuvalları yıkanıp işlenir, giysi ya da teşekkür armağanı yapılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke küçük ve düzdü. Bu yüzden Almanya’dan Paris’e giden en kolay yoldu. Kuzeyde Flamanlar, güneyde Valonlar yaşardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Flandre",
+            "deger": "Tarım, keten ve cephe hattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Brüksel",
+            "deger": "Yönetim, iki dilli şehir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Wallonie",
+            "deger": "Kömür, çelik ve cam",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kongo",
+            "deger": "Belçika’dan yaklaşık seksen kat büyük sömürge",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Belgium in World War I",
+      "not": "İşgal, Liège, siviller, yardım, göç, zorla çalıştırma ve Flaman siyaseti",
+      "adres": "https://en.wikipedia.org/wiki/Belgium_in_World_War_I",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Leuven, Mercier, oy düzeni, Kongo, gizli basın ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

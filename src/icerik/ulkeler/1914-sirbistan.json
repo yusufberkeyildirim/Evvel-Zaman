@@ -1,0 +1,287 @@
+{
+  "yil": 1914,
+  "ad": "Sırbistan",
+  "altBaslik": "Balkan Savaşları’ndan büyümüş, ama tükenmiş çıkan ve Saraybosna’daki kurşunlarla dünya savaşının ortasında kalan krallık",
+  "konum": [21, 43.4],
+  "baskent": {
+    "ad": "Belgrad",
+    "konum": [20.46, 44.82]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sırbistan 1912–1913’teki Balkan Savaşları’nda topraklarını yüzde 81 büyüttü. Kosova ve bugünkü Kuzey Makedonya bu dönemde ona geçti. Ordu ise yorulmuş, hazine boşalmıştı.",
+          "28 Haziran 1914’te Bosnalı Sırp Gavrilo Princip, Avusturya-Macaristan veliahtını öldürdü. Suikastçılara silahı Sırp subaylarının gizli örgütü Kara El sağlamıştı.",
+          "Viyana ağır bir ültimatom verdi, sonra 28 Temmuz’da savaş açtı. Sırplar ilk yıl saldırıları püskürttü. 1915’te ise ülke üç ordunun birden saldırısıyla işgal edildi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1903–1918",
+            "deger": "I. Petar",
+            "not": "Haziran 1914’ten sonra naip oğlu Aleksandar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Nikola Pašić",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus",
+            "deger": "2,9 milyondan 4,5 milyona",
+            "not": "1912–1913 savaşlarıyla",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Belgrad",
+            "not": "Savaşta hükümet Niş’e taşındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1903",
+            "metin": "Subaylar kral ve kraliçeyi öldürdü"
+          },
+          {
+            "tarih": "1906–1909",
+            "metin": "Avusturya ile gümrük savaşı"
+          },
+          {
+            "tarih": "1912–1913",
+            "metin": "Balkan Savaşları"
+          },
+          {
+            "tarih": "28 Haziran 1914",
+            "metin": "Saraybosna suikastı"
+          },
+          {
+            "tarih": "28 Temmuz 1914",
+            "metin": "Avusturya-Macaristan savaş açtı"
+          },
+          {
+            "tarih": "Ağustos 1914",
+            "metin": "Cer’de İtilaf tarafının ilk zaferi"
+          },
+          {
+            "tarih": "Aralık 1914",
+            "metin": "Kolubara zaferi, Belgrad geri alındı"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Tifüs salgını, işgal ve Arnavutluk’tan çekilme"
+          },
+          {
+            "tarih": "1918",
+            "metin": "Selanik cephesi yarıldı, Yugoslav devleti kuruldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkede anayasa ve canlı bir meclis vardı. Ama 1903 darbesini yapan subaylar siyaseti gölgeden etkiliyordu. Önderleri “Apis” lakaplı Dragutin Dimitrijević’ti.",
+          "Yeni alınan güney topraklarına anayasa uygulanmadı. Arnavutlar, Türkler ve kendini Bulgar sayan Makedonlar baskı, öldürme ve göçle karşılaştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Naip",
+            "deger": "Prens Aleksandar",
+            "not": "Ordunun başkomutanı"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Nikola Pašić",
+            "not": "Radikal Parti’nin deneyimli önderi"
+          },
+          {
+            "ad": "Subaylar",
+            "deger": "Kara El",
+            "not": "Hükümetle çekişme hâlinde"
+          },
+          {
+            "ad": "Rusya",
+            "deger": "Koruyucu büyük devlet",
+            "not": "Fransa ise borç verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hükümet suikastı biliyor muydu?",
+            "deger": "Kesin yanıt yok",
+            "not": "Bazı kaynaklara göre Pašić sınırdan geçişi duydu ve belirsiz bir uyarı gönderdi. Emri verdiğini gösteren kanıt yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Gavrilo Princip",
+            "deger": "Özgürlük savaşçısı mı, terörist mi?",
+            "not": "Sırbistan’da adına heykel var. Bosna ve Avusturya’da farklı anılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1912–1913",
+            "deger": "Kurtuluş mu, işgal mi?",
+            "not": "Sırp anlatımı Osmanlı’dan kurtuluşu, Arnavut anlatımı sivil öldürmeleri öne çıkarır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke küçük çiftçilerin ülkesiydi. Domuz, erik ve tahıl satılırdı. Avusturya 1906’da sınırı kapatınca Sırplar kendi et fabrikalarını kurdu ve başka pazarlar buldu.",
+          "Savaşlar dış borçla yapıldı. Demiryolu tek ana hattı izlerdi, mühimmat Selanik üzerinden gelirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Gümrük savaşı",
+            "deger": "1906–1909, “Domuz Savaşı”",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Küçük çiftlik",
+            "deger": "Çoğu aile kendi toprağının sahibi",
+            "not": "Borç yüzünden kaybetmesi yasayla sınırlıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bor madeni",
+            "deger": "Fransız parasıyla bakır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1915 başında tifüs askerleri, tutsakları ve sivilleri kırdı. Yabancı doktor ve hemşireler yardıma geldi. Salgında yüz binden çok kişi öldü.",
+          "O kış ordu ve pek çok sivil karlı Arnavutluk dağlarını yürüyerek geçti. 135 bin kadar asker Korfu’ya ulaştı. Yolda on binlercesi öldü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Savaş kaybı",
+            "deger": "Nüfusun %28’ine varan oran",
+            "not": "Bazı tarihçiler bu sayıyı yüksek bulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kadın askerler",
+            "deger": "Milunka Savić",
+            "not": "Birçok madalya aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köy",
+            "deger": "Geniş aileler zadruga",
+            "not": "Bu birlikte yaşama düzeni çözülüyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Her ailenin koruyucu azizi vardı ve o gün komşulara sofra açılırdı. Fasulye, mısır ekmeği, peynir ve erik rakısı eksik olmazdı.",
+          "Belgrad’da kahvehaneler gazete ve siyaset doluydu. Köyde ise gusle çalan ozanlar Kosova Savaşı’nın şiirlerini söylerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin denize çıkışı yoktu. Belgrad sınırdaydı, karşı kıyı Avusturya-Macaristan’dı. İlk toplar 1914 Temmuz’unda oradan atıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Šumadija",
+            "deger": "Çiftlikler ve devletin çekirdeği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Belgrad ve Niş",
+            "deger": "Başkent ve savaş merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kosova",
+            "deger": "Yeni alınan, çoğunluğu Arnavut bölge",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vardar Makedonyası",
+            "deger": "Çok dilli yeni topraklar, Selanik yolu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Serbia",
+      "not": "1903, gümrük savaşı, Balkan Savaşları, suikast, çekilme, kayıplar ve birleşme",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Serbia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Ültimatom, Cer ve Kolubara, tifüs, Milunka Savić, Pašić tartışması ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

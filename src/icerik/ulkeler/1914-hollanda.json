@@ -1,0 +1,283 @@
+{
+  "yil": 1914,
+  "ad": "Hollanda",
+  "altBaslik": "İki savaşan devin arasında tarafsız kalmayı başaran, bir milyon Belçikalıya kapı açan krallık",
+  "konum": [5.6, 52.3],
+  "baskent": {
+    "ad": "Amsterdam",
+    "konum": [4.9, 52.37]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hollanda’nın doğusunda Almanya, denizin karşısında Britanya vardı. İkisiyle de ticaret yapıyordu ve ikisi de ona saldırabilirdi. Kraliçe Wilhelmina’nın ülkesi tarafsız kaldı.",
+          "31 Temmuz 1914’te 200 bin asker çağrıldı. Çoğu dört yıl boyunca hiç savaşmadan sınırda bekledi.",
+          "Ağustostan sonra bir milyona yakın Belçikalı sınırı geçti. Köylüler evlerini ve ahırlarını açtı. Çoğu birkaç ay içinde geri döndü."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kraliçe, 1890–1948",
+            "deger": "Wilhelmina",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan, 1913–1918",
+            "deger": "Pieter Cort van der Linden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Belçikalı sığınmacı, 1914",
+            "deger": "1 milyon dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Amsterdam",
+            "not": "Hükümet Lahey’deydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1899 ve 1907",
+            "metin": "Lahey’de barış konferansları"
+          },
+          {
+            "tarih": "1913",
+            "metin": "Lahey’de Barış Sarayı açıldı"
+          },
+          {
+            "tarih": "30 Temmuz 1914",
+            "metin": "Tarafsızlık duyuruldu"
+          },
+          {
+            "tarih": "1914",
+            "metin": "Belçikalılar sığındı"
+          },
+          {
+            "tarih": "1916",
+            "metin": "Büyük Zuiderzee seli"
+          },
+          {
+            "tarih": "1917",
+            "metin": "Erkeklere genel oy, okullara eşit ödenek"
+          },
+          {
+            "tarih": "Temmuz 1917",
+            "metin": "Amsterdam’da patates ayaklanması, 9 ölü"
+          },
+          {
+            "tarih": "1918",
+            "metin": "ABD ve Britanya Hollanda gemilerine el koydu"
+          },
+          {
+            "tarih": "Kasım 1918",
+            "metin": "Alman imparatoru sığındı"
+          },
+          {
+            "tarih": "1919",
+            "metin": "Kadınlara oy hakkı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Toplum Katolik, Protestan, sosyalist ve liberal gruplar hâlinde yaşıyordu. Her birinin kendi okulu, gazetesi ve derneği vardı.",
+          "1917’de tarihî bir uzlaşma oldu. Sosyalistler bütün erkeklere oy hakkı, dindar partiler ise kendi okullarına devlet parası kazandı. Bu olaya “Barışma” denir."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kraliçe",
+            "deger": "Wilhelmina",
+            "not": "Orduya büyük ilgi duyar"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Cort van der Linden",
+            "not": "Partilerüstü liberal hükümet"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Dört büyük siyasi aile"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Denizaşırı ticaret kurumu",
+            "not": "Malların Almanya’ya geçmeyeceğine Britanya’ya söz verdi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tarafsızlık",
+            "deger": "Beceri mi, şans mı?",
+            "not": "Almanya’nın bir ticaret kapısına ihtiyacı vardı, Britanya da kıyının Alman eline geçmesini istemiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Savaş ticareti",
+            "deger": "Zorunluluk mu, fırsatçılık mı?",
+            "not": "Yiyecek Almanya’ya satılırken ülkede kıtlık başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke savaşın ilk yıllarında kazandı. 1916’nın ilk yarısında Almanya’ya günde yaklaşık 5 milyon mark değerinde yiyecek satıldı. Vurgunculara halk alaycı adlar taktı.",
+          "Sonra iki tarafın denizdeki baskısı arttı. 220 gemi yitirildi. Ekmek karneye bağlandı, Amsterdam’da yük gemisindeki patatesler yağmalandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Doğu Hint Adaları",
+            "deger": "Şeker, tütün, kauçuk ve petrol",
+            "not": "Hazinenin ve şirketlerin büyük kaynağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Rotterdam",
+            "deger": "Almanya’nın kapısı",
+            "not": "Ren gemileri burada yük alırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Philips",
+            "deger": "Eindhoven’da ampul fabrikası",
+            "not": "Alman camı gelmeyince kendi camını yaptı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "6 milyon insan yaşıyordu ve okuma yazma neredeyse geneldi. Kadın hakları savunucusu Aletta Jacobs 1915’te Lahey’de uluslararası bir kadın barış kongresi düzenledi.",
+          "100 bin kadar Belçikalı savaş boyunca kaldı. On binlerce yabancı asker de silahsız olarak kamplarda tutuldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Denizciler",
+            "deger": "1.189 kayıp",
+            "not": "Mayın ve denizaltılar yüzünden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Askerler",
+            "deger": "Sıkıntı en büyük düşmandı",
+            "not": "Spor yarışları futbolu yaygınlaştırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Endonezya",
+            "deger": "Sarekat İslam hareketi büyüdü",
+            "not": "Yerli halk daha çok hak istedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Bisiklet artık işçinin de aracıydı. Akşam yemeği patates, sebze ve biraz ettendi. Pazar günü birçok köyde çalışmak ayıptı.",
+          "1917’de ekmek gri ve ağırdı. Kömür az olduğu için aileler tek odada toplanır, komşular haberleri aynı gazeteden okurdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin batısı deniz düzeyinin altındaydı. Ordu gerekirse toprağı suyla kaplayıp düşmanı durdurmayı planlamıştı. 1916 selinden sonra Zuiderzee’yi kapatma kararı alındı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Holland",
+            "deger": "Amsterdam, Rotterdam ve Lahey",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Brabant ve Limburg",
+            "deger": "Katolik güney ve sığınmacı kampları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey",
+            "deger": "Süt, patates ve turba",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Hint Adaları",
+            "deger": "Bugünkü Endonezya",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Netherlands in World War I",
+      "not": "Tarafsızlık, asker, sığınmacılar, ticaret, kayıplar ve 1917 ayaklanması",
+      "adres": "https://en.wikipedia.org/wiki/Netherlands_in_World_War_I",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1917 uzlaşması, imparatorun sığınması, 1916 seli, Philips, Endonezya ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

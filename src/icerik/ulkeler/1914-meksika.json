@@ -1,0 +1,280 @@
+{
+  "yil": 1914,
+  "ad": "Meksika",
+  "altBaslik": "Diktatörü deviren devrimin, kazananların birbirine düştüğü bir iç savaşa dönüştüğü ülke",
+  "konum": [-102, 23.5],
+  "baskent": {
+    "ad": "Meksiko",
+    "konum": [-99.13, 19.43]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Porfirio Díaz otuz yılı aşkın süre ülkeyi yönetti. Demiryolları yapıldı, yabancı para geldi. Ama köylünün ortak toprakları büyük çiftliklere geçti. 1910’da devrim patladı.",
+          "Seçilen başkan Madero 1913’te bir darbeyle öldürüldü. Yerine geçen General Huerta’ya karşı kuzeyde Villa, Carranza ve Obregón, güneyde Zapata savaştı.",
+          "Huerta Temmuz 1914’te kaçtı. Kasımda devrimciler birbirine düştü. Aralıkta Villa ile Zapata başkente girdi, ama ülkeyi yönetecek ortak bir plan kuramadılar."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Devrimin yılları",
+            "deger": "1910–1920",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Huerta’nın istifası",
+            "deger": "Temmuz 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ölenler",
+            "deger": "1 milyon dolayında",
+            "not": "Çoğu sivil, salgın ve açlık dâhil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Meksiko",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "20 Kasım 1910",
+            "metin": "Madero’nun ayaklanma çağrısı"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Díaz gitti, Zapata toprak planını duyurdu"
+          },
+          {
+            "tarih": "Şubat 1913",
+            "metin": "Madero darbeyle öldürüldü"
+          },
+          {
+            "tarih": "Nisan 1914",
+            "metin": "ABD Veracruz limanını işgal etti"
+          },
+          {
+            "tarih": "Haziran 1914",
+            "metin": "Villa, Zacatecas’ı aldı"
+          },
+          {
+            "tarih": "Ekim 1914",
+            "metin": "Aguascalientes toplantısı"
+          },
+          {
+            "tarih": "Nisan 1915",
+            "metin": "Obregón, Celaya’da Villa’yı yendi"
+          },
+          {
+            "tarih": "1916",
+            "metin": "Villa ABD’de Columbus’a saldırdı"
+          },
+          {
+            "tarih": "Şubat 1917",
+            "metin": "Yeni anayasa"
+          },
+          {
+            "tarih": "1919",
+            "metin": "Zapata pusuda öldürüldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devrimcilerin istekleri farklıydı. Zapata köylüye toprak, Carranza ise düzenli bir hükümet ve anayasa istiyordu. Villa’nın ordusunda madenciler, kovboylar ve işsizler vardı.",
+          "Aguascalientes’te birleşmeye çalıştılar. Carranza sonuçları tanımadı ve savaş yeniden başladı. Sonunda onun tarafı kazandı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Carranza",
+            "deger": "Anayasacılar",
+            "not": "Eski vali, Veracruz’a çekildi"
+          },
+          {
+            "ad": "Villa",
+            "deger": "Kuzey Tümeni",
+            "not": "Hızlı süvari ve trenler"
+          },
+          {
+            "ad": "Zapata",
+            "deger": "Güneyin köylüleri",
+            "not": "“Toprak ve özgürlük”"
+          },
+          {
+            "ad": "ABD",
+            "deger": "Silah, sınır ve petrol",
+            "not": "İki kez asker gönderdi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Devrim başardı mı?",
+            "deger": "Halkın zaferi mi, yeni bir seçkin grup mu?",
+            "not": "Anayasa toprak ve işçi hakları getirdi. Toprağın geniş çapta dağıtılması ise 1930’ları bekledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Pancho Villa",
+            "deger": "Halk kahramanı mı, acımasız haydut mu?",
+            "not": "Çiftlikleri böldü, okul açtı. Kuzeyde Çinli sivilleri öldürttü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaş tarlaları ve demiryollarını yıktı. Her ordu kendi parasını bastı, dükkân sahipleri hangisini kabul edeceğini şaşırdı.",
+          "Körfez kıyısındaki petrol ise durmadı. Kuyular İngiliz ve Amerikan şirketlerindeydi. 1917 Anayasası yeraltı zenginliğinin ulusa ait olduğunu yazdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Haciendalar",
+            "deger": "Köyleri yutan büyük çiftlikler",
+            "not": "Köylü borçla bağlanırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demiryolu",
+            "deger": "Orduların yolu",
+            "not": "Askerler aileleriyle vagonların üstünde giderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Morelos",
+            "deger": "Zapata toprağı gerçekten dağıttı",
+            "not": "Köyler kendi sınırını çizdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu köylüydü. Mestizolar ve yerli halklar bir arada yaşardı. Okuma yazma bilmeyen çoğunluk, haberi corrido denen türkülerden öğrenirdi.",
+          "Kadınlar ordularla birlikte yürüdü. Yemek pişirdi, yaralı baktı, silah taşıdı. Bazıları subay oldu. Onlara “soldadera” dendi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Salgın",
+            "deger": "Tifüs, 1915–1916 ve grip, 1918",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göç",
+            "deger": "Yüz binlerce kişi ABD’ye geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Çinliler",
+            "deger": "1911’de Torreón katliamı",
+            "not": "300 kadar Çinli öldürüldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Gün, taş üstünde mısır ezen kadınların sesiyle başlardı. Tortilla, fasulye ve acı biber her öğünün temeliydi.",
+          "Başkentte 1915’te ekmek bulmak zordu. Yine de fotoğrafçılar askerleri çekiyor, ölüler gününde mezarlar kadife çiçeğiyle süsleniyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": ["Kuzey çöl ve maden, orta bölge yüksek yayla, güney ormandı. ABD sınırı silah ve kaçaklar için hayat damarıydı."]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey",
+            "deger": "Chihuahua, sığır, maden ve Villa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Morelos",
+            "deger": "Şeker çiftlikleri ve Zapata",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Körfez kıyısı",
+            "deger": "Veracruz limanı ve petrol",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yucatán",
+            "deger": "Sisal lifi ve Maya köylüler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Mexican Revolution",
+      "not": "Önderler, darbe, Veracruz, Aguascalientes, Celaya, anayasa, kayıplar ve toprak",
+      "adres": "https://en.wikipedia.org/wiki/Mexican_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Zacatecas, petrol, soldaderalar, Torreón, salgınlar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
