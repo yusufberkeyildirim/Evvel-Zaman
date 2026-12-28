@@ -1,0 +1,91 @@
+{
+  "tarih": "2026-12-27",
+  "haberler": [
+    {
+      "baslik": "Sırbistan cumhurbaşkanını seçmek için sandık başına gitti",
+      "metin": "Sırbistan’da yaklaşık 6,4 milyon seçmen, erken cumhurbaşkanlığı seçimi için oy kullandı. Yarışın favorisi, ekimdeki parlamento seçimini kazanan öğrenci hareketinin desteklediği kimya profesörü Radomir Saičić. Rakipleri, görevden ayrılan İçişleri Bakanı Ivica Dačić ile iş insanı Bogoljub Karić. Eski Cumhurbaşkanı Aleksandar Vučić’in partisi aday göstermedi.\n\nSeçim, 12 Aralık’ta Belgrad yakınlarındaki Prva Iskra patlayıcı fabrikasında en az 20 kişinin öldüğü patlamaların gölgesinde yapıldı. Patlamaların nedeni henüz açıklanmadı.",
+      "yer": { "ad": "Belgrad", "konum": [20.46, 44.81] },
+      "not": "Bu yazı hazırlanırken oy verme sürüyordu, sonuç belli değildi.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+        },
+        { "ad": "The Boston Globe", "adres": "https://www.bostonglobe.com/2026/12/27/world/serbia-votes-presidential-election/" }
+      ]
+    },
+    {
+      "baslik": "Hizbullah, genelkurmay başkanının öldürüldüğünü doğruladı",
+      "metin": "Hizbullah, askerî lideri Bilal Ebu İsa’nın cumartesi günü Beyrut’un güneyindeki Duhat el-Hus’a yapılan İsrail saldırısında öldüğünü doğruladı. İsrail ordusu, yakın bir tehdidi ortadan kaldırmak için saldırdığını söyledi. Hizbullah ise olayı açık bir İsrail saldırganlığı olarak niteledi. Bu, hazirandaki ateşkesten sonra İsrail’in Beyrut çevresine ilk saldırısıydı.\n\nHizbullah, silahsızlandırılmasına yönelik hükümet kararlarına karşı Beyrut havalimanı yolunda sürdürdüğü oturma eylemine cenaze nedeniyle ara verdi. Havalimanında pazar günkü birçok uçuş iptal edildi.",
+      "yer": { "ad": "Beyrut", "konum": [35.5, 33.89] },
+      "not": "Saldırıda ölen başka kişiler için Lübnan basınında farklı sayılar var, resmî bir sayı açıklanmadı.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+        },
+        {
+          "ad": "The Defense Post",
+          "adres": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
+        }
+      ]
+    },
+    {
+      "baslik": "Rus saldırılarında Ukrayna’da en az 12 kişi öldü",
+      "metin": "Ukraynalı yetkililer, Rusya’nın ülkenin birçok bölgesine düzenlediği saldırılarda en az 12 kişinin öldüğünü açıkladı. Donetsk ve Harkiv bölgelerinde dörder kişi hayatını kaybetti, Donetsk bölgesinde iki apartmanın bir bölümü yıkıldı.\n\nUkrayna Devlet Başkanı Zelenski, Rusya’da füze parçası üreten bir fabrikayı yalnızca Ukrayna yapımı füzelerle vurduklarını söyledi. Rusya’nın Bryansk bölgesinin valisi, Ukrayna saldırılarında dört kişinin yaralandığını bildirdi. Rusya Devlet Başkanı Putin ise barışın bir an önce gelmesini umduğunu söyledi.",
+      "yer": { "ad": "Donetsk bölgesi", "konum": [37.58, 48.74] },
+      "not": "Can kayıpları, her ülkenin kendi yetkililerinin açıklamasıdır.",
+      "kaynaklar": [
+        {
+          "ad": "AP, PBS",
+          "adres": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+        },
+        { "ad": "El Cezire", "adres": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine" }
+      ]
+    },
+    {
+      "baslik": "Kamerun’da konser öncesi izdiham: 21 ölü",
+      "metin": "Kamerun’un başkenti Yaounde’de Fransız rapçi Tiakola’nın cumartesi akşamki konseri öncesinde izdiham çıktı. Başbakanlık pazar günü en az 21 kişinin öldüğünü, 31 kişinin yaralandığını duyurdu.\n\nGörgü tanıkları, binlerce kişinin askerî stadyumun dar girişlerinden geçmeye çalıştığını anlattı. Olayla ilgili soruşturma sürüyor. Sanatçı, Afrika turnesinin kalanını iptal etti.",
+      "yer": { "ad": "Yaounde", "konum": [11.52, 3.86] },
+      "not": "Hükümet, sayıların kesinleşmediğini belirtiyor.",
+      "kaynaklar": [
+        {
+          "ad": "WSLS",
+          "adres": "https://www.wsls.com/news/world/2026/12/27/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon/"
+        },
+        {
+          "ad": "The Brief",
+          "adres": "https://www.thebrief.news/en/standard/article/53106/at-least-21-dead-in-stadium-crush-at-tiakola-concert-in-yaounde"
+        }
+      ]
+    },
+    {
+      "baslik": "Muradiye’nin tamamı afet bölgesi ilan edildi",
+      "metin": "Tarım ve Orman Bakanı İbrahim Yumaklı, 5,7 ve 5,4 büyüklüğündeki iki depremin vurduğu Van’ın Muradiye ilçesinin tamamının “Genel Hayata Etkili Afet Bölgesi” ilan edildiğini açıkladı. Ağır hasarlı birimlerin sayısı 1.617’ye çıktı. Depremlerde can kaybı olmadı, beş kişi yaralandı.\n\nBölgeye bin konteyner gönderildi. Kırsaldaki ev ve ahırların eylül sonuna kadar yeniden yapılması hedefleniyor.",
+      "yer": { "ad": "Muradiye", "konum": [43.77, 38.99] },
+      "kaynaklar": [
+        { "ad": "Sabah", "adres": "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi" },
+        {
+          "ad": "Vansesi",
+          "adres": "https://www.vansesigazetesi.com/bakan-yumakli-muradiye-nin-tamami-genel-hayata-etkili-afet-bolgesi-olarak-ilan-edilmistir/165472"
+        }
+      ]
+    },
+    {
+      "baslik": "Paraguay Nehri rekor seviyede yükselmeyi sürdürüyor",
+      "metin": "Paraguay Nehri, pazar sabahı başkent Asunción’da 9,17 metreye ulaştı. 1983’ten beri kırılmayan 9,01 metrelik rekor bu hafta aşılmıştı. Yaklaşık 7.500 kişinin yaşadığı Alberdi kasabası için önlem amaçlı tahliye duyuruldu.\n\nParaguay’da bu ayki fırtına ve sellerde en az 28 kişi öldü. Yağışlar, Büyük Okyanus’un ısınmasıyla dünyanın havasını değiştiren El Niño olayıyla ilişkilendiriliyor.",
+      "yer": { "ad": "Asunción", "konum": [-57.64, -25.28] },
+      "kaynaklar": [
+        {
+          "ad": "The Asunción Times",
+          "adres": "https://asunciontimes.com/paraguay-news/national-news/paraguay-river-reaches-9-17-metres-in-asuncion-as-flooding-continues/"
+        },
+        { "ad": "Latin Times", "adres": "https://www.latintimes.com/paraguay-river-record-flood-evacuations-603464" },
+        {
+          "ad": "Euronews",
+          "adres": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+        }
+      ]
+    }
+  ]
+}
