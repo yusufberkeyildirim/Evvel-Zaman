@@ -27,6 +27,7 @@ const KESINLIK_NOTU: Record<Kesinlik, string> = {
 };
 const KONTROL_NOTU =
   '<section class="dip">Yazılar kaynaklarla karşılaştırılmaya devam ediyor. Eski sınırlar yaklaşıktır, <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> verisine (GPL-3.0) dayanır.</section>';
+const YENI_BILDIRIM = 'https://github.com/yusufberkeyildirim/Evvel-Zaman/issues/new';
 /** Sınırların dayanağı. Elle düzeltilen dönemlerde neyin değiştiği ve kaynakları da yazar. */
 function haritaNotu(yil: number): string {
   const not = donemBul(yil).haritaNotu;
@@ -59,6 +60,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
     altBaslik = `${yilAdi(durum.yil)} haritasında burada devlet gösterilmiyor`;
     govde = adsizYerSayfasi(durum.yil, yer);
   } else govde = donemSayfasi(durum.yil, sekme, harita);
+  if (sekme !== 'Gazete') govde += yanlisBildir(baslik, durum.yil, savas ? '' : sekme);
 
   const sekmeDugmeleri = sekmeler
     .map((s) => `<button type="button" data-sekme="${s}" aria-pressed="${s === sekme}">${s}</button>`)
@@ -77,6 +79,18 @@ function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefi
     return ['Dönem', ...gundelik, 'Savaşlar', ...(durum.yil === BUGUN ? ['Gazete'] : [])];
   }
   return yazi ? ['Özet', 'Savaşlar', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya'] : ['Özet', 'Savaşlar', 'Coğrafya'];
+}
+
+/** Hangi sayfada olunduğunu hazır yazan GitHub bildirimi. */
+export function bildirimAdresi(baslik: string, yil: number, sekme = ''): string {
+  const sayfa = [baslik, yilAdi(yil), sekme].filter(Boolean).join(', ');
+  const metin = `Sayfa: ${sayfa}\n\nYanlış olan bilgi:\n\nDoğrusu:\n\nHangi kaynağa göre yanlış? (kitap ve sayfa ya da bağlantı):\n`;
+  return `${YENI_BILDIRIM}?title=${encodeURIComponent(`Yanlış bilgi: ${sayfa}`)}&body=${encodeURIComponent(metin)}`;
+}
+
+function yanlisBildir(baslik: string, yil: number, sekme = ''): string {
+  const baglanti = `<a href="${temiz(bildirimAdresi(baslik, yil, sekme))}" target="_blank" rel="noopener">Yanlış mı gördün?</a>`;
+  return bolum('', `<p>${baglanti} GitHub hesabı gerekir, yazdığın herkese açık olur.</p>`, 'dip');
 }
 
 /** "Dünya / Bugün" yolu, "Geniş oku" ve kapatma düğmesi. */
@@ -139,7 +153,8 @@ function donemOzeti(yil: number): string {
 // ---------- Ülke ----------
 function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, harita: YilHaritasi): string {
   const savaslar = savasListesi(durum.yil, durum.ulke);
-  if (sekme === 'Savaşlar') return savasListesiCiz(savaslar, 'Bu dönemde bu ülke için henüz savaş eklenmedi.');
+  const kaynakDugmesi = yazi ? '<section class="dip"><button type="button" data-sekme="Kaynaklar">Kaynakları gör</button></section>' : '';
+  if (sekme === 'Savaşlar') return savasListesiCiz(savaslar, 'Bu dönemde bu ülke için henüz savaş eklenmedi.') + kaynakDugmesi;
   if (sekme === 'Kaynaklar' && yazi) return kaynaklar(yazi);
 
   let html = sekme === 'Özet' ? gorselCiz(gorselBul(durum.yil, durum.ulke)) : '';
@@ -160,9 +175,8 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
     html += '<section id="gecmis"></section>'; // gecmisCiz doldurur
     if (!yazi) html += blokCiz({ tur: 'olay', baslik: gelismeBasligi(durum.yil), olaylar: donemBul(durum.yil).gelismeler });
     if (!yazi) html += haritaNotu(durum.yil);
-    if (yazi) html += '<section class="dip"><button type="button" data-sekme="Kaynaklar">Kaynakları gör</button></section>';
   }
-  return html;
+  return html + kaynakDugmesi;
 }
 
 /** Haritada devleti olmayan yer. Bölgenin kendi yazısı henüz yoksa bunun ne anlama geldiği anlatılır. */
@@ -220,11 +234,15 @@ function savasSayfasi(savas: Savas): string {
   const evreVar = savas.evreler.length > 0;
   const { a, b } = savas.taraflar;
   const kaynakVar = !!savas.kaynaklar?.length;
+  const kaynakBekliyor = !kaynakVar && savas.kesinlik !== 'guncel';
+  // "Kayıtlı" belgesi var demektir, kaynağı gösterilmeyen savaşta söylenmez
+  const kesinlik =
+    kaynakBekliyor && savas.kesinlik === 'kayitli' ? '' : `${KESINLIK_ADI[savas.kesinlik]}. ${KESINLIK_NOTU[savas.kesinlik]}`;
   const notlar = [
     savas.not,
     evreVar &&
       'Oklar yönü anlatan sadeleştirilmiş çizimlerdir, birliklerin kesin yolunu göstermez. Yakın plan harita bugünkü kıyılara ve kabartmaya dayanır (Mapzen Terrain Tiles).',
-    `${KESINLIK_ADI[savas.kesinlik]}. ${KESINLIK_NOTU[savas.kesinlik]}${savas.kesinlik === 'guncel' || kaynakVar ? '' : 'Kaynak kitap ve sayfa bilgisi eklenecek.'}`
+    kesinlik + (kaynakBekliyor ? 'Kaynağı henüz eklenmedi.' : '')
   ].filter((n): n is string => !!n);
   return (
     bolum('', `<div class="taraf"><b>${temiz(a.ad)}</b><b>${temiz(b.ad)}</b></div>`) +
