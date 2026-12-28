@@ -165,7 +165,7 @@
             "ad": "Geçiş belgesi (cartaz)",
             "deger": "Hint Okyanusu’ndaki tüccarlardan istendi",
             "not": "Belgesi olmayan gemiye el konabilirdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -201,7 +201,7 @@
             "ad": "Yeni Hristiyanlar",
             "deger": "1497’de zorla vaftiz edilen Yahudiler ve torunları",
             "not": "Şüphe ve baskı altında yaşadılar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -261,7 +261,7 @@
           {
             "ad": "Doğu",
             "deger": "Goa, Hürmüz ve Malakka",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]

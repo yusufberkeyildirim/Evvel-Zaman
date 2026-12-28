@@ -287,12 +287,25 @@
             "not": "Harita Bağdat’ı Osmanlı’da gösteriyor. Şehir 1534’te alındı",
             "kaynak": "Harita verisi",
             "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Macaristan",
+            "deger": "Harita olduğundan geniş gösteriyor",
+            "not": "1530’da doğu, Süleyman’a bağlılık yemini eden Kral János’undu. Batıda ve kuzeyde ise Habsburglu Ferdinand güçlüydü. Orta Macaristan’da doğrudan Osmanlı yönetimi 1541’de başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
           }
         ]
       }
     ]
   },
   "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Eastern Hungarian Kingdom",
+      "not": "Macaristan’ın bölünmesi, János’un bağlılığı ve 1541",
+      "adres": "https://en.wikipedia.org/wiki/Eastern_Hungarian_Kingdom",
+      "karsilastirildi": true
+    },
     {
       "ad": "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600)",
       "not": "Sayfa numaraları eklenecek",

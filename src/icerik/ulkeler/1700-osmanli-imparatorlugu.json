@@ -37,14 +37,14 @@
           {
             "ad": "Savaşı bitiren antlaşma",
             "deger": "Karlofça, 26 Ocak 1699",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Başkent",
             "deger": "İstanbul",
             "not": "17. yüzyıl ortasında 250 binden fazla kişi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -198,14 +198,14 @@
             "ad": "Büyük şehirler",
             "deger": "Kahire yaklaşık 400 bin, İzmir yaklaşık 90 bin",
             "not": "17. yüzyıl tahminleri",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tahmin"
           },
           {
             "ad": "Gayrimüslimler",
             "deger": "Kendi din adamları ve mahkemeleri vardı",
             "not": "Buna karşılık cizye öder ve bazı kısıtlamalara uyarlardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -223,7 +223,8 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "Karlofça’dan sonra kuzeybatı sınırı Tuna ve Sava çevresine çekildi. İlk kez Habsburg sınırı komisyonlarla ölçüldü ve işaret taşlarıyla çizildi."
+          "Karlofça’dan sonra kuzeybatı sınırı Tuna ve Sava çevresine çekildi. İlk kez Habsburg sınırı komisyonlarla ölçüldü ve işaret taşlarıyla çizildi.",
+          "Harita Kırım Hanlığı’nı da Osmanlı topraklarıyla birlikte gösterir. Hanlık 1475’ten 1774’e kadar Osmanlı’ya bağlıydı, ama Giray soyundan kendi hanı, kendi parası ve kendi dış siyaseti vardı. Karlofça ise akınlarını yasakladı."
         ]
       },
       {
@@ -284,6 +285,12 @@
       "ad": "Vikipedi (İngilizce), Demographics of the Ottoman Empire",
       "not": "1683 nüfus tahmini",
       "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_Ottoman_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Crimean Khanate",
+      "not": "Kırım’ın Osmanlı’ya bağlılığı ve Karlofça",
+      "adres": "https://en.wikipedia.org/wiki/Crimean_Khanate",
       "karsilastirildi": true
     },
     {
