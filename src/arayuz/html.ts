@@ -1,4 +1,5 @@
 // Sayfa parçalarını yazıya (HTML) çeviren küçük yardımcılar.
+import type { Devam } from '../model/devam';
 import type { Blok, Gorsel, Kesinlik, Satir, Savas } from '../model/turler';
 
 export const OK_SIMGESI = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg>';
@@ -109,6 +110,20 @@ export function savasListesiCiz(savaslar: Savas[], bosYazi: string, baslik = '',
       ? `<button type="button" class="tumu" data-sekme="Savaşlar">${savaslar.length} savaşın hepsini gör</button>`
       : '';
   return bolum(baslik, `<div class="liste">${dugmeler.join('')}</div>${kalan}`);
+}
+
+/** "Buradan devam et" düğmeleri. */
+export function devamCiz(liste: Devam[]): string {
+  const veri = (d: Devam) =>
+    d.tur === 'ulke'
+      ? `data-ulke="${temiz(d.ad)}" data-yil="${d.yil}"`
+      : d.tur === 'savas'
+        ? `data-savas="${temiz(d.id)}"`
+        : 'data-git="donem"';
+  const dugmeler = liste.map(
+    (d) => `<button type="button" ${veri(d)}><span>${temiz(d.soz)}: <b>${temiz(d.ad)}</b></span>${OK_SIMGESI}</button>`
+  );
+  return bolum('Buradan devam et', `<div class="liste">${dugmeler.join('')}</div>`, 'devam');
 }
 
 export function ulkeDugmeleri(baslik: string, adlar: string[]): string {

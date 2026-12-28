@@ -13,7 +13,7 @@ import { bosSecim, type Durum } from './durum';
 import { gazeteCiz } from './gazete';
 import { Karsilastirma } from './karsilastirma';
 import { odagiKoru, odakla, odakSecicisi } from './odak';
-import { acikSekme, evreleriCiz, gecmisCiz, sayfaCiz } from './sayfalar';
+import { acikSekme, evreleriCiz, gecmisAdlari, gecmisCiz, sayfaCiz } from './sayfalar';
 import { ZamanSeridi } from './zamanSeridi';
 
 /** "Sırayla göster" her evrede yazısı okunacak kadar bekler (ms). */
@@ -573,16 +573,34 @@ export class Uygulama {
 
   private async gecmisiYaz(): Promise<void> {
     const alan = document.getElementById('gecmis');
-    if (!alan || !this.durum.nokta) return;
+    const { yil, ulke, nokta } = this.durum;
+    if (!alan || !nokta) return;
     // Bütün yılların haritası okunur. Telefonda küre ülkeye uçarken takılmasın diye önce uçuş biter.
     if (this.altSayfa.telefon) await new Promise((bitti) => setTimeout(bitti, 1200));
+    if (ulkeYazisiBul(yil, ulke)) await this.yaklasinca(alan); // yazının sonuna inmeyen okura haritalar boşuna inmesin
     if (!alan.isConnected) return;
     try {
-      alan.innerHTML = await gecmisCiz(this.durum.nokta, this.durum.yil); // sayfa bu arada değiştiyse eski alan zaten ekranda değildir
+      const adlar = await gecmisAdlari(nokta); // sayfa bu arada değiştiyse eski alan zaten ekranda değildir
+      odagiKoru(alan, () => (alan.innerHTML = gecmisCiz(yil, adlar)));
       this.yerineKaydir();
     } catch {
       alan.remove();
     }
+  }
+
+  /** Sayfa kaydırılıp alanın yarım ekran yakınına gelinince biter. */
+  private yaklasinca(alan: Element): Promise<void> {
+    return new Promise((bitti) => {
+      const gozcu = new IntersectionObserver(
+        (kayitlar) => {
+          if (!kayitlar.some((k) => k.isIntersecting)) return;
+          gozcu.disconnect();
+          bitti();
+        },
+        { root: alan.closest('.govde'), rootMargin: '50%' }
+      );
+      gozcu.observe(alan);
+    });
   }
 
   /** Küre, sayfanın kapatmadığı yerin ortasına kayar. */
@@ -613,7 +631,8 @@ export class Uygulama {
       this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
       this.ciz();
       this.adresiYaz(false);
-    } else if (ulke) this.adiylaAc(ulke);
+    } else if (ulke && yil) void this.aramadanUlkeAc(Number(yil), ulke);
+    else if (ulke) this.adiylaAc(ulke);
     else if (savas) void this.savasiBulVeAc(savas);
     else if (olay) this.olaySec(Number(olay));
     else if (gun) this.gunSec(gun);

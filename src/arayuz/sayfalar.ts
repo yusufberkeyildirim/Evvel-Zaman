@@ -1,5 +1,6 @@
 // Sağdaki sayfanın içeriği. Her fonksiyon bir sayfayı HTML yazısı olarak verir.
 import { adsizYerBul, donemBul, gorselBul, savasBul, savasListesi, ulkeYazilari, ulkeYazisiBul, YILLAR, BUGUN } from '../model/depo';
+import { savastanDevam, ulkedenDevam } from '../model/devam';
 import { DonemOzeti } from '../model/donemOzeti';
 import type { AdsizYer, Evre, Kaynak, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
 import { yilAdi } from '../model/yil';
@@ -8,6 +9,7 @@ import type { Durum } from './durum';
 import {
   blokCiz,
   bolum,
+  devamCiz,
   gorselCiz,
   KESINLIK_ADI,
   paragraflar,
@@ -56,7 +58,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
   if (savas) {
     baslik = savas.ad;
     altBaslik = `${savas.tarih}, ${savas.yerAdi}`;
-    govde = savasSayfasi(savas);
+    govde = savasSayfasi(savas) + devamCiz(savastanDevam(durum.yil, savas, durum.ulke));
   } else if (durum.ulke) {
     baslik = durum.ulke;
     altBaslik = yazi?.altBaslik ?? (durum.yil === BUGUN ? 'Bugünkü sınırlar' : `${yilAdi(durum.yil)} haritasına göre`);
@@ -167,12 +169,13 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
   if (sekme === 'Savaşlar') return savasListesiCiz(savaslar, 'Bu dönemde bu ülke için henüz savaş eklenmedi.') + kaynakDugmesi;
   if (sekme === 'Kaynaklar' && yazi) return kaynaklar(yazi);
 
+  const gecmis = `<section id="gecmis">${gecmisCiz(durum.yil)}</section>`; // adları gecmisAdlari bulur
   let html = sekme === 'Özet' ? gorselCiz(gorselBul(durum.yil, durum.ulke)) : '';
   if (yazi) {
     const bloklar = [...(yazi.sekmeler[sekme] ?? [])].sort((a, b) => Number(b.tur === 'rakam') - Number(a.tur === 'rakam')); // rakamlar üstte
     html += bloklar.map(blokCiz).join('');
   } else if (sekme === 'Özet') {
-    html += paragraflar(['Bu ülkenin ayrıntılı yazısı henüz eklenmedi. Geçmişini, savaşlarını ve komşularını şimdiden görebilirsin.']);
+    html += gecmis;
     const komsular = komsuAdlari(durum.ulke!, harita);
     if (komsular.length) html += ulkeDugmeleri('Kara komşuları', komsular);
   }
@@ -182,11 +185,14 @@ function ulkeSayfasi(durum: Durum, sekme: string, yazi: UlkeYazisi | undefined, 
   }
   if (sekme === 'Özet') {
     html += savasListesiCiz(savaslar, '', yazi ? 'Savaşları' : 'Bu dönemdeki savaşları', 3);
-    html += '<section id="gecmis"></section>'; // gecmisCiz doldurur
-    if (!yazi) html += blokCiz({ tur: 'olay', baslik: gelismeBasligi(durum.yil), olaylar: donemBul(durum.yil).gelismeler });
-    if (!yazi) html += haritaNotu(durum.yil);
+    if (yazi) html += gecmis;
+    else {
+      html += blokCiz({ tur: 'olay', baslik: gelismeBasligi(durum.yil), olaylar: donemBul(durum.yil).gelismeler });
+      html += paragraflar(['Bu ülkenin ayrıntılı yazısı henüz eklenmedi.']) + haritaNotu(durum.yil);
+    }
+    return html + kaynakDugmesi;
   }
-  return html + kaynakDugmesi;
+  return html + kaynakDugmesi + devamCiz(ulkedenDevam(durum.yil, durum.ulke!, buyukKomsular(durum.ulke!, harita)));
 }
 
 /** Haritada devleti olmayan yer. Bölgenin kendi yazısı henüz yoksa bunun ne anlama geldiği anlatılır. */
@@ -199,16 +205,18 @@ function adsizYerSayfasi(yil: number, yer: AdsizYer | undefined): string {
   return (
     paragraflar(metin, 'Burası boş muydu?') +
     (yer ? kaynakListesi(yer.kaynaklar, 'Kaynaklar') : '') +
-    '<section id="gecmis"></section>' + // gecmisCiz doldurur
+    `<section id="gecmis">${gecmisCiz(yil)}</section>` + // adları gecmisAdlari bulur
     haritaNotu(yil)
   );
 }
 
-function komsuAdlari(ulke: string, harita: YilHaritasi): string[] {
+/** Kara komşuları, büyükten küçüğe. */
+function buyukKomsular(ulke: string, harita: YilHaritasi): string[] {
   const komsular = harita.ulkeler.filter((u) => u.ad === ulke).flatMap((u) => u.komsular.map((i) => harita.ulkeler[i]));
-  const adlar = komsular.filter((u) => u.ad !== ulke).map((u) => u.ad);
-  return [...new Set(adlar)].sort((a, b) => a.localeCompare(b, 'tr'));
+  const sirali = komsular.filter((u) => u.ad !== ulke).sort((a, b) => b.alan - a.alan);
+  return [...new Set(sirali.map((u) => u.ad))];
 }
+const komsuAdlari = (ulke: string, harita: YilHaritasi) => buyukKomsular(ulke, harita).sort((a, b) => a.localeCompare(b, 'tr'));
 
 function kaynakListesi(kaynaklar: Kaynak[], baslik: string): string {
   const liste = kaynaklar.map((k) => ({
@@ -229,14 +237,19 @@ function kaynaklar(yazi: UlkeYazisi): string {
   return kaynakListesi(yazi.kaynaklar, 'Kullanılan kaynaklar') + satirlar(aciklama, 'Bilgilerin yanındaki sözler');
 }
 
-/** Seçilen noktada her yıl hangi devlet vardı? Bütün yılların haritası gerektiği için sonradan yüklenir. */
-export async function gecmisCiz(nokta: Konum, secilenYil: number): Promise<string> {
-  const haritalar = await Promise.all(YILLAR.map(haritaAl));
-  const satir = haritalar.map((harita) => {
-    const secili = harita.yil === secilenYil ? ' aria-current="true"' : '';
-    return `<button type="button" data-yil="${harita.yil}"${secili}><b>${yilAdi(harita.yil)}</b><span>${temiz(ulkeBul(harita, nokta)?.ad ?? 'Haritada gösterilmiyor')}</span></button>`;
+/** Her yılın satırı baştan yazılır, adlar gelince sayfa kaymaz. */
+export function gecmisCiz(secilenYil: number, adlar?: Map<number, string>): string {
+  const satir = [...YILLAR].reverse().map((yil) => {
+    const secili = yil === secilenYil ? ' aria-current="true"' : '';
+    return `<button type="button" data-yil="${yil}"${secili}><b>${yilAdi(yil)}</b><span>${temiz(adlar?.get(yil))}</span></button>`;
   });
-  return `<h3>Bu topraklarda kimler vardı?</h3><div class="gecmis">${satir.reverse().join('')}</div>`;
+  return `<h3>Bu topraklarda kimler vardı?</h3><div class="gecmis">${satir.join('')}</div>`;
+}
+
+/** Seçilen noktada her yıl hangi devlet vardı? Bütün yılların haritası gerektiği için sonradan yüklenir. */
+export async function gecmisAdlari(nokta: Konum): Promise<Map<number, string>> {
+  const haritalar = await Promise.all(YILLAR.map(haritaAl));
+  return new Map(haritalar.map((harita) => [harita.yil, ulkeBul(harita, nokta)?.ad ?? 'Haritada gösterilmiyor']));
 }
 
 // ---------- Savaş ----------

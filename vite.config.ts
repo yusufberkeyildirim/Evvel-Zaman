@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
+import { ayniYerleriBul } from './src/model/ayniYer.ts';
 
 /** Klasördeki dosyaların içeriğinden kısa bir ad çıkarır. Dosyalardan biri değişince ad da değişir. */
 function surum(klasor: string, altiDa: boolean): string {
@@ -16,12 +17,16 @@ const VERI = {
   kabartma: surum('public/veri/kabartma', true),
   savas: surum('public/veri/savas', true)
 };
+const jsonOku = (yol: string) => JSON.parse(readFileSync(yol, 'utf8'));
+const yazilar = readdirSync('src/icerik/ulkeler').map((ad) => jsonOku(`src/icerik/ulkeler/${ad}`));
+const haritalar = new Map([...new Set<number>(yazilar.map((y) => y.yil))].map((yil) => [yil, jsonOku(`public/veri/${yil}.json`).ulke]));
+
 /** Uygulamanın açılışta istediği dosyalar. sw.js bunları index.html'de görüp internetsiz açılış için saklar. */
 const ACILIS = ['2026.json', '2026.webp', '2026.id.webp', 'kara.webp', 'kiyi.json', 'yer.json', 'iller.json'];
 
 export default defineConfig({
   base: './', // site bir alt klasörde de açılabilsin
-  define: { VERI_SURUMU: JSON.stringify(VERI) },
+  define: { VERI_SURUMU: JSON.stringify(VERI), AYNI_YERLER: JSON.stringify(ayniYerleriBul(yazilar, haritalar)) },
   plugins: [
     {
       name: 'acilis-dosyalari',
