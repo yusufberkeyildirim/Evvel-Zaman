@@ -1,0 +1,280 @@
+{
+  "yil": 1914,
+  "ad": "İspanya",
+  "altBaslik": "Büyük Savaş’a girmeyen, ama savaşın getirdiği para ve pahalılıkla içeriden çalkalanan krallık",
+  "konum": [-3.7, 40],
+  "baskent": {
+    "ad": "Madrid",
+    "konum": [-3.7, 40.42]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İspanya 1898’de Küba’yı ve Filipinler’i kaybetmişti. Aydınlar ülkenin neden geri kaldığını tartışıyordu. Bu yüzden 1914’te kimse yeni bir savaş istemiyordu.",
+          "Başbakan Eduardo Dato 7 Ağustos’ta tarafsızlığı duyurdu. Ordu zaten Fas’taki Rif bölgesinde uğraşıyordu.",
+          "Savaşan ülkeler her şeyi satın alınca Barselona ve Bilbao zenginleşti. Ama ekmek pahalandı. 1917’de askerler, bölgeciler ve işçiler aynı yaz hükümete karşı çıktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1886–1931",
+            "deger": "XIII. Alfonso",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Eduardo Dato",
+            "not": "Aralık 1915’e kadar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tarafsızlık kararı",
+            "deger": "7 Ağustos 1914",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batırılan gemi",
+            "deger": "66 dolayında",
+            "not": "Alman denizaltıları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1898",
+            "metin": "Küba, Porto Riko ve Filipinler yitirildi"
+          },
+          {
+            "tarih": "1909",
+            "metin": "Barselona’da Trajik Hafta"
+          },
+          {
+            "tarih": "1912",
+            "metin": "Fas’ta İspanyol koruma bölgesi kuruldu"
+          },
+          {
+            "tarih": "7 Ağustos 1914",
+            "metin": "Tarafsızlık ilan edildi"
+          },
+          {
+            "tarih": "1915",
+            "metin": "Yiyecek ayaklanmaları"
+          },
+          {
+            "tarih": "1917",
+            "metin": "Subay kurulları ve genel grev"
+          },
+          {
+            "tarih": "1918",
+            "metin": "Grip salgını"
+          },
+          {
+            "tarih": "1921",
+            "metin": "Dato öldürüldü, Fas’ta Annual bozgunu"
+          },
+          {
+            "tarih": "1923",
+            "metin": "General Primo de Rivera darbe yaptı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Liberaller ve Muhafazakârlar sırayla hükümet kurardı. Taşradaki güçlü kişiler oyları önceden ayarladığı için sonuç çoğu zaman belliydi.",
+          "Ülke ikiye bölünmüştü. Ordu, din adamları ve muhafazakârlar Almanya’ya, liberaller ve cumhuriyetçiler İtilaf Devletleri’ne yakındı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "XIII. Alfonso",
+            "not": "Siyasete karışmayı sever"
+          },
+          {
+            "ad": "Partiler",
+            "deger": "Muhafazakâr ve Liberal",
+            "not": "Nöbetleşe yönetirler"
+          },
+          {
+            "ad": "Sendikalar",
+            "deger": "UGT ve CNT",
+            "not": "Sosyalist ve anarşist işçiler"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Subay kurulları",
+            "not": "1917’den sonra hükümetlere baskı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tarafsızlık",
+            "deger": "İlke mi, güçsüzlük mü?",
+            "not": "Barış isteyenler doğru karar saydı. Bazı siyasetçiler ülkenin zaten savaşacak gücü olmadığını söyledi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Savaş kârı",
+            "deger": "Kaçan fırsat mı?",
+            "not": "Kazancın büyük bölümü lüks ve spekülasyona gitti. Bankalar ve elektrik ise kalıcı olarak büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Katalan dokumaları, Asturias kömürü ve Bask demiri yüksek fiyatla satıldı. Fabrika sahipleri servet yaptı. Ücretler ise fiyatların gerisinde kaldı.",
+          "Güneydeki büyük çiftliklerde gündelikçiler yılın birkaç ayı iş bulabiliyordu. Köyden sanayi şehirlerine göç hızlandı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Dışsatım",
+            "deger": "Kumaş, demir, kömür ve portakal",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pahalılık",
+            "deger": "Ekmek ve kömür sıkıntısı",
+            "not": "“Geçim krizi” denildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demiryolu",
+            "deger": "İçerisi yavaş ve pahalı",
+            "not": "Malı limana ulaştırmak zordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yaklaşık 20 milyon insanın yarısına yakını okuma yazma bilmiyordu. Aynı ülkede Barselona’da Gaudí yapıları yükseliyor, yazarlar parlak bir edebiyat çağı yaşıyordu.",
+          "1918 gribi “İspanyol gribi” diye anıldı. Ama salgın burada başlamadı. Tarafsız ülkenin gazeteleri sansürsüz yazdığı için öyle sanıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kralın bürosu",
+            "deger": "Kayıp ve tutsakları aradı",
+            "not": "Savaşan ülkelerden on binlerce mektup geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Dokuma işçiliği ve ev hizmeti",
+            "not": "1910’da üniversiteye serbestçe girme hakkı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İspanyol gönüllüler",
+            "deger": "2 binden çok",
+            "not": "Fransız Yabancı Lejyonu’nda savaştılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Madrid kahvelerinde saatlerce süren sohbetler yapılırdı. Bir masa Almanya’yı, yandaki masa Fransa’yı tutardı.",
+          "Köyde öğle yemeği nohut ve domuz yağlı güveçti. Futbol yeni yayılıyor, boğa güreşinde Joselito ile Belmonte’nin rekabeti konuşuluyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzey ve doğu kıyısı sanayileşmiş, iç bölgeler tarımda kalmıştı. Kuzey Fas ile Batı Afrika’da küçük sömürgeler vardı. Kanarya ve Balear adaları da ülkenin parçasıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Katalonya",
+            "deger": "Dokuma, sendikalar ve özerklik isteği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bask ülkesi",
+            "deger": "Demir, çelik ve bankalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Endülüs",
+            "deger": "Büyük çiftlikler ve topraksız köylü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Fas",
+            "deger": "Rif Dağları’nda bitmeyen savaş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Spain during World War I",
+      "not": "Tarafsızlık, partiler, ekonomi, 1915 ve 1917, Fas, gemiler ve gönüllüler",
+      "adres": "https://en.wikipedia.org/wiki/Spain_during_World_War_I",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1898, 1909, kralın bürosu, grip, okuryazarlık, kadınlar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

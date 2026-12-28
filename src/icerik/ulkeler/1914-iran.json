@@ -1,0 +1,283 @@
+{
+  "yil": 1914,
+  "ad": "İran",
+  "altBaslik": "Anayasasını kazanan, ama Rusya ile Britanya arasında sıkışıp kendi topraklarında söz geçiremeyen ülke",
+  "konum": [54, 32.5],
+  "baskent": {
+    "ad": "Tahran",
+    "konum": [51.42, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İranlılar 1906’da şahtan bir anayasa ve meclis kopardı. Tüccarlar dükkân kapattı, 12 bin kadar kişi İngiliz elçiliğinin bahçesinde günlerce oturdu. Bu, Asya’nın ilk anayasa devrimlerinden biriydi.",
+          "Sevinç uzun sürmedi. 1907’de Rusya ve Britanya ülkeyi etki bölgelerine ayırdı. 1911’de Rus baskısıyla meclis kapatıldı.",
+          "1914’te genç Ahmed Şah taç giydi. İran savaşta tarafsız olduğunu duyurdu, ama Rus, Osmanlı ve İngiliz orduları kendi savaşlarını onun topraklarında yaptı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şah",
+            "deger": "Ahmed Şah",
+            "not": "Temmuz 1914’te 16 yaşında taç giydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Anayasa",
+            "deger": "30 Aralık 1906",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Etki bölgeleri antlaşması",
+            "deger": "Ağustos 1907",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tahran",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1891",
+            "metin": "Tütün boykotu yabancı tekelini kaldırttı"
+          },
+          {
+            "tarih": "1906",
+            "metin": "İlk meclis toplandı"
+          },
+          {
+            "tarih": "1907",
+            "metin": "Rusya ve Britanya ülkeyi bölgelere ayırdı"
+          },
+          {
+            "tarih": "1908",
+            "metin": "Şah meclisi topa tuttu, petrol bulundu"
+          },
+          {
+            "tarih": "1909",
+            "metin": "Meşrutiyetçiler Tahran’ı aldı, şah tahttan indi"
+          },
+          {
+            "tarih": "1911",
+            "metin": "Rus ültimatomu, meclis kapandı"
+          },
+          {
+            "tarih": "Kasım 1914",
+            "metin": "İran tarafsızlığını duyurdu"
+          },
+          {
+            "tarih": "1917–1919",
+            "metin": "Büyük kıtlık ve salgın"
+          },
+          {
+            "tarih": "1921",
+            "metin": "Rıza Han darbeyle güç kazandı"
+          },
+          {
+            "tarih": "1925",
+            "metin": "Kaçar hanedanı sona erdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Meclis Aralık 1914’te yeniden açıldı, ama hükümetler birkaç ayda bir düşüyordu. Kuzeyde Rus askerleri, güneyde İngilizlerin anlaştığı aşiretler sözünü geçiriyordu.",
+          "Halk içinde Almanya’ya ve Osmanlı’ya sempati vardı, çünkü ikisi de Rusya ve Britanya’ya karşıydı. Bir grup milletvekili 1915’te Tahran’dan ayrılıp ayrı bir hükümet kurdu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Şah",
+            "deger": "Ahmed Şah",
+            "not": "Genç ve çekingen"
+          },
+          {
+            "ad": "Meclis",
+            "deger": "Tüccar, din adamı ve aydınlar",
+            "not": "Sık sık kapanıyor"
+          },
+          {
+            "ad": "Yabancılar",
+            "deger": "Rusya ve Britanya",
+            "not": "Borç, asker ve elçilik yoluyla"
+          },
+          {
+            "ad": "Aşiretler",
+            "deger": "Bahtiyari, Kaşkay ve ötekiler",
+            "not": "Taşrada kendi silahlı güçleri var"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Meşrutiyet başarısız mı oldu?",
+            "deger": "Yarım kalan devrim mi, kalıcı kazanç mı?",
+            "not": "Meclis güçsüz kaldı. Ama anayasa 1979’a kadar yürürlükte kaldı ve siyaset dilini değiştirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Din adamlarının rolü",
+            "deger": "Öncü mü, karşıt mı?",
+            "not": "Büyük bilginlerin bir kısmı devrimi destekledi. Şeyh Fazlullah Nuri karşı çıktı ve idam edildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1908’de Mescid-i Süleyman’da petrol bulundu. 1914’te Britanya hükümeti donanması için şirketin çoğunluk hissesini aldı. İran’ın payı ise kârın yüzde 16’sıydı.",
+          "Halkın çoğu toprak ağalarının tarlasında ortakçıydı. Halı dokumacılığı Avrupa ve Amerika siparişleriyle büyümüştü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Gümrük gelirleri",
+            "deger": "Rus ve İngiliz borcuna karşılıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Abadan rafinerisi",
+            "deger": "1912–1913’te çalışmaya başladı",
+            "not": "Petrol boru hattıyla kıyıya inerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Halı",
+            "deger": "Kadın ve çocuk emeği",
+            "not": "Tebriz, Kirman ve Meşhed’de atölyeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devrim gazeteleri çoğalttı. Kadınlar dernekler ve kız okulları kurdu, bazıları yabancı mallara boykot çağrısı yaptı. Seçim yasası ise onlara oy hakkı vermedi.",
+          "Halkın dörtte biri kadarı göçebeydi. Okuryazarlık çok düşüktü, yollar kötüydü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Nüfus",
+            "deger": "10 milyon dolayında",
+            "not": "Sayım yapılmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Tebriz",
+            "deger": "Devrimin kalesi",
+            "not": "1908–1909’da kuşatmaya dayandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1917–1919",
+            "deger": "Kıtlık, kolera ve grip",
+            "not": "Ölü sayısı için çok farklı tahminler var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Çayhanelerde artık gazete yüksek sesle okunurdu. Semaver her evin baş köşesindeydi, çay şekeri dişle kırılarak içilirdi.",
+          "Tahran’da atlı tramvay çalışıyordu. Evlerin çoğunda gaz lambası yanar, su yeraltı kanallarından gelirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke kâğıt üzerinde bağımsızdı. Kuzeyde Rus, güneydoğuda Britanya etkisi vardı. Batısı 1914 sonundan sonra Osmanlı ve Rus ordularının savaş alanı oldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Azerbaycan",
+            "deger": "Tebriz, ticaret ve Rus askeri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tahran",
+            "deger": "Meclis, saray ve elçilikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Huzistan",
+            "deger": "Petrol ve Şeyh Hazal’ın yönetimi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fars",
+            "deger": "Şiraz ve güçlü Kaşkay aşireti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Persian Constitutional Revolution",
+      "not": "Nedenler, anayasa, 1907, 1908–1909, 1911 ve Nuri",
+      "adres": "https://en.wikipedia.org/wiki/Persian_Constitutional_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Taç giyme, savaş yılları, petrol, kıtlık, nüfus ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

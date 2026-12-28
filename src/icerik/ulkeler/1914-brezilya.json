@@ -1,0 +1,280 @@
+{
+  "yil": 1914,
+  "ad": "Brezilya",
+  "altBaslik": "Kahve beylerinin yönettiği, Avrupa’dan göçmen alan ve kauçuk rüyasından uyanan genç cumhuriyet",
+  "konum": [-52, -11],
+  "baskent": {
+    "ad": "Rio de Janeiro",
+    "konum": [-43.2, -22.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Brezilya 1889’da imparatorluktan cumhuriyete geçti. Yönetim birkaç zengin eyaletin elindeydi. São Paulo’nun kahvesi ülkenin en büyük geliriydi.",
+          "1914 zor bir yıldı. Amazon’daki kauçuk zenginliği Asya’daki plantasyonlar yüzünden çöktü. Avrupa’da savaş çıkınca kahve satmak da güçleşti.",
+          "Güneyde ise Contestado Savaşı sürüyordu. Demiryolu ve kereste şirketleri yüzünden toprağını kaybeden köylüler, dinî önderlerin çevresinde orduya karşı direniyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başkan, Kasım 1914’e kadar",
+            "deger": "Hermes da Fonseca",
+            "not": "Ardından Venceslau Brás",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1920",
+            "deger": "30,6 milyon",
+            "not": "1900’de 17,4 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Contestado Savaşı",
+            "deger": "1912–1916",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Rio de Janeiro",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1888",
+            "metin": "Kölelik kaldırıldı"
+          },
+          {
+            "tarih": "1889",
+            "metin": "Cumhuriyet ilan edildi"
+          },
+          {
+            "tarih": "1897",
+            "metin": "Canudos kasabası orduca yok edildi"
+          },
+          {
+            "tarih": "1904",
+            "metin": "Rio’da aşı ayaklanması"
+          },
+          {
+            "tarih": "1910",
+            "metin": "Denizcilerin kırbaca karşı isyanı"
+          },
+          {
+            "tarih": "1912–1916",
+            "metin": "Contestado Savaşı"
+          },
+          {
+            "tarih": "1917",
+            "metin": "São Paulo’da genel grev, Almanya’ya savaş"
+          },
+          {
+            "tarih": "1922",
+            "metin": "Modern Sanat Haftası"
+          },
+          {
+            "tarih": "1930",
+            "metin": "Vargas yönetimi aldı, dönem kapandı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yalnız okuma yazma bilen erkekler oy verebiliyordu. Nüfusun büyük çoğunluğu seçime katılamazdı. Taşrada “albay” denen toprak sahipleri kimin kazanacağını belirlerdi.",
+          "Başkanlık çoğunlukla São Paulo ile Minas Gerais arasında paylaşılırdı. Birinin kahvesi, ötekinin sütü ünlü olduğu için buna “sütlü kahve siyaseti” dendi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Eyaletlerin anlaşmasıyla gelir"
+          },
+          {
+            "ad": "Eyaletler",
+            "deger": "São Paulo ve Minas Gerais",
+            "not": "Kendi bütçesi ve polisi var"
+          },
+          {
+            "ad": "Albaylar",
+            "deger": "Taşra toprak sahipleri",
+            "not": "Oy karşılığı iş ve koruma"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Cumhuriyetin kurucusu",
+            "not": "Genç subaylar hoşnutsuz"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Sütlü kahve siyaseti",
+            "deger": "Gerçekten iki eyalet mi yönetti?",
+            "not": "Yeni araştırmalar Rio Grande do Sul gibi eyaletlerin de çok etkili olduğunu gösterir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Aşı ayaklanması, 1904",
+            "deger": "Bilgisizlik mi, haklı öfke mi?",
+            "not": "Aşı hayat kurtarıyordu. Aynı günlerde yoksulların evleri de yıkılıyor, zor kullanılıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dünya kahvesinin yarısından çoğu Brezilya’dan gelirdi. Fiyat düşmesin diye eyaletler fazla kahveyi satın alıp depoladı. Bu, borçla yürüyen bir düzendi.",
+          "Savaşta Avrupa malı gelmeyince São Paulo’da yerli dokuma ve gıda fabrikaları büyüdü. İşçilerin çoğu İtalyan göçmenlerdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kahve",
+            "deger": "São Paulo ve Santos limanı",
+            "not": "Demiryolları tarlaya göre çizildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kauçuk",
+            "deger": "1912’den sonra çöktü",
+            "not": "Manaus’taki opera bu zenginlikten kalmadır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göç",
+            "deger": "Milyonlarca Avrupalı",
+            "not": "1908’de ilk Japon gemisi de geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kölelik bitmiş, ama eski kölelere toprak ya da okul verilmemişti. Rio’da kiraladıkları evlerden çıkarılanlar tepelere yerleşti. Favela denen mahalleler böyle büyüdü.",
+          "Donanmada siyah denizciler hâlâ kırbaçlanıyordu. João Cândido önderliğinde 1910’da gemilere el koydular. Ceza kaldırıldı, ama af sözü tutulmadı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Sağlık",
+            "deger": "Oswaldo Cruz’un kampanyaları",
+            "not": "Rio’da sarıhumma büyük ölçüde bitirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Öğretmenlik ve dokuma işçiliği",
+            "not": "Oy hakkı 1932’de geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yerliler",
+            "deger": "1910’da koruma kurumu kuruldu",
+            "not": "Topraklarına girilmesi durmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Rio’nun yeni geniş caddesinde kahveler ve sinemalar açılmıştı. Arka sokaklarda choro ve yeni doğan samba çalınırdı. İlk ünlü samba plağı 1917’de çıktı.",
+          "Fasulye, pirinç ve manyok unu her sınıfın sofrasındaydı. Fakir çocuklar arsada futbol oynuyor, millî takım ilk maçını 1914’te yapıyordu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Güney Amerika’nın yarısına yakındır. 1900’lerin başında sınırları diplomat Rio Branco’nun görüşmeleriyle, çoğu savaşsız belirlendi. Nüfus yine kıyıdaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Güneydoğu",
+            "deger": "Rio, São Paulo ve kahve",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney",
+            "deger": "Alman, İtalyan çiftçiler ve Contestado",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeydoğu",
+            "deger": "Şeker, kuraklık ve göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amazon",
+            "deger": "Kauçuk, Manaus ve yerli halklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), First Brazilian Republic",
+      "not": "Yönetim düzeni, seçimler, Contestado, 1904, savaş ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/First_Brazilian_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kauçuk, kahve depolama, João Cândido, Japon göçü, samba, futbol ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
