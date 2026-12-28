@@ -60,7 +60,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
     altBaslik = `${yilAdi(durum.yil)} haritasında burada devlet gösterilmiyor`;
     govde = adsizYerSayfasi(durum.yil, yer);
   } else govde = donemSayfasi(durum.yil, sekme, harita);
-  if (sekme !== 'Gazete') govde += yanlisBildir(baslik, durum.yil, savas ? '' : sekme);
+  if (sekme !== 'Gazete') govde += yanlisBildir(baslik, savas?.tarih ?? yilYaz(durum.yil), savas ? '' : sekme);
 
   const sekmeDugmeleri = sekmeler
     .map((s) => `<button type="button" data-sekme="${s}" aria-pressed="${s === sekme}">${s}</button>`)
@@ -81,15 +81,18 @@ function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefi
   return yazi ? ['Özet', 'Savaşlar', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya'] : ['Özet', 'Savaşlar', 'Coğrafya'];
 }
 
+/** Bildirim yıllar sonra da anlaşılsın diye "Bugün" yerine yılın kendisi yazılır. */
+const yilYaz = (yil: number) => (yil === BUGUN ? String(yil) : yilAdi(yil));
+
 /** Hangi sayfada olunduğunu hazır yazan GitHub bildirimi. */
-export function bildirimAdresi(baslik: string, yil: number, sekme = ''): string {
-  const sayfa = [baslik, yilAdi(yil), sekme].filter(Boolean).join(', ');
+export function bildirimAdresi(baslik: string, tarih: string, sekme = ''): string {
+  const sayfa = [baslik, tarih, sekme].filter(Boolean).join(', ');
   const metin = `Sayfa: ${sayfa}\n\nYanlış olan bilgi:\n\nDoğrusu:\n\nHangi kaynağa göre yanlış? (kitap ve sayfa ya da bağlantı):\n`;
   return `${YENI_BILDIRIM}?title=${encodeURIComponent(`Yanlış bilgi: ${sayfa}`)}&body=${encodeURIComponent(metin)}`;
 }
 
-function yanlisBildir(baslik: string, yil: number, sekme = ''): string {
-  const baglanti = `<a href="${temiz(bildirimAdresi(baslik, yil, sekme))}" target="_blank" rel="noopener">Yanlış mı gördün?</a>`;
+function yanlisBildir(baslik: string, tarih: string, sekme = ''): string {
+  const baglanti = `<a href="${temiz(bildirimAdresi(baslik, tarih, sekme))}" target="_blank" rel="noopener">Yanlış mı gördün?</a>`;
   return bolum('', `<p>${baglanti} GitHub hesabı gerekir, yazdığın herkese açık olur.</p>`, 'dip');
 }
 

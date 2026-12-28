@@ -46,9 +46,13 @@ export function rakamlar(liste: Satir[], baslik?: string): string {
 export function satirlar(liste: (Satir & { adres?: string })[], baslik?: string, sinif = ''): string {
   const satir = (s: (typeof liste)[number]) => {
     const kesinlik = s.kesinlik ?? 'kayitli';
-    const kaynak = s.kaynak
-      ? `<small><i class="${kesinlik}"></i>${kesinlik === 'kayitli' ? 'Kayıtlı bilgi' : KESINLIK_ADI[kesinlik]}: ${temiz(s.kaynak)}</small>`
-      : '';
+    // Karşılaştırılmamış bilgiye "Kayıtlı" denmez
+    const karsilastirilmadi = kesinlik === 'kayitli' && s.kaynak?.startsWith('Genel bilgi');
+    const kaynak = karsilastirilmadi
+      ? `<small>${temiz(s.kaynak)}</small>`
+      : s.kaynak
+        ? `<small><i class="${kesinlik}"></i>${kesinlik === 'kayitli' ? 'Kayıtlı bilgi' : KESINLIK_ADI[kesinlik]}: ${temiz(s.kaynak)}</small>`
+        : '';
     const deger = s.adres?.startsWith('https://')
       ? `<a href="${temiz(s.adres)}" target="_blank" rel="noopener">${temiz(s.deger)}</a>`
       : temiz(s.deger);

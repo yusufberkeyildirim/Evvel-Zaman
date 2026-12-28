@@ -1,5 +1,6 @@
 // Okuyan kişi bir bilginin kaynağı olup olmadığını görebiliyor ve yanlışı bildirebiliyor mu?
 import { expect, it } from 'vitest';
+import { satirlar } from '../src/arayuz/html';
 import { bosSecim, type Durum } from '../src/arayuz/durum';
 import { bildirimAdresi, sayfaCiz } from '../src/arayuz/sayfalar';
 import type { YilHaritasi } from '../src/kure/veri';
@@ -42,9 +43,21 @@ it('yanlış bildirme bağlantısı her sayfada var, gazetede yok', () => {
 });
 
 it('bildirim sayfanın adını, yılını ve kaynak sorusunu hazır yazar', () => {
-  const adres = new URL(bildirimAdresi('Büyük & Küçük “Savaş”', -500, 'Siyaset'));
+  const adres = new URL(bildirimAdresi('Büyük & Küçük “Savaş”', 'MÖ 500', 'Siyaset'));
   expect(adres.origin + adres.pathname).toBe('https://github.com/yusufberkeyildirim/Evvel-Zaman/issues/new');
   expect(adres.searchParams.get('title')).toBe('Yanlış bilgi: Büyük & Küçük “Savaş”, MÖ 500, Siyaset');
   expect(adres.searchParams.get('body')).toContain('Sayfa: Büyük & Küçük “Savaş”, MÖ 500, Siyaset');
   expect(adres.searchParams.get('body')).toContain('Hangi kaynağa göre yanlış?');
+});
+
+it('savaş bildirimi haritanın yılını değil savaşın tarihini yazar', () => {
+  const donem = donemler.find((d) => d.yil === 1530)!;
+  const savas = donem.savaslar.find((s) => s.ad.startsWith('Mohaç'))!;
+  expect(decodeURIComponent(ciz({ yil: 1530, savasId: savas.id }))).toContain(`Sayfa: ${savas.ad}, ${savas.tarih}`);
+});
+
+it('karşılaştırılmamış bilgiye "Kayıtlı" demez', () => {
+  const satir = { ad: 'Spor', deger: 'Futbol', kaynak: 'Genel bilgi, karşılaştırılmadı' };
+  expect(satirlar([satir])).not.toContain('Kayıtlı bilgi');
+  expect(satirlar([{ ...satir, kaynak: 'Vikipedi' }])).toContain('Kayıtlı bilgi: Vikipedi');
 });
