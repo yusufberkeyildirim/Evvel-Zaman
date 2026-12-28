@@ -224,7 +224,7 @@
         "tur": "metin",
         "paragraflar": [
           "Karlofça’dan sonra kuzeybatı sınırı Tuna ve Sava çevresine çekildi. İlk kez Habsburg sınırı komisyonlarla ölçüldü ve işaret taşlarıyla çizildi.",
-          "Harita Kırım Hanlığı’nı da Osmanlı topraklarıyla birlikte gösterir. Hanlık 1475’ten 1774’e kadar Osmanlı’ya bağlıydı, ama Giray soyundan kendi hanı, kendi parası ve kendi dış siyaseti vardı. Karlofça ise akınlarını yasakladı."
+          "Harita Kırım Hanlığı’nı da Osmanlı topraklarıyla birlikte gösterir. Hanlık 1475’ten 1774’e kadar Osmanlı’ya bağlıydı, ama Giray soyundan kendi hanı, kendi parası ve kendi dış siyaseti vardı. Karlofça ve 1700 İstanbul antlaşmaları akınların durmasını öngördü."
         ]
       },
       {
@@ -291,6 +291,12 @@
       "ad": "Vikipedi (İngilizce), Crimean Khanate",
       "not": "Kırım’ın Osmanlı’ya bağlılığı ve Karlofça",
       "adres": "https://en.wikipedia.org/wiki/Crimean_Khanate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Treaty of Constantinople (1700)",
+      "not": "Tatarların Rusya’ya saldırmaması sözü",
+      "adres": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1700)",
       "karsilastirildi": true
     },
     {

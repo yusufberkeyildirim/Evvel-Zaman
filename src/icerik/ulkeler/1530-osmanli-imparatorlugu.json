@@ -291,7 +291,7 @@
           {
             "ad": "Macaristan",
             "deger": "Harita olduğundan geniş gösteriyor",
-            "not": "1530’da doğu, Süleyman’a bağlılık yemini eden Kral János’undu. Batıda ve kuzeyde ise Habsburglu Ferdinand güçlüydü. Orta Macaristan’da doğrudan Osmanlı yönetimi 1541’de başladı",
+            "not": "1530’da doğu ve Budin, Süleyman’a bağlılık yemini eden Kral János’undu. Batıda ve kuzeyde ise Habsburglu Ferdinand güçlüydü. Orta Macaristan’da doğrudan Osmanlı yönetimi 1541’de başladı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
@@ -304,6 +304,12 @@
       "ad": "Vikipedi (İngilizce), Eastern Hungarian Kingdom",
       "not": "Macaristan’ın bölünmesi, János’un bağlılığı ve 1541",
       "adres": "https://en.wikipedia.org/wiki/Eastern_Hungarian_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Budavár tarih sitesi (Macaristan)",
+      "not": "Budin’in 1529, 1530 ve 1541’de kimde olduğu",
+      "adres": "https://budavar.abtk.hu/en/the-history-of-the-site/buda-in-the-turkish-era.html",
       "karsilastirildi": true
     },
     {
