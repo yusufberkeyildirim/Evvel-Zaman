@@ -134,6 +134,13 @@
             "kesinlik": "tartismali"
           },
           {
+            "ad": "Anga ne zaman alındı?",
+            "deger": "MÖ 500’den önce mi, sonra mı?",
+            "not": "Fetih Bimbisara’ya bağlanır. Onun yılları tartışmalı olduğu için kesin bir tarih verilemez",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
             "ad": "Bimbisara Budist miydi?",
             "deger": "Yoksa Caynacı mı?",
             "not": "İki geleneğin kitapları da onu kendi izleyicisi sayar",
@@ -227,7 +234,7 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "Başkent Rajagriha beş tepenin arasındaydı. Çevresindeki kilometrelerce uzun taş surların kalıntısı bugün de görülür. Kuzeyde Ganj, güneyde ormanlı tepeler ülkeyi korurdu. Haritadaki alan ise fazla güneybatıda kalıyor. Gerçekte krallığın kalbi, Rajagriha’nın çevresi ve Ganj’ın güney kıyısıydı."
+          "Başkent Rajagriha beş tepenin arasındaydı. Çevresindeki kilometrelerce uzun taş surların kalıntısı bugün de görülür. Kuzeyde Ganj, güneyde ormanlı tepeler ülkeyi korurdu. Haritadaki sınır yaklaşıktır."
         ]
       },
       {

@@ -1,0 +1,282 @@
+{
+  "yil": 100,
+  "ad": "Meroe",
+  "altBaslik": "Roma ile barış içinde yaşayan, kraliçeleri ve dik piramitleriyle ünlü Nil krallığı",
+  "konum": [33, 17.6],
+  "baskent": {
+    "ad": "Meroe",
+    "konum": [33.75, 16.94]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MS 100’de Kuş Krallığı’nın merkezi Meroe’ydi. Mısır artık Roma’nındı. İki ülke, yüz yılı aşkın süredir barış içinde ticaret yapıyordu.",
+          "Bu barış bir savaşın ardından gelmişti. MÖ 1. yüzyılın sonunda tek gözlü olduğu yazılan Kraliçe Amanirenas Roma’ya karşı savaştı. Yağmalanan bir heykelden kopan Augustus başı Meroe’de bir merdivenin altına gömüldü.",
+          "1. yüzyılda Kral Natakamani ile Kraliçe Amanitore yan yana anıtlar yaptırdı. Tapınak duvarında kraliçe de kral kadar büyük ve elinde kılıçla görünür."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başkent",
+            "deger": "Meroe",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Roma ile barış",
+            "deger": "MÖ 22 dolayı",
+            "not": "Üç yüzyıla yakın sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kendi yazıları",
+            "deger": "23 işaret",
+            "not": "Okunuyor, dili ise az anlaşılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Krallığın sonu",
+            "deger": "MS 4. yüzyıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 25–22 dolayı",
+            "metin": "Amanirenas’ın Roma ile savaşı"
+          },
+          {
+            "tarih": "MÖ 22 dolayı",
+            "metin": "Barış antlaşması"
+          },
+          {
+            "tarih": "1. yüzyıl",
+            "metin": "Natakamani ve Amanitore’nin yapıları"
+          },
+          {
+            "tarih": "61 dolayı",
+            "metin": "Neron’un gönderdiği keşif birliği Meroe’den geçti"
+          },
+          {
+            "tarih": "100 dolayı",
+            "metin": "Ticaret sürüyor, piramitler küçülüyor"
+          },
+          {
+            "tarih": "3. yüzyıl",
+            "metin": "Sınır bölgesinde çöl halkları güçlendi"
+          },
+          {
+            "tarih": "330 dolayı",
+            "metin": "Aksum ordusunun seferi"
+          },
+          {
+            "tarih": "350 dolayı",
+            "metin": "Kral mezarlığına gömme sona erdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkeyi “kore” denen hükümdar yönetirdi. “Kandake” ise kraliçe ya da kralın annesi için kullanılan büyük bir unvandı. Bazı kandakeler tek başına hükümdar oldu.",
+          "Kuzeyde, Roma sınırına yakın bölgeyi “pesto” denen bir vali yönetirdi. Kral ailesinden seçildiği düşünülür."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "Kral ya da kraliçe",
+            "not": "MS 100’de adı kesin bilinmiyor"
+          },
+          {
+            "ad": "Kandake",
+            "deger": "Kral ailesinin büyük kadını",
+            "not": "Yönetimde ortak"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Amon ve Apedemak tapınakları",
+            "not": "Toprak ve depo sahibi"
+          },
+          {
+            "ad": "Kuzey valisi",
+            "deger": "Roma sınırının sorumlusu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Demir merkezi mi?",
+            "deger": "“Afrika’nın Birmingham’ı” sözü",
+            "not": "Cüruf yığınları büyük. Bugünkü araştırmacılar bu benzetmeyi abartılı buluyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hükümdar listesi",
+            "deger": "Kim ne zaman yönetti?",
+            "not": "Dil tam çözülmediği için sıra piramitlere bakılarak kuruluyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fildişi, altın, abanoz, hayvan postu, devekuşu tüyü ve köle kuzeye giderdi. Karşılığında şarap, cam, tunç kap ve zeytinyağı gelirdi.",
+          "Yağmurun yağdığı bozkırda büyük su havuzları kazılmıştı. Sığır sürüleri kurak ayları bu suyla geçirirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Demir",
+            "deger": "Odun kömürü yakan fırınlar",
+            "not": "Orman azalmasına yol açtığı düşünülür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pamuk",
+            "deger": "Dokuma ağırlıkları bulundu",
+            "not": "Sudan pamuk dokunan eski yerlerden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çömlek",
+            "deger": "İnce ve boyalı kaplar",
+            "not": "Zürafa, kurbağa ve asma desenli",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mısır tanrılarıyla yerli tanrılar yan yanaydı. Aslan başlı savaş tanrısı Apedemak’ın Naka’daki tapınağı hâlâ ayakta.",
+          "Halk kendi dilini kendi harfleriyle yazardı. Mezar taşlarının sesini okuyabiliyoruz, ama birçok sözcüğün anlamını bilmiyoruz."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Piramitler",
+            "deger": "30 metreyi geçmeyen dik yapılar",
+            "not": "Önlerinde küçük tapınak bulunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hamam denen havuz",
+            "deger": "Meroe’de süslü bir su yapısı",
+            "not": "Yıkanma için mi, tören için mi olduğu tartışmalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Okçular",
+            "deger": "Başparmak halkası taşırlardı",
+            "not": "Taş halkalar mezarlardan çıkar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylüler sorgum lapası, süt ve bira ile beslenirdi. Kadınlar mutfak kaplarını elde, ustalar ince kapları çarkta yapardı.",
+          "Akşam serinliğinde sürüler havuza inerdi. Şenlik günlerinde tapınak alayına filler de katılmış olabilir, çünkü kabartmalarda sık görülürler."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Meroe, Nil ile Atbara ırmaklarının arasındaki bozkırın kıyısındaydı. Kuzeyde çöl, güneyde otlaklar başlardı. Haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Meroe",
+            "deger": "Saray, demir ve kral mezarlığı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Naka ve Musavvarat",
+            "deger": "Bozkırdaki tapınaklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Napata",
+            "deger": "Eski kutsal şehir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aşağı Nübye",
+            "deger": "Roma sınırı ve ticaret kapısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Meroë",
+      "not": "Natakamani, Amanitore, Neron’un birliği, Augustus başı, demir tartışması, mallar ve piramitler",
+      "adres": "https://en.wikipedia.org/wiki/Mero%C3%AB",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Kush",
+      "not": "Amanirenas, barış, yazı, su havuzları ve Aksum",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Unvanlar, kuzey valisi, pamuk, çömlek, havuz, tapınak sahneleri ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
