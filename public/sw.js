@@ -74,7 +74,8 @@ async function oncekiniSil(depo, adres) {
   for (const istek of await depo.keys(adres, { ignoreSearch: true })) if (istek.url !== adres) await depo.delete(istek);
 }
 
-/** Her sürümde kod dosyalarının adı değişir. Sayfada artık geçmeyenler yer kaplamasın. */
+/** Her sürümde kod dosyalarının adı değişir. Sayfada artık geçmeyenler yer kaplamasın.
+    Gazete gibi sonradan inenlerin adı sayfanın "sonradan-inenler" satırında yazar, onlar kalır. */
 async function eskiSurumuSil(depo, html) {
   for (const istek of await depo.keys()) {
     const ad = istek.url.match(/\/assets\/([^/]+)$/)?.[1];

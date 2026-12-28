@@ -31,6 +31,21 @@ export default defineConfig({
           attrs: { rel: 'internetsiz', href: `./veri/${ad}?v=${VERI.harita}` },
           injectTo: 'head' as const
         }))
+    },
+    {
+      // Gazete gibi sonradan inen kod dosyalarının adları. sw.js bunları eski sürüm sanıp silmesin diye yazılır.
+      name: 'sonradan-inenler',
+      transformIndexHtml: {
+        order: 'post',
+        handler: (_, { bundle }) => {
+          const adlar = Object.values(bundle ?? {}).flatMap((p) =>
+            p.type === 'chunk' && p.isDynamicEntry ? [p.fileName.split('/').pop()] : []
+          );
+          return adlar.length
+            ? [{ tag: 'meta', attrs: { name: 'sonradan-inenler', content: adlar.join(' ') }, injectTo: 'head' as const }]
+            : [];
+        }
+      }
     }
   ],
   build: { chunkSizeWarningLimit: 800 }
