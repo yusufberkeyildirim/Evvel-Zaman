@@ -1,0 +1,279 @@
+{
+  "yil": 1815,
+  "ad": "İspanya",
+  "altBaslik": "Napolyon’dan kurtulan, ama anayasasını ve Amerika’sını birlikte yitirmeye başlayan yorgun krallık",
+  "konum": [-3.7, 40],
+  "baskent": {
+    "ad": "Madrid",
+    "konum": [-3.7, 40.42]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İspanyollar altı yıl boyunca Napolyon’un ordusuna karşı savaştı. Köylüler ve rahipler küçük birliklerle yolları kesti. “Gerilla” sözü dünyaya bu savaştan yayıldı.",
+          "Kral esir tutulurken Cádiz’de toplanan meclis 1812’de özgürlükçü bir anayasa yazdı. VII. Fernando 1814’te sevinçle karşılandı ve ilk işi bu anayasayı kaldırmak oldu.",
+          "Bu sırada Meksika’dan Arjantin’e kadar Amerika toprakları ayaklanmıştı. Hazine boştu, kral ise oraya yeni ordular göndermek istiyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "VII. Fernando",
+            "not": "1808’de kısa süre, sonra 1813–1833",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cádiz Anayasası",
+            "deger": "1812",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Anayasanın kaldırılması",
+            "deger": "4 Mayıs 1814",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Madrid",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "2 Mayıs 1808",
+            "metin": "Madrid halkı Fransızlara ayaklandı"
+          },
+          {
+            "tarih": "1812",
+            "metin": "Cádiz Anayasası ilan edildi"
+          },
+          {
+            "tarih": "Mart 1814",
+            "metin": "Fernando ülkeye döndü"
+          },
+          {
+            "tarih": "Mayıs 1814",
+            "metin": "Anayasa kaldırıldı, önderleri tutuklandı"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Büyük bir ordu Güney Amerika’ya gönderildi"
+          },
+          {
+            "tarih": "1820",
+            "metin": "Subaylar anayasayı geri getirdi"
+          },
+          {
+            "tarih": "1821",
+            "metin": "Meksika bağımsız oldu"
+          },
+          {
+            "tarih": "1823",
+            "metin": "Fransız ordusu krala mutlak gücünü geri verdi"
+          },
+          {
+            "tarih": "1833",
+            "metin": "Fernando öldü, taht savaşı başladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fernando küçük bir yakın çevreyle yönetti ve bakanlarını birkaç ayda bir değiştirdi. Engizisyonu geri getirdi, basını susturdu, liberalleri hapse attı ya da sürdü.",
+          "1812 Anayasası ise unutulmadı. Egemenliğin ulusa ait olduğunu söylüyordu. Napoli’de, Portekiz’de ve Latin Amerika’da örnek alındı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "VII. Fernando",
+            "not": "Mutlak yönetim"
+          },
+          {
+            "ad": "Yakın çevre",
+            "deger": "Kralın gözdeleri",
+            "not": "Bakanlardan daha etkili"
+          },
+          {
+            "ad": "Kilise",
+            "deger": "Engizisyon ve büyük topraklar"
+          },
+          {
+            "ad": "Subaylar",
+            "deger": "Savaşta yükselen kuşak",
+            "not": "Birçoğu gizlice anayasadan yana"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "VII. Fernando",
+            "deger": "İspanya’nın en kötü kralı mı?",
+            "not": "Tarihçi Payne onu ülke tarihinin birçok bakımdan en bayağı kralı sayar. Bazıları savaşın yıkımının payını da hatırlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1808–1814 savaşı",
+            "deger": "Ulusal kurtuluş mu, iç savaş mı?",
+            "not": "Fransız yanlısı binlerce İspanyol da ülkeden kaçmak zorunda kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Savaş köprüleri, değirmenleri ve sürüleri yok etmişti. Amerika’dan gelen gümüş kesilince devlet memuruna ve askerine maaş ödeyemez oldu.",
+          "Toprağın büyük bölümü soyluların, kilisenin ve köy ortaklıklarının elindeydi. Güneyde yüz binlerce kişi topraksız gündelikçiydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Amerika ticareti",
+            "deger": "Savaşla çöktü",
+            "not": "Yerini İngiliz tüccarlar aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Katalonya",
+            "deger": "Pamuklu dokuma",
+            "not": "İlk makineler geldi, savaş işleri durdurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Küba",
+            "deger": "Şeker ve köle emeği",
+            "not": "Sadık kalan adanın önemi arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ressam Goya savaşın dehşetini gravürlerine işledi. 1814’te Madrid’deki ayaklanmayı ve kurşuna dizilenleri iki büyük tabloyla anlattı.",
+          "Halkın çoğu okuma yazma bilmiyordu. Haber, kilise kürsüsünden ve meydanda okunan bildirilerden öğrenilirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Savaşın kaybı",
+            "deger": "Yüz binlerce ölü",
+            "not": "Açlık ve hastalık çatışmadan çok can aldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Zaragoza savunmasında öne çıktılar",
+            "not": "Topçu Agustina halk kahramanı oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sürgün",
+            "deger": "Fransız yanlıları ve liberaller",
+            "not": "Paris ve Londra’da topluluk kurdular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde sabah çorbası sarımsak, bayat ekmek ve zeytinyağındandı. Nohutlu güveç pazar yemeğiydi.",
+          "Akşamları gitar ve kastanyet eşliğinde dans edilirdi. Boğa güreşi ve yol kesen haydut öyküleri herkesin dilindeydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Pirene Dağları ülkeyi Avrupa’dan ayırırdı. İç bölge kuru ve yüksekti, yollar kötüydü. Deniz kıyısı içeriden çok daha canlıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kastilya",
+            "deger": "Buğday, koyun ve başkent",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Katalonya",
+            "deger": "Barselona ve dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Endülüs",
+            "deger": "Büyük çiftlikler, Cádiz limanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bask ülkesi ve Navarra",
+            "deger": "Eski haklarını koruyan bölgeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ferdinand VII",
+      "not": "Tahttan çekilme, 1812, 1814, 1820, 1823, Amerika ve değerlendirme",
+      "adres": "https://en.wikipedia.org/wiki/Ferdinand_VII",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Gerilla savaşı, Goya, 1815 seferi, dokuma, Küba ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

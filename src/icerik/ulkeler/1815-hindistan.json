@@ -1,0 +1,281 @@
+{
+  "yil": 1815,
+  "ad": "Britanya Doğu Hindistan Şirketi",
+  "altBaslik": "Hisse senetleri Londra’da satılan bir şirketin Hint askerleriyle ülkeler yönettiği düzen",
+  "konum": [82, 23],
+  "baskent": {
+    "ad": "Kalküta",
+    "konum": [88.36, 22.57]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hindistan’ın büyük bölümünü bir devlet değil, bir şirket yönetiyordu. Doğu Hindistan Şirketi baharat ve kumaş almak için gelmişti. 1757’den sonra Bengal’in vergisini toplamaya başladı ve ordusunu büyüttü.",
+          "1815’te şirket ülkedeki en güçlü kuvvetti. Mysore yenilmiş, Delhi alınmıştı. Eski Babür padişahı sarayında maaşla yaşıyordu. Yalnız Marathalar ve Sihler hâlâ bağımsız orduya sahipti.",
+          "Askerlerin çoğu Hintliydi. “Sipahi” denen bu askerler düzenli maaş için hizmet ediyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Genel vali, 1813–1823",
+            "deger": "Lord Hastings",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hindistan ticaret tekelinin sonu",
+            "deger": "1813",
+            "not": "Çay ve Çin ticareti hariç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ordu, 1806",
+            "deger": "154.500 asker",
+            "not": "24.500’ü Britanyalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kalküta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1757",
+            "metin": "Plassey Savaşı, Bengal’de etkinlik"
+          },
+          {
+            "tarih": "1769–1770",
+            "metin": "Bengal kıtlığı"
+          },
+          {
+            "tarih": "1793",
+            "metin": "Bengal’de toprak vergisi sabitlendi"
+          },
+          {
+            "tarih": "1799",
+            "metin": "Mysore sultanı Tipu öldü"
+          },
+          {
+            "tarih": "1803",
+            "metin": "Delhi alındı"
+          },
+          {
+            "tarih": "1813",
+            "metin": "Ticaret tekeli kaldırıldı, misyonerlere izin"
+          },
+          {
+            "tarih": "1814–1816",
+            "metin": "Nepal ile savaş"
+          },
+          {
+            "tarih": "1817–1818",
+            "metin": "Marathalar yenildi"
+          },
+          {
+            "tarih": "1857",
+            "metin": "Büyük ayaklanma, ardından şirket yönetimi bitti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şirketin yöneticileri Londra’daydı ve parlamento onları denetlemeye başlamıştı. Kalküta’daki genel vali ise mektup altı ayda gittiği için çok serbestti.",
+          "Birçok hükümdar tahtında bırakıldı. Karşılığında şirket askerinin masrafını öder, dış siyasette ona danışırdı. Bu yolla savaşmadan da ülkeler bağlandı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Şirket",
+            "deger": "Londra’daki yönetim kurulu",
+            "not": "Hissedarlara kâr dağıtır"
+          },
+          {
+            "ad": "Genel vali",
+            "deger": "Lord Hastings",
+            "not": "Savaş ve barış kararı"
+          },
+          {
+            "ad": "Vergi toplayıcı",
+            "deger": "İngiliz memurlar",
+            "not": "İlçede yargıç gibi de çalışır"
+          },
+          {
+            "ad": "Hint aracılar",
+            "deger": "Zamindar, banker ve kâtip",
+            "not": "Düzen onlarsız işlemezdi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Hindistan yoksullaştı mı?",
+            "deger": "Sömürü mü, uzun süreli değişim mi?",
+            "not": "Hintli iktisatçılar vergilerin dışarı akıtıldığını hesapladı. Bazı tarihçiler gerilemenin Babür’ün çözülüşüyle başladığını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Fetih planlı mıydı?",
+            "deger": "Kâr arayışı mı, imparatorluk isteği mi?",
+            "not": "Londra çoğu zaman pahalı savaşlara karşıydı. Oradaki komutanlar ise ilerlemeyi sürdürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Gelirin en büyüğü köylünün toprak vergisiydi. Bengal’de vergi 1793’te sabitlendi. Ödeyemeyen birçok toprak beyi mülkünü açık artırmada kaybetti.",
+          "Hint kumaşı yüzyıllardır dünyaya satılıyordu. Şimdi İngiliz fabrikaları ucuza üretiyordu. Dışsatım giderek kumaştan ham pamuk, çivit ve afyona kaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Afyon",
+            "deger": "Şirketin tekeli",
+            "not": "Çin’den alınan çayın parası bununla çıkarılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güneydeki vergi",
+            "deger": "Doğrudan köylüden",
+            "not": "Aradaki bey kaldırılmak istendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çivit",
+            "deger": "Mavi boya tarlaları",
+            "not": "Köylü sık sık borçla bağlanırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1769–1770’teki kıtlıkta milyonlarca insan ölmüştü. Tahminler 7 ile 10 milyon arasında değişir. Şirketin yardımı çok az kalmıştı.",
+          "Kalküta’da yeni bir aydın çevresi doğuyordu. Ram Mohan Roy dul kadınların yakılması geleneğine karşı yazmaya başladı. 1817’de Hindu Koleji açıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Yönetim ve mahkemede Farsça",
+            "not": "1837’ye kadar sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kast ve din",
+            "deger": "Şirket başta karışmamaya çalıştı",
+            "not": "1813’ten sonra misyonerler arttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vellore, 1806",
+            "deger": "Sipahi ayaklanması",
+            "not": "Başlık ve sakal kurallarına tepkiyle başladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde gün muson yağmuruna göre planlanırdı. Pirinç ya da darı, mercimek ve sebze yenir, kuyu başı haberleşme yeriydi.",
+          "Kalküta’da İngiliz konaklarının yanı başında sazdan mahalleler vardı. Sokakta hokkabazlar, kâtipler ve tatlıcılar müşteri beklerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şirketin toprakları Ganj boyunca ve güney kıyılarında yoğunlaşmıştı. Aradaki prenslikler haritada ayrı görünür. İç bölgelerin çoğu henüz tam denetimde değildi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Bengal",
+            "deger": "Kalküta, pirinç, afyon ve vergi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Madras",
+            "deger": "Güneydeki eyalet ve köylü vergisi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bombay",
+            "deger": "Liman, gemi yapımı ve pamuk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yukarı Ganj",
+            "deger": "Delhi, Agra ve asker kaynağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Company rule in India",
+      "not": "Genişleme, 1813 yasası, vergi, ordu, ticaret, afyon, kıtlık ve eğitim",
+      "adres": "https://en.wikipedia.org/wiki/Company_rule_in_India",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Plassey, Ram Mohan Roy, 1857, tartışmanın iktisat tarafı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

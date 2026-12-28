@@ -1,0 +1,286 @@
+{
+  "yil": 1815,
+  "ad": "Portekiz",
+  "altBaslik": "Kralı Brezilya’da yaşayan ve kendi sömürgesinden yönetiliyormuş gibi hisseden savaş yorgunu ülke",
+  "konum": [-8.1, 39.6],
+  "baskent": {
+    "ad": "Lizbon",
+    "konum": [-9.14, 38.71]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1807’de Fransız ordusu Lizbon’a yaklaşırken kraliyet ailesi gemilere binip Brezilya’ya kaçtı. Savaş bitti, ama aile geri dönmedi.",
+          "Aralık 1815’te Brezilya’ya Portekiz’le eşit bir krallık sayılma hakkı verildi. Başkent artık Rio de Janeiro’ydu. Lizbonlular kendilerini terk edilmiş hissetti.",
+          "Ülkede ordunun başında bir İngiliz mareşali, William Beresford vardı. Bu durum hoşnutsuzluğu artırdı ve 1820’de devrim çıktı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral naibi, sonra kral",
+            "deger": "VI. João",
+            "not": "Annesi I. Maria 1816’da öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Birleşik Krallığın kuruluşu",
+            "deger": "16 Aralık 1815",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1820",
+            "deger": "3 milyon dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "En büyük şehir",
+            "deger": "Lizbon",
+            "not": "Saray 1808–1821 arasında Rio’daydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "29 Kasım 1807",
+            "metin": "Kraliyet ailesi Brezilya’ya yelken açtı"
+          },
+          {
+            "tarih": "1808",
+            "metin": "İngiliz ordusu yardıma geldi"
+          },
+          {
+            "tarih": "1810–1811",
+            "metin": "Fransızlar Lizbon önündeki hatlarda durduruldu"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Portekiz ve Brezilya birleşik krallık oldu"
+          },
+          {
+            "tarih": "1817",
+            "metin": "General Gomes Freire idam edildi"
+          },
+          {
+            "tarih": "24 Ağustos 1820",
+            "metin": "Porto’da liberal devrim"
+          },
+          {
+            "tarih": "1821",
+            "metin": "Kral Lizbon’a döndü"
+          },
+          {
+            "tarih": "1822",
+            "metin": "Anayasa kabul edildi, Brezilya ayrıldı"
+          },
+          {
+            "tarih": "1825",
+            "metin": "Portekiz, Brezilya’yı tanıdı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Lizbon’da kral adına bir kurul yönetiyordu, ama önemli kararların Rio’dan gelmesi aylar alıyordu. Asıl güçlü kişi Beresford’du.",
+          "1817’de İngiliz etkisine karşı bir komplo ortaya çıkarıldı ve on iki kişi idam edildi. Bu olay devrime giden yolu açtı. 1820’de meclis toplandı ve kralın dönmesini istedi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral naibi",
+            "deger": "João",
+            "not": "Rio’da yaşıyor"
+          },
+          {
+            "ad": "Naipler",
+            "deger": "Lizbon’daki kurul",
+            "not": "Günlük yönetim"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Mareşal Beresford",
+            "not": "İngiliz komutan"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Porto ve Lizbon",
+            "not": "Brezilya ticaretini geri ister"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Saray neden kaçtı?",
+            "deger": "Korkaklık mı, ustalık mı?",
+            "not": "Eski anlatım kaçışla alay eder. Yeni çalışmalar, tahtı ve imparatorluğu koruyan planlı bir hamle olarak görür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1820 Devrimi",
+            "deger": "Özgürlük mü, sömürgeyi geri alma çabası mı?",
+            "not": "Meclis Portekiz’e özgürlük getirirken Brezilya’nın kazandığı hakları kısmak istedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Brezilya limanları 1808’de bütün dost ülkelere açılınca Portekizli tüccarın tekeli bitti. Şeker, altın ve pamuk artık Lizbon’a uğramadan İngiltere’ye gidebiliyordu.",
+          "Fransızların üç işgali köyleri boşaltmıştı. Porto şarabı ise İngiliz pazarına satılmaya devam etti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Porto şarabı",
+            "deger": "Douro Vadisi’nden",
+            "not": "İngiliz tüccarlar şehirde kendi depolarını işletirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "1810 ticaret antlaşması",
+            "deger": "İngiliz malına düşük gümrük",
+            "not": "Yerli dokumacılar zarar gördü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köle ticareti",
+            "deger": "Angola’dan Brezilya’ya",
+            "not": "1815’te yalnızca ekvatorun kuzeyinde yasaklandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu köylüydü ve kiliseye sıkı sıkıya bağlıydı. Kuzeyde küçük aile tarlaları, güneydeki Alentejo’da büyük çiftlikler vardı.",
+          "Lizbon 1755 depreminden sonra düzgün caddelerle yeniden kurulmuştu. Kahvehanelerde artık anayasa sözü fısıldanıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Savaşın bedeli",
+            "deger": "Yüz binden çok ölü olabilir",
+            "not": "Çoğu sivil, açlık ve hastalıktan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Göç",
+            "deger": "Brezilya’ya sürekli gidiş",
+            "not": "Birçok köyde erkek azdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Eğitim",
+            "deger": "Tek üniversite Coimbra’daydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sofrada mısır ekmeği, tuzlu morina, lahana çorbası ve zeytin olurdu. Kıyıda kadınlar balığı başlarındaki sepetle satardı.",
+          "Haziranda Aziz Antonius bayramında sokaklar süslenir, ateş üstünden atlanır ve sardalya ızgara edilirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Portekiz Atlantik kıyısında dar bir şerittir. Madeira ve Azor adaları, Angola, Mozambik, Goa ve Makao da ona bağlıydı. Bunlar haritada ayrı görünür."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Lizbon",
+            "deger": "Liman ve yönetim",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Porto ve Douro",
+            "deger": "Şarap ve tüccarlar, devrimin beşiği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Alentejo",
+            "deger": "Mantar meşesi ve büyük çiftlikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Algarve",
+            "deger": "Balıkçılık ve kuru meyve",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), John VI of Portugal",
+      "not": "Kaçış, Rio, dönüş ve değerlendirmeler",
+      "adres": "https://en.wikipedia.org/wiki/John_VI_of_Portugal",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), United Kingdom of Portugal, Brazil and the Algarves",
+      "not": "1815 yasası, 1820 devrimi, nüfus ve ayrılık",
+      "adres": "https://en.wikipedia.org/wiki/United_Kingdom_of_Portugal,_Brazil_and_the_Algarves",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Beresford, 1817 idamları, Porto şarabı, 1810 antlaşması ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

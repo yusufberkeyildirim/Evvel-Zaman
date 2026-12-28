@@ -1,0 +1,286 @@
+{
+  "yil": 1815,
+  "ad": "Brezilya",
+  "altBaslik": "Avrupa’dan gelen kraliyet sarayıyla bir sömürgeden krallığa dönüşen, emeğini kölelere yükleyen ülke",
+  "konum": [-50, -10],
+  "baskent": {
+    "ad": "Rio de Janeiro",
+    "konum": [-43.2, -22.9]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Tarihte ender görülen bir şey oldu: Bir imparatorluğun merkezi sömürgesine taşındı. Portekiz sarayı 1808’de Rio de Janeiro’ya yerleşti ve şehir bir anda başkente dönüştü.",
+          "Prens João limanları açtı, banka, matbaa, kitaplık ve botanik bahçesi kurdu. Aralık 1815’te Brezilya resmen krallık oldu.",
+          "Bu parlak görüntünün altında kölelik vardı. Nüfusun üçte biri kadarı köleydi ve her yıl on binlerce Afrikalı daha getiriliyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hükümdar",
+            "deger": "João, kral naibi",
+            "not": "1816’da kral oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Krallık oluşu",
+            "deger": "16 Aralık 1815",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1820",
+            "deger": "4 milyon dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Rio de Janeiro",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "Ocak 1808",
+            "metin": "Limanlar dost ülkelere açıldı"
+          },
+          {
+            "tarih": "8 Mart 1808",
+            "metin": "Saray Rio’ya ulaştı"
+          },
+          {
+            "tarih": "1815",
+            "metin": "Brezilya krallık sayıldı"
+          },
+          {
+            "tarih": "1816",
+            "metin": "Fransız sanatçılar güzel sanatlar okulu için geldi"
+          },
+          {
+            "tarih": "1817",
+            "metin": "Pernambuco’da cumhuriyet ayaklanması"
+          },
+          {
+            "tarih": "1821",
+            "metin": "Kral döndü, oğlu Pedro kaldı"
+          },
+          {
+            "tarih": "7 Eylül 1822",
+            "metin": "Pedro bağımsızlığı ilan etti"
+          },
+          {
+            "tarih": "1825",
+            "metin": "Portekiz bağımsızlığı tanıdı"
+          },
+          {
+            "tarih": "1888",
+            "metin": "Kölelik kaldırıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sarayla birlikte binlerce soylu, memur ve hizmetli geldi. En iyi evlere el konuldu. Kiralar iki katına çıktı, yeni bakanlıklar açıldı.",
+          "Kuzeydoğudaki şehirler Rio’ya vergi ödemekten hoşnut değildi. 1817’de Recife’de cumhuriyet ilan edildi. Ayaklanma iki buçuk ayda bastırıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Saray",
+            "deger": "João ve bakanları",
+            "not": "Unvan ve toprak dağıtır"
+          },
+          {
+            "ad": "Çiftlik sahipleri",
+            "deger": "Şeker ve pamuk beyleri",
+            "not": "Taşrada asıl güç onlarda"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Portekizli ve İngiliz",
+            "not": "Köle ve mal ticareti"
+          },
+          {
+            "ad": "Valiler",
+            "deger": "Uzak bölgeler",
+            "not": "Emirler aylar sonra ulaşır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "VI. João",
+            "deger": "Beceriksiz mi, kurucu mu?",
+            "not": "Karikatürlerde şişman ve kararsızdır. Yeni yaşam öyküleri onu Brezilya devletinin mimarı sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bağımsızlık",
+            "deger": "Barışçı bir geçiş miydi?",
+            "not": "İspanyol Amerika’sına göre kısa sürdü. Ama Bahia ve kuzeyde kanlı çatışmalar oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şeker ve pamuk kuzeydoğuda, altın ve elmas Minas Gerais’te üretilirdi. Altın azalıyordu. Rio çevresindeki tepelere ise yeni bir ürün ekiliyordu: kahve.",
+          "İngiltere 1810 antlaşmasıyla çok düşük gümrük kazandı. Rio’nun dükkânları İngiliz kumaşı, camı ve demir eşyasıyla dolmuştu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Köle ticareti",
+            "deger": "Yılda on binlerce kişi",
+            "not": "Rio, Amerika’nın en büyük köle limanıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kahve",
+            "deger": "Vassouras tepelerinde yeni tarlalar",
+            "not": "Yirmi yıl içinde birinci ürün olacaktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sığır",
+            "deger": "Güney ovaları",
+            "not": "Kurutulmuş et kölelerin yiyeceğiydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köleler tarlada, madende, evde ve sokakta çalışıyordu. Şehirde kazandığının bir bölümünü biriktirip özgürlüğünü satın alanlar da vardı. Özgür siyahlar ve melezler nüfusun büyük bir bölümüydü.",
+          "Yerli halklar içerideki ormanlara çekiliyordu. Saray 1808’de Botocudo halkına karşı açıkça savaş ilan etti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Rio",
+            "deger": "1808’de 70 bin dolayında",
+            "not": "Sonraki on yılda hızla büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Quilombo",
+            "deger": "Kaçak köle köyleri",
+            "not": "Dağ ve ormanlarda gizlenirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kültür",
+            "deger": "İlk matbaa 1808’de",
+            "not": "Önceden kitap basmak yasaktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Rio sokaklarında tatlı, su ve meyve satan siyah kadınların sesi duyulurdu. Manyok unu, kara fasulye ve kurutulmuş et herkesin yemeğiydi.",
+          "Akşamları avlularda davullarla dans edilir, bayramlarda tahta kılıçlı alaylar yürürdü. Zenginler tahtırevanla taşınırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke çok büyük, ama halk kıyıya yakın yaşıyordu. Bir şehirden ötekine çoğu zaman karadan değil gemiyle gidilirdi. İçerisi yerli halkların yurduydu. Haritadaki sınır, devletin gerçek denetiminden çok daha geniştir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Rio de Janeiro",
+            "deger": "Saray, liman ve kahve",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bahia ve Pernambuco",
+            "deger": "Şeker, tütün ve pamuk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Minas Gerais",
+            "deger": "Altın, elmas ve kalabalık kasabalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amazon",
+            "deger": "Orman ürünleri ve yerli halklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), United Kingdom of Portugal, Brazil and the Algarves",
+      "not": "Krallık yasası, nüfus, bağımsızlık ve tanınma",
+      "adres": "https://en.wikipedia.org/wiki/United_Kingdom_of_Portugal,_Brazil_and_the_Algarves",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), John VI of Portugal",
+      "not": "Sarayın gelişi, kurumlar, Rio nüfusu ve değerlendirme",
+      "adres": "https://en.wikipedia.org/wiki/John_VI_of_Portugal",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kölelik, 1817, kahve, 1810 antlaşması, yerli halklar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
