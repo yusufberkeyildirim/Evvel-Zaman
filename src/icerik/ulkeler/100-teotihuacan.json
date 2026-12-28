@@ -1,0 +1,276 @@
+{
+  "yil": 100,
+  "ad": "Teotihuacan",
+  "altBaslik": "Kralının adını bilmediğimiz, düz caddeleri ve dev piramitleriyle büyüyen Meksika şehri",
+  "konum": [-98.9, 19.7],
+  "baskent": {
+    "ad": "Teotihuacan",
+    "konum": [-98.84, 19.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MS 100’de Meksika yaylasında dev bir şehir yükseliyordu. Güneş Piramidi bu sıralarda tamamlandı. Uzun bir cadde şehri kuzeyden güneye keserdi.",
+          "Güneydeki Cuicuilco şehri yanardağ patlamalarından zarar görmüştü. Oradan ve başka köylerden kaçanların buraya geldiği düşünülür. Şehir kısa sürede on binlerce kişiyi topladı.",
+          "Kurucularının kendilerine ne dediğini bilmiyoruz. Teotihuacan adını şehir boşaldıktan yüzyıllar sonra Aztekler verdi. “Tanrıların doğduğu yer” diye çevrilir."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Güneş Piramidi’nin tamamlanması",
+            "deger": "MS 100 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Nüfus, 450 dolayında",
+            "deger": "100–250 bin",
+            "not": "MS 100’de daha azdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Evler",
+            "deger": "2 bin kadar büyük avlulu yapı",
+            "not": "Çoğu 3. yüzyıldan sonra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şehrin yakılması",
+            "deger": "550 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 100 dolayı",
+            "metin": "Yerleşim hızla büyüdü"
+          },
+          {
+            "tarih": "1. yüzyıl",
+            "metin": "Popocatépetl’in büyük patlaması"
+          },
+          {
+            "tarih": "100 dolayı",
+            "metin": "Güneş Piramidi tamamlandı"
+          },
+          {
+            "tarih": "200 dolayı",
+            "metin": "Tüylü Yılan Tapınağı ve kurbanlar"
+          },
+          {
+            "tarih": "300 dolayı",
+            "metin": "Tapınak tahrip edildi, avlulu evler yayıldı"
+          },
+          {
+            "tarih": "378",
+            "metin": "Maya şehri Tikal’de Teotihuacan etkisi"
+          },
+          {
+            "tarih": "550 dolayı",
+            "metin": "Büyük yapılar yakıldı"
+          },
+          {
+            "tarih": "1300’lerden sonra",
+            "metin": "Aztekler yıkıntıları kutsal saydı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirde ne kral mezarı ne de kral portresi bulundu. Maya şehirlerinde hükümdarların adı taşa yazılırken burada sessizlik var.",
+          "Bu yüzden birçok araştırmacı ortak bir yönetim düşünür. Mahalle önderleri ve rahipler birlikte karar vermiş olabilir. Bu kadar düzenli bir plan ise güçlü bir otorite gerektirir."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Yönetim",
+            "deger": "Kurul ya da adı bilinmeyen hükümdar",
+            "not": "Kanıt yetersiz"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Piramit ve takvim törenleri"
+          },
+          {
+            "ad": "Mahalleler",
+            "deger": "Ortak avlulu evler",
+            "not": "Kendi tapınak ve önderleri var"
+          },
+          {
+            "ad": "Savaşçılar",
+            "deger": "Kurban edilen tutsaklar",
+            "not": "Sonraki resimlerde kuş ve jaguar giysili"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kral var mıydı?",
+            "deger": "Tek hükümdar mı, ortak yönetim mi?",
+            "not": "Mezar ve portre yokluğu ikinciyi düşündürür. Tapınak altındaki tünelde hâlâ mezar aranıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Şehir neden yandı?",
+            "deger": "Halk ayaklanması mı, yabancı saldırısı mı?",
+            "not": "Yangın çoğunlukla seçkinlerin yapılarında. Kuraklığın payı da araştırılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yakındaki dağlardan volkanik cam olan obsidyen çıkarılırdı. Bıçak, ok ucu ve ayna yapılırdı. Yeşil Pachuca obsidyeni bütün Orta Amerika’ya satıldı.",
+          "Çiftçiler kaynak sularıyla sulanan tarlalarda mısır, fasulye, kabak ve biber ekerdi. Atı, öküzü ya da arabası olmayan bu şehirde bütün yük insan sırtında taşınırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Obsidyen",
+            "deger": "Yüzlerce atölye",
+            "not": "Metal alet kullanılmazdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yapı işi",
+            "deger": "Milyonlarca sepet toprak ve taş",
+            "not": "Piramitler insan gücüyle yükseldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ticaret",
+            "deger": "Yeşim, kakao, tüy ve kabuk",
+            "not": "Kıyılardan ve Maya ülkesinden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehir göçmenlerle büyüdü. Sonraki yüzyıllarda Oaxaca’dan ve Körfez kıyısından gelenlerin kendi mahalleleri vardı. Kendi mezar geleneklerini korudular.",
+          "Piramitlerin içinde kurban edilmiş insan ve hayvanlar bulundu. Kartal, puma ve yılanlar yeni yapının temeline gömülürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Tanrılar",
+            "deger": "Fırtına tanrısı ve Tüylü Yılan",
+            "not": "Bir su ya da dağ tanrıçası da tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yazı",
+            "deger": "Az sayıda işaret",
+            "not": "Uzun metin çözülemedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Plan",
+            "deger": "Cadde kuzeyden 15,5 derece doğuya sapar",
+            "not": "Güneşin battığı yer ve takvimle ilişkilendirilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sabah, taş üstünde mısır ezme sesiyle başlardı. Ezilen hamur yassı ekmek ya da buharda pişmiş tamal olurdu. Köpek ve hindi evde beslenirdi.",
+          "Agave bitkisinden ip, kumaş ve hafif içki yapılırdı. Bayramda insanlar geniş meydanlarda tütsü ve davul eşliğinde toplanırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehir 2.200 metre yükseklikte, dağlarla çevrili bir vadideydi. Kaynak suları tarlayı, yakındaki dağlar ise taş ve obsidyeni sağlardı. Haritadaki alan bir devlet sınırından çok, etki bölgesidir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Şehir merkezi",
+            "deger": "Ölüler Caddesi ve iki büyük piramit",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Meksika Vadisi",
+            "deger": "Tarlalar, göller ve köyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pachuca",
+            "deger": "Yeşil obsidyen dağları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Puebla",
+            "deger": "Rakip şehir Cholula",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Teotihuacan",
+      "not": "Nüfus, piramitler, patlamalar, tapınak, kurban, yönetim, evler, obsidyen, mahalleler ve çöküş",
+      "adres": "https://en.wikipedia.org/wiki/Teotihuacan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tikal, yön hesabı, yemekler, hayvanlar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "yil": -500,
+  "ad": "Magadha",
+  "altBaslik": "Buda’nın ve Mahavira’nın yürüdüğü, sonradan bütün Hindistan’a hükmedecek Ganj krallığı",
+  "konum": [84, 24.4],
+  "baskent": {
+    "ad": "Rajagriha",
+    "konum": [85.42, 25.03]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Magadha, Ganj Ovası’ndaki on altı büyük devletten biriydi. Zamanla ötekileri geçti. İki yüz yıl sonra Maurya İmparatorluğu buradan doğdu.",
+          "Kral Bimbisara komşu Anga’yı alarak ırmak ticaretine ulaştı. Oğlu Ajataşatru ise Ganj’ın kuzeyindeki Vajji birliğiyle uzun süre savaştı.",
+          "Buda ve Caynacılığın önderi Mahavira bu topraklarda ders verdi. İkisi de kurban törenlerini ve doğuştan üstünlüğü sorguladı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Krallar",
+            "deger": "Bimbisara ve Ajataşatru",
+            "not": "Yılları tartışmalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hanedan",
+            "deger": "Haryanka",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Buda’nın ölümü",
+            "deger": "MÖ 480 ya da 400 dolayı",
+            "not": "Gelenekler ve tarihçiler farklı yıl verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Rajagriha",
+            "not": "Bugünkü Rajgir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 6. yüzyıl",
+            "metin": "Ganj Ovası’nda on altı büyük devlet"
+          },
+          {
+            "tarih": "MÖ 540 dolayı",
+            "metin": "Bimbisara’nın tahta çıkışı, uzun tarihlendirmeye göre"
+          },
+          {
+            "tarih": "MÖ 500 dolayı",
+            "metin": "Buda ve Mahavira’nın gezileri"
+          },
+          {
+            "tarih": "MÖ 490 dolayı",
+            "metin": "Ajataşatru tahta geçti, uzun tarihlendirmeye göre"
+          },
+          {
+            "tarih": "MÖ 5. yüzyıl",
+            "metin": "Vajji birliğiyle savaş"
+          },
+          {
+            "tarih": "MÖ 5. yüzyıl",
+            "metin": "Başkent Pataliputra’ya taşındı"
+          },
+          {
+            "tarih": "MÖ 345 dolayı",
+            "metin": "Nanda hanedanı"
+          },
+          {
+            "tarih": "MÖ 322 dolayı",
+            "metin": "Çandragupta Maurya imparatorluğu kurdu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral orduyu, vergiyi ve adaleti yönetirdi. Köy başkanlarını toplayıp dinlediği anlatılır. Kuzeydeki Vajji’de ise kral yoktu. Orada soylular kurultayda karar alırdı.",
+          "Geleneğe göre Ajataşatru babasını hapsedip ölüme bırakmış, sonra da pişman olup Buda’yı ziyaret etmişti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Bimbisara",
+            "not": "Evliliklerle dost edindi"
+          },
+          {
+            "ad": "Veliaht",
+            "deger": "Ajataşatru",
+            "not": "Babasının yerini aldı"
+          },
+          {
+            "ad": "Brahmanlar",
+            "deger": "Tören ustaları",
+            "not": "Doğudaki etkileri batıdan azdı"
+          },
+          {
+            "ad": "Gezgin öğretmenler",
+            "deger": "Budist ve Caynacı",
+            "not": "Krallar onlara bağış yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tarihler",
+            "deger": "MÖ 543 mü, 457 mi?",
+            "not": "Uzun ve kısa tarihlendirme Bimbisara için yaklaşık yüzyıl fark verir. Haritadaki MÖ 500 her ikisine göre de yaklaşıktır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bimbisara Budist miydi?",
+            "deger": "Yoksa Caynacı mı?",
+            "not": "İki geleneğin kitapları da onu kendi izleyicisi sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Toprak iki kez ürün verirdi. Pirinç fidesi suya dikilir, böylece kalabalık köyler ve şehirler beslenirdi. Yakındaki tepelerden demir ve kereste gelirdi.",
+          "Ganj bir ticaret yoluydu. Gemiler tuz, kumaş ve metal taşırdı. Üstüne damga vurulmuş gümüş parçalar para olarak dolaşmaya başlıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Loncalar",
+            "deger": "Dokumacı, çömlekçi ve demirciler",
+            "not": "Tüccar önderleri şehirde saygı görürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Filler",
+            "deger": "Ormandan yakalanır",
+            "not": "Savaşta Magadha’nın üstünlüğüydü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vergi",
+            "deger": "Ürünün bir payı",
+            "not": "Altıda bir olduğu anlatılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirler büyüdükçe insanlar eski inançları sorguladı. Gezgin düşünürler ağaç altında tartışırdı. Kimi ruhun yeniden doğduğuna, kimi hiçbir şeyin kalmadığına inanırdı.",
+          "Buda her kesimden öğrenci kabul etti ve geleneğe göre sonunda bir kadınlar topluluğu da kurdu. Mahavira ise hiçbir canlıya zarar vermemeyi en üstün kural saydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Halkın konuştuğu Prakrit",
+            "not": "Törenlerde Sanskritçe",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tıp",
+            "deger": "Hekim Civaka’nın öyküleri",
+            "not": "Kralı ve Buda’yı iyileştirdiği anlatılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Ambapali",
+            "not": "Vaişali’nin ünlü ve varlıklı kadını, bahçesini Buda’ya bağışladığı anlatılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylüler sazdan çatılı evlerde otururdu. Pirinç lapası, mercimek, süt ve mango yenirdi. Yağmur aylarında yollar kapanır, gezgin keşişler tek yerde kalırdı.",
+          "Şehir kapısında pazar kurulur, hokkabazlar ve zar oynayanlar toplanırdı. Bayramda filler süslenirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Başkent Rajagriha beş tepenin arasındaydı. Çevresindeki kilometrelerce uzun taş surların kalıntısı bugün de görülür. Kuzeyde Ganj, güneyde ormanlı tepeler ülkeyi korurdu. Haritadaki alan ise fazla güneybatıda kalıyor. Gerçekte krallığın kalbi, Rajagriha’nın çevresi ve Ganj’ın güney kıyısıydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ganj kıyısı",
+            "deger": "Pirinç, gemiler ve sonra Pataliputra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Rajagriha",
+            "deger": "Saray, sur ve kaplıcalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney tepeleri",
+            "deger": "Demir, orman ve filler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Anga",
+            "deger": "Doğudaki ticaret şehri Çampa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Magadha",
+      "not": "Krallar, başkentler, savaşlar, Buda, Mahavira ve tarih tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Magadha",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Vajji düzeni, pirinç, loncalar, para, hekim Civaka, Ambapali ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

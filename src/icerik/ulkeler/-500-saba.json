@@ -1,0 +1,274 @@
+{
+  "yil": -500,
+  "ad": "Saba",
+  "altBaslik": "Çölün kıyısında dev bir bentle bahçe kuran, buhur kervanlarıyla zenginleşen Yemen krallığı",
+  "konum": [45, 15.8],
+  "baskent": {
+    "ad": "Marib",
+    "konum": [45.33, 15.43]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Saba, bugünkü Yemen’de yağmuru toplayıp çölü yeşerten bir ülkeydi. Marib’deki bent yağmur sularını tutar, yaklaşık 10 bin hektar bahçeyi sulardı.",
+          "Tanrılara yakılan buhur ve mür ağaçları yalnız bu bölgede ve karşı kıyıda yetişirdi. Mısır’dan Babil’e kadar her tapınak bunu isterdi. Deve kervanları bu isteği altına çevirdi.",
+          "MÖ 7. yüzyılda Kral Karib’il Vatar komşularını yenmişti. MÖ 500’den sonra ise Ma’in, Kataban ve Hadramut kendi başına güçlendi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kuruluşu",
+            "deger": "MÖ 1000–800 arası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Karib’il Vatar’ın yılları",
+            "deger": "MÖ 620–600 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Marib Bendi’nin suladığı alan",
+            "deger": "10 bin hektar dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Marib",
+            "not": "Sirvah da önemli bir merkezdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 8. yüzyıl",
+            "metin": "İlk Saba yazıtları"
+          },
+          {
+            "tarih": "MÖ 715 dolayı",
+            "metin": "Asur kaynaklarında Sabalı bir hükümdarın armağanı"
+          },
+          {
+            "tarih": "MÖ 600 dolayı",
+            "metin": "Karib’il Vatar’ın seferleri"
+          },
+          {
+            "tarih": "MÖ 6. yüzyıl",
+            "metin": "Marib’de büyük bent tamamlandı"
+          },
+          {
+            "tarih": "MÖ 500’den sonra",
+            "metin": "Ma’in ve Kataban kervan yollarında yükseldi"
+          },
+          {
+            "tarih": "MÖ 26–25",
+            "metin": "Roma ordusu Marib’i alamadı"
+          },
+          {
+            "tarih": "MS 275 dolayı",
+            "metin": "Himyer, Saba’yı kendine kattı"
+          },
+          {
+            "tarih": "MS 6. yüzyıl",
+            "metin": "Bent son kez yıkıldı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hükümdarlar “mukarrib” unvanını kullanırdı. Bu söz “birleştiren” anlamına gelir. Yani birçok kabileyi tek bir antlaşma altında tutan kişiydi. Güç azalınca yalnız “kral” denmeye başladı.",
+          "Büyük işler taşlara yazılırdı. Bent onarımı, savaş ganimeti ve su paylaşımı bu yazılardan bilinir."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Mukarrib",
+            "deger": "Birleştirici hükümdar",
+            "not": "Bent, savaş ve tapınak"
+          },
+          {
+            "ad": "Kabileler",
+            "deger": "Her birinin önderi ve tanrısı var"
+          },
+          {
+            "ad": "Tapınaklar",
+            "deger": "Buhurdan pay alır",
+            "not": "Toprak ve hazine sahibi"
+          },
+          {
+            "ad": "Kervancılar",
+            "deger": "Çöl yollarının ustaları",
+            "not": "Kuyular için antlaşma yapar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Saba Melikesi",
+            "deger": "Gerçek mi, efsane mi?",
+            "not": "Tevrat, Kur’an ve Etiyopya geleneği onu anlatır. O çağın yazıtlarında kadın hükümdar ya da Süleyman’a elçi izi yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Etiyopya’daki izler",
+            "deger": "Sabalı göçmenler mi, yerli krallık mı?",
+            "not": "Tigray’da aynı yazı ve tanrılar bulundu. Çoğu araştırmacı yerli toplumla karışmayı düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kervanlar Marib’den kuzeye, vahadan vahaya iki aydan uzun yürürdü. Her durakta su, yem ve koruma için ücret ödenirdi. Gazze’ye varan mal bu yüzden çok pahalıydı.",
+          "Halkın çoğu çiftçiydi. Sel suyuyla sulanan tarlalarda sorgum, buğday, hurma ve susam yetişirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Bent",
+            "deger": "Toprak set ve iki taş kapı",
+            "not": "Onarımı binlerce kişiyi toplardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Buhur",
+            "deger": "Ağaç çizilir, reçinesi kurutulur",
+            "not": "Dhofar ve Hadramut’tan gelirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Deve",
+            "deger": "Uzun çöl yolunun anahtarı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Baş tanrı Almakah’tı. Marib yakınındaki Avvam Tapınağı’na hac için gelinir, dilek yerine gelince tunç bir heykelcik bırakılırdı.",
+          "Sabaca, Arapçanın akrabası ayrı bir dildi. Köşeli ve düzgün harfleri taş ustaları kadar sıradan insanlar da kullandı. Tahta çubuklara mektup ve senet yazılmıştır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Bağış yazıtlarında adları var",
+            "not": "Mülk sahibi olanlar bilinir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Günah yazıtları",
+            "deger": "İnsanlar suçunu taşa yazdırırdı",
+            "not": "Tapınak kuralını çiğnemek gibi. Çoğu daha geç yüzyıllardan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mimari",
+            "deger": "Tek parça yüksek sütunlar",
+            "not": "Bazıları bugün de ayakta",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Taş temelli, çok katlı kerpiç evlerde alt kat hayvanlara ayrılırdı. Hurma, sorgum ekmeği ve süt günlük yiyecekti.",
+          "Yağmur mevsiminde herkes setin haberini beklerdi. Sel geldiğinde kanallar açılır, su tarlalara paylaştırılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bir yanda yağmur alan yüksek dağlar, öbür yanda Rubülhali çölü vardı. Marib ikisinin tam arasında, bir vadinin ağzındaydı. Haritadaki alan ise fazla batıda kalıyor ve Marib’i dışarıda bırakıyor. Gerçekte başkent ülkenin kalbindeydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Marib Vahası",
+            "deger": "Başkent, bent ve tapınak",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dağlar",
+            "deger": "Teras tarlalar ve kaleler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cevf",
+            "deger": "Ma’in şehirleri ve kervan yolu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kızıldeniz kıyısı",
+            "deger": "Afrika’ya geçiş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Sheba",
+      "not": "Kuruluş, bent, Karib’il Vatar, mukarrib, buhur, Almakah, melike, Etiyopya ve çöküş",
+      "adres": "https://en.wikipedia.org/wiki/Sheba",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Asur kaydı, kervan süresi, günah yazıtları, çubuk mektuplar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
