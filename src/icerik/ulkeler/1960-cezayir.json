@@ -44,7 +44,7 @@
           {
             "ad": "Yönetim merkezi",
             "deger": "Cezayir",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -83,7 +83,7 @@
           },
           {
             "tarih": "8 Ocak 1961",
-            "metin": "Halk oylamasında kendi geleceğini belirlemeye %75 evet"
+            "metin": "Kendi geleceğini belirleme oylaması: Fransa ile toplamda %75, Cezayir’de %69,51 evet"
           },
           {
             "tarih": "18 Mart 1962",
@@ -145,7 +145,7 @@
             "ad": "Nasıl anlatılmalı?",
             "deger": "Savaş mı, “düzeni sağlama” mı?",
             "not": "Fransa devleti “savaş” sözünü ancak 1999’da yasaya koydu. Cezayir ise bunu bir devrim olarak anar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -167,21 +167,21 @@
             "ad": "Hassi Messaoud",
             "deger": "Büyük petrol alanı",
             "not": "Boru hattı 1959’da Akdeniz’e ulaştı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Constantine Planı",
             "deger": "1958’de açıklandı",
             "not": "İş, konut ve okul sözü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Çalışmaya gidenler",
             "deger": "Fransa’da 300 binden çok Cezayirli",
             "not": "Cepheye ödenti de verirlerdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tahmin"
           }
         ]
@@ -210,14 +210,14 @@
             "ad": "Reggan",
             "deger": "Fransa’nın ilk atom denemesi",
             "not": "13 Şubat 1960, Sahra’da",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Futbol",
             "deger": "Cephenin kendi takımı",
             "not": "Fransa’da oynayan yıldızlar 1958’de kaçıp kurdu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -245,25 +245,25 @@
           {
             "ad": "Kıyı ovaları",
             "deger": "Cezayir, Oran ve bağlar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kabiliye",
             "deger": "Berberi köyleri ve direnişin merkezi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Aures Dağları",
             "deger": "Savaşın ilk ateşi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Sahra",
             "deger": "Petrol, gaz ve deneme alanı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -279,7 +279,7 @@
     },
     {
       "ad": "Genel tarih bilgisi",
-      "not": "Aralık 1960 yürüyüşleri, asker sayısı, petrol, plan, atom denemesi, futbol ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "Aralık 1960 yürüyüşleri, asker sayısı, petrol, plan, atom denemesi, futbol ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]

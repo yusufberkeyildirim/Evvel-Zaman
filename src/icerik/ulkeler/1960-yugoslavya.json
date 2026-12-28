@@ -24,7 +24,7 @@
             "ad": "Cumhurbaşkanı",
             "deger": "Josip Broz Tito",
             "not": "1953–1980",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -43,7 +43,7 @@
           {
             "ad": "Başkent",
             "deger": "Belgrad",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -133,14 +133,14 @@
             "ad": "Özyönetim gerçek miydi?",
             "deger": "İşçinin sözü mü, vitrin mi?",
             "not": "Kurullar bazı kararları gerçekten aldı. Müdür ve parti ise çoğu yerde son sözü söyledi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
             "ad": "Birlik kalıcı mıydı?",
             "deger": "Kardeşlik mi, bastırılan kavga mı?",
             "not": "Kimi karma evlilik ve ortak yaşamı, kimi konuşulamayan savaş yaralarını öne çıkarır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -162,21 +162,21 @@
             "ad": "Kragujevac",
             "deger": "Zastava otomobil fabrikası",
             "not": "Küçük “Fića” 1955’ten beri üretiliyordu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Gemi ve maden",
             "deger": "Rijeka, Split ve Bosna",
             "not": "Dış satımın ağır kolu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kıyı",
             "deger": "Turizm yeni büyüyor",
             "not": "Batılılar Dubrovnik’e gelmeye başladı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -198,21 +198,21 @@
             "ad": "Türkiye’ye göç",
             "deger": "1950’lerde on binlerce Müslüman",
             "not": "Makedonya, Kosova ve Sancak’tan",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tahmin"
           },
           {
             "ad": "Edebiyat",
             "deger": "İvo Andriç",
             "not": "1961 Nobeli, “Drina Köprüsü”",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Spor",
             "deger": "1960 Roma futbol altını",
             "not": "Aynı yıl Avrupa ikinciliği",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -240,25 +240,25 @@
           {
             "ad": "Slovenya ve Hırvatistan",
             "deger": "Sanayi, kıyı ve daha yüksek gelir",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Sırbistan",
             "deger": "Başkent, tahıl ve özerk bölgeler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Bosna-Hersek",
             "deger": "Maden, çelik ve karma şehirler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Karadağ ve Makedonya",
             "deger": "Dağlar, tütün ve daha az yatırım",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -274,7 +274,7 @@
     },
     {
       "ad": "Genel tarih bilgisi",
-      "not": "1960 Birleşmiş Milletler çağrısı, Trieste, toprak, bölge farkı, Türkiye’ye göç, spor ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "1960 Birleşmiş Milletler çağrısı, Trieste, toprak, bölge farkı, Türkiye’ye göç, spor ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]

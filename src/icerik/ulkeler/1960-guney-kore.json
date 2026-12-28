@@ -37,14 +37,14 @@
           {
             "ad": "Cumhurbaşkanı",
             "deger": "Yun Bo-seon",
-            "not": "13 Ağustos’ta seçildi",
+            "not": "Ağustos 1960’ta seçildi",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Başkent",
             "deger": "Seul",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -82,7 +82,7 @@
             "metin": "İkinci Cumhuriyet’in anayasası"
           },
           {
-            "tarih": "13 Ağustos 1960",
+            "tarih": "Ağustos 1960",
             "metin": "Yun cumhurbaşkanı seçildi"
           },
           {
@@ -134,14 +134,14 @@
             "ad": "İkinci Cumhuriyet neden bitti?",
             "deger": "Zayıf yönetim mi, hırslı subaylar mı?",
             "not": "Darbeciler kargaşayı gerekçe gösterdi. Karşı görüş, yönetime yeterli zaman verilmediğini söyler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
             "ad": "Rhee nasıl anılmalı?",
             "deger": "Kurucu mu, baskıcı mı?",
             "not": "Kimi onu devleti kuran lider, kimi demokrasiyi ezen başkan olarak anlatır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -163,21 +163,21 @@
             "ad": "“Üç beyaz”",
             "deger": "Un, şeker ve pamuk",
             "not": "Yardım malını işleyen fabrikalar büyüdü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Bahar açlığı",
             "deger": "Ambar boşalır, arpa henüz olmamıştır",
             "not": "Köyde her yılın zor ayları",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Dış satım",
             "deger": "Tungsten, balık ve ipek",
             "not": "Toplamı çok küçüktü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -199,21 +199,21 @@
             "ad": "Okuma yazma",
             "deger": "Hızla yayıldı",
             "not": "1945’te çoğunluk okuyamıyordu, 1960’ta tersine dönmüştü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Seul",
             "deger": "2,5 milyon dolayında insan",
             "not": "Dere boylarında tahta barakalar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tahmin"
           },
           {
             "ad": "Sinema",
             "deger": "“Hizmetçi” filmi",
             "not": "1960’ta çekildi, bugün klasik sayılır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -241,25 +241,25 @@
           {
             "ad": "Seul ve çevresi",
             "deger": "Yönetim, üniversiteler ve sınır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Güneydoğu",
             "deger": "Pusan Limanı, Taegu ve Masan",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Güneybatı",
             "deger": "Pirinç ovaları",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Cheju Adası",
             "deger": "Dalgıç kadınlar ve yanardağ",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -275,7 +275,7 @@
     },
     {
       "ad": "Genel tarih bilgisi",
-      "not": "Rhee’nin yaşı, ordu, yardım, toprak reformu, okuryazarlık, sinema ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "Rhee’nin yaşı, ordu, yardım, toprak reformu, okuryazarlık, sinema ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]

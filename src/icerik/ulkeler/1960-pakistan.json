@@ -43,7 +43,7 @@
             "ad": "Geçici başkent",
             "deger": "Ravalpindi",
             "not": "Karaçi’den sonra, İslamabad yapılırken",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -144,7 +144,7 @@
             "ad": "Keşmir",
             "deger": "Kimin olmalı?",
             "not": "Hindistan ve Pakistan 1947’den beri tamamını istiyor. 1960’ta bölge ateşkes çizgisiyle ikiye ayrılmıştı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -165,7 +165,6 @@
           {
             "ad": "Toprak sınırı",
             "deger": "500 akre sulu, 1.000 akre kuru",
-            "not": "Aile üyelerine bölerek aşanlar oldu",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -201,21 +200,21 @@
             "ad": "Göçmenler",
             "deger": "Karaçi’de yeni mahalleler",
             "not": "1947’de gelen ailelerin bir bölümü hâlâ barakadaydı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Spor",
             "deger": "Çim hokeyi altını",
             "not": "1960 Roma Olimpiyatı’nda Hindistan’ı yendiler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Köy yaşamı",
             "deger": "Halkın büyük çoğunluğu",
             "not": "Okuryazarlık düşüktü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -243,25 +242,25 @@
           {
             "ad": "Pencap",
             "deger": "Sulu tarlalar, Lahor ve ordunun merkezi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Sind",
             "deger": "Karaçi Limanı ve sanayi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kuzeybatı ve Belucistan",
             "deger": "Dağlar, aşiretler ve otlaklar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Doğu Pakistan",
             "deger": "Pirinç, jüt ve en kalabalık bölge",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -283,7 +282,7 @@
     },
     {
       "ad": "Genel tarih bilgisi",
-      "not": "1952 olayı, dil düzenlemesi, Keşmir, Olimpiyat, televizyon ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "1952 olayı, dil düzenlemesi, Keşmir, Olimpiyat, televizyon ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]

@@ -12,7 +12,7 @@
       {
         "tur": "metin",
         "paragraflar": [
-          "1960’ta Güney Afrika’da insanın yaşayacağı yeri, işini, okulunu ve evleneceği kişiyi ırkı belirliyordu. Bu düzene apartheid, yani “ayrılık” denirdi. Yönetim yalnız beyazların oyuyla seçiliyordu.",
+          "1960’ta Güney Afrika’da insanın yaşayacağı yeri, işini, okulunu ve evleneceği kişiyi ırkı belirliyordu. Bu düzene apartheid, yani “ayrılık” denirdi. Yönetim neredeyse yalnız beyazların oyuyla seçiliyordu. Kap’taki melez seçmenler ayrı bir listeyle birkaç beyaz temsilci seçebiliyordu.",
           "Siyahlar her an geçiş belgesi taşımak zorundaydı. 21 Mart’ta Sharpeville’de binlerce kişi belgesiz gelip tutuklanmayı istedi. Polis iki dakikada 1.344 mermi attı. Vurulanların çoğu kaçarken sırtından yaralandı.",
           "Hükûmet olağanüstü hâl ilan etti, 18 binden çok insanı tutukladı ve direniş örgütlerini yasakladı. Ekim’de yalnız beyazların oy verdiği halk oylamasında cumhuriyet kabul edildi."
         ]
@@ -37,7 +37,7 @@
           {
             "ad": "Başbakan",
             "deger": "Hendrik Verwoerd",
-            "not": "1958–1966",
+            "not": "1958’den beri",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -45,7 +45,7 @@
             "ad": "Yönetim başkenti",
             "deger": "Pretoria",
             "not": "Parlamento Kap’taydı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -112,7 +112,7 @@
           },
           {
             "ad": "Meclis",
-            "deger": "Yalnız beyaz seçmen",
+            "deger": "Neredeyse yalnız beyaz seçmen",
             "not": "İki büyük parti"
           },
           {
@@ -135,7 +135,7 @@
             "ad": "Polis neden ateş etti?",
             "deger": "Panik mi, kasıt mı?",
             "not": "Polis taş atıldığını ve korktuğunu söyledi. Hakikat Komisyonu 1998’de ağır hak ihlali kararı verdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
@@ -164,21 +164,21 @@
             "ad": "Altın madenleri",
             "deger": "Johannesburg çevresi",
             "not": "Kilometrelerce derinde",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "İşçi yurtları",
             "deger": "Aileden uzakta sözleşmeli yaşam",
             "not": "Aylarca eve gidilemezdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "İş ayrımı",
             "deger": "Birçok meslek beyazlara ayrılmıştı",
             "not": "Yasa böyleydi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -200,14 +200,14 @@
             "ad": "Nobel Barış Ödülü",
             "deger": "Albert Luthuli",
             "not": "1960 ödülü, 1961’de verildi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Miriam Makeba",
             "deger": "Dünyaca ünlü şarkıcı",
             "not": "1960’ta annesinin cenazesine dönmesine izin verilmedi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -242,25 +242,25 @@
           {
             "ad": "Transvaal",
             "deger": "Altın, Johannesburg, Pretoria ve Sharpeville",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kap",
             "deger": "Parlamento, bağlar ve liman",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Natal",
             "deger": "Zulu yurdu, şeker ve Hint topluluğu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Özgür Devlet",
             "deger": "Mısır tarlaları ve Afrikaner çiftçiler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -282,7 +282,7 @@
     },
     {
       "ad": "Genel tarih bilgisi",
-      "not": "Yasak tarihi, madenler, okullar, Sophiatown, Luthuli, Makeba ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "Yasak tarihi, madenler, okullar, Sophiatown, Luthuli, Makeba ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]

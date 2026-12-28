@@ -22,8 +22,9 @@
         "satirlar": [
           {
             "ad": "Nüfus, 1960",
-            "deger": "70.992.343",
-            "kaynak": "Vikipedi",
+            "deger": "70.070.457",
+            "not": "Sayım sonucu",
+            "kaynak": "IBGE",
             "kesinlik": "kayitli"
           },
           {
@@ -122,7 +123,7 @@
           {
             "ad": "Sendikalar",
             "deger": "Vargas döneminin mirası",
-            "not": "İşçi Partisi’ne yakın"
+            "not": "Brezilya İşçi Partisi’ne (PTB) yakın"
           }
         ]
       },
@@ -134,14 +135,14 @@
             "ad": "Brasília değdi mi?",
             "deger": "İçerinin kapısı mı, pahalı düş mü?",
             "not": "İç bölgelere yol ve nüfus getirdi. Büyük maliyet, borç ve işçilerin kenar şehirlere itilmesi eleştirildi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
             "ad": "Kubitschek dönemi",
             "deger": "Altın yıllar mı, ertelenen fatura mı?",
             "not": "Hızlı büyüme de, ardından gelen enflasyon ve kriz de onun mirası sayılır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -160,24 +161,24 @@
         "baslik": "Nasıl işliyordu?",
         "satirlar": [
           {
-            "ad": "Dış borç",
-            "deger": "87 milyondan 297 milyon dolara",
-            "not": "Kubitschek dönemi boyunca, Vikipedi’nin verdiği sayı",
-            "kaynak": "Vikipedi",
-            "kesinlik": "tartismali"
+            "ad": "Dış borç, 1960",
+            "deger": "3,7 milyar dolar dolayında",
+            "not": "Kayıt dışı borçlar da içinde",
+            "kaynak": "Abreu, PUC-Rio",
+            "kesinlik": "tahmin"
           },
           {
             "ad": "Yollar",
             "deger": "Belém–Brasília",
             "not": "Ormandan geçen uzun yol 1960’ta açıldı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kahve",
             "deger": "Fiyatı düşüyordu",
             "not": "Devlet fazlasını satın alıp depoladı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -199,20 +200,19 @@
             "ad": "Müzik",
             "deger": "João Gilberto",
             "not": "“Chega de Saudade” 1958–59’da çıktı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kitap",
             "deger": "“Yoksulluk Günlüğü”",
             "not": "Kâğıt toplayan Carolina Maria de Jesus’un 1960’taki kitabı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Din",
             "deger": "1950’de %93 Katolik",
-            "not": "Afrika kökenli Candomblé de yaygındı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
@@ -241,25 +241,25 @@
           {
             "ad": "Güneydoğu",
             "deger": "Rio, São Paulo, sanayi ve kahve",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kuzeydoğu",
             "deger": "Şeker, kuraklık ve göç",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Orta Batı",
             "deger": "Brasília ve sığır otlakları",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Amazon",
             "deger": "Orman, ırmaklar ve yerli halklar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -269,13 +269,25 @@
   "kaynaklar": [
     {
       "ad": "Vikipedi (İngilizce), Fourth Brazilian Republic",
-      "not": "Kubitschek, plan, Brasília, borç, Quadros, Goulart, darbe ve nüfus",
+      "not": "Kubitschek, plan, Brasília, Quadros, Goulart, darbe ve dinler",
       "adres": "https://en.wikipedia.org/wiki/Fourth_Brazilian_Republic",
       "karsilastirildi": true
     },
     {
+      "ad": "Brezilya Coğrafya ve İstatistik Kurumu (IBGE)",
+      "not": "1960 sayımının nüfusu",
+      "adres": "https://censo2010.ibge.gov.br/en/571-censo-2010/censo-2010-materiais/guia-do-censo/9193-introduction.html",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Marcelo de Paiva Abreu, PUC-Rio, çalışma metni 699",
+      "not": "Dış borç, Tablo 3",
+      "adres": "https://www.econ.puc-rio.br/api/uploads/adm/trabalhos/files/td699.pdf",
+      "karsilastirildi": true
+    },
+    {
       "ad": "Genel tarih bilgisi",
-      "not": "Seçim kuralları, otomobil, kahve payı, yollar, göç, müzik, kitap ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "Seçim kuralları, otomobil, kahve payı, yollar, göç, müzik, kitap ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]

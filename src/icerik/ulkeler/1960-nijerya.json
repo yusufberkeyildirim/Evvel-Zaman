@@ -35,8 +35,9 @@
             "kesinlik": "tartismali"
           },
           {
-            "ad": "Yüzölçümü",
+            "ad": "Yüzölçümü, 1963",
             "deger": "923.768 km²",
+            "not": "Kuzey Kamerun 1961’de katıldı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -44,7 +45,7 @@
             "ad": "Başkent",
             "deger": "Lagos",
             "not": "Sonradan Abuja",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -134,14 +135,14 @@
             "ad": "Federasyon neden sarsıldı?",
             "deger": "Halk ayrılığı mı, İngiliz düzeni mi?",
             "not": "Bir görüş bölgesel rekabeti öne çıkarır. Öteki, dengesiz bölgeleri İngiliz yönetiminin kurduğunu vurgular",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
             "ad": "Sayımlar",
             "deger": "Gerçek nüfus kaçtı?",
             "not": "Meclis sandalyesi nüfusa bağlıydı. Bölgeler birbirini sayıyı şişirmekle suçladı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -163,21 +164,21 @@
             "ad": "Alım kurulları",
             "deger": "Ürünü tek elden satar",
             "not": "Gelir bölge okullarına ve yollarına giderdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Oloibiri",
             "deger": "İlk petrol kuyusu",
             "not": "1958’de dış satım başladı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Para",
             "deger": "Nijerya poundu",
             "not": "İngiliz poundu ile eşdeğer",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -199,21 +200,21 @@
             "ad": "İbadan Üniversitesi",
             "deger": "Yeni kuşağın okulu",
             "not": "1948’de kuruldu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Televizyon",
             "deger": "İbadan, 1959",
             "not": "Afrika’nın ilk yayınlarından",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Müzik",
             "deger": "Highlife",
             "not": "Lagos gecelerinin gitar ve üflemeli ezgileri",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -241,25 +242,25 @@
           {
             "ad": "Kuzey",
             "deger": "Hausa ve Fulani, yer fıstığı ve emirlikler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Batı",
             "deger": "Yoruba şehirleri ve kakao",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Doğu",
             "deger": "İgbo yurdu, palmiye ve petrol",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Lagos",
             "deger": "Federal başkent ve liman",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -275,7 +276,7 @@
     },
     {
       "ad": "Genel tarih bilgisi",
-      "not": "Petrol, tarım, okullar, Kamerun oylaması, televizyon, edebiyat ve gündelik hayat tek tek karşılaştırılmadı",
+      "not": "Petrol, tarım, okullar, Kamerun oylaması, televizyon, edebiyat ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
       "karsilastirildi": false
     }
   ]
