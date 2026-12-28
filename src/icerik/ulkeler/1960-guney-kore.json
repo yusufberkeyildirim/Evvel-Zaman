@@ -1,0 +1,282 @@
+{
+  "yil": 1960,
+  "ad": "Güney Kore",
+  "altBaslik": "Öğrencilerin başkanı devirdiği, savaştan yedi yıl sonra hâlâ yoksul yarımada ülkesi",
+  "konum": [127.8, 36.4],
+  "baskent": {
+    "ad": "Seul",
+    "konum": [126.98, 37.57]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960’ın baharında Güney Kore’nin öğrencileri tarihi değiştirdi. On iki yıldır yöneten Syngman Rhee, hileli bir seçimin ardından sokağa dökülen halk yüzünden görevi bıraktı.",
+          "Kıvılcım liman şehri Masan’da çıktı. Lise öğrencisi Kim Ju-yul’un bedeni denizde, başına gaz fişeği saplanmış olarak bulundu. Seul’de 100 binden çok öğrenci saraya yürüdü ve polis ateş açtı.",
+          "Yaz gelince parlamentonun güçlü olduğu yeni bir düzen kuruldu. Ama bu özgür dönem bir yıldan az sürdü. Mayıs 1961’de General Park Chung-hee yönetimi aldı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "19 Nisan’da ölenler",
+            "deger": "180 dolayında",
+            "not": "Bütün gösterilerde 186 diye verilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Chang Myon",
+            "not": "Ağustos 1960’tan sonra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Yun Bo-seon",
+            "not": "13 Ağustos’ta seçildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Seul",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1948",
+            "metin": "Kore Cumhuriyeti kuruldu"
+          },
+          {
+            "tarih": "1950–1953",
+            "metin": "Kore Savaşı"
+          },
+          {
+            "tarih": "15 Mart 1960",
+            "metin": "Hileli seçim ve Masan gösterileri"
+          },
+          {
+            "tarih": "11 Nisan 1960",
+            "metin": "Kim Ju-yul’un bedeni bulundu"
+          },
+          {
+            "tarih": "19 Nisan 1960",
+            "metin": "Polis Seul’de öğrencilere ateş açtı"
+          },
+          {
+            "tarih": "26 Nisan 1960",
+            "metin": "Rhee istifa etti"
+          },
+          {
+            "tarih": "15 Haziran 1960",
+            "metin": "İkinci Cumhuriyet’in anayasası"
+          },
+          {
+            "tarih": "13 Ağustos 1960",
+            "metin": "Yun cumhurbaşkanı seçildi"
+          },
+          {
+            "tarih": "16 Mayıs 1961",
+            "metin": "Park Chung-hee’nin darbesi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rhee anayasayı değiştirerek görev süresini uzatmış, rakiplerini Ulusal Güvenlik Yasası ile bastırmıştı. 1960’ta yalnız onun değil, yardımcısının seçimi de belirleyiciydi, çünkü Rhee 84 yaşındaydı.",
+          "Yeni düzende asıl güç başbakandaydı. İktidar partisi ikiye bölündü. Sokakta her gün bir istek için yürüyüş yapılıyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başbakan",
+            "deger": "Chang Myon",
+            "not": "Hükûmetin başı"
+          },
+          {
+            "ad": "Başkan",
+            "deger": "Yun Bo-seon",
+            "not": "Daha çok temsil görevi"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "600 bin kadar asker",
+            "not": "Ülkenin en düzenli kurumu"
+          },
+          {
+            "ad": "ABD",
+            "deger": "Asker ve yardım",
+            "not": "Bütçenin büyük dayanağı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "İkinci Cumhuriyet neden bitti?",
+            "deger": "Zayıf yönetim mi, hırslı subaylar mı?",
+            "not": "Darbeciler kargaşayı gerekçe gösterdi. Karşı görüş, yönetime yeterli zaman verilmediğini söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Rhee nasıl anılmalı?",
+            "deger": "Kurucu mu, baskıcı mı?",
+            "not": "Kimi onu devleti kuran lider, kimi demokrasiyi ezen başkan olarak anlatır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke dünyanın yoksulları arasındaydı. Maden ve sanayinin çoğu kuzeyde kalmıştı. Bütçe ABD yardımıyla dönüyor, un ve pamuk gemilerle geliyordu.",
+          "Savaş öncesinde yapılan toprak reformu ise köyü değiştirmişti. Büyük toprak sahipleri azalmış, köylüler kendi tarlalarına kavuşmuştu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "“Üç beyaz”",
+            "deger": "Un, şeker ve pamuk",
+            "not": "Yardım malını işleyen fabrikalar büyüdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bahar açlığı",
+            "deger": "Ambar boşalır, arpa henüz olmamıştır",
+            "not": "Köyde her yılın zor ayları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dış satım",
+            "deger": "Tungsten, balık ve ipek",
+            "not": "Toplamı çok küçüktü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yoksulluğa karşın okul her şeyin önündeydi. Aileler öküzünü satıp çocuğunu üniversiteye gönderirdi. Nisan’ın öğrencileri bu kuşaktandı.",
+          "Milyonlarca kişi savaşta kuzeydeki yakınlarından ayrı düşmüştü. Mektup, telefon ya da ziyaret yolu yoktu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuma yazma",
+            "deger": "Hızla yayıldı",
+            "not": "1945’te çoğunluk okuyamıyordu, 1960’ta tersine dönmüştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seul",
+            "deger": "2,5 milyon dolayında insan",
+            "not": "Dere boylarında tahta barakalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Sinema",
+            "deger": "“Hizmetçi” filmi",
+            "not": "1960’ta çekildi, bugün klasik sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Sabah kömür briketi yakılır, yer altı kanallarıyla döşeme ısınırdı. Sofrada pirinç arpayla karıştırılır, kimchi her öğünde bulunurdu.",
+          "Okul dağılınca çocuklar yardım süt tozunu paylaşırdı. Gece yarısı siren çalar, sokağa çıkma yasağı başlardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke dağlık bir yarımadanın güney yarısıydı. Kuzeyde 4 kilometre genişliğindeki askersiz bölge ülkeyi komşusundan bütünüyle ayırıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Seul ve çevresi",
+            "deger": "Yönetim, üniversiteler ve sınır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güneydoğu",
+            "deger": "Pusan Limanı, Taegu ve Masan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güneybatı",
+            "deger": "Pirinç ovaları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cheju Adası",
+            "deger": "Dalgıç kadınlar ve yanardağ",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), April Revolution",
+      "not": "Seçim, Masan, ölenler, istifa, yeni düzen, Chang, Yun ve darbe",
+      "adres": "https://en.wikipedia.org/wiki/April_Revolution",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Rhee’nin yaşı, ordu, yardım, toprak reformu, okuryazarlık, sinema ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

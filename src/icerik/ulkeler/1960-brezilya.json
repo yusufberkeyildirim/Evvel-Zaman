@@ -1,0 +1,282 @@
+{
+  "yil": 1960,
+  "ad": "Brezilya",
+  "altBaslik": "Üç buçuk yılda bozkıra başkent kuran, bossa nova söyleyen ve borcu büyüyen ülke",
+  "konum": [-53, -10.5],
+  "baskent": {
+    "ad": "Brasília",
+    "konum": [-47.88, -15.79]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "21 Nisan 1960’ta Brezilya’nın yeni başkenti açıldı. Brasília üç buçuk yıl önce boş bir yayladaydı. Lúcio Costa’nın uçağı andıran planı ve Oscar Niemeyer’in beyaz yapıları dünyayı şaşırttı.",
+          "Başkan Juscelino Kubitschek “elli yılı beş yıla sığdırma” sözü vermişti. Yollar, barajlar ve otomobil fabrikaları kuruldu. Bedeli ise büyüyen borç ve yükselen fiyatlardı.",
+          "Ekim’de seçmenler, simgesi süpürge olan Jânio Quadros’u seçti. Yolsuzluğu süpüreceğini söylüyordu. Göreve gelişinden yedi ay sonra istifa etti ve ülkeyi krize soktu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1960",
+            "deger": "70.992.343",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkan",
+            "deger": "Juscelino Kubitschek",
+            "not": "31 Ocak 1961’e kadar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hedefler Planı",
+            "deger": "31 hedef",
+            "not": "Enerji, ulaşım, besin, sanayi, eğitim ve başkent",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Brasília",
+            "not": "21 Nisan’a kadar Rio de Janeiro",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "31 Ocak 1956",
+            "metin": "Kubitschek göreve başladı"
+          },
+          {
+            "tarih": "1958",
+            "metin": "İlk Dünya Kupası, 17 yaşındaki Pelé"
+          },
+          {
+            "tarih": "21 Nisan 1960",
+            "metin": "Brasília açıldı"
+          },
+          {
+            "tarih": "3 Ekim 1960",
+            "metin": "Quadros başkan seçildi"
+          },
+          {
+            "tarih": "25 Ağustos 1961",
+            "metin": "Quadros istifa etti"
+          },
+          {
+            "tarih": "7 Eylül 1961",
+            "metin": "Goulart başkan oldu, yetkileri kısıtlandı"
+          },
+          {
+            "tarih": "Ocak 1963",
+            "metin": "Halk oylamasıyla başkanlık düzeni geri geldi"
+          },
+          {
+            "tarih": "1 Nisan 1964",
+            "metin": "Askerî darbe"
+          },
+          {
+            "tarih": "1985",
+            "metin": "Sivil yönetime dönüş"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Seçimler canlı ve çekişmeliydi. Ama okuma yazma bilmeyenler oy veremiyordu. Bu kural yetişkinlerin büyük bir bölümünü, en çok da yoksul ve siyah halkı dışarıda bırakıyordu.",
+          "Başkan ile yardımcısı ayrı ayrı seçilirdi. 1960’ta sağa yakın Quadros başkan, solcu Goulart yardımcı oldu. Bu uyumsuzluk 1964’e giden yolu açtı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Juscelino Kubitschek",
+            "not": "Yeniden seçilme hakkı yoktu"
+          },
+          {
+            "ad": "Kongre",
+            "deger": "Partiler ve büyük toprak sahipleri",
+            "not": "Reformları yavaşlatır"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Siyasetin gölgesi",
+            "not": "1954, 1955 ve 1961’de de ağırlığını koydu"
+          },
+          {
+            "ad": "Sendikalar",
+            "deger": "Vargas döneminin mirası",
+            "not": "İşçi Partisi’ne yakın"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Brasília değdi mi?",
+            "deger": "İçerinin kapısı mı, pahalı düş mü?",
+            "not": "İç bölgelere yol ve nüfus getirdi. Büyük maliyet, borç ve işçilerin kenar şehirlere itilmesi eleştirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kubitschek dönemi",
+            "deger": "Altın yıllar mı, ertelenen fatura mı?",
+            "not": "Hızlı büyüme de, ardından gelen enflasyon ve kriz de onun mirası sayılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Volkswagen ve öteki firmalar São Paulo çevresinde otomobil üretiyordu. Demir çelik ve hidroelektrik de büyüdü. Kahve ise hâlâ dış satımın yarısından çoğunu sağlıyordu.",
+          "Yatırımın parası kısmen banknot basılarak ödendi. Fiyatlar ücretlerden hızlı arttı ve grevler çoğaldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Dış borç",
+            "deger": "87 milyondan 297 milyon dolara",
+            "not": "Kubitschek dönemi boyunca, Vikipedi’nin verdiği sayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yollar",
+            "deger": "Belém–Brasília",
+            "not": "Ormandan geçen uzun yol 1960’ta açıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kahve",
+            "deger": "Fiyatı düşüyordu",
+            "not": "Devlet fazlasını satın alıp depoladı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeydoğudaki kuraklık ve büyük şeker çiftlikleri milyonları güneye göçe zorladı. Kamyon kasasında günlerce yol gelenlere “candango” ya da “nordestino” denirdi. Brasília’yı kuranların çoğu onlardı.",
+          "Köylü Birlikleri toprak istedi. Rio’da ise orta sınıf gençler sambayı alçak sesli gitarla birleştirip bossa novayı yarattı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Müzik",
+            "deger": "João Gilberto",
+            "not": "“Chega de Saudade” 1958–59’da çıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kitap",
+            "deger": "“Yoksulluk Günlüğü”",
+            "not": "Kâğıt toplayan Carolina Maria de Jesus’un 1960’taki kitabı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Din",
+            "deger": "1950’de %93 Katolik",
+            "not": "Afrika kökenli Candomblé de yaygındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Rio’nun tepelerindeki favelalarda su kovayla taşınır, aşağıdaki plajda transistörlü radyo çalardı. Fasulye, pirinç ve manyok unu her sofradaydı.",
+          "Cumartesi feijoada, pazar futbol günüydü. Şubat’ta samba okulları bütün yıl diktikleri giysilerle sokağa çıkardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Güney Amerika’nın neredeyse yarısını kaplar. Nüfusun çoğu kıyıdaydı. Yeni başkent, insanları içerideki savan yaylasına çekmek için kuruldu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Güneydoğu",
+            "deger": "Rio, São Paulo, sanayi ve kahve",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeydoğu",
+            "deger": "Şeker, kuraklık ve göç",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orta Batı",
+            "deger": "Brasília ve sığır otlakları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amazon",
+            "deger": "Orman, ırmaklar ve yerli halklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Fourth Brazilian Republic",
+      "not": "Kubitschek, plan, Brasília, borç, Quadros, Goulart, darbe ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/Fourth_Brazilian_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Seçim kuralları, otomobil, kahve payı, yollar, göç, müzik, kitap ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
