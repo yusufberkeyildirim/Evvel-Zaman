@@ -1,0 +1,278 @@
+{
+  "yil": 100,
+  "ad": "Nebatîler",
+  "altBaslik": "Pembe kayaya şehir oyan, çölde suyu saklamayı bilen Petra’nın tüccar krallığı",
+  "konum": [35.8, 29.8],
+  "baskent": {
+    "ad": "Petra",
+    "konum": [35.44, 30.33]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nebatîler çölde yolu ve suyu bilen bir Arap halkıydı. Kervanları Güney Arabistan’ın buhurunu Akdeniz’e taşırdı. Kazançlarıyla kayaların arasında Petra’yı kurdular.",
+          "MS 100’de son kralları II. Rabbel yönetiyordu. Kuzeydeki Bosra giderek önem kazanmıştı. Mısır üzerinden işleyen deniz yolu ise kervanların payını azaltıyordu.",
+          "Altı yıl sonra Rabbel öldü ve İmparator Trajan ülkeyi Roma’ya kattı. Büyük bir savaş kaydı yok. Şehirler ve yazıları uzun süre yaşamaya devam etti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "II. Rabbel",
+            "not": "70/71–106",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Roma’ya katılma",
+            "deger": "106",
+            "not": "Arabistan eyaleti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En geniş dönem",
+            "deger": "III. Aretas",
+            "not": "MÖ 87–62",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Petra",
+            "not": "Kendi dillerinde Raqmu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 312",
+            "metin": "Yunan kaynaklarında Nebatîlere saldırı"
+          },
+          {
+            "tarih": "MÖ 93 dolayı",
+            "metin": "I. Obodas, Yahudiye kralını yendi"
+          },
+          {
+            "tarih": "MÖ 87–62",
+            "metin": "III. Aretas Şam’ı da aldı"
+          },
+          {
+            "tarih": "MÖ 62",
+            "metin": "Roma ordusu Petra’ya geldi, kral para ödedi"
+          },
+          {
+            "tarih": "MÖ 9–MS 40",
+            "metin": "IV. Aretas dönemi, Petra’nın parlak yılları"
+          },
+          {
+            "tarih": "70/71",
+            "metin": "II. Rabbel kral oldu"
+          },
+          {
+            "tarih": "106",
+            "metin": "Roma ülkeyi topraklarına kattı"
+          },
+          {
+            "tarih": "363",
+            "metin": "Büyük deprem Petra’ya zarar verdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral halkına yakın görünmek isterdi. Yunan yazar Strabon, kralın şölende konuklara kendi eliyle hizmet ettiğini ve halka hesap verdiğini anlatır.",
+          "Kraliçeler paralarda kralın yanında yer alırdı. II. Rabbel önce annesi Şakilat ile birlikte yönetti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "II. Rabbel",
+            "not": "“Halkına yaşam veren” unvanını taşır"
+          },
+          {
+            "ad": "Kraliçe",
+            "deger": "Paralarda adı ve yüzü var",
+            "not": "“Kralın kız kardeşi” unvanıyla"
+          },
+          {
+            "ad": "Kabile önderleri",
+            "deger": "Çöl yolları ve develer"
+          },
+          {
+            "ad": "Komutanlar",
+            "deger": "“Strategos” denen valiler",
+            "not": "Şehir ve kaleleri tutar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Roma nasıl aldı?",
+            "deger": "Barışla mı, savaşla mı?",
+            "not": "Roma paraları “fethedildi” demez, “edinildi” der. Az sayıda iz direniş olabileceğini düşündürür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hazine binası ne işe yarıyordu?",
+            "deger": "Mezar mı, anıt mı?",
+            "not": "Hazine adı sonraki bir efsaneden. Çoğu araştırmacı bir kral mezarı olduğunu düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Buhur, mür ve baharat Petra’dan Gazze Limanı’na giderdi. Tüccarlar su, konak ve koruma satar, geçen maldan vergi alırdı.",
+          "Ticaret azaldıkça tarım büyüdü. Necef’te yamaçlara set çekilir, kışın birkaç gün yağan yağmur tarlaya yönlendirilirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Su",
+            "deger": "Gizli sarnıçlar ve kil borular",
+            "not": "Yerlerini yalnız kendileri bilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çömlek",
+            "deger": "Yumurta kabuğu kadar ince",
+            "not": "Kırmızı üstüne bitki desenli",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bakır ve zift",
+            "deger": "Araba Vadisi ve Lut Gölü",
+            "not": "Zift Mısır’a satılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Günlük dilleri Arapçanın eski bir biçimiydi, yazıda ise Aramice kullandılar. Bitişen harfleri zamanla Arap alfabesine dönüştü.",
+          "Baş tanrıları Duşara’yı çoğu zaman yüzsüz bir taş blok olarak gösterdiler. El-Uzza da çok sevilen bir tanrıçaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Kendi mezarına sahip olabilirdi",
+            "not": "Hegra’daki yazılar mülk ve miras hakkını gösterir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Şölen",
+            "deger": "On üçer kişilik sofralar",
+            "not": "Şarkıcılar eşliğinde, Strabon’a göre",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mezarlar",
+            "deger": "Kayaya oyulmuş cepheler",
+            "not": "Hegra’da yüzü aşkın süslü mezar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Zenginler duvarı boyalı evlerde, birçok aile ise hâlâ çadırda yaşardı. Arpa ekmeği, mercimek, deve sütü ve hurma yenirdi.",
+          "Şehre dar ve yüksek bir kayalık geçitten girilirdi. Yolun iki yanında su kanalları uzanırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Şam’ın güneyinden Kuzey Hicaz’a uzanırdı. Çöl, kayalık vadiler ve birkaç verimli yayla yan yanaydı. Haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Petra",
+            "deger": "Başkent, kaya mezarları ve sarnıçlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bosra",
+            "deger": "Kuzeyde tahıl ve yeni merkez",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hegra",
+            "deger": "Güney kapısı, bugünkü Suudi Arabistan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Necef",
+            "deger": "Kervan durakları ve yamaç tarlaları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Nabataean Kingdom",
+      "not": "Krallar, Petra, Bosra, Roma, ticaret, sarnıçlar, dil, din ve Yahudiye savaşları",
+      "adres": "https://en.wikipedia.org/wiki/Nabataean_Kingdom",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "II. Rabbel’in ilk yılları, IV. Aretas, Strabon’un anlattıkları, çömlek, Hegra mezarları, deprem ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

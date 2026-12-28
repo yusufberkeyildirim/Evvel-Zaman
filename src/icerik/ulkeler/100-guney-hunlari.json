@@ -1,0 +1,278 @@
+{
+  "yil": 100,
+  "ad": "Güney Hunları",
+  "altBaslik": "Han imparatorunun sınırında sürülerini ve kendi hükümdarlarını koruyan bozkır halkı",
+  "konum": [106, 40.6],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hun İmparatorluğu 48 yılında ikiye bölündü. Güneydeki sekiz boy Bi’yi hükümdar seçti ve Han Çin’iyle anlaştı. Bu insanlara Güney Hunları denir. Çin kaynaklarında adları Xiongnu’dur.",
+          "Han sarayı onlara ipek, tahıl ve hayvan veriyor, karşılığında sınırı korumalarını istiyordu. Hükümdarın çadırı Sarı Irmak’ın büyük kıvrımındaydı.",
+          "MS 100’de kuzeydeki rakipleri yenilmişti. Ama teslim olan çok sayıda kuzeyli yeni bir sorun getirdi. 94’te bir bölümü ayaklanıp kendi hükümdarını seçti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Bölünme",
+            "deger": "48",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hükümdarın unvanı",
+            "deger": "Chanyu",
+            "not": "Türkçede “şanyü” ya da “tanhu” da yazılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeyin ağır yenilgisi",
+            "deger": "89",
+            "not": "Altay Dağları’nda",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Göçer çadır sarayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 209",
+            "metin": "Modu (Mete) hükümdar oldu"
+          },
+          {
+            "tarih": "MÖ 53",
+            "metin": "Huhanye Han’a bağlandı"
+          },
+          {
+            "tarih": "48",
+            "metin": "Hunlar ikiye ayrıldı"
+          },
+          {
+            "tarih": "50",
+            "metin": "Hükümdar çadırı Xihe’de, Han sınırının içinde"
+          },
+          {
+            "tarih": "89",
+            "metin": "Han ve Güney Hunları kuzeyi yendi"
+          },
+          {
+            "tarih": "91",
+            "metin": "Kuzey hükümdarı batıya kaçtı"
+          },
+          {
+            "tarih": "94",
+            "metin": "Teslim olan kuzeylilerin ayaklanması"
+          },
+          {
+            "tarih": "109–110",
+            "metin": "Güney hükümdarı da Han’a başkaldırdı"
+          },
+          {
+            "tarih": "304",
+            "metin": "Hun soylu Liu Yuan Kuzey Çin’de devlet kurdu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Hükümdar en yüksek boydan çıkardı. Altında “bilge prens” denen sol ve sağ komutanlar vardı. Tahtın çoğu zaman kardeşten kardeşe geçmesi iç savaşı azaltmak içindi.",
+          "Han, hükümdarın yanında asker bulunduran bir görevli tutardı. Bu kişi hem korur hem gözetlerdi. Hükümdarın oğlu da başkente rehin gönderilirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Chanyu",
+            "deger": "Göğün desteklediği hükümdar",
+            "not": "Luandi boyundan"
+          },
+          {
+            "ad": "Bilge prensler",
+            "deger": "Sol ve sağ kanat",
+            "not": "Boy ve atlıları yönetirler"
+          },
+          {
+            "ad": "Eş boylar",
+            "deger": "Huyan ve ötekiler",
+            "not": "Hükümdara eş ve yargıç verir"
+          },
+          {
+            "ad": "Han görevlisi",
+            "deger": "Gözetmen komutan",
+            "not": "Armağanı ve askeri denetler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Dilleri neydi?",
+            "deger": "Türkçe mi, Moğolca mı, başka mı?",
+            "not": "Kalan sözcük çok az. Türk, Yenisey ve başka dil aileleri öne sürülüyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Avrupa Hunlarının atası mı?",
+            "deger": "Adları ve göç yönü benziyor",
+            "not": "Bağ olduğunu düşünenler çoğalıyor, ama üç yüzyıllık boşluk kesin konuşmayı engelliyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "At, koyun ve sığır hem yiyecek hem varlıktı. Sınır pazarlarında at verilir, tahıl, ipek ve demir alınırdı.",
+          "Han’ın her yıl gönderdiği armağan çok büyüktü. Çin için pahalı bir barıştı, hükümdar için ise boyları yanında tutmanın yoluydu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Sürüler",
+            "deger": "Mevsime göre göç",
+            "not": "Yazın serin otlak, kışın vadi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yıllık armağan",
+            "deger": "İpek, içki, pirinç, altın ve hayvan",
+            "not": "Hükümdar boylara dağıtırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Askerlik",
+            "deger": "Atlı okçular",
+            "not": "Han ordusunda kuzeye karşı savaştılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yılda üç büyük toplantı yapılırdı. Göğe ve atalara kurban sunulur, at ve deve yarışları düzenlenirdi. Güneyde bu törenlere Han imparatorlarına saygı da eklendi.",
+          "Çinli çiftçilerle aynı bölgede yaşamak iki tarafı da değiştirdi. Soyluların çocukları Çince öğrendi. Kimi aile tarım yaptı, kimi göçü sürdürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Cai Wenji",
+            "deger": "Çinli şair, 200 dolayında tutsak düştü",
+            "not": "On iki yıl Hunlar arasında yaşadı, iki çocuğu oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sanat",
+            "deger": "Hayvan desenli kemer tokaları",
+            "not": "Tunç ve altından",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Çadırın ve göçün düzeni",
+            "not": "Evlilikler boyları bağlardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Aile keçe çadırda yaşardı. Et, peynir ve mayalı kısrak sütü günlük yiyecekti. Çocuklar önce koyuna binip küçük yayla kuş vururdu, der Çin tarihçisi.",
+          "Kış yaklaşınca zayıf hayvanlar kesilir, et kurutulurdu. Ayın büyüdüğü geceler yola ya da akına çıkmak için uğurlu sayılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Güney Hunlarının asıl yurdu Sarı Irmak’ın büyük kıvrımı, yani Ordos ve çevresiydi. Göçer bir halk olduğu için haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ordos",
+            "deger": "Irmak kıvrımı ve otlaklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Xihe",
+            "deger": "Hükümdarın çadır sarayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sınır illeri",
+            "deger": "Han kaleleri ve pazarlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey bozkırı",
+            "deger": "Boşalan yurt, Siyenpiler yerleşiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Southern Xiongnu",
+      "not": "Bölünme, Han ile ilişki, Xihe, 89 savaşı, 94 ayaklanması, armağanlar ve sonraki devletler",
+      "adres": "https://en.wikipedia.org/wiki/Southern_Xiongnu",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "109 ayaklanması, ikili düzen, rehinler, Cai Wenji, dil tartışması, törenler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

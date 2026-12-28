@@ -1,0 +1,282 @@
+{
+  "yil": 100,
+  "ad": "Goguryeo",
+  "altBaslik": "Dağ kalelerinden Han valiliklerine akın eden, Kore adının uzaktan atası olan krallık",
+  "konum": [126.8, 41],
+  "baskent": {
+    "ad": "Gungnae",
+    "konum": [126.19, 41.12]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Goguryeo, Yalu Irmağı’nın dağlık vadilerinde doğdu. Toprağı azdı, savaşçıları çoktu. Beş büyük boyun birliğinden bir krallığa dönüşüyordu.",
+          "Efsaneye göre kurucusu Cumong, yumurtadan doğan eşsiz bir okçuydu. Kardeşlerinin kıskançlığından kaçarken balıklar ve kaplumbağalar ırmakta ona köprü oldu.",
+          "MS 100 dolayında Kral Taejo’nun yıllarıydı. Doğudaki Okjeo halkını kendine bağladı ve Çin’deki Han İmparatorluğu’nun sınır valiliklerine saldırdı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Geleneksel kuruluş",
+            "deger": "MÖ 37",
+            "not": "Kazılar daha eski bir başlangıç gösterebilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kral",
+            "deger": "Taejo",
+            "not": "Geleneğe göre 53–146. Süre kuşkulu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Çekirdek",
+            "deger": "Beş boy",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Gungnae",
+            "not": "Bugünkü Ji’an, Çin",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 75",
+            "metin": "Yerli halk Han’ın Xuantu valiliğini geri çekilmeye zorladı"
+          },
+          {
+            "tarih": "MÖ 37",
+            "metin": "Geleneğe göre krallığın kuruluşu"
+          },
+          {
+            "tarih": "3",
+            "metin": "Başkentin Gungnae’ye taşınması, geleneğe göre"
+          },
+          {
+            "tarih": "12",
+            "metin": "Çin kaynaklarında Xuantu’ya saldırı"
+          },
+          {
+            "tarih": "53",
+            "metin": "Taejo tahta geçti"
+          },
+          {
+            "tarih": "56 dolayı",
+            "metin": "Okjeo bağlandı"
+          },
+          {
+            "tarih": "105–121",
+            "metin": "Han valilikleriyle art arda savaşlar"
+          },
+          {
+            "tarih": "372",
+            "metin": "Budizm resmen kabul edildi"
+          },
+          {
+            "tarih": "668",
+            "metin": "Silla ve Tang birliği krallığı yıktı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Beş boyun önderleri kralla birlikte karar verirdi. Kral önceleri Yeonno boyundan, sonra Gyeru boyundan geldi. Taejo boyları merkeze bağlı bölgelere dönüştürmeye çalıştı.",
+          "Ağır suçlar için hapishane yoktu. Çin kaynaklarına göre önderler toplanır, suçluyu yargılar ve cezayı hemen verirdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Taejo",
+            "not": "Gyeru boyundan, orduyu yönetir"
+          },
+          {
+            "ad": "Boy önderleri",
+            "deger": "“Ga” unvanlı soylular",
+            "not": "Kendi adamları ve görevlileri var"
+          },
+          {
+            "ad": "Savaşçılar",
+            "deger": "Tarla işlemeyen seçkinler",
+            "not": "Köylülerin getirdiğiyle yaşar"
+          },
+          {
+            "ad": "Bağlı halklar",
+            "deger": "Okjeo ve komşular",
+            "not": "Balık, tuz ve kumaş verir"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kimin tarihi?",
+            "deger": "Kore’nin mi, Çin’in mi?",
+            "not": "Kore’de ulusal tarihin parçasıdır. Çin’de 2002’de başlayan bir proje onu Çin’in sınır halkı saydı ve iki ülke arasında gerginlik yarattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Taejo 93 yıl mı yönetti?",
+            "deger": "Kaynaklar öyle yazar",
+            "not": "Birçok tarihçi arada başka kralların bulunabileceğini düşünür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dağlık toprak halkı doyurmaya yetmezdi. Çin kaynağı, çok çalışsalar da karınlarını zor doyurduklarını yazar. Bu yüzden akın ve haraç ekonominin parçasıydı.",
+          "Okjeo kıyısından gelen balık, tuz ve deniz ürünleri insanların sırtında uzun yollardan taşınırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tarım",
+            "deger": "Darı, soya ve arpa",
+            "not": "Dar vadi tabanlarında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "At",
+            "deger": "Küçük ve dağa alışkın",
+            "not": "Savaş ve av için yetiştirilirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Depolar",
+            "deger": "Her evin küçük ambarı",
+            "not": "Kaynaklar “bugyeong” adını verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Her sonbaharda Dongmaeng bayramında gök ve kurucu ata anılırdı. Kadın erkek geceleri toplanıp şarkı söyler ve dans ederdi.",
+          "Evlenen erkek bir süre karısının ailesinin evinde yaşardı. Kız evinin arkasına onlar için küçük bir ev yapılır, çocuk büyüyünce kocanın evine gidilirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Mezarlar",
+            "deger": "Taş yığma tümsekler",
+            "not": "Ünlü duvar resimleri birkaç yüzyıl sonradır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Taş savaşı",
+            "deger": "Irmak kıyısında yarışma",
+            "not": "Sonraki kaynaklarda kral da izler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "Kore diliyle akraba sayılır",
+            "not": "Kalan sözcük az, yakınlık derecesi tartışmalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evlerde ısıtılan taban yaygınlaşıyordu. Ocağın dumanı taş kanaldan geçer, oturulan yeri sıcak tutardı.",
+          "Mayalı fasulye, darı lapası ve av eti yenirdi. Çin kaynağı halkı temizliğe düşkün ve içki yapmakta usta diye anlatır."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke dik dağlar ve derin vadilerden oluşurdu. Ovadaki kalenin arkasında her zaman sığınılacak bir dağ kalesi vardı. Güneyde, bugünkü Pyongyang çevresinde Han’ın Lelang valiliği duruyordu. Goguryeo o toprakları ancak 4. yüzyılda ele geçirdi. Haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Yalu Vadisi",
+            "deger": "Başkent ve boyların yurdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hwando",
+            "deger": "Başkentin dağ kalesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okjeo kıyısı",
+            "deger": "Doğu Denizi, balık ve tuz",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı sınırı",
+            "deger": "Xuantu valiliği ve savaş alanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Goguryeo",
+      "not": "Kuruluş, Cumong, boylar, Taejo, Han savaşları, Okjeo, bayram, evlilik, tarih tartışması ve yıkılış",
+      "adres": "https://en.wikipedia.org/wiki/Goguryeo",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Yargı, ambarlar, ısıtma, yiyecek, 105–121 savaşları ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

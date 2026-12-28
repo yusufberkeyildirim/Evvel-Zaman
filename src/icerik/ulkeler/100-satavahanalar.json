@@ -1,0 +1,274 @@
+{
+  "yil": 100,
+  "ad": "Satavahanalar",
+  "altBaslik": "Roma altınının ulaştığı, krallarının annelerinin adını taşıdığı Dekkan krallığı",
+  "konum": [77.5, 17.8],
+  "baskent": {
+    "ad": "Pratişthana",
+    "konum": [75.38, 19.48]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Satavahanalar Hindistan’ın orta ve güney yaylası Dekkan’da hüküm sürdü. İki deniz arasında uzanan ülkeleri batı limanlarını doğu kıyısına bağlıyordu.",
+          "En ünlü kralları Gautamiputra Satakarni’dir. Batıdaki Saka hükümdarı Nahapana’yı yendi ve onun gümüş paralarının üstüne kendi damgasını bastırdı.",
+          "Kralları annelerinin adıyla anılırdı. Gautamiputra “Gautami’nin oğlu” demektir. Annesi Gautami Balaşri’nin yazdırdığı kitabe, oğlunun zaferlerini anlatan başlıca kaynaktır."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Hüküm süresi",
+            "deger": "MÖ 1. yüzyıl–MS 3. yüzyıl başı",
+            "not": "Başlangıcı tartışmalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Dönemin kralı",
+            "deger": "Gautamiputra ya da oğlu Pulumavi",
+            "not": "Tarihler tarihçiye göre değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Pratişthana",
+            "not": "Bugünkü Paithan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Saray dili",
+            "deger": "Prakrit",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 1. yüzyıl",
+            "metin": "Hanedanın yükselişi, yaygın görüşe göre"
+          },
+          {
+            "tarih": "1. yüzyıl ortası",
+            "metin": "Denizci rehberi Dekkan limanlarını anlattı"
+          },
+          {
+            "tarih": "1. yüzyıl",
+            "metin": "Sakalar batı kıyısını aldı"
+          },
+          {
+            "tarih": "60–130 arası",
+            "metin": "Gautamiputra’nın yılları, görüşler farklı"
+          },
+          {
+            "tarih": "85–125 dolayı",
+            "metin": "Pulumavi’nin yılları, bir görüşe göre"
+          },
+          {
+            "tarih": "2. yüzyıl ortası",
+            "metin": "Saka hükümdarı Rudradaman iki kez yendi"
+          },
+          {
+            "tarih": "225 dolayı",
+            "metin": "Krallık beş küçük devlete bölündü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke “ahara” denen illere ayrılırdı. İllerin başında kralın görevlileri, uzak yerlerde ise bağlı beyler bulunurdu. Prensler vali olarak yetişirdi.",
+          "Mağara duvarlarındaki yazılar köy bağışlarını ve vergi muafiyetlerini ayrıntısıyla anlatır. Keşişlere verilen toprağa askerin girmesi yasaklanırdı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Satakarni soyu",
+            "not": "Ordu ve bağışların sahibi"
+          },
+          {
+            "ad": "Kral anneleri",
+            "deger": "Gautami Balaşri gibi",
+            "not": "Kitabe yazdırır, bağış yapar"
+          },
+          {
+            "ad": "Bağlı beyler",
+            "deger": "Maharathi ve mahabhoja",
+            "not": "Kendi bölgelerini yönetir"
+          },
+          {
+            "ad": "Tüccar loncaları",
+            "deger": "Limanlar ve şehirler",
+            "not": "Tapınaklara para bağışlar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Nereden çıktılar?",
+            "deger": "Doğudaki Andhra mı, batıdaki Maharaştra mı?",
+            "not": "İlk yazıtlar batıda, bazı erken paralar doğuda bulundu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Ne zaman başladılar?",
+            "deger": "MÖ 3. yüzyıl mı, 1. yüzyıl mı?",
+            "not": "Eski destan listeleri daha eski gösterir. Bugün çoğu tarihçi 1. yüzyılı seçiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Batı limanlarından biber, pamuklu kumaş, değerli taş ve fildişi Roma’ya giderdi. Dönüşte altın, şarap ve cam gelirdi. Dekkan’da Roma paraları ve testi parçaları bulunur.",
+          "Kralın kendi paraları çoğunlukla kurşun ve bakırdı. Bazılarında çift direkli gemi resmi vardır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Naneghat Geçidi",
+            "deger": "Yaylayı denize bağlar",
+            "not": "Kayaya oyulmuş yazı ve su depoları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Limanlar",
+            "deger": "Sopara, Kalyan ve Bharuch",
+            "not": "Bharuch’u çoğu zaman Sakalar tuttu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Loncalar",
+            "deger": "Dokumacı ve yağcılar",
+            "not": "Bağışlanan parayı işletip faiz öderdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Krallar hem Brahman törenlerini hem Budist keşişleri destekledi. Karle ve Nasik’te kayaya oyulmuş büyük salonlar, doğuda ise Amaravati’nin kabartmalı kubbesi bu çağın eseridir.",
+          "“Yedi Yüz Şiir” adlı derleme bu saraya bağlanır. Köylü kızların özlemini ve tarlaların havasını birkaç dizede anlatır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Kendi adlarıyla bağış yaptılar",
+            "not": "Mağara yazılarında rahibeler ve tüccar eşleri var",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Paralar",
+            "deger": "Hükümdar portresi",
+            "not": "Hindistan’da kendi portresini bastıran ilk yerli krallardandılar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Dil",
+            "deger": "İki dilli paralar",
+            "not": "Bir yüzü Prakrit, öbür yüzü Dravid dilinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köylüler darı, pirinç ve susam ekerdi. Pamuk eğirmek her evin işiydi. Yağmur gelince kervanlar durur, keşişler mağaralara çekilirdi.",
+          "Kabartmalarda bilezikli kadınlar, balkondan alay izleyen aileler ve öküz arabaları görülür."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin gövdesi siyah topraklı Dekkan Yaylası’ydı. Batıda dik Gat Dağları denize iner, doğuda Godavari ve Krişna ırmakları ovaya açılırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Pratişthana",
+            "deger": "Başkent, Godavari kıyısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı Gatları",
+            "deger": "Geçitler ve mağara manastırları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Konkan",
+            "deger": "Roma gemilerinin uğradığı kıyı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Amaravati",
+            "deger": "Doğuda kubbeli Budist anıtı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Satavahana dynasty",
+      "not": "Tarih ve köken tartışması, Gautamiputra, Nahapana, Pulumavi, iller, limanlar, paralar ve din",
+      "adres": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Toprak bağışları, loncalar, Roma buluntuları, mağara salonları ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "yil": -500,
+  "ad": "Olmec",
+  "altBaslik": "Dev taş başlar yontan, kauçuk toplarla oynanan oyunu bilen Meksika Körfezi uygarlığı",
+  "konum": [-94.5, 17.9],
+  "baskent": {
+    "ad": "La Venta",
+    "konum": [-94.03, 18.1]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Olmekler Orta Amerika’nın bilinen en eski büyük uygarlıklarındandır. Meksika Körfezi’nin sıcak ve sulak ovalarında yaşadılar. En çok tonlarca ağırlıktaki taş baş heykelleriyle tanınırlar.",
+          "MÖ 500’de merkezleri La Venta’ydı. Irmak kolları arasındaki bir yükseltide toprak piramit, meydan ve gömülü yeşil taş armağanlar vardı. Daha eski merkez San Lorenzo ise çoktan küçülmüştü.",
+          "Kendilerine ne dediklerini bilmiyoruz. “Olmek” adı, Azteklerin çok sonra bu kıyının insanları için kullandığı “kauçuk ülkesi halkı” sözünden gelir."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Bilinen dev baş",
+            "deger": "17",
+            "not": "10’u San Lorenzo’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En büyük başların ağırlığı",
+            "deger": "25–55 ton",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "La Venta’nın parlak dönemi",
+            "deger": "MÖ 900–400 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "La Venta’daki piramit",
+            "deger": "34 metre dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 1600 dolayı",
+            "metin": "El Manatí’de kauçuk toplar suya bırakıldı"
+          },
+          {
+            "tarih": "MÖ 1400 dolayı",
+            "metin": "San Lorenzo büyüdü"
+          },
+          {
+            "tarih": "MÖ 900 dolayı",
+            "metin": "San Lorenzo boşaldı, La Venta öne çıktı"
+          },
+          {
+            "tarih": "MÖ 650 dolayı",
+            "metin": "San Andrés’te yazıya benzeyen işaretler"
+          },
+          {
+            "tarih": "MÖ 500 dolayı",
+            "metin": "La Venta’nın son parlak yüzyılı"
+          },
+          {
+            "tarih": "MÖ 400 dolayı",
+            "metin": "La Venta terk edildi"
+          },
+          {
+            "tarih": "MÖ 400–350",
+            "metin": "Doğu ovalarında nüfus hızla azaldı"
+          },
+          {
+            "tarih": "Sonrası",
+            "metin": "Tres Zapotes’te gelenek değişerek sürdü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yazılı bir kral listesi yok. Yöneticilerin gücünü yaptırdıkları işlerden anlıyoruz. Kilometrelerce uzaktan tonlarca taş getirtmek için yüzlerce insanı düzenlemek gerekirdi.",
+          "Taş “taht”larda bir mağaradan çıkan kişi görülür. Bu, hükümdarın yer altı dünyasıyla bağını gösteren bir sahne diye yorumlanır."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdarlar",
+            "deger": "Dev başların yüzleri",
+            "not": "Çoğu araştırmacıya göre gerçek kişiler"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Tören ve gökyüzü bilgisi",
+            "not": "Hükümdar da tören yönetirdi"
+          },
+          {
+            "ad": "Ustalar",
+            "deger": "Taş ve yeşim yontanlar",
+            "not": "Merkeze bağlı çalışırlardı"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Irmak boyu köyleri",
+            "not": "Yiyecek ve iş gücü verirdi"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "“Ana uygarlık” mı?",
+            "deger": "Herkese örnek mi oldular?",
+            "not": "Bir görüş sonraki uygarlıkları Olmeklere bağlar. Öteki, aynı çağda birbirini etkileyen birçok merkez olduğunu söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Neden terk ettiler?",
+            "deger": "Irmak mı, yanardağ mı, kavga mı?",
+            "not": "Çevre değişimi en çok anılan neden. Kesin yanıt yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Irmakların her yıl bıraktığı çamur toprağı besliyordu. Mısır, fasulye, kabak ve manyok yetişirdi. Balık, kaplumbağa ve evcil köpek de yenirdi.",
+          "Ovada sert taş yoktu. Bazalt Tuxtla Dağları’ndan, volkanik cam ve yeşim ise yüzlerce kilometre uzaktan gelirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yeşim",
+            "deger": "Bugünkü Guatemala’dan",
+            "not": "Motagua Vadisi’nin yeşil taşı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Obsidyen",
+            "deger": "200–400 kilometre uzaktan",
+            "not": "Bıçak ve kesici uç yapılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kauçuk",
+            "deger": "Yerli ağacın özsuyu",
+            "not": "Top ve bağ yapımında kullanıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Heykellerde insan ile jaguarı birleştiren yüzler, ağlayan bebekler ve tüylü yılan görülür. Bu varlıkların hangisinin tanrı olduğu tartışılır.",
+          "Lastik topla oynanan oyun büyük olasılıkla bu bölgede doğdu. Sonraki bütün Orta Amerika halkları onu sürdürdü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kan sunma",
+            "deger": "Vatoz dikeni ve agave iğnesi",
+            "not": "Kendi kanını akıtmak tanrılara armağandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yazı",
+            "deger": "Cascajal Taşı",
+            "not": "62 işaret taşıdığı bildirilir. Yazı olup olmadığı tartışmalı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Köken",
+            "deger": "Amerika’nın yerli halkı",
+            "not": "Eski iddiaların aksine DNA da bunu gösterir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Evler taşkından korunmak için alçak toprak yükseltilerin üstüne kurulurdu. Duvarlar dal ve çamurdan, çatı palmiye yaprağındandı.",
+          "Sabah kanolar ırmağa açılırdı. Mısır taş üstünde ezilir, akşam balık ve kabak aynı ocakta pişerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke, Körfez kıyısındaki sıcak ve yağmurlu bir ovaydı. Irmaklar hem yol hem tarlaydı. Haritadaki alan bir devletin sınırını değil, bu kültürün yurdunu gösterir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "La Venta",
+            "deger": "Tören merkezi ve piramit",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "San Lorenzo",
+            "deger": "Eski merkez, dev başlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tres Zapotes",
+            "deger": "Batıda, sonraki yüzyılların merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tuxtla Dağları",
+            "deger": "Yanardağlar ve bazalt ocakları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Olmecs",
+      "not": "Merkezler, dev başlar, kauçuk, oyun, yazı, ticaret, din, DNA, beslenme ve gerileme",
+      "adres": "https://en.wikipedia.org/wiki/Olmecs",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Taht yorumu, işaret sayısı, evler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

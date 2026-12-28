@@ -1,0 +1,273 @@
+{
+  "yil": 100,
+  "ad": "Maya devletleri",
+  "altBaslik": "Ormanda dev piramitler, ilk krallar ve yeni bir yazı: Klasik Çağ’dan önceki Mayalar",
+  "konum": [-90, 17.4],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MS 100’de Mayalar tek bir ülke değildi. Yucatán’ın güneyindeki ormanda ve Guatemala dağlarında ayrı ayrı şehirler vardı. Aynı takvimi, tanrıları ve benzer dilleri paylaşıyorlardı.",
+          "En büyük şehir El Mirador’du. Kırmızıya boyalı dev piramitleri vardı, ama bu yıllarda hızla boşalıyordu. Birçok başka şehir de onunla birlikte küçüldü.",
+          "Aynı sıralarda Tikal yükseliyordu. Sonraki krallar soylarını 100 yılı dolayında yaşamış bir kurucuya bağlayacaktı. Mayaların en ünlü çağı henüz başlamamıştı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "En büyük şehir",
+            "deger": "El Mirador",
+            "not": "Bu dönemde terk ediliyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Büyük boşalma",
+            "deger": "100–250 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Bilinen en eski Maya yazısı",
+            "deger": "MÖ 300 dolayı",
+            "not": "San Bartolo’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Bağımsız şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 350–300 dolayı",
+            "metin": "Ovalarda ilk kral mezarlarından biri"
+          },
+          {
+            "tarih": "MÖ 300 dolayı",
+            "metin": "San Bartolo’da ilk yazı"
+          },
+          {
+            "tarih": "MÖ 100 dolayı",
+            "metin": "San Bartolo duvar resimleri"
+          },
+          {
+            "tarih": "MÖ 1. yüzyıl",
+            "metin": "El Mirador en kalabalık günlerinde"
+          },
+          {
+            "tarih": "90 dolayı",
+            "metin": "Tikal hanedanının kurucusu, geleneğe göre"
+          },
+          {
+            "tarih": "100–250",
+            "metin": "Birçok şehir boşaldı"
+          },
+          {
+            "tarih": "250 dolayı",
+            "metin": "Klasik Çağ başladı"
+          },
+          {
+            "tarih": "378",
+            "metin": "Teotihuacan’ın Tikal’e etkisi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirlerin başında “ajaw” denen hükümdarlar vardı. San Bartolo’daki resimde tanrılar dünyayı kurar, ardından bir kral taç giyer. Kral böylece evrenin düzeniyle birleştirilirdi.",
+          "Şehirler geniş toprak yollarla birbirine bağlıydı. Bu yolların bir devletin ağı mı, yoksa komşu şehirlerin bağı mı olduğu bilinmiyor."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Hükümdarlar",
+            "deger": "Ajaw",
+            "not": "Her şehrin kendi yöneticisi"
+          },
+          {
+            "ad": "Soylu aileler",
+            "deger": "Yazman, rahip ve savaşçı"
+          },
+          {
+            "ad": "Ustalar",
+            "deger": "Sıva, taş ve yeşim işler",
+            "not": "Saraya bağlı"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Orman tarlaları",
+            "not": "Yapılarda da çalışırlar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Şehirler neden boşaldı?",
+            "deger": "Kuraklık mı, toprağın tükenmesi mi?",
+            "not": "Sıva için kesilen ağaçlar, dolan göletler ve savaş birlikte tartışılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "El Mirador bir devlet mi yönetti?",
+            "deger": "Büyük krallık mı, tek şehir mi?",
+            "not": "Yollar birlik düşündürür. Hükümdar adı veren açık bir yazı yok",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Orman yakılıp açılan tarlalarda mısır, fasulye ve kabak yetişirdi. Bataklık kıyısının verimli çamuru da tarlaya taşınırdı.",
+          "Yazın aylarca yağmur yağar, sonra uzun kuraklık gelirdi. Şehirler meydanlarını eğimli yapar ve yağmuru göletlerde toplardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Obsidyen",
+            "deger": "Kaminalcuyu’nun malı",
+            "not": "Dağlardan ovaya taşınırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kakao",
+            "deger": "Sıcak bölgelerin değerli çekirdeği",
+            "not": "İçecek ve armağan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kireç sıvası",
+            "deger": "Yakılan taştan",
+            "not": "Yapımı çok odun isterdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Tanrı yüzleri piramitlerin merdiven yanlarına sıvayla işlenirdi. Mısır tanrısının ölüp yeniden doğması inancın kalbindeydi.",
+          "Zaman kutsaldı. 260 günlük tören takvimi ile 365 günlük yıl birlikte dönerdi. Uzun Sayım denen yıl hesabı da bu çağda yaygınlaştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Top oyunu",
+            "deger": "Ağır kauçuk topla",
+            "not": "Kalçayla oynanırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yazı",
+            "deger": "Hece ve sözcük işaretleri",
+            "not": "Bu dönemin metinleri henüz güç okunuyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mezar",
+            "deger": "Ev tabanının altına",
+            "not": "Atalar aileyle kalırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Saz çatılı evler bir avlunun çevresine dizilirdi. Kadınlar mısırı kireçli suda bekletir, ezip tamal yapardı.",
+          "Arı kovanları ve küçük bahçe evin yanındaydı. Yaşlılar ölünce evin tabanına gömülür, aile aynı yerde yaşamayı sürdürürdü."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuzeyde ırmağı az, düz bir kireçtaşı ormanı, güneyde yanardağlı serin yaylalar vardı. Haritadaki tek renk bir devleti değil, Maya şehirlerinin yayıldığı alanı gösterir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Mirador Havzası",
+            "deger": "Dev piramitler ve toprak yollar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tikal",
+            "deger": "Yükselen orman şehri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney yaylaları",
+            "deger": "Kaminalcuyu, obsidyen ve taş anıtlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Yucatán",
+            "deger": "Kuyular ve küçük şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Preclassic Maya",
+      "not": "El Mirador, San Bartolo, Kaminalcuyu, ilk krallar, yazı ve şehirlerin boşalması",
+      "adres": "https://en.wikipedia.org/wiki/Preclassic_Maya",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tikal’in kurucusu, yollar, sıva, takvim, top oyunu, yiyecek ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
