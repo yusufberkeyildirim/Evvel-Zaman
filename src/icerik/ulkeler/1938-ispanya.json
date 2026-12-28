@@ -1,0 +1,285 @@
+{
+  "yil": 1938,
+  "ad": "İspanya",
+  "altBaslik": "Cumhuriyetçilerle Franco’nun ordusunun üçüncü yılına giren iç savaşta karşı karşıya durduğu bölünmüş ülke",
+  "konum": [-3.7, 40],
+  "baskent": {
+    "ad": "Madrid",
+    "konum": [-3.7, 40.42]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1931’de cumhuriyet kurulmuştu. Kadınlara oy hakkı, toprak reformu ve kiliseyle devletin ayrılması kimini umutlandırdı, kimini korkuttu. 1936’da bir grup general darbe yaptı, darbe yarım kalınca iç savaş başladı.",
+          "Almanya ve İtalya, General Franco’ya asker ve uçak gönderdi. Sovyetler Birliği cumhuriyete silah verdi. Kırk bine yakın yabancı gönüllü de cumhuriyet için geldi.",
+          "1938’de Franco’nun ordusu denize ulaşıp cumhuriyet topraklarını ikiye böldü. Temmuzda başlayan Ebro Savaşı cumhuriyetin son büyük saldırısı oldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Savaşın yılları",
+            "deger": "17 Temmuz 1936 – 1 Nisan 1939",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Cumhuriyetin başkanı",
+            "deger": "Manuel Azaña",
+            "not": "Başbakan Juan Negrín",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Milliyetçilerin önderi",
+            "deger": "Francisco Franco",
+            "not": "1 Ekim 1936’dan sonra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Madrid",
+            "not": "Cumhuriyet hükümeti Barselona’da, Franco’nunki Burgos’taydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1931",
+            "metin": "Cumhuriyet ilan edildi, kral gitti"
+          },
+          {
+            "tarih": "Şubat 1936",
+            "metin": "Halk Cephesi seçimi kazandı"
+          },
+          {
+            "tarih": "17–18 Temmuz 1936",
+            "metin": "Askerî ayaklanma"
+          },
+          {
+            "tarih": "26 Nisan 1937",
+            "metin": "Guernica bombalandı"
+          },
+          {
+            "tarih": "Mart 1938",
+            "metin": "Barselona havadan bombalandı"
+          },
+          {
+            "tarih": "Nisan 1938",
+            "metin": "Cumhuriyet bölgesi ikiye bölündü"
+          },
+          {
+            "tarih": "Temmuz–Kasım 1938",
+            "metin": "Ebro Savaşı"
+          },
+          {
+            "tarih": "Ekim 1938",
+            "metin": "Uluslararası Tugaylar uğurlandı"
+          },
+          {
+            "tarih": "1 Nisan 1939",
+            "metin": "Franco zafer ilan etti"
+          },
+          {
+            "tarih": "1975",
+            "metin": "Franco öldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Cumhuriyet tarafında liberaller, sosyalistler, komünistler ve anarşistler vardı. Önce savaşı kazanmak mı, yoksa hemen devrim yapmak mı gerektiği konusunda kendi aralarında da çatıştılar.",
+          "Franco’nun tarafında ordu, Katolik Kilisesi’nin çoğu, kralcılar ve faşist Falange birleşti. Franco bunları tek parti altında topladı ve bütün yetkiyi aldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Cumhuriyet",
+            "deger": "Negrín hükümeti",
+            "not": "Direnirse dünya savaşının yetişeceğini umuyor"
+          },
+          {
+            "ad": "Milliyetçiler",
+            "deger": "Franco",
+            "not": "Tek önder, tek parti"
+          },
+          {
+            "ad": "Katalonya",
+            "deger": "Kendi hükümeti var",
+            "not": "Merkezle gerilim sürüyor"
+          },
+          {
+            "ad": "Yabancılar",
+            "deger": "Almanya, İtalya, SSCB",
+            "not": "Silah ve danışman gönderirler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Savaş neydi?",
+            "deger": "Demokrasi ile faşizm mi, devrim ile düzen mi?",
+            "not": "Tarihçiler onu sınıf, din, bölge ve ideoloji çatışması olarak ayrı ayrı yorumlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Öldürmeler",
+            "deger": "İki tarafta da yaşandı",
+            "not": "Cumhuriyet bölgesinde çoğu denetimsiz grupların işiydi. Franco tarafında ise düzenli bir siyasetti ve savaştan sonra da sürdü. Sayılar tartışılıyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke iki ayrı ekonomiye bölünmüştü. Sanayi büyük ölçüde cumhuriyette, tahıl bölgeleri Franco’daydı. Bu yüzden Barselona ve Madrid’de açlık daha ağırdı.",
+          "Cumhuriyetin altınlarının çoğu silah karşılığı Moskova’ya gönderildi. Franco ise Almanya ve İtalya’dan borçla malzeme aldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Ortaklaşa işletmeler",
+            "deger": "Katalonya ve Aragon",
+            "not": "İşçiler fabrika ve tarlaları kendileri yönetti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Karne",
+            "deger": "Mercimek günlük yemekti",
+            "not": "Halk ona “Doktor Negrín’in hapları” derdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demir ve maden",
+            "deger": "Almanya’ya ödeme olarak gitti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kiliseler yakıldı, 7 bin kadar din görevlisi öldürüldü. Öte yanda öğretmenler, sendikacılar ve şair Lorca gibi aydınlar kurşuna dizildi.",
+          "Guernica’nın bombalanması dünyayı sarstı. Picasso 1937’de bunu dev bir tabloda anlattı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Ölenler",
+            "deger": "Yaklaşık yarım milyon",
+            "not": "Hesaplar kaynağa göre değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Önce milis, sonra hemşire ve işçi",
+            "not": "Cumhuriyette kazandıkları haklar Franco döneminde geri alındı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sığınmacılar",
+            "deger": "1939 başında yüz binler Fransa’ya geçti",
+            "not": "Çoğu kamplara kondu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Siren çalınca Barselonalılar metroya ve mahallenin kendi kazdığı sığınaklara inerdi. Ekmek kuyruğu gün doğmadan başlardı.",
+          "Cephede iki taraf bazen sigara ve kâğıt değiş tokuşu yapardı. Tütün bir yanda, kâğıt öbür yandaydı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Haritada ülke tek renktir, ama 1938’de içinden bir cephe geçiyordu. Katalonya bir parça, Madrid ile Valensiya arası öteki parça olarak cumhuriyette kalmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Katalonya",
+            "deger": "Cumhuriyetin sanayisi ve hükümeti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Madrid ve Valensiya",
+            "deger": "Kuşatılmış başkent ve limanı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kastilya",
+            "deger": "Burgos, Franco’nun merkezi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fas",
+            "deger": "Ayaklanmanın başladığı yer ve asker kaynağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Spanish Civil War",
+      "not": "Nedenler, darbe, yabancı yardım, Guernica, tugaylar, kayıplar ve son",
+      "adres": "https://en.wikipedia.org/wiki/Spanish_Civil_War",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1938 olayları, altın, karne, Lorca, Picasso ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "yil": 1938,
+  "ad": "Çekoslovakya",
+  "altBaslik": "Orta Avrupa’nın son demokrasisiyken Münih’te masaya çağrılmadan parçalanan ülke",
+  "konum": [17.5, 49.4],
+  "baskent": {
+    "ad": "Prag",
+    "konum": [14.42, 50.09]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Çekoslovakya 1918’de kuruldu. Çekler, Slovaklar, Almanlar, Macarlar ve Rutenler aynı devlette yaşıyordu. 1933’ten sonra bölgede özgür seçimlerin sürdüğü tek ülkeydi.",
+          "Hitler, sınırdaki Südet Almanlarını bahane ederek toprak istedi. Ordu mayıs ve eylülde seferber oldu. Halk savaşmaya hazırdı.",
+          "30 Eylül 1938’de Almanya, İtalya, Britanya ve Fransa Münih’te bir antlaşma imzaladı. Çekoslovakya görüşmeye alınmadı. Bir gecede surlarını, sanayisinin büyük bölümünü ve müttefiklerine güvenini yitirdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Edvard Beneš",
+            "not": "5 Ekim 1938’de istifa etti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Münih Antlaşması",
+            "deger": "30 Eylül 1938",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1921",
+            "deger": "13,4 milyon",
+            "not": "3,1 milyonu Alman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Prag",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1918",
+            "metin": "Bağımsızlık ilan edildi"
+          },
+          {
+            "tarih": "1920",
+            "metin": "Demokratik anayasa"
+          },
+          {
+            "tarih": "1935",
+            "metin": "Masaryk çekildi, Beneš başkan oldu"
+          },
+          {
+            "tarih": "Mart 1938",
+            "metin": "Almanya Avusturya’yı aldı"
+          },
+          {
+            "tarih": "Eylül 1938",
+            "metin": "Genel seferberlik"
+          },
+          {
+            "tarih": "30 Eylül 1938",
+            "metin": "Münih Antlaşması"
+          },
+          {
+            "tarih": "Ekim–Kasım 1938",
+            "metin": "Polonya ve Macaristan da toprak aldı, Slovakya özerk oldu"
+          },
+          {
+            "tarih": "15 Mart 1939",
+            "metin": "Almanlar Prag’a girdi"
+          },
+          {
+            "tarih": "1945",
+            "metin": "Ülke yeniden kuruldu"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kurucu cumhurbaşkanı Tomáš Masaryk bir felsefe öğretmeniydi ve büyük saygı görürdü. Partiler koalisyonla yönetir, basın serbestçe eleştirirdi.",
+          "Almanların çoğu 1935’ten sonra Konrad Henlein’in partisine oy verdi. Slovak Halk Partisi ise verilmediğini söylediği özerkliği istiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Beneš, sonra Emil Hácha"
+          },
+          {
+            "ad": "Koalisyon",
+            "deger": "Beş büyük parti",
+            "not": "Kararları önceden aralarında görüşürler"
+          },
+          {
+            "ad": "Südet Partisi",
+            "deger": "Konrad Henlein",
+            "not": "Berlin’in yönlendirdiği istekler"
+          },
+          {
+            "ad": "Slovaklar",
+            "deger": "Halk Partisi",
+            "not": "Özerklik ister"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Beneš savaşmalı mıydı?",
+            "deger": "Sınır surları ve iyi bir ordu vardı",
+            "not": "Bazıları direnişin Hitler’i durdurabileceğini düşünür. Bazıları yalnız kalan ülkenin yok olacağını söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Azınlıklar",
+            "deger": "Örnek demokrasi mi, Çek ağırlıklı devlet mi?",
+            "not": "Azınlık dili ve okulu korunuyordu. Memurluk ve toprak dağıtımında ise Çekler öndeydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke, eski Avusturya-Macaristan sanayisinin yaklaşık dörtte üçünü devralmıştı. Škoda silah ve makine, Baťa ayakkabı, Bohemya ise cam ve bira üretiyordu.",
+          "Büyük bunalım en çok Alman nüfuslu dokuma ve cam kasabalarını vurdu. Bu işsizlik Henlein’e oy kazandırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Baťa",
+            "deger": "Zlín’de örnek işçi şehri",
+            "not": "Ucuz ayakkabıyı dünyaya sattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Škoda",
+            "deger": "Avrupa’nın büyük silah üreticilerinden",
+            "not": "1939’da Almanya’nın eline geçti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Slovakya",
+            "deger": "Yüzde 60’ı tarımda",
+            "not": "Çek bölgelerinden çok daha yoksuldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Prag’da üç dilde kültür vardı. Kafka’nın kuşağı Almanca, Karel Čapek Çekçe yazdı. “Robot” sözü Čapek’in 1920’deki oyunundan dünyaya yayıldı.",
+          "1938 sonbaharında sınır bölgelerinden yüz binden çok insan içeriye kaçtı. Aralarında Çekler, Yahudiler ve Nazi karşıtı Almanlar vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Almanya’dan kaçanlar",
+            "deger": "1933’ten beri sığınma ülkesiydi",
+            "not": "Yazar ve siyasetçiler Prag’a geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sokol",
+            "deger": "Kitlesel spor derneği",
+            "not": "1938 yazında Prag’da büyük gösteri yaptı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "1920’den beri oy hakkı",
+            "not": "Senatör ve avukat olanlar vardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Hafta sonu ailece ormanda mantar toplanır, akarsu kıyısında kulübelerde kalınırdı. Birahanede siyaset ve futbol konuşulurdu.",
+          "30 Eylül akşamı insanlar hoparlörlerin altında ağladı. Askerler hiç ateş etmeden surlardan çekildi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Uzun ve dar bir ülkeydi. Haritadaki sınır, Münih’ten sonra kalan toprakları gösterir. Batıdaki dağlar doğal bir surdu, Südet bölgesiyle birlikte elden gitti. En doğudaki Karpat Rutenyası bugün Ukrayna’dadır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Bohemya",
+            "deger": "Prag, sanayi ve Südet kenarı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Moravya ve Silezya",
+            "deger": "Kömür, çelik ve Baťa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Slovakya",
+            "deger": "Dağlar, tarım ve özerklik isteği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Karpat Rutenyası",
+            "deger": "Orman ve yoksul köyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), First Czechoslovak Republic",
+      "not": "Nüfus, Masaryk, Beneš, sanayi payı, Henlein, Münih ve toprak kayıpları",
+      "adres": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Seferberlik, Baťa, Škoda, Čapek, göç, Sokol ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

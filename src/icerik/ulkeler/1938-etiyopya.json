@@ -1,0 +1,281 @@
+{
+  "yil": 1938,
+  "ad": "Etiyopya",
+  "altBaslik": "İtalya’nın işgal ettiği, ama dağlarında direnişin hiç bitmediği eski imparatorluk",
+  "konum": [39.5, 8.8],
+  "baskent": {
+    "ad": "Addis Ababa",
+    "konum": [38.75, 9.03]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Etiyopya, Afrika’nın sömürgeleştirilmemiş çok az ülkesinden biriydi. 1896’da Adwa’da İtalyanları yenmişti. Mussolini bunun öcünü almak istedi ve Ekim 1935’te saldırdı.",
+          "İtalyan uçakları hardal gazı kullandı. Addis Ababa 5 Mayıs 1936’da düştü. İmparator Haile Selassie Cenevre’ye gidip dünyayı uyardı, ama büyük devletler onu yalnız bıraktı.",
+          "1938’de ülke İtalyan Doğu Afrikası’nın parçasıydı. İtalyanlar şehirleri ve ana yolları tutuyordu. Dağlarda ise Arbegnoç denen direnişçiler savaşıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Sürgündeki imparator",
+            "deger": "I. Haile Selassie",
+            "not": "İngiltere’de Bath şehrinde",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İtalyan genel valisi",
+            "deger": "Aosta Dükü Amedeo",
+            "not": "Kasım 1937’den sonra",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İşgal yılları",
+            "deger": "1936–1941",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Addis Ababa",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1896",
+            "metin": "Adwa zaferi"
+          },
+          {
+            "tarih": "1930",
+            "metin": "Haile Selassie taç giydi"
+          },
+          {
+            "tarih": "Ekim 1935",
+            "metin": "İtalya saldırdı"
+          },
+          {
+            "tarih": "5 Mayıs 1936",
+            "metin": "Addis Ababa düştü"
+          },
+          {
+            "tarih": "19 Şubat 1937",
+            "metin": "Suikast girişimi ve üç gün süren katliam"
+          },
+          {
+            "tarih": "Mayıs 1937",
+            "metin": "Debre Libanos Manastırı katliamı"
+          },
+          {
+            "tarih": "1938",
+            "metin": "Gojjam’da büyük direniş"
+          },
+          {
+            "tarih": "Mayıs 1941",
+            "metin": "İmparator başkente döndü"
+          },
+          {
+            "tarih": "1947",
+            "metin": "İtalya sömürgelerinden vazgeçti"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalyanlar ülkeyi etnik ve dinî çizgilere göre yeni bölgelere ayırdı. Eski yönetici Amhara soylularını zayıflatmak için Müslümanlara ve Oromolara yakınlaşmaya çalıştılar.",
+          "İlk vali Graziani çok kanlı yöntemler kullandı. Yerine gelen Aosta Dükü daha yumuşak davrandı, ama işgal ve ırk yasaları sürdü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Genel vali",
+            "deger": "Aosta Dükü",
+            "not": "Roma’ya bağlı"
+          },
+          {
+            "ad": "İtalyan ordusu",
+            "deger": "Eritreli askerler de var",
+            "not": "Yolları ve kaleleri tutar"
+          },
+          {
+            "ad": "Arbegnoç",
+            "deger": "Yerel direniş önderleri",
+            "not": "Dağlarda ve kırda"
+          },
+          {
+            "ad": "İmparator",
+            "deger": "Haile Selassie",
+            "not": "Sürgünden destek arıyor"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Şubat 1937’de kaç kişi öldü?",
+            "deger": "1.400 ile 30 bin arasında",
+            "not": "İtalyan kaynakları az, Etiyopya hükümeti çok daha yüksek sayı verir. Yeni bir araştırma 19 bine yakın der",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "İtalyan yolları",
+            "deger": "Hizmet mi, işgal aracı mı?",
+            "not": "Yollar ve yapılar kaldı. Asıl amaç ordu ve yerleşimci taşımaktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "İtalya buraya yüz binlerce çiftçi yerleştirmeyi düşlüyordu. 1940’a kadar yalnız 3.200 kadar çiftçi geldi. Sömürge kazandırmadı, tersine çok pahalıya mal oldu.",
+          "Paranın çoğu yollara gitti. Kahve ve deri satılmaya devam etti, ama direniş yüzünden birçok bölgede vergi toplanamadı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Yol yapımı",
+            "deger": "Yaklaşık 64 bin İtalyan işçi",
+            "not": "Etiyopyalılar düşük ücretle çalıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yiyecek",
+            "deger": "Un İtalya’dan taşınıyordu",
+            "not": "Vadedilen tahıl ambarı kurulamadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para",
+            "deger": "Halk lireti sevmedi",
+            "not": "Eski gümüş Maria Theresia talerini kullandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Irk yasaları şehirleri ayırdı. İtalyan erkeklerle Etiyopyalı kadınların birlikte yaşaması 1937’de suç sayıldı. Otobüs, lokanta ve mahalleler ayrıldı.",
+          "Kölelik resmen kaldırıldı. Ama serbest kalanların çoğu yine zor koşullarda çalıştırıldı. Eğitimli genç Etiyopyalıların büyük bölümü ise 1937’de öldürüldü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "İtalyan siviller",
+            "deger": "165 bin kadar, 1939 sonu",
+            "not": "Bütün Doğu Afrika’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadın direnişçiler",
+            "deger": "Şevareged Gedle",
+            "not": "Şehirden dağlara silah ve haber taşıdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toplama kampları",
+            "deger": "Danane ve Nocra",
+            "not": "Hastalık ve açlıktan binlercesi öldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Addis Ababa’da akşam sokağa çıkmak yasaktı. Kahve yine kavrulur, üç kez demlenirdi. İnjera ekmeği ortak tepsiden yenirdi.",
+          "Köyde kilise bayramları gizli haberleşmenin de yeriydi. Rahipler ve ozanlar imparatorun döneceğini söylerdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yüksek yaylalar ve derin vadiler ülkeyi korurdu. Haritada ülke kendi adıyla görünür. 1938’de fiilen İtalyan yönetimindeydi ve Eritre ile İtalyan Somalisi’ne bağlanmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Şoa",
+            "deger": "Addis Ababa ve çevresi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gojjam",
+            "deger": "Direnişin en güçlü yeri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tigray",
+            "deger": "Eritre sınırı ve eski şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Ogaden",
+            "deger": "Kurak doğu, Somalili çobanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Italian Ethiopia",
+      "not": "İşgal, gaz, 1937 katliamları, direniş, yerleşimciler, yollar, ırk yasaları ve 1941",
+      "adres": "https://en.wikipedia.org/wiki/Italian_Ethiopia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Adwa, Cenevre konuşması, para, Şevareged Gedle, kamp ölümleri ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "yil": 1938,
+  "ad": "Yugoslavya",
+  "altBaslik": "Sırp, Hırvat ve Sloven topluluklarını ortak bir devlette tutmaya çalışan Balkan krallığı",
+  "konum": [18.5, 44],
+  "baskent": {
+    "ad": "Belgrad",
+    "konum": [20.46, 44.82]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke 1918’de Sırbistan’la eski Avusturya-Macaristan topraklarının birleşmesiyle kuruldu. Aynı dili ya da yakın dilleri konuşan insanlar farklı tarihlerden, alfabelerden ve dinlerden geliyordu.",
+          "Kral Aleksandar 1929’da meclisi kapattı ve herkesi “Yugoslav” yapmak istedi. 1934’te Marsilya’da öldürüldü. Oğlu çocuk olduğu için ülkeyi Prens Pavle yönetiyordu.",
+          "1938’de Almanya artık sınır komşusuydu. Aralık seçiminde hükümet kazandı, ama Hırvat muhalefeti çok güçlü çıktı. Uzlaşma artık ertelenemezdi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "II. Petar",
+            "not": "15 yaşında, yerine naip Prens Pavle yönetiyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Milan Stojadinović",
+            "not": "Şubat 1939’a kadar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1931",
+            "deger": "13,9 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Belgrad",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1918",
+            "metin": "Sırp, Hırvat ve Sloven Krallığı kuruldu"
+          },
+          {
+            "tarih": "1928",
+            "metin": "Hırvat önder Radić mecliste vuruldu"
+          },
+          {
+            "tarih": "1929",
+            "metin": "Kral diktatörlük kurdu, ülke Yugoslavya adını aldı"
+          },
+          {
+            "tarih": "1934",
+            "metin": "Kral Marsilya’da öldürüldü"
+          },
+          {
+            "tarih": "1937",
+            "metin": "İtalya ile antlaşma"
+          },
+          {
+            "tarih": "Aralık 1938",
+            "metin": "Genel seçim"
+          },
+          {
+            "tarih": "Ağustos 1939",
+            "metin": "Hırvatistan’a özerklik"
+          },
+          {
+            "tarih": "27 Mart 1941",
+            "metin": "Alman ittifakına karşı darbe"
+          },
+          {
+            "tarih": "6 Nisan 1941",
+            "metin": "Mihver saldırısı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Sırp partilerinin çoğu merkezî bir devlet, Hırvat Köylü Partisi ise özerklik istiyordu. Partinin önderi Vladko Maček barışçı yolla ilerledi.",
+          "Sürgündeki Ustaşa ise silahlı ve faşist bir örgüttü. İtalya’da eğitim almış, Makedon devrimcilerle birlikte kralın öldürülmesini planlamıştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Naip",
+            "deger": "Prens Pavle",
+            "not": "İngiltere’yi sever, Almanya’dan çekinir"
+          },
+          {
+            "ad": "Başbakan",
+            "deger": "Stojadinović",
+            "not": "Almanya ve İtalya’ya yakınlaştı"
+          },
+          {
+            "ad": "Hırvatlar",
+            "deger": "Vladko Maček",
+            "not": "En güçlü muhalefet"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Subayların çoğu Sırp"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Ülke baştan başarısız mıydı?",
+            "deger": "Yapay birlik mi, kaçan fırsat mı?",
+            "not": "Kimi tarihçi farklılıkları aşılmaz bulur. Kimi, eşit bir federasyon kurulsa yaşayabileceğini söyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kral Aleksandar",
+            "deger": "Birleştirici mi, diktatör mü?",
+            "not": "Birliği korumak istediğini söyledi. Baskısı ise ayrılıkları büyüttü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dört kişiden üçü köylüydü. 1925–1933 arasında köylünün geliri üçte iki azaldı. Devlet 1930’larda köylü borçlarını azaltmak zorunda kaldı.",
+          "Almanya tahılı, bakırı ve boksiti yüksek fiyatla alıp karşılığında makine verdi. Böylece ülkenin dış ticareti ona bağımlı hâle geldi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Sanayi",
+            "deger": "1919–1938 arasında 2.193 yeni işletme",
+            "not": "Çoğu Slovenya ve Hırvatistan’da",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bor ve Trepča",
+            "deger": "Bakır ve kurşun madenleri",
+            "not": "Fransız ve İngiliz sermayesi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Göç",
+            "deger": "ABD ve Fransa’ya işçi",
+            "not": "Köye para gönderirlerdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın yarıya yakını Ortodoks, yüzde 40 kadarı Katolik, kalanın çoğu Müslümandı. Okuryazarlık yüzde 50 dolayındaydı. Slovenya’da neredeyse herkes, Bosna ve Makedonya’da ise çok az kişi okuyabiliyordu.",
+          "Arnavutlar ve Makedonlar kendi dillerinde okul açamıyordu. 1938’de Türkiye ile Müslümanların göçü için bir anlaşma hazırlandı, ama uygulanmadı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Oy hakkı yoktu",
+            "not": "1945’te geldi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Edebiyat",
+            "deger": "Andrić, Krleža ve Crnjanski",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Nikola Tesla ulusal kahramandı",
+            "not": "1936’da 80. yaşı kutlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Belgrad’da korzo saatinde gençler ana caddede yürüyüşe çıkardı. Saraybosna’da ezan, çan ve sinagog aynı mahallede duyulurdu.",
+          "Köyde fasulye, mısır ekmeği ve biber turşusu yenirdi. Sonbaharda erik rakısı kaynatmak komşuları toplardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dağlar ülkeyi böler, yollar azdır. Kuzeydeki ovalar zengin, güneydeki dağlar yoksuldu. 1929’da ülke tarihî sınırlar silinsin diye ırmak adları taşıyan dokuz ile ayrıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Slovenya ve Hırvatistan",
+            "deger": "Sanayi, okul ve Katolik gelenek",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sırbistan",
+            "deger": "Başkent, tarım ve yönetim",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bosna",
+            "deger": "Karışık şehirler, orman ve maden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Makedonya ve Kosova",
+            "deger": "En yoksul ve en çok baskı gören yerler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Yugoslavia",
+      "not": "1934, Pavle, Stojadinović, Maček, Ustaşa, nüfus, din, okuryazarlık, ekonomi ve 1941",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1938 seçimi, 1928, göç anlaşması, madenler, Tesla ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
