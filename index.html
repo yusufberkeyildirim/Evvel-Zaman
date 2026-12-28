@@ -51,7 +51,16 @@
             <circle cx="8" cy="8" r="5" />
             <path d="M12 12l4 4" />
           </svg>
-          <input id="sorgu" autocomplete="off" aria-label="Ülke, devlet, savaş ya da kıta ara" placeholder="Ülke, devlet, savaş ara" />
+          <input
+            id="sorgu"
+            autocomplete="off"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls="oneriListesi"
+            aria-autocomplete="list"
+            aria-label="Ülke, devlet, savaş ya da kıta ara"
+            placeholder="Ülke, devlet, savaş ara"
+          />
           <div id="oneri" hidden></div>
         </form>
       </div>

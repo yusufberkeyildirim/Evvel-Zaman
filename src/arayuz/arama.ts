@@ -1,8 +1,8 @@
-import { donemler } from '../model/depo';
+import { dizindeAra, type Sonuc } from '../model/aramaDizini';
 import type { Savas } from '../model/turler';
 import { yilAdi } from '../model/yil';
 import type { Bakis } from '../kure/geometri';
-import type { HaritaUlkesi, YilHaritasi } from '../kure/veri';
+import type { YilHaritasi } from '../kure/veri';
 import { temiz } from './html';
 
 const KITALAR: [string, Bakis][] = [
@@ -16,20 +16,17 @@ const KITALAR: [string, Bakis][] = [
 
 /** Bir öneri seçilince ne olacağını uygulama belirler. */
 export interface AramaOlaylari {
-  ulke(ulke: HaritaUlkesi): void;
+  ulke(yil: number, ad: string): void;
   savas(yil: number, savas: Savas): void;
   kita(bakis: Bakis): void;
 }
-interface Oneri {
-  ad: string;
-  aciklama: string;
-  sec: () => void;
-}
 
-const kucuk = (yazi: string) => yazi.toLocaleLowerCase('tr');
+const KITA_SONUCLARI = KITALAR.map(([ad]): Sonuc => ({ tur: 'kita', ad, ilgili: false }));
 
 export class Arama {
-  private oneriler: Oneri[] = [];
+  private oneriler: Sonuc[] = [];
+  /** Enter'a basınca açılacak önerinin sırası. Seçili öneri yoksa -1. */
+  private secili = -1;
 
   constructor(
     private form: HTMLFormElement,
@@ -43,13 +40,14 @@ export class Arama {
       form.classList.add('acik'); // telefonda kutu bütün satıra yayılır
       this.ara();
     });
+    kutu.addEventListener('keydown', (e) => this.tusaBasildi(e));
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (kutu.value.trim()) this.sec(0);
+      if (this.acik) this.ac(this.secili);
     });
     liste.addEventListener('click', (e) => {
       const dugme = (e.target as Element).closest<HTMLElement>('[data-oneri]');
-      if (dugme) this.sec(Number(dugme.dataset.oneri));
+      if (dugme) this.ac(Number(dugme.dataset.oneri));
     });
     document.addEventListener('click', (e) => {
       if (!form.contains(e.target as Node)) this.kapat();
@@ -62,55 +60,71 @@ export class Arama {
   kapat(): void {
     this.liste.hidden = true;
     this.form.classList.remove('acik');
+    this.kutu.setAttribute('aria-expanded', 'false');
+    this.kutu.removeAttribute('aria-activedescendant');
+  }
+
+  private tusaBasildi(e: KeyboardEvent): void {
+    if (e.key === 'Tab') this.kapat();
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault(); // imleç kutunun başına ya da sonuna kaçmasın
+    if (!this.acik) return this.ara();
+    const adet = this.oneriler.length;
+    if (e.key === 'ArrowDown') this.sec((this.secili + 1) % adet);
+    else this.sec(this.secili > 0 ? this.secili - 1 : adet - 1);
   }
 
   private sec(i: number): void {
+    this.secili = i;
+    this.liste.querySelectorAll('[data-oneri]').forEach((d, sira) => {
+      d.setAttribute('aria-selected', String(sira === i));
+      if (sira === i) d.scrollIntoView({ block: 'nearest' });
+    });
+    if (i < 0) this.kutu.removeAttribute('aria-activedescendant');
+    else this.kutu.setAttribute('aria-activedescendant', `oneri-${i}`);
+  }
+
+  private ac(i: number): void {
     const oneri = this.oneriler[i];
     if (!oneri) return;
     this.kapat();
     this.kutu.value = '';
     this.kutu.blur();
-    oneri.sec();
+    if (oneri.tur === 'ulke') this.olaylar.ulke(oneri.yillar[0], oneri.ad);
+    else if (oneri.tur === 'savas') this.olaylar.savas(oneri.yil, oneri.savas);
+    else this.olaylar.kita(KITALAR.find(([ad]) => ad === oneri.ad)![1]);
   }
 
   private ara(): void {
-    const aranan = kucuk(this.kutu.value.trim());
-    this.oneriler = aranan ? this.bul(aranan) : this.kitalar('');
+    const sorgu = this.kutu.value.trim();
+    const harita = this.harita();
+    const adlar = [...new Set(harita?.buyuktenKucuge.map((u) => u.ad))];
+    const bulunan = harita
+      ? dizindeAra(
+          sorgu,
+          harita.yil,
+          adlar,
+          KITALAR.map(([ad]) => ad)
+        )
+      : [];
+    this.oneriler = bulunan.length ? bulunan : KITA_SONUCLARI;
     const satirlar = this.oneriler.map(
       (o, i) =>
-        `<button type="button" data-oneri="${i}"${aranan && i === 0 ? ' class="ilk"' : ''}>${temiz(o.ad)}<span>${temiz(o.aciklama)}</span></button>`
+        `<button type="button" role="option" tabindex="-1" id="oneri-${i}" data-oneri="${i}">${temiz(o.ad)}<span>${aciklama(o)}</span></button>`
     );
-    this.liste.innerHTML = satirlar.join('') || '<p>Bu dönemde bulunamadı. Başka bir dönem seçip yeniden dene.</p>';
+    const yok = '<p role="status">Bunu bulamadık. Daha kısa yazmayı dene ya da bir kıtadan başla.</p>';
+    this.liste.innerHTML = `${sorgu && !bulunan.length ? yok : ''}<div role="listbox" id="oneriListesi" aria-label="Öneriler">${satirlar.join('')}</div>`;
     this.liste.hidden = false;
+    this.kutu.setAttribute('aria-expanded', 'true');
+    this.sec(bulunan.length ? 0 : -1);
   }
+}
 
-  private bul(aranan: string): Oneri[] {
-    // Aranan söz adın başına ne kadar yakınsa o kadar önde
-    const uygun = (o: Oneri) => kucuk(o.ad).includes(aranan);
-    const sirala = (a: Oneri, b: Oneri) => kucuk(a.ad).indexOf(aranan) - kucuk(b.ad).indexOf(aranan) || a.ad.length - b.ad.length;
-    const ulkeler = this.ulkeler().filter(uygun).sort(sirala).slice(0, 5);
-    const savaslar = donemler
-      .flatMap((d) => d.savaslar.map((s): Oneri => ({ ad: s.ad, aciklama: s.tarih, sec: () => this.olaylar.savas(d.yil, s) })))
-      .filter(uygun)
-      .sort(sirala)
-      .slice(0, 4);
-    const basindaMi = (o: Oneri) => Number(kucuk(o.ad).startsWith(aranan));
-    return [...ulkeler, ...savaslar, ...this.kitalar(aranan)].slice(0, 8).sort((a, b) => basindaMi(b) - basindaMi(a));
-  }
-
-  private ulkeler(): Oneri[] {
-    const harita = this.harita();
-    if (!harita) return [];
-    const tek = new Map<string, HaritaUlkesi>(); // aynı adlı parçalardan en büyüğü
-    for (const u of harita.buyuktenKucuge) if (!tek.has(u.ad)) tek.set(u.ad, u);
-    return [...tek.values()].map((u) => ({ ad: u.ad, aciklama: yilAdi(harita.yil), sec: () => this.olaylar.ulke(u) }));
-  }
-
-  private kitalar(aranan: string): Oneri[] {
-    return KITALAR.filter(([ad]) => kucuk(ad).includes(aranan)).map(([ad, bakis]) => ({
-      ad,
-      aciklama: 'Kıta',
-      sec: () => this.olaylar.kita(bakis)
-    }));
-  }
+/** Adın yanındaki yazı. Ülkede açılacak yıl kalın, yazısı olan öteki yıllar arkasındadır. */
+function aciklama(o: Sonuc): string {
+  const ilgili = o.ilgili ? 'ilgili, ' : '';
+  if (o.tur === 'kita') return 'Kıta';
+  if (o.tur === 'savas') return ilgili + temiz(o.savas.tarih);
+  const [ilk, ...oteki] = o.yillar.map(yilAdi);
+  return ilgili + [`<b>${ilk}</b>`, ...oteki].join(', ');
 }

@@ -81,7 +81,7 @@ export class Uygulama {
       () => this.donemAcKapat()
     );
     this.arama = new Arama(bul<HTMLFormElement>('#arama'), bul<HTMLInputElement>('#sorgu'), bul('#oneri'), () => this.kure.harita, {
-      ulke: (ulke) => this.ulkeAc(ulke),
+      ulke: (yil, ad) => void this.aramadanUlkeAc(yil, ad),
       savas: (yil, savas) => void this.aramadanSavasAc(yil, savas),
       kita: (bakis) => {
         this.secimiTemizle();
@@ -204,6 +204,14 @@ export class Uygulama {
   private adiylaAc(ad: string): void {
     const ulke = this.kure.harita?.buyuktenKucuge.find((u) => u.ad === ad);
     if (ulke) this.ulkeAc(ulke);
+  }
+
+  /** Aramada seçilen ülke başka bir yıldaysa önce o yıla geçilir. */
+  private async aramadanUlkeAc(yil: number, ad: string): Promise<void> {
+    if (!(await this.haritayiGetir(yil, () => void this.aramadanUlkeAc(yil, ad)))) return;
+    const ulke = this.kure.harita?.buyuktenKucuge.find((u) => u.ad === ad);
+    if (ulke) this.ulkeAc(ulke, undefined, true, yil);
+    else this.secimiTemizle(false, yil);
   }
 
   private secimiTemizle(adim = true, yil = this.durum.yil): void {

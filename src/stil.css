@@ -263,21 +263,22 @@ svg {
 }
 #oneri button {
   display: flex;
+  flex-wrap: wrap; /* yılları çok olan ülkede yıllar alt satıra iner */
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 0 12px;
   width: 100%;
   min-height: 44px;
   padding: 4px 10px;
+  text-align: left;
   border-radius: 4px;
 }
 #oneri button:hover,
-#oneri .ilk {
+#oneri [aria-selected='true'] {
   background: var(--hucre);
 }
 #oneri span {
   color: var(--soluk);
-  white-space: nowrap;
 }
 #oneri p {
   margin: 10px;
