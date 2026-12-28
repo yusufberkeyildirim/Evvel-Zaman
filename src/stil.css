@@ -318,8 +318,9 @@ body:has(main.acik) {
 }
 .durum {
   position: absolute;
-  left: 50%;
+  left: calc(50% - var(--en) / 2); /* haritanın görünen yerinin ortası */
   top: 50%;
+  z-index: 1;
   transform: translate(-50%, -50%);
   margin: 0;
   padding: 8px 16px;
@@ -1035,6 +1036,9 @@ body:has(main.acik) {
   }
   body:has(main.acik) {
     --en: 0px;
+  }
+  .acik .durum {
+    top: calc(var(--yarim) / 2);
   }
   .acik .zum,
   .acik .karsilastir,

@@ -248,8 +248,11 @@ export function gecmisCiz(secilenYil: number, adlar?: Map<number, string>): stri
 
 /** Seçilen noktada her yıl hangi devlet vardı? Bütün yılların haritası gerektiği için sonradan yüklenir. */
 export async function gecmisAdlari(nokta: Konum): Promise<Map<number, string>> {
-  const haritalar = await Promise.all(YILLAR.map(haritaAl));
-  return new Map(haritalar.map((harita) => [harita.yil, ulkeBul(harita, nokta)?.ad ?? 'Haritada gösterilmiyor']));
+  const adBul = async (yil: number): Promise<[number, string]> => {
+    const harita = await haritaAl(yil).catch(() => null); // internetsizken yalnız inmiş yıllar bilinir
+    return [yil, harita ? (ulkeBul(harita, nokta)?.ad ?? 'Haritada gösterilmiyor') : 'Haritası açılamadı'];
+  };
+  return new Map(await Promise.all(YILLAR.map(adBul)));
 }
 
 // ---------- Savaş ----------

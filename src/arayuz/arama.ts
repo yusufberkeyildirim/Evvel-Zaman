@@ -1,4 +1,5 @@
 import { dizindeAra, type Sonuc } from '../model/aramaDizini';
+import { BUGUN } from '../model/depo';
 import type { Savas } from '../model/turler';
 import { yilAdi } from '../model/yil';
 import type { Bakis } from '../kure/geometri';
@@ -64,6 +65,11 @@ export class Arama {
     this.kutu.removeAttribute('aria-activedescendant');
   }
 
+  /** İlk harita indi, artık oradaki ülkeler de bulunur. */
+  haritaGeldi(): void {
+    if (this.acik) this.ara();
+  }
+
   private tusaBasildi(e: KeyboardEvent): void {
     if (e.key === 'Tab') this.kapat();
     if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
@@ -99,20 +105,21 @@ export class Arama {
     const sorgu = this.kutu.value.trim();
     const harita = this.harita();
     const adlar = [...new Set(harita?.buyuktenKucuge.map((u) => u.ad))];
-    const bulunan = harita
-      ? dizindeAra(
-          sorgu,
-          harita.yil,
-          adlar,
-          KITALAR.map(([ad]) => ad)
-        )
-      : [];
+    // Yazılar ve savaşlar harita inmeden de bulunur
+    const bulunan = dizindeAra(
+      sorgu,
+      harita?.yil ?? BUGUN,
+      adlar,
+      KITALAR.map(([ad]) => ad)
+    );
     this.oneriler = bulunan.length ? bulunan : KITA_SONUCLARI;
     const satirlar = this.oneriler.map(
       (o, i) =>
         `<button type="button" role="option" tabindex="-1" id="oneri-${i}" data-oneri="${i}">${temiz(o.ad)}<span>${aciklama(o)}</span></button>`
     );
-    const yok = '<p role="status">Bunu bulamadık. Daha kısa yazmayı dene ya da bir kıtadan başla.</p>';
+    const yok = harita
+      ? '<p role="status">Bunu bulamadık. Daha kısa yazmayı dene ya da bir kıtadan başla.</p>'
+      : '<p role="status">Bunu henüz bulamadık. Harita açılınca yeniden bakılacak.</p>';
     this.liste.innerHTML = `${sorgu && !bulunan.length ? yok : ''}<div role="listbox" id="oneriListesi" aria-label="Öneriler">${satirlar.join('')}</div>`;
     this.liste.hidden = false;
     this.kutu.setAttribute('aria-expanded', 'true');

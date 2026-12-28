@@ -1,5 +1,5 @@
 // Parçaları birbirine bağlar: tıklamalar durumu değiştirir, "ciz" ekranı duruma göre yeniler.
-import { adresOku, adresYaz, sade, type Adres } from '../model/adres';
+import { adresOku, adresYaz, sade, SITE, type Adres } from '../model/adres';
 import { adsizYerBul, BUGUN, donemBul, savasBul, savasinYili, ulkeYazisiBul, YILLAR } from '../model/depo';
 import { GAZETE_GUNLERI, gazeteAl, gunAdi, type Gazete } from '../model/gazete';
 import type { Evre, Konum, Olay, Savas } from '../model/turler';
@@ -39,7 +39,7 @@ interface Kayit {
 }
 
 export class Uygulama {
-  private durum: Durum = { yil: BUGUN, ...bosSecim() };
+  private durum: Durum = { yil: adresOku(location.search).yil, ...bosSecim() };
   private ana = bul('main');
   private sayfa = bul('#sayfa');
   private bildirim = bul('#durum');
@@ -48,7 +48,7 @@ export class Uygulama {
   private yilIstegi = 0;
   /** Yeni bir yılın haritası iniyor. */
   private haritaBekleniyor = false;
-  /** Geri tuşuna basıldı, adres değişti ama o sayfanın haritası henüz inmedi. */
+  /** Site açılırken ya da geri tuşuna basılınca: adresteki sayfanın haritası henüz inmedi, belki de inemedi. */
   private adresOnde = false;
   private savasListeden = false;
   /** Dönülecek yer (piksel). Sayfanın sonradan gelen parçaları inene kadar oraya kaydırılamayabilir. */
@@ -134,13 +134,13 @@ export class Uygulama {
   /** Verilen yılın haritasını ekrana getirir. Harita açılmadıysa ya da bu arada başka bir yıl istendiyse false döner. */
   private async haritayiGetir(yil: number, yenidenDene: () => void, birlikteInen?: Promise<unknown>): Promise<boolean> {
     const istek = ++this.yilIstegi;
-    this.adresOnde = false;
     this.serit.goster(yil);
     if (!this.haritaBekleniyor && this.kure.harita?.yil === yil) {
       this.bildir(null);
       return true;
     }
     this.haritaBekleniyor = true;
+    const ilkMi = !this.kure.harita;
     const bekleme = window.setTimeout(() => istek === this.yilIstegi && this.bildir('Harita açılıyor'), 350);
     try {
       const [harita] = await Promise.all([this.kure.yilAyarla(yil), birlikteInen]);
@@ -151,16 +151,26 @@ export class Uygulama {
       bul('#kesik').hidden = yil === BUGUN;
       bul('#gazeteDugme').hidden = yil !== BUGUN;
       this.komsulariHazirla(yil);
+      if (ilkMi) this.arama.haritaGeldi();
       return true;
     } catch {
       if (istek !== this.yilIstegi) return false;
-      this.haritaBekleniyor = this.adresOnde = false;
+      this.haritaBekleniyor = false;
       this.serit.goster(this.durum.yil);
       this.bildir('Harita açılamadı.', yenidenDene);
+      if (!this.kure.harita && yil !== BUGUN) void this.bugunuGoster(yenidenDene);
       return false;
     } finally {
       clearTimeout(bekleme);
     }
+  }
+
+  /** Bağlantıdaki yılın haritası inmediyse ekran boş kalmasın. Adres değişmez, "Yeniden dene" onu açar. */
+  private async bugunuGoster(yenidenDene: () => void): Promise<void> {
+    if (!(await this.haritayiGetir(BUGUN, yenidenDene))) return;
+    this.durum = { ...bosSecim(), yil: BUGUN };
+    this.ciz();
+    this.bildir('Harita açılamadı.', yenidenDene);
   }
 
   /** Şeritte bir adım ötedeki haritalar önceden iner, böylece geçiş beklemeden başlar. */
@@ -176,12 +186,22 @@ export class Uygulama {
     if (!acikti) this.acanDugme = document.activeElement;
     this.savasListeden = false;
     this.durum = durum;
+    this.beklenendenVazgec();
     this.altSayfa.ayarla(false);
     this.ciz();
     this.adresiYaz(adim);
     if (this.sayfaAcik) {
       if (adim) odakla(this.sayfa.querySelector('h2'));
     } else if (acikti) this.odagiGeriVer();
+  }
+
+  /** Geri dönülen sayfanın haritası beklenirken okur başka bir şeye bastı: o sayfa sonradan gelip üstüne açılmasın. */
+  private beklenendenVazgec(): void {
+    if (!this.adresOnde) return;
+    this.adresOnde = false;
+    if (!this.haritaBekleniyor) return this.bildir(null);
+    const { yil } = this.durum;
+    void this.haritayiGetir(yil, () => void this.yilSec(yil)).then((geldi) => geldi && this.ciz());
   }
 
   private ulkeAc(ulke: HaritaUlkesi, nokta?: Konum, adim = true, yil = this.durum.yil): void {
@@ -237,16 +257,10 @@ export class Uygulama {
   /** Ekrandaki sayfayı adrese yazar. adim false ise geri tuşuna yeni bir adım eklenmez. */
   private adresiYaz(adim: boolean): void {
     if (this.adresOnde) return; // yoksa geri dönülen sayfanın yerine ekrandaki yazılırdı
-    const { durum } = this;
-    const adres = adresYaz({
-      ...durum,
-      yer: durum.adsizYer ? durum.nokta : null,
-      sekme: durum.ulke || durum.donemAcik ? acikSekme(durum) : '',
-      gazeteGunu: this.gazeteAcik ? (durum.gazeteGunu ?? GAZETE_GUNLERI[GAZETE_GUNLERI.length - 1]) : null
-    });
+    const adres = this.sayfaninAdresi();
     const kayit: Kayit = {
       adres,
-      durum,
+      durum: this.durum,
       kaydirma: this.donulecekYer ?? this.sayfa.querySelector('.govde')?.scrollTop ?? 0,
       tam: this.altSayfa.tam,
       odak: odakSecicisi(this.sayfa),
@@ -259,6 +273,16 @@ export class Uygulama {
       // Safari çok sık yazılan adresi reddeder, sayfa yine de çalışır
     }
     document.title = this.sayfaAdi();
+  }
+
+  private sayfaninAdresi(): string {
+    const { durum } = this;
+    return adresYaz({
+      ...durum,
+      yer: durum.adsizYer ? durum.nokta : null,
+      sekme: durum.ulke || durum.donemAcik ? acikSekme(durum) : '',
+      gazeteGunu: this.gazeteAcik ? (durum.gazeteGunu ?? GAZETE_GUNLERI[GAZETE_GUNLERI.length - 1]) : null
+    });
   }
 
   private sayfaAdi(): string {
@@ -279,15 +303,16 @@ export class Uygulama {
     const kayit = history.state as Kayit | null;
     // Devleti olmayan yer, bugünkü haritaya bakılarak denizden ayrılır
     const kara = adres.yer ? kimlikAl(BUGUN).catch(() => null) : undefined;
-    const gelen = this.haritayiGetir(adres.yil, () => void this.adrestekiniAc(geriTusu), kara);
     this.adresOnde = true;
-    if (!(await gelen)) return;
+    if (!(await this.haritayiGetir(adres.yil, () => void this.adrestekiniAc(geriTusu), kara))) return;
     this.adresOnde = false;
 
     const acikti = this.sayfaAcik;
     const yakindaydi = this.durum.ulke || this.durum.adsizYer || this.durum.savasId;
     const kayitli = kayit && this.kayitGecerliMi(kayit, adres.yil) ? kayit : null;
     this.durum = kayitli ? { ...bosSecim(), ...kayitli.durum } : this.adrestenDurum(adres);
+    const savas = savasBul(adres.yil, this.durum.savasId);
+    if (savas && !savas.evreler[this.durum.evre]) this.durum.evre = 0; // yazı yenilenince evreleri azalmış olabilir
     this.savasListeden = kayitli?.listeden ?? false;
     this.altSayfa.ayarla(kayitli?.tam ?? false);
     this.donulecekYer = kayitli?.kaydirma || null;
@@ -561,6 +586,9 @@ export class Uygulama {
     this.sayfa.inert = !this.sayfaAcik;
     this.kureyiKaydir();
     if (this.sayfaAcik) odagiKoru(this.sayfa, () => (this.sayfa.innerHTML = sayfaCiz(this.durum, harita)));
+    // Bildirimin metni bağlantının sonundadır, sayfanın adresi ona eklenir
+    const bildirim = this.sayfa.querySelector<HTMLAnchorElement>('a[href*="/issues/new?"]');
+    if (bildirim) bildirim.href += encodeURIComponent(`\nSayfanın adresi: ${SITE}${this.sayfaninAdresi()}\n`);
     if (savas) {
       this.kure.savasGoster(savas, this.durum.evre);
       this.evreleriYaz(savas);
@@ -579,13 +607,10 @@ export class Uygulama {
     if (this.altSayfa.telefon) await new Promise((bitti) => setTimeout(bitti, 1200));
     if (ulkeYazisiBul(yil, ulke)) await this.yaklasinca(alan); // yazının sonuna inmeyen okura haritalar boşuna inmesin
     if (!alan.isConnected) return;
-    try {
-      const adlar = await gecmisAdlari(nokta); // sayfa bu arada değiştiyse eski alan zaten ekranda değildir
-      odagiKoru(alan, () => (alan.innerHTML = gecmisCiz(yil, adlar)));
-      this.yerineKaydir();
-    } catch {
-      alan.remove();
-    }
+    const adlar = await gecmisAdlari(nokta);
+    if (!alan.isConnected) return;
+    odagiKoru(alan, () => (alan.innerHTML = gecmisCiz(yil, adlar)));
+    this.yerineKaydir();
   }
 
   /** Sayfa kaydırılıp alanın yarım ekran yakınına gelinince biter. */
@@ -629,8 +654,10 @@ export class Uygulama {
       this.durum.sekme = sekme;
       this.durum.olay = null; // seçim öteki sekmenin olayıydı
       this.altSayfa.ayarla(true); // sekmeye basan okumak istiyordur
+      const adim = this.adresOnde; // adres başka sayfanınsa onun üstüne yazılmasın
+      this.beklenendenVazgec();
       this.ciz();
-      this.adresiYaz(false);
+      this.adresiYaz(adim);
     } else if (ulke && yil) void this.aramadanUlkeAc(Number(yil), ulke);
     else if (ulke) this.adiylaAc(ulke);
     else if (savas) void this.savasiBulVeAc(savas);

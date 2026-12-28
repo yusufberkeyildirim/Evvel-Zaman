@@ -4,6 +4,9 @@ import { BUGUN, donemBul, savasinYili, YILLAR } from './depo';
 import { GAZETE_GUNLERI } from './gazete';
 import type { Konum } from './turler';
 
+/** Sitenin yayındaki adresi. Site taşınırsa index.html'deki adreslerle birlikte değişmeli. */
+export const SITE = 'https://yusufberkeyildirim.github.io/Evvel-Zaman/';
+
 /** Adresin anlattığı yer. Hiçbir sayfa yazmıyorsa o yılın dünyasıdır. */
 export interface Adres {
   yil: number;
