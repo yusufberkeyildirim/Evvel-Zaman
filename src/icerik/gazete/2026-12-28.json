@@ -1,0 +1,92 @@
+{
+  "tarih": "2026-12-28",
+  "haberler": [
+    {
+      "baslik": "ABD Havana’yı vurdu, Küba diplomatik ilişkileri kesti",
+      "metin": "ABD, Küba’nın başkenti Havana’nın limanındaki bir tesisi savaş uçaklarıyla vurdu. Başkan Trump, saldırı amaçlı insansız hava aracı ve füze programının hedef alındığını söyledi ve Küba karşılık verirse daha sert bir saldırı olacağı uyarısında bulundu.\n\nKüba Devlet Başkanı Díaz-Canel saldırıyı bütünüyle haksız diye niteledi, ülkesinin saldırı silahı edinmediğini söyledi ve bir kişinin yaralandığını açıkladı. Küba saatler sonra ABD ile diplomatik ilişkilerini kesti, Amerikalı diplomatların ülkeden ayrılmasını istedi. Rusya, Çin ve Meksika saldırıyı kınadı, Kolombiya destekledi.",
+      "yer": { "ad": "Havana", "konum": [-82.36, 23.14] },
+      "not": "Vurulan tesiste ne bulunduğu bağımsız olarak doğrulanmadı, iki tarafın anlattıkları birbirini tutmuyor.",
+      "kaynaklar": [
+        { "ad": "El Cezire", "adres": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know" },
+        { "ad": "CBS", "adres": "https://www.cbsnews.com/news/cuba-us-military-strikes/" },
+        { "ad": "Axios", "adres": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response" },
+        { "ad": "Latin Times", "adres": "https://www.latintimes.com/cuba-cuts-ties-us-after-havana-airstrikes-603556" }
+      ]
+    },
+    {
+      "baslik": "Sırbistan’ın yeni cumhurbaşkanı Radomir Saičić",
+      "metin": "Öğrenci hareketinin desteklediği kimya profesörü Radomir Saičić, Sırbistan’daki cumhurbaşkanlığı seçimini ilk turda kazandı. Oyların neredeyse tamamı sayıldığında oranı yüzde 84,7’ydi. İkinci sıradaki Ivica Dačić yüzde 8,5’te kaldı.\n\nEski Cumhurbaşkanı Vučić’in partisinin katılmadığı seçimde her üç seçmenden yalnızca biri oy kullandı. Saičić, kendisine oy vermeyenlerin de cumhurbaşkanı olacağını söyledi.",
+      "yer": { "ad": "Belgrad", "konum": [20.46, 44.81] },
+      "not": "Oranlar ilk resmî sonuçlardır, kesin sonuçta küçük değişiklikler olabilir.",
+      "kaynaklar": [
+        {
+          "ad": "AP, WSLS",
+          "adres": "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+        },
+        {
+          "ad": "Euronews",
+          "adres": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+        }
+      ]
+    },
+    {
+      "baslik": "Şeyh Hasina sınırdan geri çevrildi",
+      "metin": "Bangladeş’in devrik başbakanı Şeyh Hasina, Hindistan’dan kara yoluyla ülkesine dönmek istedi ancak Benapole sınır kapısında içeri alınmadı. Hasina, kapıların kamyon ve konteynerlerle kapatıldığını söyledi ve gelecek ay yeniden deneyeceğini açıkladı.\n\nHasina, 2024’teki ayaklanmayla devrildiğinden beri Hindistan’da yaşıyor ve Bangladeş’te hakkında verilmiş bir idam cezası var. Yetkililer, ülkeye girerse hemen tutuklanacağını duyurmuştu.",
+      "yer": { "ad": "Benapole", "konum": [88.9, 23.04] },
+      "kaynaklar": [
+        { "ad": "El Cezire", "adres": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina" },
+        {
+          "ad": "Outlook India",
+          "adres": "https://www.outlookindia.com/international/sheikh-hasina-return-bangladesh-border-entry-denied"
+        },
+        {
+          "ad": "IANS, Clarion India",
+          "adres": "https://clarionindia.net/will-try-again-next-month-sheikh-hasina-after-being-denied-entry-by-bangladesh/"
+        }
+      ]
+    },
+    {
+      "baslik": "Esenyurt’ta yıkılan bina yola devrildi",
+      "metin": "İstanbul Esenyurt’ta kentsel dönüşüm için yıkılan çok katlı bir bina, denetimden çıkarak E-5’in yan yoluna doğru devrildi. Ölen ya da yaralanan olmadı, yan yol bir süre trafiğe kapatıldı.\n\nBüyükçekmece Cumhuriyet Başsavcılığı, genel güvenliğin taksirle tehlikeye sokulması suçundan soruşturma başlattı.",
+      "yer": { "ad": "Esenyurt", "konum": [28.68, 41.03] },
+      "not": "Binanın kat sayısı başsavcılığın açıklamasında 11, bazı haberlerde 16 olarak geçiyor.",
+      "kaynaklar": [
+        {
+          "ad": "AA, Star",
+          "adres": "https://www.star.com.tr/guncel/esenyurtta-korkutan-yikim-11-katli-bina-yola-devrildi-sorusturma-baslatildi-haber-2062953/"
+        },
+        {
+          "ad": "Yeni Asır",
+          "adres": "https://www.yeniasir.com.tr/yasam/2026/12/28/esenyurtta-faciadan-donuldu-yikimi-yapilan-16-katli-bina-yola-devrildi"
+        }
+      ]
+    },
+    {
+      "baslik": "Hızlı satrancın dünya şampiyonları İstanbul’da belli oldu",
+      "metin": "İstanbul’daki Dünya Hızlı Satranç Şampiyonası’nı Hindistan’dan Pranav Venkatesh kazandı. 13 turda hiç yenilmeden 10 puan topladı ve Viswanathan Anand’dan sonra bu unvanı alan ikinci Hint oyuncu oldu.\n\nKadınlarda şampiyon, 11 turda 9 puan toplayan Çinli Lei Tingjie. Daha da kısa süreli oynanan yıldırım satrancın şampiyonası 29 Aralık’ta başlıyor.",
+      "yer": { "ad": "İstanbul", "konum": [28.98, 41.01] },
+      "kaynaklar": [
+        {
+          "ad": "Chess.com",
+          "adres": "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships"
+        },
+        {
+          "ad": "ANI, Daily Prabhat",
+          "adres": "https://www.dailyprabhat.com/pranav-venkatesh-crowned-2026-world-rapid-champion-becomes-second-indian-after-viswanathan-anand/"
+        }
+      ]
+    },
+    {
+      "baslik": "Sydney–Hobart yarışında bitişe ilk Tribeca Loyal vardı",
+      "metin": "Avustralya’nın en ünlü yelken yarışı Sydney–Hobart’ta bitiş çizgisini ilk geçen tekne Tribeca Loyal oldu. Anthony Bell’in kaptanlığındaki tekne, Tazmanya’nın başkenti Hobart’a 2 gün 5 saat 46 dakikada ulaştı. InfoTrack ikinci geldi.",
+      "yer": { "ad": "Hobart", "konum": [147.33, -42.88] },
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia"
+        },
+        { "ad": "ABC", "adres": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926" }
+      ]
+    }
+  ]
+}
