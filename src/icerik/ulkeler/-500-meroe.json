@@ -1,0 +1,276 @@
+{
+  "yil": -500,
+  "ad": "Meroe",
+  "altBaslik": "Mısır’a firavun vermiş, Nil’in güneyinde kendi piramitlerini kuran Kuş krallığı",
+  "konum": [32.8, 18.6],
+  "baskent": {
+    "ad": "Meroe",
+    "konum": [33.75, 16.94]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuş Krallığı bugünkü Sudan’daydı. MÖ 8. yüzyılda kralları Mısır’ı fethetti ve yarım yüzyılı aşkın süre firavun olarak yönetti. Asurlular gelince kendi ülkelerine çekildiler.",
+          "MÖ 591 dolayında bir Mısır ordusu kutsal şehir Napata’yı yaktı. Merkez zamanla daha güneydeki Meroe’ye kaydı.",
+          "MÖ 500’de komşuları Pers İmparatorluğu’ydu. Herodot, Pers kralı Kambises’in Kuş üzerine yürüdüğünü ve ordusunun çölde aç kaldığını anlatır."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Napata’nın yakılması",
+            "deger": "MÖ 591 dolayı",
+            "not": "II. Psammetikhos’un seferi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kral mezarlarının Meroe’ye taşınması",
+            "deger": "MÖ 300 dolayı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Krallığın sonu",
+            "deger": "MS 4. yüzyıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Meroe",
+            "not": "Napata dinî merkez olarak kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 1070 dolayı",
+            "metin": "Kuş yeniden bağımsız oldu"
+          },
+          {
+            "tarih": "MÖ 750–656 dolayı",
+            "metin": "Kuş kralları Mısır’ı yönetti"
+          },
+          {
+            "tarih": "MÖ 591 dolayı",
+            "metin": "Napata yakıldı, Kral Aspelta’nın yılları"
+          },
+          {
+            "tarih": "MÖ 525 dolayı",
+            "metin": "Kambises’in güney seferi"
+          },
+          {
+            "tarih": "MÖ 300 dolayı",
+            "metin": "Kral mezarlığı Meroe’de"
+          },
+          {
+            "tarih": "MÖ 2. yüzyıl",
+            "metin": "Kendi alfabeleriyle yazmaya başladılar"
+          },
+          {
+            "tarih": "MÖ 25–22 dolayı",
+            "metin": "Kraliçe Amanirenas Roma ile savaştı"
+          },
+          {
+            "tarih": "MS 330 dolayı",
+            "metin": "Aksum ordusu Meroe’yi yağmaladı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yeni kral, ölen kralın ailesinden seçilirdi. Aspelta’nın yazıtına göre ordu Napata’daki Amon Tapınağı’nda toplanmış, tanrı adaylar arasından onu göstermişti.",
+          "Kralın annesi ve kız kardeşleri çok önemliydi. Hak kazanma çoğu zaman anne soyu üzerinden anlatılırdı. Sonraki yüzyıllarda kandake denen kadınlar ülkeyi kendileri yönetti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Amon’un seçtiği hükümdar",
+            "not": "Taç giymek için tapınakları dolaşır"
+          },
+          {
+            "ad": "Kral ailesinin kadınları",
+            "deger": "Anne ve kız kardeşler",
+            "not": "Soyun hakkını taşırlar"
+          },
+          {
+            "ad": "Amon rahipleri",
+            "deger": "Napata, Kutsal Dağ",
+            "not": "Kral seçiminde söz sahibi"
+          },
+          {
+            "ad": "Yerel beyler",
+            "deger": "Nil boyunca kasabalar"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Başkent ne zaman taşındı?",
+            "deger": "MÖ 591 mi, 300 mü?",
+            "not": "Saray Meroe’de daha erkendi, mezarlık ise yüzyıllar sonra taşındı. “Başkent” sözü burada tam oturmuyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Kambises’in seferi",
+            "deger": "Bozgun mu, sınır kazancı mı?",
+            "not": "Herodot felaket anlatır. Pers yazıtları ise Kuş’u bağlı ülkeler arasında sayar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülkenin altını Mısır ve Pers saraylarına giderdi. Fildişi, abanoz, hayvan postu ve köle de satılırdı. Bu mallar Nil ve çöl yollarıyla taşınırdı.",
+          "Meroe çevresinde demir cevheri ve odun boldu. Büyük demir cüruf yığınları bugün de görülür. Asıl yoğun üretim sonraki yüzyıllarda yapıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Tarım",
+            "deger": "Sorgum, arpa ve sığır",
+            "not": "Taşkın alanı Mısır’dan dardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Su havuzları",
+            "deger": "“Hafir” denen büyük çukurlar",
+            "not": "Yağmuru sürüler için saklardı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Altın",
+            "deger": "Nübye çölünden",
+            "not": "Adı eski Mısırca altın sözüyle ilişkilendirilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kuşlular Mısır tanrılarına da tapardı, ama kendi aslan başlı tanrıları Apedemak zamanla öne çıktı. MÖ 500’de yazılar hâlâ Mısır hiyeroglifiyle yazılıyordu.",
+          "Piramitleri Mısır’dakilerden küçük ve dikti. Bugün Sudan’da iki yüzden çok piramit var. Bu sayı Mısır’dakini geçer."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okçuluk",
+            "deger": "“Yay Ülkesi” diye anılırlardı",
+            "not": "Okçuları Pers ordusunda da savaştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güzellik",
+            "deger": "Altın takı ve yara süsleri",
+            "not": "Kabartmalarda görülür",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gömme",
+            "deger": "Yatak üstünde gömme geleneği",
+            "not": "Mısır usulüyle birlikte sürdü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde yuvarlak kulübeler ve kerpiç evler yan yanaydı. Sorgumdan bira ve ince ekmek yapılırdı. Sığır hem süt hem saygınlık demekti.",
+          "Nil yükselirken balıkçılar ağ atar, sular çekilince kadınlar ve erkekler çamura tohum bırakırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nil burada büyük bir S çizer ve kayalık çavlanlar gemileri durdurur. Meroe ise iki ırmağın arasındaki yağmur alan bozkırın kıyısındaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Meroe çevresi",
+            "deger": "Saray, sürüler ve demir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Napata",
+            "deger": "Kutsal dağ ve Amon Tapınağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey Nübye",
+            "deger": "Mısır sınırı ve kaleler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Çölü",
+            "deger": "Altın yatakları ve göçebeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Kush",
+      "not": "Napata, Aspelta, Meroe, Psammetikhos, Kambises, demir, piramit, yazı, Roma ve Aksum",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kral seçimi, okçular, gömme, takılar, piramit sayısı ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "yil": 100,
+  "ad": "Ermenistan",
+  "altBaslik": "Roma ile Part imparatorluklarının arasında, kralını biri seçip öteki taçlandıran dağ krallığı",
+  "konum": [44.2, 39.9],
+  "baskent": {
+    "ad": "Artaşat",
+    "konum": [44.55, 39.89]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ermenistan iki devin ortasındaydı. Batıda Roma, doğuda Partlar vardı. İkisi de bu yüksek ülkeyi kendi kapısı sayıyordu.",
+          "Uzun bir savaş garip bir uzlaşmayla bitti. Kral Part ailesinden gelecek, ama tacını Roma imparatoru verecekti. I. Tiridates 66’da Roma’ya gidip Neron’un elinden taç giydi.",
+          "Bu barış elli yıl kadar sürdü. MS 100’den az sonra Part kralı Roma’ya danışmadan bir kral koyunca İmparator Trajan geldi ve ülkeyi Roma eyaleti yaptı. Eyalet yalnız birkaç yıl yaşadı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 88–110",
+            "deger": "Sanatruk",
+            "not": "Hakkında çok az şey bilinir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Hanedan",
+            "deger": "Arşaklılar",
+            "not": "Part kral ailesinin bir kolu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Rhandeia uzlaşması",
+            "deger": "62–63",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Artaşat",
+            "not": "Eski kaynaklarda Artaksata",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 95–55",
+            "metin": "Büyük Tigran’ın geniş krallığı"
+          },
+          {
+            "tarih": "58–63",
+            "metin": "Roma ve Part savaşı"
+          },
+          {
+            "tarih": "66",
+            "metin": "Tiridates Roma’da taç giydi"
+          },
+          {
+            "tarih": "110 dolayı",
+            "metin": "Partların yeni kralı Axidares"
+          },
+          {
+            "tarih": "114",
+            "metin": "Trajan ülkeyi eyalet yaptı"
+          },
+          {
+            "tarih": "117–118",
+            "metin": "Hadrianus geri çekildi, Vologases kral oldu"
+          },
+          {
+            "tarih": "163",
+            "metin": "Romalılar Artaşat’ı aldı"
+          },
+          {
+            "tarih": "4. yüzyıl başı",
+            "metin": "Hristiyanlık devlet dini oldu"
+          },
+          {
+            "tarih": "428",
+            "metin": "Arşaklı krallığı sona erdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kral yalnız yönetmezdi. “Nakharar” denen büyük aileler kendi vadilerine, kalelerine ve atlılarına sahipti. Aralarındaki sıra, kral sofrasında oturdukları yerle belli olurdu.",
+          "Bazı görevler hep aynı ailede kalırdı. Biri kralın tacını giydirir, öteki atlı birliklerine komuta ederdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Sanatruk",
+            "not": "Part soyundan, Roma onayıyla"
+          },
+          {
+            "ad": "Nakhararlar",
+            "deger": "Büyük aileler",
+            "not": "Toprak ve atlı ordunun sahibi"
+          },
+          {
+            "ad": "Roma",
+            "deger": "İmparator Trajan",
+            "not": "Fırat boyunda lejyonlar"
+          },
+          {
+            "ad": "Partlar",
+            "deger": "Pakoros ve sonra Osroes",
+            "not": "Kral adayını aileden çıkarır"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Tacı kim veriyordu?",
+            "deger": "Roma’nın mı, Partların mı ülkesiydi?",
+            "not": "Roma bunu zafer saydı. Gerçekte ülkeyi Part ailesi yönetiyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Hristiyanlığın tarihi",
+            "deger": "301 mi, 314 mü?",
+            "not": "Gelenek 301 der. Birçok tarihçi Roma’daki serbestlikten sonrasını, 314 dolayını daha olası bulur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke at yetiştiriciliğiyle ünlüydü. Dağlarda bakır, demir ve gümüş çıkarılırdı. Vadilerde buğday, üzüm ve kayısı yetişirdi.",
+          "Artaşat, Hazar ve Karadeniz yönündeki ticaret yollarının üstündeydi. Kazılarda mühürler, cam ve uzak ülkelerin malları bulundu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Kırmızı boya",
+            "deger": "Ağrı eteklerinde toplanan böcekten",
+            "not": "Kumaş için çok değerliydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Vergi",
+            "deger": "Ürün, at ve asker",
+            "not": "Aileler krala birlik gönderirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylüler",
+            "deger": "Soylu topraklarında",
+            "not": "Vergi ve iş gücü borçluydular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halk Ermenice konuşurdu, ama henüz yazısı yoktu. Yazışmalar Yunanca ve Aramiceydi. Ermeni alfabesi 405 dolayında yapıldı.",
+          "Dinde İran etkisi güçlüydü. Aramazd, Anahit ve ejder öldüren Vahagn en sevilen tanrılardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Garni",
+            "deger": "Kale, hamam ve sütunlu tapınak",
+            "not": "Genellikle 1. yüzyıla tarihlenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sözlü şiir",
+            "deger": "Vahagn’ın doğuşu",
+            "not": "Gezgin ozanlar “gusan” diye anılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yolculuk",
+            "deger": "Tiridates Roma’ya karadan gitti",
+            "not": "Dokuz ay sürdüğü ve yanında 3 bin atlı olduğu yazılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kışın kar köyleri aylarca kapatırdı. Aileler, yere gömülü evlerde hayvanlarla aynı çatı altında ısınırdı. Yunan yazar Ksenophon bunu yüzyıllar önce anlatmıştı.",
+          "Tandırda yassı ekmek pişer, küplerde şarap ve arpa birası saklanırdı. Yaz gelince sürüler yaylaya çıkardı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke Fırat’ın yukarı kesiminden Aras Vadisi’ne uzanan yüksek bir yaylaydı. Geçitleri tutan, Anadolu ile İran arasındaki yolu da tutardı. Haritadaki sınır yaklaşıktır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Aras Vadisi",
+            "deger": "Artaşat, bağlar ve saraylar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Van çevresi",
+            "deger": "Göl, eski kaleler ve balık",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yukarı Fırat",
+            "deger": "Roma sınırı ve ordu yolu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey dağları",
+            "deger": "Kafkas geçitleri, orman ve maden",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Arsacid dynasty of Armenia",
+      "not": "Tiridates, Rhandeia, Sanatruk, Axidares, Trajan, Vologases, nakharar, din ve Artaşat",
+      "adres": "https://en.wikipedia.org/wiki/Arsacid_dynasty_of_Armenia",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Taç yolculuğu, Garni, alfabe, boya, tanrılar, 301 tartışması ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

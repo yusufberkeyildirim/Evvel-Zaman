@@ -1,0 +1,274 @@
+{
+  "yil": -500,
+  "ad": "Etrüskler",
+  "altBaslik": "Roma’ya kral vermiş, metal, şarap ve kehanetle ünlü İtalya şehirleri",
+  "konum": [11.8, 42.9],
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Etrüskler tek bir devlet değildi. Bugünkü Toskana ve çevresinde her biri kendi kralı ya da soylularıyla yönetilen şehirler vardı. Yılda bir ortak kutsal alanda toplanırlardı.",
+          "MÖ 6. yüzyılda en güçlü günlerini yaşadılar. Geleneğe göre Roma’nın son kralları Etrüsk ailelerindendi. Son kral MÖ 510 dolayında kovuldu ve Roma cumhuriyet oldu.",
+          "Dilleri çevredeki hiçbir dile benzemez. Yunan harfleriyle yazdıkları için okuyabiliyoruz, ama çoğu sözün anlamını hâlâ bilmiyoruz."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şehir birliği",
+            "deger": "On iki şehir",
+            "not": "Liste kaynağa göre değişir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bilinen yazıt",
+            "deger": "13 bin dolayında",
+            "not": "Çoğu kısa mezar yazısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güçlerinin dorukları",
+            "deger": "MÖ 6. yüzyıl",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Yok",
+            "not": "Bağımsız şehirler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 900 dolayı",
+            "metin": "İlk Etrüsk kültürü olan Villanova"
+          },
+          {
+            "tarih": "MÖ 700 dolayı",
+            "metin": "İlk yazıtlar"
+          },
+          {
+            "tarih": "MÖ 540 dolayı",
+            "metin": "Alalia’da Kartacalılarla birlikte Yunanlara karşı savaş"
+          },
+          {
+            "tarih": "MÖ 510 dolayı",
+            "metin": "Roma son kralını kovdu"
+          },
+          {
+            "tarih": "MÖ 508 dolayı",
+            "metin": "Clusium kralı Porsenna Roma’yı kuşattı"
+          },
+          {
+            "tarih": "MÖ 474",
+            "metin": "Cumae’de deniz yenilgisi"
+          },
+          {
+            "tarih": "MÖ 396",
+            "metin": "Roma, Veii’yi aldı"
+          },
+          {
+            "tarih": "MÖ 90",
+            "metin": "Etrüsklere Roma yurttaşlığı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirlerin başında önce “lauchume” denen krallar vardı. MÖ 500 dolayında birçok yerde yerlerini her yıl seçilen görevlilere bıraktılar. Güç yine birkaç soylu ailedeydi.",
+          "Balta ve değnek demeti, mor kenarlı giysi ve zafer alayı gibi Roma simgelerinin Etrüsklerden geldiğini Romalılar da söylerdi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Krallar",
+            "deger": "Porsenna gibi önderler",
+            "not": "Clusium’un kralı Roma’yı kuşattı"
+          },
+          {
+            "ad": "Soylular",
+            "deger": "Zengin aileler",
+            "not": "Toprak, maden ve gemi sahibi"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Karaciğer ve şimşek okurlar",
+            "not": "Karar öncesi danışılır"
+          },
+          {
+            "ad": "Bağımlılar",
+            "deger": "Yarı özgür köylüler",
+            "not": "Ailelerin hizmetinde"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Nereden geldiler?",
+            "deger": "Anadolu’dan mı, İtalya’nın yerlisi mi?",
+            "not": "Herodot onları Lidya’dan getirir. 2019 ve 2021’deki DNA araştırmaları Latin komşularına çok benzediklerini gösterdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Roma’yı yönettiler mi?",
+            "deger": "Fetih mi, göçmen aileler mi?",
+            "not": "Roma’da Etrüsk mahallesi ve yazıtları var. Askerî bir egemenlik ise kanıtlanmadı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Elba Adası ve kıyıdaki tepeler demir ve bakır doluydu. Populonia’nın ocaklarından yükselen duman denizden görülürdü. Yunanlar metal karşılığında boyalı vazolar getirirdi.",
+          "Tahıl, zeytinyağı ve şarap üretilirdi. Etrüsk şarabı testilerle Güney Fransa’ya kadar satıldı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Metal",
+            "deger": "Bakır, demir ve kalay",
+            "not": "Tunç aynaları ve kandilleri ünlüydü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Su işleri",
+            "deger": "Tüneller ve kanallar",
+            "not": "Tarlaları kuruttular, Romalılar bundan öğrendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bucchero",
+            "deger": "Parlak siyah çömlek",
+            "not": "Akdeniz’in her yerinde bulunur",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kadınlar şölende kocalarının yanına uzanır, kendi adlarını taşırdı. Mezar yazılarında annenin ailesi de yazılırdı. Yunan ve Romalı yazarlar bu özgürlüğü ayıplayarak anlattı.",
+          "Tanrıların isteğinin şimşekte, kuşların uçuşunda ve kurban hayvanın karaciğerinde yazılı olduğuna inanılırdı. Roma, Etrüsk falcılarına yüzyıllarca danıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Mezarlar",
+            "deger": "Ev gibi oyulmuş odalar",
+            "not": "Tarquinia’da dans ve balıkçılık resimleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Müzik",
+            "deger": "Çift kaval",
+            "not": "Ekmek yoğururken bile çalındığı söylenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sanat",
+            "deger": "Eşlerin Lahdi",
+            "not": "MÖ 520 dolayı, gülümseyen bir çift",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Zengin sofrasında av eti, yumurta, incir ve şarap vardı. Hizmetçiler, müzisyenler ve masa altında kedi ya da köpek duvar resimlerinde görülür.",
+          "Zanaatkâr mahallesinde tunç dökülür, kumaş dokunurdu. Bayramlarda güreş, at yarışı ve boks yapılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Etrüsk ülkesi Arno ile Tiber ırmakları arasındaydı. Kuzeyde Po Ovası’na, güneyde Capua’ya kadar şehirleri vardı. Haritadaki alan en yoğun oldukları bölgeyi gösterir."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Güney kıyısı",
+            "deger": "Tarquinia, Caere ve Veii, deniz ticareti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzey kıyısı",
+            "deger": "Populonia ve Elba, demir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "İç bölge",
+            "deger": "Clusium, Perugia ve tarım",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Po Ovası",
+            "deger": "Bologna, Spina ve Alp yolları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Etruscan civilization",
+      "not": "Köken, birlik, Roma kralları, Alalia, Cumae, Veii, kadınlar, dil, din ve ekonomi",
+      "adres": "https://en.wikipedia.org/wiki/Etruscan_civilization",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Lahit, tünel, bucchero, müzik, bağımlı köylüler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

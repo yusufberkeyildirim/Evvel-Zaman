@@ -1,0 +1,276 @@
+{
+  "yil": 100,
+  "ad": "Axum",
+  "altBaslik": "Kızıldeniz limanı ve fildişiyle Roma ile Hindistan arasındaki ticarete katılan genç Etiyopya krallığı",
+  "konum": [39.2, 14],
+  "baskent": {
+    "ad": "Aksum",
+    "konum": [38.72, 14.13]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MS 100’de Aksum yeni yükselen bir krallıktı. Yüksek ve serin Etiyopya yaylasında kurulmuştu. Kızıldeniz’deki Adulis limanı onu dünyaya bağlıyordu.",
+          "Bu yıllarda Mısır’dan kalkan gemiler muson rüzgârıyla Hindistan’a gidiyordu. Adulis yolun üstündeydi ve fildişiyle ün kazandı.",
+          "Bir Yunan denizcinin yazdığı rehber, buranın kralı Zoskales’ten söz eder. Onu cimri, ama iyi huylu ve Yunanca okuyabilen biri olarak anlatır."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Adı bilinen ilk hükümdar",
+            "deger": "Zoskales",
+            "not": "1. yüzyıl. Aksum kralı olup olmadığı tartışılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Adulis’ten Aksum’a yol",
+            "deger": "Sekiz gün dolayında",
+            "not": "Üç gün Koloe’ye, beş gün oradan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "En parlak dönem",
+            "deger": "3.–6. yüzyıllar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Aksum",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 800 dolayı",
+            "metin": "Aynı yaylada Dʿmt krallığı"
+          },
+          {
+            "tarih": "1. yüzyıl",
+            "metin": "Aksum krallığı ortaya çıktı"
+          },
+          {
+            "tarih": "1. yüzyıl ortası",
+            "metin": "Denizci rehberi Adulis’i anlattı"
+          },
+          {
+            "tarih": "200 dolayı",
+            "metin": "Kral Gedara Güney Arabistan’da savaştı"
+          },
+          {
+            "tarih": "270 dolayı",
+            "metin": "Kendi altın parasını bastı"
+          },
+          {
+            "tarih": "330 dolayı",
+            "metin": "Kral Ezana Hristiyan oldu"
+          },
+          {
+            "tarih": "525 dolayı",
+            "metin": "Kral Kaleb Yemen’i aldı"
+          },
+          {
+            "tarih": "7. yüzyıldan sonra",
+            "metin": "Ticaret azaldı, şehir küçüldü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bu erken dönemden yazılı yasa ya da kral listesi kalmadı. Kralın limandaki ticareti ve fildişini denetlediğini rehberden öğreniyoruz.",
+          "Sonraki krallar kendilerine “krallar kralı” derdi. Bu, komşu beyliklerin vergi vererek yerinde kaldığı bir düzeni gösterir."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Zoskales",
+            "not": "Kıyıdan içeri uzanan bir ülke"
+          },
+          {
+            "ad": "Yerel beyler",
+            "deger": "Yayladaki topluluklar",
+            "not": "Vergi verir ve asker sağlar"
+          },
+          {
+            "ad": "Tüccarlar",
+            "deger": "Yunan, Arap ve Mısırlı",
+            "not": "Adulis’te yaşarlar"
+          },
+          {
+            "ad": "Rahipler",
+            "deger": "Ay ve savaş tanrıları",
+            "not": "Mahrem kralların koruyucusu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Aksum’u kim kurdu?",
+            "deger": "Arabistan’dan gelenler mi, yerliler mi?",
+            "not": "Eski görüş göçmenleri öne çıkarırdı. Kazılar yerli toplumun ağırlığını gösteriyor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Zoskales neredeydi?",
+            "deger": "Aksum’da mı, kıyıda mı?",
+            "not": "Rehber onu Adulis çevresinin hükümdarı olarak yazar, Aksum’la ilişkisi açık değildir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Fildişi, kaplumbağa kabuğu, gergedan boynuzu ve köle satılırdı. Karşılığında kumaş, cam, demir, şarap ve zeytinyağı gelirdi.",
+          "Yayla o dönemde daha bol yağmur alıyordu. Çiftçiler teff, arpa, buğday ve darı eker, öküzle çift sürerdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Adulis",
+            "deger": "Kızıldeniz limanı",
+            "not": "Gemiler güvenlik için önce adaya yanaşırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fildişi pazarı",
+            "deger": "Koloe",
+            "not": "İçerideki avcılar malı buraya getirirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Muson yolu",
+            "deger": "Mısır’dan Hindistan’a",
+            "not": "Yazın gidiş, kışın dönüş",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halk çoğunlukla Geʿez dilinin atasını konuşuyordu. Yunanca ticaret diliydi. Yazı, Güney Arabistan harflerinden geliştirildi.",
+          "Dinde ay ve hilal simgesi, savaş tanrısı Mahrem ve bereket tanrıları vardı. Hristiyanlık ancak iki yüzyıl sonra geldi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dikilitaşlar",
+            "deger": "Mezarları gösterirdi",
+            "not": "İlk taşlar sadeydi, dev olanlar 3.–4. yüzyıldan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Evler",
+            "deger": "Taş ve ahşap birlikte",
+            "not": "Kiriş uçları “maymun başı” diye anılır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köleler",
+            "deger": "Savaş tutsakları ve satılanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Teff unundan yassı ekmek pişirilir, baklagil ve süt ile yenirdi. Sığır sayısı ailenin zenginliğini gösterirdi.",
+          "Kervan katırları inişli yollarda tuz ve fildişi taşırdı. Pazar günü köylüler bal, tahıl ve çömlek değiş tokuş ederdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Krallık iki bin metreyi aşan bir yaylada, Kızıldeniz’e birkaç günlük yoldaydı. Dik yamaçlar onu düşmandan korur, limana inen yol ise zenginlik getirirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Aksum",
+            "deger": "Saray, mezarlar ve tarlalar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Adulis",
+            "deger": "Liman ve yabancı tüccarlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tigray Yaylası",
+            "deger": "Tahıl, sığır ve eski tapınaklar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kıyı ovası",
+            "deger": "Sıcak, kurak, tuz ve çobanlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Aksum",
+      "not": "Kuruluş, rehber, Zoskales, Adulis, mallar, para, Ezana, Kaleb, dil ve gerileme",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kral listesi, Mahrem, evler, katırlar ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

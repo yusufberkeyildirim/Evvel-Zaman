@@ -1,0 +1,286 @@
+{
+  "yil": -500,
+  "ad": "Zhou devletleri",
+  "altBaslik": "Kralı saygı gören, ama gücü birbiriyle yarışan beyliklerde olan Konfüçyüs çağının Çin’i",
+  "konum": [113, 33.8],
+  "baskent": {
+    "ad": "Luoyang",
+    "konum": [112.45, 34.62]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "MÖ 500’de Çin’in bir kralı vardı, ama kimse onun emrini beklemezdi. Zhou hanedanının kralı Luoyang çevresinde küçük bir toprakta yaşar, törenleri yönetirdi. Savaş ve barış kararını Jin, Chu, Qi ve Qin gibi güçlü beylikler verirdi.",
+          "Bu döneme İlkbahar ve Sonbahar çağı denir. Adını, Lu beyliğinin olayları mevsim mevsim yazan yıllığından alır.",
+          "Konfüçyüs de o yıllarda yaşıyordu. Lu beyliğinde görev yaptı, sonra ayrılıp şehir şehir dolaştı. İnsanın doğuştan soylu olmaktan çok, eğitimle iyi olabileceğini öğretti."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Dönem",
+            "deger": "MÖ 770–481 dolayı",
+            "not": "İlkbahar ve Sonbahar çağı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Konfüçyüs",
+            "deger": "MÖ 551–479",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kaynaklarda adı geçen beylik",
+            "deger": "148",
+            "not": "Dönem sonunda 128’i büyüklerce yutulmuştu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kralın şehri",
+            "deger": "Luoyang",
+            "not": "O zamanki adı Chengzhou",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "MÖ 771",
+            "metin": "Batıdaki Zhou başkenti düştü, saray doğuya taşındı"
+          },
+          {
+            "tarih": "MÖ 667",
+            "metin": "Qi beyi ilk büyük önder sayıldı"
+          },
+          {
+            "tarih": "MÖ 632",
+            "metin": "Chengpu Savaşı’nda Jin, Chu’yu durdurdu"
+          },
+          {
+            "tarih": "MÖ 546",
+            "metin": "Beylikler barış toplantısı yaptı"
+          },
+          {
+            "tarih": "MÖ 506",
+            "metin": "Wu ordusu Chu başkentini aldı"
+          },
+          {
+            "tarih": "MÖ 499",
+            "metin": "Konfüçyüs Lu’da yüksek göreve geldi"
+          },
+          {
+            "tarih": "MÖ 497–453",
+            "metin": "Jin’de büyük aileler savaştı"
+          },
+          {
+            "tarih": "MÖ 473",
+            "metin": "Yue, Wu’yu yok etti"
+          },
+          {
+            "tarih": "MÖ 403",
+            "metin": "Jin’in üçe bölünmesi tanındı"
+          },
+          {
+            "tarih": "MÖ 221",
+            "metin": "Qin bütün ülkeyi birleştirdi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Beylerin en güçlüsüne kral adına ötekileri toplama hakkı verilirdi. Bu kişiye tarihçiler “hegemon” der. Görevi kralı korumak ve kuzeyden gelen halklara karşı birlik sağlamaktı.",
+          "MÖ 500 dolayında güç, beylerden de aşağı iniyordu. Lu’da üç aile, Jin’de altı aile orduyu ve toprağı aralarında paylaşmıştı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Zhou kralı",
+            "deger": "Kral Jing",
+            "not": "Dinî saygınlığı var, ordusu yok"
+          },
+          {
+            "ad": "Beyler",
+            "deger": "Jin, Chu, Qi, Qin ve Wu",
+            "not": "Kendi yasa ve ordularıyla"
+          },
+          {
+            "ad": "Büyük aileler",
+            "deger": "Bakan soylular",
+            "not": "Beyin yerine karar verirler"
+          },
+          {
+            "ad": "Shi",
+            "deger": "Alt soylular ve okumuşlar",
+            "not": "Bilgisiyle yükselmek isteyen yeni kesim"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Konfüçyüs ne yazdı?",
+            "deger": "Klasikleri o mu düzenledi?",
+            "not": "Gelenek öyle söyler. Bugünkü araştırmacıların çoğu kuşkuludur. “Konuşmalar” öğrencilerinin izleyicilerince derlendi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Laozi yaşadı mı?",
+            "deger": "Konfüçyüs’le aynı çağda mı?",
+            "not": "Taoculuğun kurucusu sayılır. Tarihî bir kişi olduğu kesin değildir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Köylüler darı, kuzeyde buğday, güneyde pirinç ekerdi. Demir döküm yeni başlıyordu, ama kazmaların çoğu hâlâ ağaç ve taştandı. Tunç ise silah ve tören kaplarına giderdi.",
+          "MÖ 594’te Lu, tarla üzerinden vergi almaya başladı. Bu, toprağın soyludan köylü ailesine kaymasının ilk işaretlerinden sayılır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Para",
+            "deger": "Kürek biçimli tunç paralar",
+            "not": "Deniz kabuğu ve ipek de kullanılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yasa",
+            "deger": "MÖ 536’da Zheng’de tunç kaba yazıldı",
+            "not": "Yasanın herkesçe görülmesi tartışma yarattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Tuz ve balık",
+            "deger": "Qi’nin zenginliği",
+            "not": "Kıyı beyliği bunları sattı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Soylular için savaş kurallı bir işti. Arabalarla dizilir, falcıya danışırlardı. Güneydeki Wu ve Yue ise yaya askerle ve hızlı saldırıyla bu kuralları bozdu.",
+          "Atalara sunu yapmak ailenin en önemli göreviydi. Mezarlara tunç kaplar, müzik için çan takımları ve bazen kurban edilen hizmetkârlar konurdu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Şiir",
+            "deger": "Şiirler Kitabı",
+            "not": "305 şarkı, aşktan tarlaya uzanır",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Soylu evlilikleri ittifak kurardı",
+            "not": "İpek dokumak kadının işi sayılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Fal",
+            "deger": "Kaplumbağa kabuğu ve civanperçemi",
+            "not": "Değişimler Kitabı buradan doğdu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köy evi yarı toprağa gömülü ve sıkıştırılmış topraktandı. Akşam yemeği darı lapası, fasulye ve yabani ottu. Et ancak bayramda görülürdü.",
+          "İlkbaharda gençler ırmak kıyısında şarkı söyleyip eş seçerdi. Bu şarkıların bir kısmı bugün de okunur."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Beylikler Sarı Irmak ovasında yoğunlaşmıştı. Güneyde Yangtze boyundaki Chu, dili ve inançlarıyla farklıydı. Haritadaki tek renk, içeride onlarca devleti saklar."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Orta Ova",
+            "deger": "Kralın toprağı ve eski küçük beylikler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Jin ve Qin",
+            "deger": "Kuzey ve batı, güçlü ordular",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Qi ve Lu",
+            "deger": "Doğu, tuz ve okumuşlar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Chu, Wu ve Yue",
+            "deger": "Güney, pirinç, ırmak ve kılıç ustaları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Spring and Autumn period",
+      "not": "Krallar, hegemonlar, beylikler, savaşlar, Konfüçyüs ve Jin’in bölünmesi",
+      "adres": "https://en.wikipedia.org/wiki/Spring_and_Autumn_period",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Barış toplantısı, demir, para, yasa kabı, vergi, şiirler ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
