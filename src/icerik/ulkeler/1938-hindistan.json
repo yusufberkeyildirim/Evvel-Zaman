@@ -1,0 +1,282 @@
+{
+  "yil": 1938,
+  "ad": "Britanya Hindistanı",
+  "altBaslik": "Eyaletlerini seçilmiş Hintli bakanların, merkezini ise hâlâ İngiliz genel valinin yönettiği alt kıta",
+  "konum": [79, 23.5],
+  "baskent": {
+    "ad": "Delhi",
+    "konum": [77.21, 28.65]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1937’de tarihî bir seçim yapıldı. Otuz beş milyon kişi oy kullanma hakkına sahipti. Kongre Partisi eyaletlerin çoğunda hükümet kurdu ve Hintliler ilk kez bu kadar geniş yetkiyle bakan oldu.",
+          "Ama ordu, para ve dış siyaset Delhi’deki genel validen soruluyordu. Tam bağımsızlık isteyenler bunu yetersiz buluyordu.",
+          "1938’de Kongre’nin başında genç ve sabırsız Subhas Çandra Bose vardı. Müslüman Birliği önderi Cinnah ise Kongre’nin yalnız Hindular adına konuştuğunu söylüyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Genel vali",
+            "deger": "Lord Linlithgow",
+            "not": "1936–1943",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kongre başkanı, 1938",
+            "deger": "Subhas Çandra Bose",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Seçmen sayısı",
+            "deger": "35 milyon",
+            "not": "Önceden 5 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Delhi",
+            "not": "Yönetim 1931’de açılan Yeni Delhi’deydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1919",
+            "metin": "Amritsar katliamı"
+          },
+          {
+            "tarih": "1930",
+            "metin": "Gandhi’nin Tuz Yürüyüşü"
+          },
+          {
+            "tarih": "1935",
+            "metin": "Hindistan Yönetim Yasası"
+          },
+          {
+            "tarih": "1937",
+            "metin": "Eyalet seçimleri, Burma ayrıldı"
+          },
+          {
+            "tarih": "1938",
+            "metin": "Bose Kongre başkanı oldu, planlama kurulu kuruldu"
+          },
+          {
+            "tarih": "1939",
+            "metin": "Danışılmadan savaşa sokuldu, Kongre bakanları istifa etti"
+          },
+          {
+            "tarih": "1940",
+            "metin": "Müslüman Birliği’nin Lahor kararı"
+          },
+          {
+            "tarih": "1942",
+            "metin": "“Hindistan’ı Terk Edin” hareketi"
+          },
+          {
+            "tarih": "1947",
+            "metin": "Bağımsızlık ve bölünme"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1935 Yasası federasyon da öngörüyordu. Ama yeterince prens katılmayınca hiç kurulmadı. Yalnız eyalet bölümü uygulandı.",
+          "Kongre içinde yol ayrılığı vardı. Gandhi şiddetsizlikten ödün vermiyor, Nehru sosyalist bir gelecek düşünüyor, Bose Britanya’ya kesin süre verilmesini istiyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Genel vali",
+            "deger": "Lord Linlithgow",
+            "not": "Ordu, dış siyaset ve veto"
+          },
+          {
+            "ad": "Kongre",
+            "deger": "Gandhi, Nehru ve Bose",
+            "not": "Eyaletlerin çoğunu yönetir"
+          },
+          {
+            "ad": "Müslüman Birliği",
+            "deger": "Muhammed Ali Cinnah",
+            "not": "Ortak temsil ister"
+          },
+          {
+            "ad": "Prensler",
+            "deger": "500’den çok devlet",
+            "not": "Halkın dörtte biri onların yönetiminde"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1935 Yasası",
+            "deger": "Bağımsızlığa adım mı, oyalama mı?",
+            "not": "Britanya onu özyönetim yolu olarak sundu. Nehru köleliğin belgesi saydı, Cinnah da çürük buldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Bölünme kaçınılmaz mıydı?",
+            "deger": "1937–1939 belirleyici miydi?",
+            "not": "Bazı tarihçiler Kongre’nin hükümeti paylaşmamasını dönüm noktası görür. Bazıları asıl kırılmayı savaş yıllarında arar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "On kişiden yedisi toprakla geçiniyordu. Büyük bunalım ürün fiyatını yarıya indirmiş, borçlar büyümüştü. Eyalet hükümetleri kiracıyı ve borçluyu koruyan yasalar çıkardı.",
+          "Yerli sanayi büyüyordu. Tata’nın Jamshedpur’daki çeliği, Ahmedabad ve Bombay’ın dokuması iç pazarın çoğunu karşılıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Khadi",
+            "deger": "Elde dokunan bez",
+            "not": "Gandhi’nin izleyicileri için özgürlük simgesiydi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demiryolu",
+            "deger": "Dünyanın en uzun ağlarından",
+            "not": "Üçüncü mevki hep kalabalıktı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Planlama kurulu",
+            "deger": "1938’de Nehru başkanlığında",
+            "not": "Bağımsızlıktan sonraki planların atası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kast ayrımı hâlâ çok güçlüydü. Dokunulmaz sayılanların önderi Ambedkar eşit haklar için mücadele ediyordu. 1936’da Travancore’da tapınaklar onlara açıldı.",
+          "Okuryazarlık çok düşüktü. Buna karşın Hintçe, Bengalce, Urduca ve Tamilce gazeteler kahve köşelerinde yüksek sesle okunur, herkes tartışmaya katılırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Nüfus, 1931",
+            "deger": "350 milyon dolayında",
+            "not": "Prenslikler dâhil",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "Vijaya Lakshmi Pandit",
+            "not": "1937’de bakan olan ilk Hintli kadın",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim ve sanat",
+            "deger": "Raman ve Tagore",
+            "not": "İkisi de Nobel almıştı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyde gün tarla, kuyu ve tapınak ya da cami arasında geçerdi. Darı ekmeği ya da pirinç, mercimek ve acı turşu yenirdi.",
+          "Şehirde sesli filmler büyük kalabalık toplardı. Kriket maçında bile taraflar Hindu, Müslüman ve Parsi takımlarına ayrılırdı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Bugünkü Hindistan, Pakistan ve Bangladeş tek yönetim altındaydı. Burma 1937’de ayrı bir sömürge oldu, ama haritada hâlâ Hindistan’la birlikte görünür. Bu geniş alanın içinde yüzlerce prenslik vardı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Ganj Ovası",
+            "deger": "Delhi, siyaset ve kalabalık köyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bengal",
+            "deger": "Kalküta, jüt ve edebiyat",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pencap",
+            "deger": "Buğday, sulama ve asker",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Güney ve Bombay",
+            "deger": "Liman, dokuma ve sinema",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Government of India Act 1935",
+      "not": "Eyaletler, seçmen, federasyon, prensler, Burma, Linlithgow, 1939 ve Cinnah’ın sözü",
+      "adres": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Bose, Nehru, 1937 sonuçları, sanayi, Ambedkar, nüfus ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "yil": 1938,
+  "ad": "Polonya",
+  "altBaslik": "Almanya ile Sovyetler Birliği arasında yirmi yıllık bağımsızlığının son yılını yaşayan ülke",
+  "konum": [20.5, 52],
+  "baskent": {
+    "ad": "Varşova",
+    "konum": [21.01, 52.23]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Polonya 123 yıl haritadan silinmiş, 1918’de geri dönmüştü. Üç ayrı imparatorluktan kalan yasaları, paraları ve demiryollarını birleştirip yeni bir ülke kurdu.",
+          "Bağımsızlığın önderi Józef Piłsudski 1935’te öldü. Yerine geçenler daha sert yönetti. 1938’de ülke Çekoslovakya’nın zor durumundan yararlanıp Zaolzie bölgesini aldı.",
+          "Hemen ardından Almanya, Danzig şehrini istedi. Varşova hayır dedi. On bir ay sonra İkinci Dünya Savaşı bu ülkede başladı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Ignacy Mościcki",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1938 sonu",
+            "deger": "34,8 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Zaolzie’nin alınması",
+            "deger": "Ekim 1938",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Varşova",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1918",
+            "metin": "Polonya yeniden bağımsız oldu"
+          },
+          {
+            "tarih": "1920",
+            "metin": "Varşova önünde Kızıl Ordu durduruldu"
+          },
+          {
+            "tarih": "1926",
+            "metin": "Piłsudski darbesi"
+          },
+          {
+            "tarih": "1934",
+            "metin": "Almanya ile saldırmazlık bildirisi"
+          },
+          {
+            "tarih": "1935",
+            "metin": "Yeni anayasa, Piłsudski’nin ölümü"
+          },
+          {
+            "tarih": "Ekim 1938",
+            "metin": "Zaolzie alındı, Almanya Danzig’i istedi"
+          },
+          {
+            "tarih": "Ekim 1938",
+            "metin": "Almanya binlerce Polonyalı Yahudi’yi sınıra attı"
+          },
+          {
+            "tarih": "1 Eylül 1939",
+            "metin": "Alman saldırısı"
+          },
+          {
+            "tarih": "17 Eylül 1939",
+            "metin": "Sovyet saldırısı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1935 Anayasası gücü cumhurbaşkanına verdi. Seçimlere hile karıştı, birçok parti boykot etti. Muhaliflerin bir bölümü Bereza Kartuska kampına kapatıldı.",
+          "Dışişleri Bakanı Józef Beck iki dev komşu arasında denge aradı. Hiçbirine topraklarından asker geçirme izni vermedi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Ignacy Mościcki"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Mareşal Śmigły-Rydz",
+            "not": "Piłsudski’nin ardılı sayılır"
+          },
+          {
+            "ad": "Dışişleri",
+            "deger": "Józef Beck",
+            "not": "Denge siyaseti"
+          },
+          {
+            "ad": "Muhalefet",
+            "deger": "Köylüler, sosyalistler, milliyetçiler",
+            "not": "Meclisin büyük ölçüde dışında"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Zaolzie",
+            "deger": "Haklı geri alış mı, büyük hata mı?",
+            "not": "Bölgede birçok Polonyalı yaşıyordu ve 1920’de haksızlığa uğradıklarına inanıyorlardı. Bu adım ülkeyi Hitler’in ortağı gibi gösterdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Dönemin yönetimi",
+            "deger": "Kurucu kuşak mı, otoriter rejim mi?",
+            "not": "Liman ve sanayi başarıları övülür. Basın baskısı ve azınlık siyaseti eleştirilir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın yüzde 70’i köydeydi ve birçok aile çok küçük tarlayla geçiniyordu. Büyük bunalım 1930’larda köylüyü kibriti bile bölerek kullanacak kadar yoksullaştırdı.",
+          "Devlet yeni bir sanayi bölgesi kurdu. Stalowa Wola şehri 1937–1938’de sıfırdan yapıldı. Küçük bir balıkçı köyü olan Gdynia ise büyük limana dönüştü."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Merkezî Sanayi Bölgesi",
+            "deger": "Çelik, silah ve elektrik",
+            "not": "Sınırlardan uzak olsun diye ortaya kuruldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Gdynia",
+            "deger": "120 bin dolayında nüfus",
+            "not": "Danzig’e bağımlılığı azalttı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kömür",
+            "deger": "Silezya’dan limana",
+            "not": "Yeni bir demiryoluyla",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1931 sayımında halkın yüzde 69’u Polonyalı, yüzde 14’ü Ukraynalı, yaklaşık yüzde 10’u Yahudi’ydi. Yüzde 3 Belarus ve yüzde 2 Alman da vardı.",
+          "Yahudi kültürü çok canlıydı. Yidiş gazeteler, tiyatrolar ve okullar vardı. Ama üniversitelerde ayrı sıralar, dükkân boykotları ve saldırılar da artıyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Okuma yazma",
+            "deger": "Bilmeyenler yüzde 18, 1937",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bilim",
+            "deger": "Lwów matematikçileri",
+            "not": "Üç genç Polonyalı Alman Enigma şifresini 1932’de çözmüştü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kadınlar",
+            "deger": "1918’den beri oy hakkı",
+            "not": "Marie Curie büyük bir gurur kaynağıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Varşova’da sinemalar, kabareler ve şık pastaneler doluydu. Radyoda tango çalardı. Köyde ise birçok evde elektrik yoktu.",
+          "Pazar günü ayinden sonra çorba ve lahana dolması yenirdi. Yahudi mahallelerinde cuma akşamı mumlar yakılır, sokak sessizleşirdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke bugünkünden daha doğudaydı. Bugünkü Lviv ve Vilnius o zaman Polonya’daydı, Wrocław ve Szczecin ise Almanya’daydı. Denize dar bir koridorla ulaşırdı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Merkez",
+            "deger": "Varşova ve Łódź dokuması",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Silezya",
+            "deger": "Kömür ve çelik",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu bölgeleri",
+            "deger": "Ukraynalı ve Belarus köyleri, bataklık ve orman",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Pomeranya",
+            "deger": "Gdynia ve denize açılan koridor",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Second Polish Republic",
+      "not": "Nüfus, azınlıklar, yönetim, sanayi bölgesi, Gdynia, okuryazarlık ve 1939",
+      "adres": "https://en.wikipedia.org/wiki/Second_Polish_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Danzig isteği, 1938 sürgünü, Beck, Enigma ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

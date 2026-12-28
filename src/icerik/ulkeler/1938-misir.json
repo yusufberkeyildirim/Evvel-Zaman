@@ -1,0 +1,276 @@
+{
+  "yil": 1938,
+  "ad": "Mısır",
+  "altBaslik": "Genç kralı, pamuğu ve Süveyş’teki İngiliz askeriyle yarım kalmış bir bağımsızlık yaşayan krallık",
+  "konum": [30, 26.8],
+  "baskent": {
+    "ad": "Kahire",
+    "konum": [31.24, 30.04]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Britanya 1922’de Mısır’ın bağımsızlığını tanıdı, ama askerini çekmedi. 1936 Antlaşması ile birliklerin Süveyş Kanalı bölgesine çekilmesi kararlaştırıldı.",
+          "Kral Faruk aynı yıl 16 yaşında tahta geçti. Yakışıklı, genç ve sevilen biriydi. Ocak 1938’de Feride ile evlendiğinde Kahire günlerce kutlama yaptı.",
+          "Siyaset ise üçlü bir çekişmeydi. Kral, halkın partisi Vefd ve İngiliz elçisi sürekli birbirinin gücünü sınırlıyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Kral, 1936–1952",
+            "deger": "Faruk",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Bağımsızlığın tanınması",
+            "deger": "28 Şubat 1922",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1937",
+            "deger": "15,9 milyon",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Kahire",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1919",
+            "metin": "Zağlul için ülke çapında ayaklanma"
+          },
+          {
+            "tarih": "1922",
+            "metin": "Bağımsızlık"
+          },
+          {
+            "tarih": "1923",
+            "metin": "Anayasa"
+          },
+          {
+            "tarih": "1928",
+            "metin": "Müslüman Kardeşler kuruldu"
+          },
+          {
+            "tarih": "1936",
+            "metin": "Faruk kral oldu, İngiliz antlaşması"
+          },
+          {
+            "tarih": "1937",
+            "metin": "Yabancıların ayrıcalıkları kaldırıldı, Milletler Cemiyeti üyeliği"
+          },
+          {
+            "tarih": "Nisan 1938",
+            "metin": "Vefd seçimi kaybetti"
+          },
+          {
+            "tarih": "1942",
+            "metin": "İngiliz tankları sarayı kuşattı"
+          },
+          {
+            "tarih": "1952",
+            "metin": "Hür Subaylar darbesi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Vefd serbest seçimleri kazanır, kral ise bir yolunu bulup onu görevden alırdı. Aralık 1937’de Başbakan Nahhas’ı görevden aldı. 1938 seçimine hile karıştığı söylendi.",
+          "Gençlik siyasete sokakta katılıyordu. Yeşil ve mavi gömlekli gruplar vardı. Müslüman Kardeşler ise okul, klinik ve derneklerle büyüyordu."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Kral",
+            "deger": "Faruk",
+            "not": "Hükümeti görevden alabilir"
+          },
+          {
+            "ad": "Vefd",
+            "deger": "Mustafa Nahhas",
+            "not": "En çok oyu olan parti"
+          },
+          {
+            "ad": "Britanya",
+            "deger": "Elçi Miles Lampson",
+            "not": "Kanal ve ordu"
+          },
+          {
+            "ad": "Büyük toprak sahipleri",
+            "deger": "Partilerin çoğuna hâkim",
+            "not": "Vergi ve reforma karşı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "1936 Antlaşması",
+            "deger": "Zafer mi, süslü bir bağımlılık mı?",
+            "not": "Vefd bunu onur belgesi saydı. Karşı çıkanlar askerlerin kalmasını eleştirdi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Liberal dönem",
+            "deger": "Gerçek demokrasi miydi?",
+            "not": "Canlı basın ve partiler vardı. Hükümetler ise çoğu zaman seçmenle değil sarayla değişti",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Dışsatımın dörtte üçünden çoğu pamuktu. Dünya fiyatı düşünce bütün ülke sıkışırdı. Banque Misr adlı yerli banka dokuma, film ve havayolu şirketleri kurdu.",
+          "Süveyş Kanalı’nın geliri Paris merkezli şirkete gidiyordu. Mısır’ın 1937’ye kadar bu kazançta neredeyse payı yoktu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak",
+            "deger": "Küçük bir azınlık tarlaların büyük bölümüne sahipti",
+            "not": "Milyonlarca köylünün bir dönümü bile yoktu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Mahalle el-Kübra",
+            "deger": "Büyük dokuma fabrikası",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Asvan Barajı",
+            "deger": "1933’te ikinci kez yükseltildi",
+            "not": "Nübye köyleri su altında kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Kahire, Arap dünyasının sinema, müzik ve yayın başkentiydi. Ümmü Gülsüm’ün radyo konserleri 1930’larda başladı. Tâhâ Hüseyin eğitimin hava ve su gibi herkesin hakkı olduğunu yazdı.",
+          "İskenderiye’de Rum, İtalyan, Yahudi ve Suriyeli topluluklar yaşardı. Köylünün ise yarısından çoğu parazit hastalıklarıyla boğuşuyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Kadınlar",
+            "deger": "Hüda Şaravi’nin birliği",
+            "not": "1938’de Kahire’de Doğu Kadınları Kongresi toplandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Okuryazarlık",
+            "deger": "Beş kişiden birinden az",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Üniversite",
+            "deger": "Kız öğrenciler 1929’dan beri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Kahvede radyo açılınca domino taşları susar, herkes şarkı dinlerdi. Ful, soğan ve sıcak ekmek sabahın yiyeceğiydi.",
+          "Köyde su kanaldan alınır, pamuk böceğini toplamak çocukların işi sayılırdı. Kasabada sinema günü bayram gibiydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın neredeyse tamamı Nil boyunda ve deltada yaşardı. Sudan kâğıt üzerinde Britanya ile ortak yönetiliyordu. Gerçekte yönetim İngilizlerdeydi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kahire",
+            "deger": "Saray, Ezher ve basın",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Delta",
+            "deger": "Pamuk ve dokuma",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kanal bölgesi",
+            "deger": "İngiliz üsleri ve gemi trafiği",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yukarı Mısır",
+            "deger": "Şeker kamışı ve yoksul köyler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Kingdom of Egypt",
+      "not": "Bağımsızlık, anayasa, Faruk, 1936 Antlaşması, Müslüman Kardeşler ve nüfus",
+      "adres": "https://en.wikipedia.org/wiki/Kingdom_of_Egypt",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1938 seçimi, pamuk, toprak, Banque Misr, kanal geliri, kadın kongresi ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "yil": 1938,
+  "ad": "İran",
+  "altBaslik": "Rıza Şah’ın demiryolu, okul ve zorla hızla değiştirdiği, dünyaya artık kendi adıyla seslenen ülke",
+  "konum": [54, 32.5],
+  "baskent": {
+    "ad": "Tahran",
+    "konum": [51.42, 35.69]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Rıza Han yoksul bir aileden gelen Kazak subayıydı. 1921’de darbeyle güç kazandı, 1925’te meclis onu şah yaptı. Pehlevi hanedanı böyle başladı.",
+          "Ağustos 1938’de Hazar Denizi ile Basra Körfezi’ni bağlayan demiryolu tamamlandı. 1.392 kilometrelik hat dış borç alınmadan, çay ve şeker vergisiyle yapılmıştı.",
+          "Değişim sertti. Gazeteler susturuldu, aşiretler zorla yerleştirildi. 1936’da kadınların örtünmesi yasaklandı ve polis bu yasağı sokakta zorla uyguladı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Şah, 1925–1941",
+            "deger": "Rıza Pehlevi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Demiryolu",
+            "deger": "1.392 kilometre",
+            "not": "Ağustos 1938’de tamamlandı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "“İran” adının istenmesi",
+            "deger": "21 Mart 1935",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Tahran",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1921",
+            "metin": "Rıza Han’ın darbesi"
+          },
+          {
+            "tarih": "1925",
+            "metin": "Pehlevi hanedanı kuruldu"
+          },
+          {
+            "tarih": "1933",
+            "metin": "Yeni petrol antlaşması"
+          },
+          {
+            "tarih": "1934",
+            "metin": "Türkiye gezisi, Atatürk’le buluşma"
+          },
+          {
+            "tarih": "1935",
+            "metin": "“İran” adı, Meşhed’de Gevherşad olayı"
+          },
+          {
+            "tarih": "8 Ocak 1936",
+            "metin": "Örtünme yasağı"
+          },
+          {
+            "tarih": "1937",
+            "metin": "Türkiye, Irak ve Afganistan’la Sadabat Paktı"
+          },
+          {
+            "tarih": "1938",
+            "metin": "Demiryolu bitti"
+          },
+          {
+            "tarih": "1941",
+            "metin": "Britanya ve SSCB işgali, şah tahttan çekildi"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Meclis vardı, ama milletvekillerini şah belirliyordu. Eski yakınlarının bile bir bölümü hapiste öldü. Bakan Teymurtaş 1933’te, Firuz 1938 başında bu sonu yaşadı.",
+          "Mahkemeler ve okullar din adamlarından alınıp devlete verildi. 1935’te Meşhed’de kılık kurallarına karşı toplanan halka ateş açıldı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Şah",
+            "deger": "Rıza Pehlevi",
+            "not": "Bütün kararların sahibi"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Bütçenin büyük payı",
+            "not": "Aşiretlerin gücünü kırdı"
+          },
+          {
+            "ad": "Memurlar",
+            "deger": "Yeni eğitimli kuşak",
+            "not": "Merkezden yönetim"
+          },
+          {
+            "ad": "Ulema",
+            "deger": "Etkisi azaltıldı",
+            "not": "Vakıf ve mahkemeleri elinden alındı"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Rıza Şah",
+            "deger": "Modern İran’ın kurucusu mu, despot mu?",
+            "not": "Destekçileri birliği, okulları ve yolları sayar. Karşıtları baskıyı ve el koyduğu toprakları",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Örtünme yasağı",
+            "deger": "Özgürlük mü, zor mu?",
+            "not": "Bazı kadınlar için okul ve iş kapısı açtı. Birçoğu ise sokağa çıkamaz oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Demiryolu",
+            "deger": "Doğru hat mıydı?",
+            "not": "Büyük şehirlerin çoğundan geçmediği için o gün de eleştirildi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Petrol İngiliz şirketinin elindeydi. Şah 1932’de antlaşmayı feshetti, ertesi yıl biraz daha iyi koşullarla yenisini imzaladı. İran’ın payı yine küçüktü.",
+          "Devlet şeker, dokuma ve çimento fabrikaları kurdu. Makineler ve uzmanlar çoğunlukla Almanya’dan geliyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Devlet tekelleri",
+            "deger": "Çay, şeker ve tütün",
+            "not": "Yolların parasını halkın çayı ödedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Toprak",
+            "deger": "Şahın çok büyük çiftlikleri oldu",
+            "not": "Tahttan çekildiğinde 3 milyon akreyi (12 bin km²) aşıyordu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köylü",
+            "deger": "Çoğu ortakçıydı",
+            "not": "Bu düzen değişmedi",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Tahran Üniversitesi 1934’te kuruldu ve 1937’den sonra kız öğrenci de aldı. Erkeklere 1928’den beri Batı tarzı giysi zorunluydu.",
+          "Göçebe aşiretlerin yolları kesildi. Yerleşmeye zorlanan ailelerin sürüleri öldü, pek çok kişi hastalıktan yaşamını yitirdi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dil",
+            "deger": "Farsça zorunlu eğitim dili",
+            "not": "Azerbaycan Türkçesi, Kürtçe ve Arapça okul dışı kaldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Soyadı",
+            "deger": "1925’ten sonra zorunlu oldu",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Eski medreseler",
+            "deger": "5.984 öğrenciden 785’e",
+            "not": "1925–1941",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Tahran’da eski surlar yıkılmış, geniş caddeler açılmıştı. Sinemada Farsça ilk konuşan film olan “Lor Kızı” hâlâ anlatılıyordu.",
+          "Bakkalda çay, şeker ve pirinç tartılır, evde semaver kaynardı. Köyde ise su, ağaç ve ağa eskisi gibi hayatın merkeziydi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Demiryolu körfezden Hazar’a dağları aşarak çıkardı. Yüzlerce köprü ve tünel gerekmişti. İki yıl sonra bu hat ülkeyi büyük devletler için daha da önemli yaptı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Tahran",
+            "deger": "Bakanlıklar, okul ve yeni caddeler",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Huzistan",
+            "deger": "Abadan rafinerisi ve petrol",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Azerbaycan",
+            "deger": "Tebriz, ticaret ve dil baskısı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hazar kıyısı",
+            "deger": "Pirinç, çay ve şahın çiftlikleri",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Reza Shah",
+      "not": "Yükseliş, demiryolu, 1935, 1936, petrol, eğitim, topraklar, 1941 ve değerlendirme",
+      "adres": "https://en.wikipedia.org/wiki/Reza_Shah",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1934 gezisi, Sadabat Paktı, aşiretlerin durumu, film ve gündelik hayat tek tek karşılaştırılmadı",
+      "karsilastirildi": false
+    }
+  ]
+}
