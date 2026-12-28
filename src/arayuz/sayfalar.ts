@@ -36,12 +36,19 @@ function haritaNotu(yil: number): string {
 /** Devlet olmayan toplulukları "bir yer seç" önerilerinden ayıklar. */
 const TOPLULUK = /avcı|halk|Antarktika|çiftçi|topluluk|göçebe|toplayıcı|kültür|kıyısı|Aynular|Polinezya|Grönland|Khoisan/;
 
+/** Açık olan sekme. Seçili sekme bu sayfada yoksa ilki açılır. */
+export function acikSekme(durum: Durum): string {
+  const yazi = ulkeYazisiBul(durum.yil, durum.ulke);
+  const sekmeler = sekmeAdlari(durum, !!savasBul(durum.yil, durum.savasId), yazi);
+  return sekmeler.includes(durum.sekme) || (yazi && durum.sekme === 'Kaynaklar') ? durum.sekme : (sekmeler[0] ?? '');
+}
+
 export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
   const donem = donemBul(durum.yil);
   const savas = savasBul(durum.yil, durum.savasId);
   const yazi = ulkeYazisiBul(durum.yil, durum.ulke);
   const sekmeler = sekmeAdlari(durum, !!savas, yazi);
-  const sekme = sekmeler.includes(durum.sekme) || (yazi && durum.sekme === 'Kaynaklar') ? durum.sekme : sekmeler[0];
+  const sekme = acikSekme(durum);
 
   let baslik = donem.baslik;
   let altBaslik = donem.cag;
@@ -68,7 +75,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
   return `<div class="bas">
       <button type="button" class="tutamak" data-git="boy" aria-label="Sayfayı büyüt ya da küçült"></button>
       <div class="yol${savas ? '' : ' sade'}">${ustYol(durum, !!savas)}</div>
-      <h2>${temiz(baslik)}</h2><p>${temiz(altBaslik)}</p><div class="sekme">${sekmeDugmeleri}</div>
+      <h2 tabindex="-1">${temiz(baslik)}</h2><p>${temiz(altBaslik)}</p><div class="sekme">${sekmeDugmeleri}</div>
     </div><div class="govde"><div class="icerik">${govde}</div></div>`;
 }
 

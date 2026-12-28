@@ -65,6 +65,19 @@ svg {
 .sayfa :focus-visible {
   outline-color: var(--vurgu);
 }
+/* Sayfa açılınca odak başlığa gelir ki ekran okuyucu oradan okusun. Başlığa basılmaz, çerçevesi olmaz. */
+.sayfa h2:focus {
+  outline: none;
+}
+/* Ekranda görünmez, ekran okuyucu okur */
+.yalnizSes {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
 
 .ust {
   flex: none;
