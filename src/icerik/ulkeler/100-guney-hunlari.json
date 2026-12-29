@@ -40,7 +40,7 @@
             "ad": "Başkent",
             "deger": "Yok",
             "not": "Göçer çadır sarayı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -130,14 +130,14 @@
             "ad": "Dilleri neydi?",
             "deger": "Türkçe mi, Moğolca mı, başka mı?",
             "not": "Kalan sözcük çok az. Türk, Yenisey ve başka dil aileleri öne sürülüyor",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
             "ad": "Avrupa Hunlarının atası mı?",
             "deger": "Adları ve göç yönü benziyor",
             "not": "Bağ olduğunu düşünenler çoğalıyor, ama üç yüzyıllık boşluk kesin konuşmayı engelliyor",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -159,7 +159,7 @@
             "ad": "Sürüler",
             "deger": "Mevsime göre göç",
             "not": "Yazın serin otlak, kışın vadi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -173,7 +173,7 @@
             "ad": "Askerlik",
             "deger": "Atlı okçular",
             "not": "Han ordusunda kuzeye karşı savaştılar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -195,21 +195,21 @@
             "ad": "Cai Wenji",
             "deger": "Çinli şair, 200 dolayında tutsak düştü",
             "not": "On iki yıl Hunlar arasında yaşadı, iki çocuğu oldu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Sanat",
             "deger": "Hayvan desenli kemer tokaları",
             "not": "Tunç ve altından",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kadınlar",
             "deger": "Çadırın ve göçün düzeni",
             "not": "Evlilikler boyları bağlardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -237,25 +237,25 @@
           {
             "ad": "Ordos",
             "deger": "Irmak kıvrımı ve otlaklar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Xihe",
             "deger": "Hükümdarın çadır sarayı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Sınır illeri",
             "deger": "Han kaleleri ve pazarlar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kuzey bozkırı",
             "deger": "Boşalan yurt, Siyenpiler yerleşiyor",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
