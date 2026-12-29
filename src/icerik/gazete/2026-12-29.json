@@ -30,7 +30,7 @@
     },
     {
       "baslik": "Güvenlik Konseyi Küba için toplandı",
-      "metin": "Birleşmiş Milletler Güvenlik Konseyi, ABD’nin bir gün önce Havana’ya düzenlediği saldırıyı görüşmek için New York’ta acil toplandı. Toplantıyı Rusya ve Çin istemişti.\n\nGenel Sekreter António Guterres saldırıyı uluslararası hukukun ihlali diye kınadı ve iki tarafı diplomasiye çağırdı. ABD’nin temsilcisi Mike Waltz ise saldırıyı savundu, Başkan Trump’ın görevini yaptığını söyledi.",
+      "metin": "Birleşmiş Milletler Güvenlik Konseyi, ABD’nin bir gün önce Havana’ya düzenlediği saldırıyı görüşmek için New York’ta acil toplandı. Toplantıyı Küba istemiş, Rusya ile Çin de aynı istekte bulunmuştu.\n\nGenel Sekreter António Guterres saldırıyı uluslararası hukukun ihlali diye kınadı ve iki tarafı diplomasiye çağırdı. ABD’nin temsilcisi Mike Waltz ise saldırıyı savundu, Başkan Trump’ın görevini yaptığını söyledi.",
       "yer": {
         "ad": "New York",
         "konum": [-73.97, 40.75]
@@ -47,6 +47,10 @@
         {
           "ad": "ABC7 New York",
           "adres": "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
+        },
+        {
+          "ad": "Security Council Report",
+          "adres": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
         }
       ]
     },
@@ -57,7 +61,7 @@
         "ad": "Nijer eyaleti",
         "konum": [6.9, 9.1]
       },
-      "not": "Kaza pazartesi sabahı oldu, bilanço salı günü duyuruldu. Nedeni kesinleşmedi: yerel kaynaklar fren arızasından, acil durum kurumu yoldaki keskin virajlardan söz ediyor.",
+      "not": "Kaza pazartesi sabahı oldu. Nedeni kesinleşmedi: yol güvenliği kurumu aşırı hız ve denetim kaybını etken sayıyor, yerel kaynaklar fren arızasından söz ediyor.",
       "kaynaklar": [
         {
           "ad": "AP, CP24",
@@ -66,6 +70,10 @@
         {
           "ad": "Xinhua",
           "adres": "https://english.news.cn/africa/20261229/dd8f4c701778410fb31e079313d505ea/c.html"
+        },
+        {
+          "ad": "Guardian Nigeria",
+          "adres": "https://guardian.ng/news/nigeria/metro/frsc-rescues-71-41-die-in-niger-truck-crash/"
         }
       ]
     },
@@ -90,7 +98,7 @@
     },
     {
       "baslik": "Bangladeş, Türkiye’den altı ATAK helikopteri alıyor",
-      "metin": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), Bangladeş Hava Kuvvetleri’ne altı T129 ATAK taarruz helikopteri satacak. Sözleşme Bangladeş’in başkenti Dakka’da imzalandı.\n\nBangladeş, Filipinler ve Nijerya’dan sonra bu helikopteri alan üçüncü ülke oluyor. Anlaşmanın tutarı ve teslim takvimi açıklanmadı.",
+      "metin": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), Bangladeş Hava Kuvvetleri’ne altı T129 ATAK taarruz helikopteri satacak. Sözleşme Bangladeş’in başkenti Dakka’da imzalandı.\n\nBangladeş, Filipinler ve Nijerya’dan sonra bu helikopteri alan üçüncü ülke oluyor. Anlaşmanın tutarı açıklanmadı. Anadolu Ajansı’na göre teslimatların 2027’de başlaması planlanıyor.",
       "yer": {
         "ad": "Dakka",
         "konum": [90.41, 23.81]
@@ -103,12 +111,16 @@
         {
           "ad": "Bloomberg HT",
           "adres": "https://www.bloomberght.com/tusastan-bangladese-atak-ihracati-3799142"
+        },
+        {
+          "ad": "Anadolu Ajansı",
+          "adres": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296"
         }
       ]
     },
     {
       "baslik": "Avustralya’nın güneyinde sıcak ve yangın alarmı",
-      "metin": "Avustralya’nın Victoria ve Güney Avustralya eyaletlerinde yangın tehlikesi en üst düzeye çıkarıldı. Melbourne’de sıcaklık 40 dereceyi buldu, denetim dışı yangınlar yüzünden bazı yerleşimlere boşaltma çağrısı yapıldı.\n\nVictoria’da on binlerce abone elektriksiz kaldı. Eyaletin başbakan yardımcısı Danny O’Brien, en kötüsünün atlatılmış göründüğünü ama tehlikenin geçmediğini söyledi.",
+      "metin": "Avustralya’nın Victoria ve Güney Avustralya eyaletlerinin bazı bölgelerinde yangın tehlikesi en üst düzeye çıkarıldı. Melbourne’de sıcaklık 40 dereceyi buldu, denetim dışı yangınlar yüzünden bazı yerleşimlere boşaltma çağrısı yapıldı.\n\nVictoria’da on binlerce abone elektriksiz kaldı. Eyaletin başbakan yardımcısı Danny O’Brien, en kötüsünün atlatılmış göründüğünü ama tehlikenin geçmediğini söyledi.",
       "yer": {
         "ad": "Victoria",
         "konum": [143.5, -37.5]
