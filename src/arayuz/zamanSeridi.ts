@@ -25,6 +25,8 @@ export class ZamanSeridi {
   private sonTeker = 0;
   private sonBirakma = -999;
   private acildi = false;
+  /** Şeridi okur mu kaydırıyor, yoksa seçilen yıla kendiliğinden mi gidiyor? */
+  private elleKayiyor = false;
 
   constructor(
     private serit: HTMLElement,
@@ -46,12 +48,14 @@ export class ZamanSeridi {
     serit.addEventListener('scroll', () => this.kaydi(), { passive: true });
     serit.addEventListener('wheel', (e) => this.tekerDondu(e), { passive: false });
     serit.addEventListener('keydown', (e) => this.tusaBasildi(e));
+    serit.addEventListener('pointerdown', () => (this.elleKayiyor = true));
     this.surukleyiDinle();
   }
 
   /** Şeridi verilen yıla getirir, yıl seçildi olayı göndermez. */
   goster(yil: number): void {
     this.hedef = yil;
+    this.elleKayiyor = false;
     const i = YILLAR.indexOf(yil);
     this.onceki.disabled = i === 0;
     this.sonraki.disabled = i === YILLAR.length - 1;
@@ -94,12 +98,17 @@ export class ZamanSeridi {
       if (this.surukleme) return;
       this.serit.classList.remove('suruklenen');
       const yil = YILLAR[this.siraBul(this.serit.scrollLeft)];
-      if (yil !== this.hedef) this.yilSecildi(yil);
+      if (yil === this.hedef) return;
+      if (this.elleKayiyor) this.yilSecildi(yil);
+      else this.goster(this.hedef); // giderken takıldı, yolda kalan yıl seçilmiş sayılmaz
     }, 170);
   }
 
   private tekerDondu(e: WheelEvent): void {
-    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return; // yatay kaydırma tarayıcıya kalır
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+      this.elleKayiyor = true;
+      return; // yatay kaydırma tarayıcıya kalır
+    }
     e.preventDefault();
     if (performance.now() - this.sonTeker < 220 || Math.abs(e.deltaY) < 4) return;
     this.sonTeker = performance.now();

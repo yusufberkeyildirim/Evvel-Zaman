@@ -65,6 +65,19 @@ svg {
 .sayfa :focus-visible {
   outline-color: var(--vurgu);
 }
+/* Sayfa açılınca odak başlığa gelir ki ekran okuyucu oradan okusun. Başlığa basılmaz, çerçevesi olmaz. */
+.sayfa h2:focus {
+  outline: none;
+}
+/* Ekranda görünmez, ekran okuyucu okur */
+.yalnizSes {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
 
 .ust {
   flex: none;
@@ -250,21 +263,22 @@ svg {
 }
 #oneri button {
   display: flex;
+  flex-wrap: wrap; /* yılları çok olan ülkede yıllar alt satıra iner */
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 0 12px;
   width: 100%;
   min-height: 44px;
   padding: 4px 10px;
+  text-align: left;
   border-radius: 4px;
 }
 #oneri button:hover,
-#oneri .ilk {
+#oneri [aria-selected='true'] {
   background: var(--hucre);
 }
 #oneri span {
   color: var(--soluk);
-  white-space: nowrap;
 }
 #oneri p {
   margin: 10px;
@@ -304,8 +318,9 @@ body:has(main.acik) {
 }
 .durum {
   position: absolute;
-  left: 50%;
+  left: calc(50% - var(--en) / 2); /* haritanın görünen yerinin ortası */
   top: 50%;
+  z-index: 1;
   transform: translate(-50%, -50%);
   margin: 0;
   padding: 8px 16px;
@@ -744,6 +759,14 @@ body:has(main.acik) {
 .liste button:hover {
   background: var(--hucre);
 }
+.devam .liste button {
+  grid-template-columns: minmax(0, 1fr) 18px;
+  color: var(--soluk);
+}
+.devam .liste b {
+  display: inline;
+  color: var(--yazi);
+}
 .liste time {
   font-variant-numeric: tabular-nums;
   color: var(--soluk);
@@ -1013,6 +1036,9 @@ body:has(main.acik) {
   }
   body:has(main.acik) {
     --en: 0px;
+  }
+  .acik .durum {
+    top: calc(var(--yarim) / 2);
   }
   .acik .zum,
   .acik .karsilastir,
