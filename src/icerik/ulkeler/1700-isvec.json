@@ -138,7 +138,7 @@
           {
             "ad": "Ölümü",
             "deger": "Düşman mermisi mi, suikast mı?",
-            "not": "Kafatası birkaç kez incelendi. Araştırmaların çoğu karşı siperden gelen mermiyi olası görür",
+            "not": "Kafatası birkaç kez incelendi. 1859 ve 2022 çalışmaları karşı siperden gelen atışa işaret etti, ama kesin kanıt yok",
             "kaynak": "Vikipedi",
             "kesinlik": "tartismali"
           }
@@ -160,7 +160,7 @@
           {
             "ad": "Asker düzeni",
             "deger": "Birkaç çiftlik bir askeri beslerdi",
-            "not": "Askere kulübe ve tarla verilir, savaşta çağrılırdı",
+            "not": "Askere toprak verilir, barışta orada yaşar, savaşta çağrılırdı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -168,7 +168,7 @@
             "ad": "Demir ocakları",
             "deger": "Orman kömürüyle çalışırdı",
             "not": "İngiltere en büyük alıcıydı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -204,7 +204,7 @@
             "ad": "Savaşın yükü",
             "deger": "Köyler erkeksiz kaldı",
             "not": "Tarlayı kadınlar ve yaşlılar sürdü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -239,25 +239,25 @@
           {
             "ad": "Orta İsveç",
             "deger": "Başkent, demir ve bakır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Finlandiya",
             "deger": "Orman, katran ve asker",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Livonya ve Estonya",
             "deger": "Riga limanı ve tahıl",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Güney İsveç",
             "deger": "Danimarka’dan yeni alınmış Skåne",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -269,6 +269,12 @@
       "ad": "Vikipedi (İngilizce), Swedish Empire",
       "not": "XI. ve XII. Karl, toprakların geri alınması, ordu, savaşlar, nüfus ve madenler",
       "adres": "https://en.wikipedia.org/wiki/Swedish_Empire",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Charles XII of Sweden",
+      "not": "Narva, ölümü ve hakkındaki tartışma",
+      "adres": "https://en.wikipedia.org/wiki/Charles_XII_of_Sweden",
       "karsilastirildi": true
     },
     {

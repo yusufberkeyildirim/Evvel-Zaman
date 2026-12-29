@@ -170,7 +170,7 @@
             "ad": "Deniz ticareti",
             "deger": "1683’ten sonra yeniden açıldı",
             "not": "Tek limana, Kanton’a bağlanması 1750’lerdedir",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -197,7 +197,7 @@
           {
             "ad": "Kadınlar",
             "deger": "Ayak bağlama yaygındı",
-            "not": "Mançu kadınlara yasaktı. Kangxi Han kadınlarını vazgeçirmeye çalıştı, başaramadı",
+            "not": "Mançu kadınlara yasaktı. Kangxi 1664’te Han kadınlarına da yasakladı, uyan az oldu ve 1668’de vazgeçti",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -205,7 +205,7 @@
             "ad": "İnançlar",
             "deger": "Konfüçyüsçülük, Budizm ve Taoizm",
             "not": "Küçük bir Katolik topluluk da vardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -260,6 +260,17 @@
       "not": "1661–1722 arasındaki olaylar, hazine sayıları ve kültür",
       "adres": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Foot binding",
+      "not": "Ayak bağlama yasakları",
+      "adres": "https://en.wikipedia.org/wiki/Foot_binding",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Deniz ticaretinin açılması ve inançlar tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

@@ -42,8 +42,8 @@
           {
             "ad": "Başkent",
             "deger": "Delhi",
-            "not": "İmparator savaş yüzünden uzun yıllar Dekkan’da yaşadı",
-            "kaynak": "Vikipedi",
+            "not": "Evrengzib sarayını Dekkan’daki Evrengâbâd’a taşıdı ve yirmi yıldan uzun süre orada savaştı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -190,7 +190,7 @@
           },
           {
             "ad": "Şehirde yaşayanlar",
-            "deger": "%9 ile %15 arası",
+            "deger": "%9’un altı ile %15 arası",
             "not": "Tarihçiler farklı oranlar verir",
             "kaynak": "Vikipedi",
             "kesinlik": "tartismali"
@@ -228,7 +228,7 @@
             "ad": "Dekkan",
             "deger": "Denetim kesintiliydi",
             "not": "Haritada imparatorluğun içinde görünen bazı yerlerde Marathalar vergi topluyordu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -247,6 +247,11 @@
       "not": "1658–1707 arasındaki olaylar ve din siyaseti tartışması",
       "adres": "https://en.wikipedia.org/wiki/Aurangzeb",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Başkent tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

@@ -29,7 +29,7 @@
           {
             "ad": "Şogun, 1680–1709",
             "deger": "Tokugawa Tsunayoşi",
-            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
@@ -200,7 +200,7 @@
             "ad": "Kadınlar",
             "deger": "Hakları ailenin reisine bağlıydı",
             "not": "Dükkânda, tarlada ve ipek işinde çalışırlardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -226,7 +226,7 @@
           {
             "ad": "Kanto",
             "deger": "Edo ve şogunun toprakları",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -246,7 +246,7 @@
             "ad": "Kuzey",
             "deger": "Aynuların yurdu",
             "not": "Matsumae beyliği onlarla ticaret yapıyordu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -258,6 +258,12 @@
       "ad": "Vikipedi (İngilizce), Edo period",
       "not": "Yönetim, nüfus, vergi, dış ticaret, okuma yazma",
       "adres": "https://en.wikipedia.org/wiki/Edo_period",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Tokugawa Tsunayoshi",
+      "not": "Görev yılları",
+      "adres": "https://en.wikipedia.org/wiki/Tokugawa_Tsunayoshi",
       "karsilastirildi": true
     },
     {

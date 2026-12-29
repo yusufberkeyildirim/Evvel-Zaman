@@ -236,7 +236,7 @@
           {
             "ad": "Sibirya",
             "deger": "Yerli halklardan kürk vergisi alınırdı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -255,6 +255,11 @@
       "not": "1682–1725 arasındaki olaylar ve reform tartışması",
       "adres": "https://en.wikipedia.org/wiki/Peter_the_Great",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Sibirya’daki kürk vergisi tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

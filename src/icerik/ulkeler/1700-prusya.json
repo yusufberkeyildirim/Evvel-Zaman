@@ -140,7 +140,7 @@
             "ad": "Prusya militarizmi",
             "deger": "Baştan beri böyle miydi?",
             "not": "Friedrich’in Berlin’i bilim ve sanatla da tanınıyordu. Asker devleti görüntüsü asıl oğluyla başladı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -162,14 +162,15 @@
             "ad": "Tüketim vergisi",
             "deger": "Şehir kapısında alınırdı",
             "not": "Soylular büyük ölçüde muaftı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kiralık asker",
-            "deger": "Ordu, müttefiklerin parasıyla ayakta kaldı",
+            "deger": "Devletin gelir kaynaklarındandı",
             "kaynak": "Vikipedi",
-            "kesinlik": "kayitli"
+            "kesinlik": "kayitli",
+            "not": "Friedrich askerlerini başka devletlere kiralayarak para kazandı"
           },
           {
             "ad": "Afrika denemesi",
@@ -211,7 +212,7 @@
             "ad": "Köylüler",
             "deger": "Doğuda beye bağlı",
             "not": "İzinsiz taşınamaz ve evlenemezdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -245,19 +246,19 @@
           {
             "ad": "Doğu Prusya",
             "deger": "Königsberg, tahıl ve kehribar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Pomeranya’nın doğusu",
             "deger": "Baltık kıyısı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kleve ve Mark",
             "deger": "Ren boyundaki küçük batı toprakları",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]

@@ -144,7 +144,7 @@
             "ad": "Kral William",
             "deger": "Kurtarıcı mı, fatih mi?",
             "not": "Kuzey İrlanda’da Protestanlar Boyne’u her temmuzda kutlar, Katoliklerin çoğu ise acıyla anar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -179,7 +179,7 @@
             "ad": "Kahvehaneler",
             "deger": "Sigorta ve borsa buralarda doğdu",
             "not": "Lloyd’s adını bir kahvehaneden alır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -213,7 +213,7 @@
             "ad": "Kadınlar",
             "deger": "Evlenince mal kocaya geçerdi",
             "not": "Yazar Mary Astell 1690’larda kadınlar için okul istedi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -247,7 +247,7 @@
           {
             "ad": "Kuzey ve Midlands",
             "deger": "Kömür, yün ve demir",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -259,7 +259,7 @@
           {
             "ad": "Koloniler",
             "deger": "Karayip şekeri ve Virginia tütünü",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -271,6 +271,12 @@
       "ad": "Vikipedi (İngilizce), William III of England",
       "not": "1688, Haklar Bildirgesi, Boyne, Glencoe, banka, Darien ve veraset",
       "adres": "https://en.wikipedia.org/wiki/William_III_of_England",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Glorious Revolution",
+      "not": "1688 tartışması ve ölenler",
+      "adres": "https://en.wikipedia.org/wiki/Glorious_Revolution",
       "karsilastirildi": true
     },
     {

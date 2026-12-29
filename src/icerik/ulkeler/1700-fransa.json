@@ -143,7 +143,7 @@
             "ad": "Mutlak monarşi",
             "deger": "Kral gerçekten her şeye hâkim miydi?",
             "not": "Birçok tarihçi, yerel güçlerle pazarlık ettiğini vurgular",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -244,7 +244,7 @@
             "ad": "Denizaşırı topraklar",
             "deger": "Kuzey Amerika, Karayipler ve Hint Okyanusu",
             "not": "Haritada ayrı adlarla görünür",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -269,6 +269,11 @@
       "not": "Saray hayatı ve orada yaşayanlar",
       "adres": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Yerel güçlerle pazarlık ve denizaşırı topraklar tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

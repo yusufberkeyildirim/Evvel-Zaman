@@ -42,7 +42,7 @@
           {
             "ad": "Başkent",
             "deger": "Viyana",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -131,14 +131,14 @@
             "ad": "Macaristan",
             "deger": "Kurtuluş mu, yeni bir işgal mi?",
             "not": "Avusturya anlatımı Osmanlı’dan kurtuluşu öne çıkarır. Macar anlatımında Habsburg baskısı ve Rákóczi’nin özgürlük savaşı da büyük yer tutar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           },
           {
             "ad": "1683’ün anlamı",
             "deger": "Uygarlıklar savaşı mı?",
             "not": "Osmanlı ordusunda Hristiyanlar, Habsburg karşıtları arasında Protestan Macarlar vardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -167,14 +167,14 @@
             "ad": "Askerî sınır",
             "deger": "Hırvat ve Sırp sınır askerleri",
             "not": "Toprak karşılığı nöbet tutarlardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Yeni yerleşimciler",
             "deger": "Boş Macar köylerine çağrıldılar",
             "not": "Alman, Sırp, Slovak ve Romen aileler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -195,7 +195,7 @@
           {
             "ad": "1690 göçü",
             "deger": "Binlerce Sırp aile Macaristan’a geldi",
-            "not": "Başlarında Patrik III. Arsenije vardı",
+            "not": "Başlarında Patrik III. Arsenije vardı. 37 bin aile sayısı yaygındır, ama bazı tarihçiler bunu abartılı bulur",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -209,7 +209,7 @@
           {
             "ad": "Müzik",
             "deger": "İmparator da besteciydi",
-            "not": "Sarayda büyük operalar sahnelenirdi",
+            "not": "Dinî eserler ve dans süitleri yazdı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
@@ -238,25 +238,25 @@
           {
             "ad": "Avusturya",
             "deger": "Viyana, Tirol ve Alpler",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Bohemya",
             "deger": "Prag, sanayi ve verginin çoğu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Macaristan",
             "deger": "Yeni alınan geniş ova",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Erdel",
             "deger": "Kendi meclisi ve üç ayrı topluluğu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -274,6 +274,12 @@
       "ad": "Vikipedi (İngilizce), Habsburg monarchy",
       "not": "Ülkelerin birliği, kurumlar ve ad",
       "adres": "https://en.wikipedia.org/wiki/Habsburg_monarchy",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Great Migrations of the Serbs",
+      "not": "1690 göçü ve sayı tartışması",
+      "adres": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
       "karsilastirildi": true
     },
     {

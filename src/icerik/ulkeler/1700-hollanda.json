@@ -157,7 +157,7 @@
           {
             "ad": "Hisse senedi",
             "deger": "Herkes şirkete ortak olabilirdi",
-            "not": "Hizmetçiler bile küçük paylar almıştı",
+            "not": "Cumhuriyetin yurttaşları pay alabilirdi",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
@@ -171,7 +171,7 @@
           {
             "ad": "Ringa ve peynir",
             "deger": "Büyük dışsatım malları",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -206,7 +206,7 @@
             "ad": "Yoksullar",
             "deger": "Şehir ve kilise yardımı",
             "not": "Çalışabilenler ıslahevine kapatılırdı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -246,7 +246,7 @@
           {
             "ad": "Friesland",
             "deger": "Süt, tereyağı ve kendi dili",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -264,6 +264,12 @@
       "ad": "Vikipedi (İngilizce), Dutch Republic",
       "not": "Yönetim, Willem, savaşlar, nüfus, ticaret, din ve gerileme",
       "adres": "https://en.wikipedia.org/wiki/Dutch_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Dutch East India Company",
+      "not": "Şirketin kuruluşu, payları ve Batavia",
+      "adres": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
       "karsilastirildi": true
     },
     {
