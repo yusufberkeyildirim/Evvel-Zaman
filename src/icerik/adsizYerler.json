@@ -451,10 +451,16 @@
       [42, 17]
     ],
     "metin": [
-      "Yemen’de 1530’da tek bir devlet yoktu. Kuzeydeki dağlarda ve Sana’da Zeydî imamı Yahya Şerefeddin yönetiyordu. Güneyde ise Tahirî ailesinin kalan beyleri tutunuyordu.",
-      "Memlükler 1517’de Tahirî sultanını yenip öldürmüştü. Aynı yıl kendi devletleri de Osmanlı’ya yenilince ülkede boşluk doğdu ve imam topraklarını genişletti. 1534’te Taiz’i aldı. Osmanlılar 1539’da Zebid’e yerleşti, 1547’de Sana’ya girdi."
+      "Yemen’de 1530’da tek bir devlet yoktu. Kuzeydeki dağlarda ve Sana’da Zeydî imamı Yahya Şerefeddin yönetiyordu. Güneyde, Aden çevresinde Tahirî ailesinin kalan beyleri tutunuyordu. Zebid’de ve Kızıldeniz kıyısında ise Osmanlı’yla bağlantılı denizci komutanlar vardı.",
+      "Memlükler 1517’de Tahirî sultanını yenip öldürmüştü. Aynı yıl kendi devletleri de Osmanlı’ya yenilince ülkede boşluk doğdu ve imam topraklarını genişletti. 1534’te Taiz’i aldı. Osmanlılar 1538’de Aden’i ele geçirdi, 1539’da Zebid ile Aden’i kendi yönetimlerinde birleştirdi ve 1547’de Sana’ya girdi."
     ],
     "kaynaklar": [
+      {
+        "ad": "TDV İslâm Ansiklopedisi, Yemen",
+        "not": "Zebid ve kıyıdaki komutanlar, Aden 1538, 1539 düzeni ve Sana 1547",
+        "adres": "https://islamansiklopedisi.org.tr/yemen",
+        "karsilastirildi": true
+      },
       {
         "ad": "Vikipedi (İngilizce), Al-Mutawakkil Yahya Sharaf ad-Din",
         "not": "İmam Yahya, Tahirîler, Memlükler, Taiz, Zebid ve Sana",
@@ -500,8 +506,8 @@
       [29, 24]
     ],
     "metin": [
-      "Nil’in bu kesiminde yüzyıllarca Hristiyan Nubye krallıkları yaşamıştı. 1500’e gelindiğinde Dongola büyük ölçüde Müslüman olmuştu.",
-      "Güneyde 1504’te kurulan Func Sultanlığı yükseliyordu, başkenti Mavi Nil kıyısındaki Sennar’dı. Kuzeyde ise Mısır’ı alan Osmanlı’nın gücü henüz buraya ulaşmamıştı. Osmanlı askerleri Aşağı Nubye’deki Kasr İbrim’i 1570’e doğru tuttu."
+      "Nil’in bu kesiminde yüzyıllarca Hristiyan Nubye krallıkları yaşamıştı. İslam zamanla yayıldı. Dongola halkının çoğunun ne zaman Müslüman olduğu tartışmalıdır.",
+      "Güneyde 1504’te kurulan Func Sultanlığı yükseliyordu, başkenti Mavi Nil kıyısındaki Sennar’dı. Kuzeyde ise Mısır’ı alan Osmanlı’nın gücü henüz buraya ulaşmamıştı. Osmanlı askerleri Aşağı Nubye’deki Kasr İbrim’e 1560’larda yerleşti."
     ],
     "kaynaklar": [
       {
@@ -509,29 +515,40 @@
         "not": "1504, Sennar, Dongola, din ve Osmanlı sınırı",
         "adres": "https://en.wikipedia.org/wiki/Funj_Sultanate",
         "karsilastirildi": true
+      },
+      {
+        "ad": "African History Extra, Osmanlı ile Afrika sınırları (İngilizce)",
+        "not": "Kasr İbrim’in 1560’larda tutulması",
+        "adres": "https://www.africanhistoryextra.com/p/african-ottoman-boderlands-during",
+        "karsilastirildi": true
       }
     ]
   },
   {
-    "ad": "Habeş kıyısı",
+    "ad": "Suakin ve Kızıldeniz kıyısı",
     "yillar": [1530],
     "sinir": [
-      [37, 14.6],
-      [40.5, 14.3],
-      [42.5, 12.5],
-      [43, 13],
+      [35.5, 16],
+      [39.5, 16],
       [39.5, 18],
-      [37, 19.5]
+      [37.6, 21],
+      [35.5, 21]
     ],
     "metin": [
-      "Bugünkü Eritre’nin yaylasını “Bahr negaş”, yani deniz bölgesinin yöneticisi, Debarva’dan yönetirdi. Etiyopya imparatoruna at ve kumaş olarak vergi verirdi. Kıyıdaki Arkiko üzerinde de hak sahibi olduğunu söylerdi.",
-      "1529’dan sonra Adal ordusunun Etiyopya’ya karşı savaşı buraya da ulaştı. Osmanlılar Masava Limanı’nı ancak 1557’de aldı."
+      "Suakin, Kızıldeniz’in Afrika yakasında bir adaya kurulmuş liman şehriydi. Büyük olasılıkla yerel Hadariba ailelerinin elindeydi, Mekke şerifi de gümrük gelirinden pay alırdı.",
+      "Osmanlılar 1517’de Mısır’ı alınca limanı da kendilerinin saydı. Oysa denizci Selman Reis 1525’te Suakin’in henüz Osmanlı denetiminde olmadığını yazdı. İç kesimdeki Func Sultanlığı’nın da limanı kısa süre tuttuğu anlatılır. Osmanlılar 1555’te Suakin’i yeni kurdukları Habeş eyaletinin merkezi yaptı."
     ],
     "kaynaklar": [
       {
-        "ad": "Vikipedi (İngilizce), Medri Bahri",
-        "not": "Bahr negaş, Debarva, vergi, Adal savaşı ve 1557",
-        "adres": "https://en.wikipedia.org/wiki/Medri_Bahri",
+        "ad": "DergiPark, Osmanlı döneminde Suakin üzerine makale",
+        "not": "Hadariba aileleri, 1517, Selman Reis’in 1525 raporu ve 1555",
+        "adres": "https://dergipark.org.tr/download/article-file/704586",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "AramcoWorld, Suakin: Time and Tide (İngilizce)",
+        "not": "Ada şehri ve kısa Func dönemi",
+        "adres": "https://archive.aramcoworld.com/issue/199304/suakin-time.and.tide.htm",
         "karsilastirildi": true
       }
     ]
