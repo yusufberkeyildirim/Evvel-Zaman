@@ -532,11 +532,11 @@
         }
       },
       "sonuc": "Müttefik zaferi",
-      "neOldu": "Wellington’ın ordusu gün boyu direndi. Akşama doğru Blücher’in Prusya birlikleri yetişince Fransız ordusu dağıldı.",
+      "neOldu": "Wellington’ın ordusu gün boyu direndi. Blücher’in Prusya birlikleri öğleden sonra yetişmeye başladı, akşam Fransız ordusu dağıldı.",
       "nedenOnemli": "Napolyon dönemi kapandı. Napolyon, Saint Helena Adası’na sürüldü.",
       "devletler": ["Fransa", "Birleşik Krallık", "Prusya"],
       "kesinlik": "kayitli",
-      "not": "Belçika 1815’te Hollanda Krallığı’na bağlandı. Haritanın kaynağı burayı hâlâ Avusturya’ya ait gösteriyor.",
+      "not": "Savaşın yapıldığı yer bugün Belçika’dadır. Belçika 1815’te Hollanda Krallığı’na bağlandı.",
       "evreler": [
         {
           "tarih": "15 Haziran 1815",
@@ -589,7 +589,7 @@
         {
           "tarih": "18 Haziran 1815",
           "ad": "Waterloo",
-          "metin": "Fransız saldırıları Wellington’ın hattını kıramadı. Blücher akşama doğru yandan geldi.",
+          "metin": "Fransız saldırıları Wellington’ın hattını kıramadı. Prusyalılar öğleden sonra yandan bastırdı, akşam Fransız ordusu dağıldı.",
           "oklar": [
             {
               "taraf": "b",
@@ -610,6 +610,20 @@
               "konum": [4.41, 50.68]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "National Army Museum (Britanya), Battle of Waterloo",
+          "not": "15, 16 ve 18 Haziran, Prusyalıların gelişi, asker sayıları ve Saint Helena",
+          "adres": "https://nam.ac.uk/explore/battle-waterloo",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "World History Encyclopedia, Battle of Waterloo",
+          "not": "Ligny, Quatre Bras, Prusyalıların saati ve Belçika’nın Hollanda’ya bağlı olması",
+          "adres": "https://www.worldhistory.org/article/2303/battle-of-waterloo",
+          "karsilastirildi": true
         }
       ]
     },

@@ -271,7 +271,7 @@
         {
           "tarih": "29 Mayıs 1453",
           "ad": "Son saldırı",
-          "metin": "Gece başlayan saldırı sabaha doğru surları aştı. XI. Konstantinos savaşta öldü.",
+          "metin": "Gece başlayan saldırı sabaha doğru surları aştı. XI. Konstantinos bu saldırıda öldü. Nasıl öldüğü kesin bilinmiyor.",
           "oklar": [
             {
               "taraf": "a",
@@ -281,6 +281,32 @@
             }
           ],
           "yerler": []
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, İstanbul",
+          "not": "Rumeli Hisarı, kuşatmanın günleri, toplar, gemilerin karadan geçirilmesi ve imparatorun ölümü",
+          "adres": "https://islamansiklopedisi.org.tr/istanbul",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "World History Encyclopedia, 1453: The Fall of Constantinople",
+          "not": "6 Nisan ve 29 Mayıs, toplar, gemiler ve başkent",
+          "adres": "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "A. Vasiliev, Constantine XI and the Capture of Constantinople",
+          "not": "Son saldırının gece başlaması ve imparatorun ölümü",
+          "adres": "https://www.ellopos.net/elpenor/vasilief/constantine-xi-capture-of-constantinople.asp?pg=8",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Fall of Constantinople",
+          "not": "Kuşatmanın süresi ve Orta Çağ’ın sonu sayılması",
+          "adres": "https://en.wikipedia.org/wiki/Fall_of_Istanbul",
+          "karsilastirildi": true
         }
       ]
     },
@@ -673,11 +699,11 @@
         },
         "b": {
           "ad": "Macaristan, II. Lajos",
-          "haritadakiAdlar": []
+          "haritadakiAdlar": ["Macaristan (Habsburg)", "Macaristan (Zápolya)"]
         }
       },
       "sonuc": "Osmanlı zaferi",
-      "neOldu": "Macar ağır süvarisi Osmanlı topçusunun ateşinde dağıldı. Savaş birkaç saat sürdü, Kral Lajos kaçarken öldü.",
+      "neOldu": "Macar ağır süvarisi, toplarla desteklenen yeniçerilerin tüfek ateşinde dağıldı. Savaş yaklaşık iki saat sürdü, Kral Lajos kaçarken bir derede boğuldu.",
       "nedenOnemli": "Orta Çağ Macar Krallığı çöktü. Osmanlılar ile Habsburglar bu topraklar için karşı karşıya geldi.",
       "devletler": ["Osmanlı İmparatorluğu", "Kutsal Roma İmparatorluğu"],
       "kesinlik": "kayitli",
@@ -734,7 +760,7 @@
         {
           "tarih": "29 Ağustos 1526",
           "ad": "Savaş ve Budin",
-          "metin": "Ağır süvari saldırısı topçu ateşinde kırıldı. Osmanlı ordusu eylülde Budin’e girdi.",
+          "metin": "Ağır süvari saldırısı yeniçerilerin tüfek ateşinde kırıldı. Osmanlı ordusu 11 Eylül’de Budin’e girdi, sonra şehri bırakıp döndü.",
           "oklar": [
             {
               "taraf": "a",
@@ -749,6 +775,20 @@
               "konum": [19.04, 47.5]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Mohaç Muharebesi",
+          "not": "Tarihler, Drava köprüsü, savaşın süresi, tüfek ateşi, kralın ölümü ve Budin",
+          "adres": "https://islamansiklopedisi.org.tr/mohac-muharebesi",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Macar savunma sitesi (İngilizce), The Battle of Mohács",
+          "not": "Yeniçeri ateşi, asker sayıları, kralın ölümü ve Budin",
+          "adres": "https://honvedelem.hu/hirek/the-battle-of-mohacs-august-29-1526-1526.html",
+          "karsilastirildi": true
         }
       ]
     },

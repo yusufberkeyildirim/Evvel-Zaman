@@ -419,6 +419,141 @@
     ]
   },
   {
+    "ad": "Trablusgarp ve Berka",
+    "yillar": [1530],
+    "sinir": [
+      [11, 29.5],
+      [25, 29.5],
+      [25, 33.5],
+      [11, 33.5]
+    ],
+    "metin": [
+      "Trablus şehri 1510’dan beri İspanyolların elindeydi. 25 Temmuz 1530’da Malta’ya da yerleşen Hospitalier şövalyelerine verildi. Şövalyeler surların dışına pek söz geçiremedi.",
+      "Yakındaki Tacura’da Osmanlı’ya yakın bir denizci yönetimi vardı ve şehir şövalyelere direndi. İç bölgelerde ve doğudaki Berka’da ise Arap ve Berberî kabileler yaşıyordu. Osmanlılar Trablus’u Ağustos 1551’de aldı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Hospitaller Tripoli",
+        "not": "1510, 1530 ve 1551 tarihleri, Tacura",
+        "adres": "https://en.wikipedia.org/wiki/Hospitaller_Tripoli",
+        "karsilastirildi": true
+      },
+      { "ad": "Genel tarih bilgisi", "not": "İç bölgelerdeki kabileler ve Berka tek tek karşılaştırılmadı", "karsilastirildi": false }
+    ]
+  },
+  {
+    "ad": "Yemen",
+    "yillar": [1530],
+    "sinir": [
+      [41.8, 12.5],
+      [46.5, 12.5],
+      [46.5, 17],
+      [42, 17]
+    ],
+    "metin": [
+      "Yemen’de 1530’da tek bir devlet yoktu. Kuzeydeki dağlarda ve Sana’da Zeydî imamı Yahya Şerefeddin yönetiyordu. Güneyde, Aden çevresinde Tahirî ailesinin kalan beyleri tutunuyordu. Zebid’de ve Kızıldeniz kıyısında ise Osmanlı’yla bağlantılı denizci komutanlar vardı.",
+      "Memlükler 1517’de Tahirî sultanını yenip öldürmüştü. Aynı yıl kendi devletleri de Osmanlı’ya yenilince ülkede boşluk doğdu ve imam topraklarını genişletti. 1534’te Taiz’i aldı. Osmanlılar 1538’de Aden’i ele geçirdi, 1539’da Zebid ile Aden’i kendi yönetimlerinde birleştirdi ve 1547’de Sana’ya girdi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "TDV İslâm Ansiklopedisi, Yemen",
+        "not": "Zebid ve kıyıdaki komutanlar, Aden 1538, 1539 düzeni ve Sana 1547",
+        "adres": "https://islamansiklopedisi.org.tr/yemen",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce), Al-Mutawakkil Yahya Sharaf ad-Din",
+        "not": "İmam Yahya, Tahirîler, Memlükler, Taiz, Zebid ve Sana",
+        "adres": "https://en.wikipedia.org/wiki/Al-Mutawakkil_Yahya_Sharaf_ad-Din",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Lahsa ve Basra Körfezi kıyısı",
+    "yillar": [1530],
+    "sinir": [
+      [47, 23.5],
+      [51.7, 23.5],
+      [51.7, 28.8],
+      [47, 28.8]
+    ],
+    "metin": [
+      "Bu sıcak kıyının vahalarında hurma yetişir, denizinde inci avlanırdı. Bölgeyi 15. yüzyılda Cebrî ailesi yönetiyordu. Lahsa, Katif ve Bahreyn onlarındı.",
+      "Cebrî hükümdarı Mukrin 1521’de Bahreyn’i Portekizlilere karşı savunurken öldü. Hanedan 1524 dolayında gücünü yitirdi. 1530’da kıyıda Arap kabileleri ve Portekiz gemileri söz sahibiydi."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Jabrids",
+        "not": "Cebrî yönetimi, 1521 ve hanedanın sonu",
+        "adres": "https://en.wikipedia.org/wiki/Jabrids",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Genel tarih bilgisi",
+        "not": "Hurma, inci avcılığı ve 1530’daki güç dengesi tek tek karşılaştırılmadı",
+        "karsilastirildi": false
+      }
+    ]
+  },
+  {
+    "ad": "Nubye",
+    "yillar": [1530],
+    "sinir": [
+      [29, 16],
+      [35, 16],
+      [35, 24],
+      [29, 24]
+    ],
+    "metin": [
+      "Nil’in bu kesiminde yüzyıllarca Hristiyan Nubye krallıkları yaşamıştı. İslam zamanla yayıldı. Dongola halkının çoğunun ne zaman Müslüman olduğu tartışmalıdır.",
+      "Güneyde 1504’te kurulan Func Sultanlığı yükseliyordu, başkenti Mavi Nil kıyısındaki Sennar’dı. Kuzeyde ise Mısır’ı alan Osmanlı’nın gücü henüz buraya ulaşmamıştı. Osmanlı askerleri Aşağı Nubye’deki Kasr İbrim’e 1560’larda yerleşti."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce), Funj Sultanate",
+        "not": "1504, Sennar, Dongola, din ve Osmanlı sınırı",
+        "adres": "https://en.wikipedia.org/wiki/Funj_Sultanate",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "African History Extra, Osmanlı ile Afrika sınırları (İngilizce)",
+        "not": "Kasr İbrim’in 1560’larda tutulması",
+        "adres": "https://www.africanhistoryextra.com/p/african-ottoman-boderlands-during",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
+    "ad": "Suakin ve Kızıldeniz kıyısı",
+    "yillar": [1530],
+    "sinir": [
+      [35.5, 16],
+      [39.5, 16],
+      [39.5, 18],
+      [37.6, 21],
+      [35.5, 21]
+    ],
+    "metin": [
+      "Suakin, Kızıldeniz’in Afrika yakasında bir adaya kurulmuş liman şehriydi. Büyük olasılıkla yerel Hadariba ailelerinin elindeydi, Mekke şerifi de gümrük gelirinden pay alırdı.",
+      "Osmanlılar 1517’de Mısır’ı alınca limanı da kendilerinin saydı. Oysa denizci Selman Reis 1525’te Suakin’in henüz Osmanlı denetiminde olmadığını yazdı. İç kesimdeki Func Sultanlığı’nın da limanı kısa süre tuttuğu anlatılır. Osmanlılar 1555’te Suakin’i yeni kurdukları Habeş eyaletinin merkezi yaptı."
+    ],
+    "kaynaklar": [
+      {
+        "ad": "DergiPark, Osmanlı döneminde Suakin üzerine makale",
+        "not": "Hadariba aileleri, 1517, Selman Reis’in 1525 raporu ve 1555",
+        "adres": "https://dergipark.org.tr/download/article-file/704586",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "AramcoWorld, Suakin: Time and Tide (İngilizce)",
+        "not": "Ada şehri ve kısa Func dönemi",
+        "adres": "https://archive.aramcoworld.com/issue/199304/suakin-time.and.tide.htm",
+        "karsilastirildi": true
+      }
+    ]
+  },
+  {
     "ad": "Sahra Çölü",
     "yillar": [100],
     "sinir": [

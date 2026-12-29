@@ -403,7 +403,7 @@
       "nedenOnemli": "Osmanlıların çağdaş bir kaynakta geçen ilk büyük başarısıdır. Bizans, Bitinya kırsalını savunamaz oldu.",
       "devletler": ["Bizans İmparatorluğu", "Anadolu Selçuklu Devleti"],
       "kesinlik": "tahmin",
-      "not": "Savaşın tam yeri tartışmalıdır. Osmanlı Beyliği bu haritada ayrı gösterilmiyor.",
+      "not": "Savaşın tam yeri ve yılı tartışmalıdır, 1299 ve 1301 diyenler de var. Osmanlı Beyliği bu haritada ayrı gösterilmiyor.",
       "evreler": [
         {
           "tarih": "1302 öncesi",
@@ -469,6 +469,26 @@
               "konum": [29.93, 40.72]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Osman I",
+          "not": "Tarih, yer tartışması, Mouzalon, asker sayıları ve İznik kuşatması",
+          "adres": "https://islamansiklopedisi.org.tr/osman-i",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Pachymeres",
+          "not": "Osman Bey’i ilk anan tarihçi olması ve 27 Temmuz 1302",
+          "adres": "https://islamansiklopedisi.org.tr/pachymeres-georgios",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "EBSCO Research Starters, Battle of Bapheus",
+          "not": "1301 görüşü, savaşın seyri ve Bitinya’nın savunmasız kalması",
+          "adres": "https://www.ebsco.com/research-starters/military-history-and-science/battle-bapheus",
+          "karsilastirildi": true
         }
       ]
     },
