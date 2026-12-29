@@ -1,0 +1,289 @@
+{
+  "yil": 1960,
+  "ad": "Pakistan",
+  "altBaslik": "Arasında Hindistan bulunan iki parçalı ülke, general cumhurbaşkanı ve paylaşılan ırmaklar",
+  "konum": [69.5, 30],
+  "baskent": {
+    "ad": "Ravalpindi",
+    "konum": [73.05, 33.6]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960’ta Pakistan iki ayrı parçaydı. Batı ile Doğu Pakistan arasında 1.500 kilometreden uzun Hindistan toprağı vardı. Doğu parçası bugün Bangladeş adlı ayrı bir ülkedir.",
+          "Ülkeyi General Eyüp Han yönetiyordu. 1958’de anayasa kaldırılmış, partiler yasaklanmıştı. 1960’ta “temel demokrat” denen yerel temsilciler onu güven oyuyla cumhurbaşkanı yaptı.",
+          "Aynı yıl Hindistan’la İndus suları paylaşıldı. İki ülke sonradan savaşsa da bu antlaşma onlarca yıl uygulandı. Kuzeyde yeni başkent İslamabad’ın planı çiziliyordu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Cumhurbaşkanı",
+            "deger": "Eyüp Han",
+            "not": "1958–1969",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Pakistan’ın nüfus payı",
+            "deger": "%55 dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Büyüme, 1960–66",
+            "deger": "yılda %6,8",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Geçici başkent",
+            "deger": "Ravalpindi",
+            "not": "Karaçi’den sonra, İslamabad yapılırken",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "14 Ağustos 1947",
+            "metin": "Bağımsızlık ve bölünme"
+          },
+          {
+            "tarih": "21 Şubat 1952",
+            "metin": "Dakka’da Bengalce için yürüyen öğrencilere ateş açıldı"
+          },
+          {
+            "tarih": "1956",
+            "metin": "İlk anayasa, İslam Cumhuriyeti"
+          },
+          {
+            "tarih": "Ekim 1958",
+            "metin": "Askerî yönetim, Eyüp Han başa geçti"
+          },
+          {
+            "tarih": "Mayıs 1960",
+            "metin": "Peşaver’den kalkan ABD’nin U-2 uçağı Sovyetlerde düşürüldü"
+          },
+          {
+            "tarih": "19 Eylül 1960",
+            "metin": "İndus Suları Antlaşması"
+          },
+          {
+            "tarih": "1961",
+            "metin": "Aile yasası"
+          },
+          {
+            "tarih": "1965",
+            "metin": "Hindistan’la savaş"
+          },
+          {
+            "tarih": "1969",
+            "metin": "Eyüp Han gösteriler üzerine çekildi"
+          },
+          {
+            "tarih": "16 Aralık 1971",
+            "metin": "Doğu Pakistan’ın Bangladeş olması"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Eyüp Han halkın doğrudan parti seçmesini istemedi. Her küçük bölge kendi temsilcisini seçti. Bu 80 bin kişi de cumhurbaşkanını belirledi. Yanlıları bunu ülkeye uygun bir başlangıç saydı, karşıtları denetimli bir vitrin.",
+          "Ordu ve yüksek memurlar daha çok batıdandı. Doğudaki Bengaller nüfusun çoğunluğuydu, ama kararların uzağında kaldıklarını söylüyorlardı."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Eyüp Han",
+            "not": "Mareşal, yürütmenin başı"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "Asıl dayanak",
+            "not": "Subayların çoğu batıdan"
+          },
+          {
+            "ad": "Memurlar",
+            "deger": "İngiliz döneminden kalan kadro",
+            "not": "İlleri yönetir"
+          },
+          {
+            "ad": "Temsilciler",
+            "deger": "80 bin “temel demokrat”",
+            "not": "Başkanı seçen kurul"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Eyüp Han dönemi",
+            "deger": "Kalkınma mı, baskı mı?",
+            "not": "Fabrikalar ve barajlar arttı. Gelirin az sayıda ailede toplandığı ve siyasetin susturulduğu da söylenir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Keşmir",
+            "deger": "Kimin olmalı?",
+            "not": "Hindistan ve Pakistan 1947’den beri tamamını istiyor. 1960’ta bölge ateşkes çizgisiyle ikiye ayrılmıştı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Batıda pamuk ve buğday, doğuda jüt yetişirdi. Jüt ülkenin en önemli dış satımıydı. Doğudakiler, bu paranın batıdaki yatırımlara gittiğinden yakınıyordu.",
+          "1959’daki reform büyük toprakları sınırladı. Sınır yüksek tutulduğu için birçok toprak sahibi gücünü korudu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak sınırı",
+            "deger": "500 akre sulu, 1.000 akre kuru",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğunun dış satım payı, 1960",
+            "deger": "%70 dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Adamjee Jüt Fabrikası",
+            "deger": "Dakka yakınında",
+            "not": "Dünyanın en büyük jüt işletmesi sayılırdı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1961’de çıkan yasa ikinci evlilik için ilk eşin onayını ve resmî izin alınmasını zorunlu kıldı. Kadın dernekleri destekledi, bazı din bilginleri karşı çıktı.",
+          "Dil en duyarlı konulardandı. Urduca yanında Bengalce de 1956’da resmî dil oldu. 21 Şubat bugün dünyada Ana Dili Günü olarak anılır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Göçmenler",
+            "deger": "Karaçi’de yeni mahalleler",
+            "not": "1947’de gelen ailelerin bir bölümü hâlâ barakadaydı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Spor",
+            "deger": "Çim hokeyi altını",
+            "not": "1960 Roma Olimpiyatı’nda Hindistan’ı yendiler",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Köy yaşamı",
+            "deger": "Halkın büyük çoğunluğu",
+            "not": "Okuryazarlık düşüktü",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Lahor’da sinema kuyruğu, Dakka’da çekçek zili duyulurdu. Batıda buğday ekmeği ve mercimek, doğuda pirinç ve balık yenirdi.",
+          "Akşam radyosunda şarkı ve kriket anlatımı dinlenirdi. Televizyon ancak 1964’te geldi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Batı parçası Himalaya’dan Arap Denizi’ne inen İndus boyuydu. Doğu parçası ise ırmak kollarının denize karıştığı düz ve yağmurlu bir deltaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Pencap",
+            "deger": "Sulu tarlalar, Lahor ve ordunun merkezi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sind",
+            "deger": "Karaçi Limanı ve sanayi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeybatı ve Belucistan",
+            "deger": "Dağlar, aşiretler ve otlaklar",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu Pakistan",
+            "deger": "Pirinç, jüt ve en kalabalık bölge",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Ayub Khan",
+      "not": "Darbe, güven oyu, temsilciler, toprak reformu, İndus, aile yasası, büyüme, U-2 ve çekilme",
+      "adres": "https://en.wikipedia.org/wiki/Ayub_Khan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), East Pakistan",
+      "not": "Nüfus, jüt, bölgeler arası fark ve bağımsızlık",
+      "adres": "https://en.wikipedia.org/wiki/East_Pakistan",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "1952 olayı, dil düzenlemesi, Keşmir, Olimpiyat, televizyon ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
+      "karsilastirildi": false
+    }
+  ]
+}

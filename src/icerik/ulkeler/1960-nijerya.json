@@ -1,0 +1,283 @@
+{
+  "yil": 1960,
+  "ad": "Nijerya",
+  "altBaslik": "Afrika’nın en kalabalık ülkesinin 1 Ekim’de bayrağını çektiği umut yılı",
+  "konum": [8, 9.3],
+  "baskent": {
+    "ad": "Lagos",
+    "konum": [3.39, 6.45]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1 Ekim 1960’ta Lagos’ta İngiliz bayrağı indi, yeşil beyaz bayrak çekildi. Afrika’nın en kalabalık ülkesi savaşmadan bağımsız olmuştu. O yıl kıtada on yedi ülke bağımsızlığını kazandı.",
+          "Ülke yüzlerce halkın ve dilin bir araya geldiği bir federasyondu. Kuzeyde Hausa ve Fulaniler, batıda Yorubalar, doğuda İgbolar ağır basıyordu. Her bölgenin kendi partisi ve başbakanı vardı.",
+          "Başbakan Abubakar Tafawa Balewa bu dengeleri koalisyonla tutmaya çalıştı. Altı yıl sonra bir darbe, ardından iç savaş geldi."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Bağımsızlık",
+            "deger": "1 Ekim 1960",
+            "not": "Birleşik Krallık’tan",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Nüfus, 1963 sayımı",
+            "deger": "55.670.055",
+            "not": "Sayım tartışmalıydı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yüzölçümü, 1963",
+            "deger": "923.768 km²",
+            "not": "Kuzey Kamerun 1961’de katıldı",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Lagos",
+            "not": "Sonradan Abuja",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1914",
+            "metin": "İngilizler kuzey ile güneyi birleştirdi"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Nijer Deltası’nda petrol bulundu"
+          },
+          {
+            "tarih": "1959",
+            "metin": "Bağımsızlık öncesi genel seçim"
+          },
+          {
+            "tarih": "1 Ekim 1960",
+            "metin": "Bağımsızlık"
+          },
+          {
+            "tarih": "16 Kasım 1960",
+            "metin": "Azikiwe genel vali oldu"
+          },
+          {
+            "tarih": "1961",
+            "metin": "Britanya Kamerunları oylamayla ikiye ayrıldı"
+          },
+          {
+            "tarih": "1963",
+            "metin": "Cumhuriyet ve yeni Orta Batı Bölgesi"
+          },
+          {
+            "tarih": "15 Ocak 1966",
+            "metin": "Darbe, Balewa öldürüldü"
+          },
+          {
+            "tarih": "1967–1970",
+            "metin": "Biafra Savaşı"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Devlet başkanı biçimsel olarak hâlâ Kraliçe II. Elizabeth’ti. Onu önce İngiliz, Kasım’dan sonra da Nijeryalı genel vali temsil etti. Hükûmeti ise parlamentodan çıkan başbakan yönetiyordu.",
+          "Kuzey nüfusça öteki bölgelerin toplamına yakındı ve bu yüzden güney ondan çekiniyordu. Kuzeyin güçlü adamı Ahmadu Bello, Lagos’a gitmek yerine kendi bölgesinin başında kalmayı seçti."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başbakan",
+            "deger": "Abubakar Tafawa Balewa",
+            "not": "Kuzey Halk Kongresi"
+          },
+          {
+            "ad": "Genel vali",
+            "deger": "Nnamdi Azikiwe",
+            "not": "Bağımsızlık önderi, İgbo"
+          },
+          {
+            "ad": "Bölgeler",
+            "deger": "Üç başbakan",
+            "not": "Bello, Akintola ve Okpara"
+          },
+          {
+            "ad": "Muhalefet",
+            "deger": "Obafemi Awolowo",
+            "not": "Batıdaki Eylem Grubu"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Federasyon neden sarsıldı?",
+            "deger": "Halk ayrılığı mı, İngiliz düzeni mi?",
+            "not": "Bir görüş bölgesel rekabeti öne çıkarır. Öteki, dengesiz bölgeleri İngiliz yönetiminin kurduğunu vurgular",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Sayımlar",
+            "deger": "Gerçek nüfus kaçtı?",
+            "not": "Meclis sandalyesi nüfusa bağlıydı. Bölgeler birbirini sayıyı şişirmekle suçladı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ekonomi toprağa dayanıyordu. Batı kakao, doğu palmiye yağı, kuzey yer fıstığı ve pamuk satardı. Kano’da yer fıstığı çuvalları dev piramitler gibi istiflenirdi.",
+          "Petrol dış satımı yalnız iki yıl önce başlamıştı ve payı küçüktü. Ülkenin kaderini ancak 1970’lerde değiştirecekti."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Alım kurulları",
+            "deger": "Ürünü tek elden satar",
+            "not": "Gelir bölge okullarına ve yollarına giderdi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Oloibiri",
+            "deger": "İlk petrol kuyusu",
+            "not": "1958’de dış satım başladı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Para",
+            "deger": "Nijerya poundu",
+            "not": "İngiliz poundu ile eşdeğer",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Batı bölgesi 1955’te parasız ilköğretimi başlatmıştı. Kuzeyde ise okul sayısı azdı ve Kur’an eğitimi yaygındı. Bu fark memurluklara da yansıdı.",
+          "Edebiyat ve müzik dünyaya açılıyordu. Chinua Achebe’nin “Parçalanma” romanı iki yıl önce çıkmış, Wole Soyinka bağımsızlık için bir oyun yazmıştı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "İbadan Üniversitesi",
+            "deger": "Yeni kuşağın okulu",
+            "not": "1948’de kuruldu",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Televizyon",
+            "deger": "İbadan, 1959",
+            "not": "Afrika’nın ilk yayınlarından",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Müzik",
+            "deger": "Highlife",
+            "not": "Lagos gecelerinin gitar ve üflemeli ezgileri",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Lagos’ta kadınlar pazarın gerçek yöneticisiydi. Kumaş, balık ve baharat onların elinden geçerdi. Dövülmüş yam ve acılı çorba sevilen yemekti.",
+          "Kano’da akşam ezanından sonra çarşıda deri ustaları ve hikâye anlatanlar toplanırdı. Bağımsızlık gecesi okul çocuklarına bayrak ve kupa dağıtıldı."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nijer ve Benue ırmakları ülkeyi Y harfi gibi böler. Güneyde bataklık ve yağmur ormanı, kuzeye doğru savan ve kuru bozkır uzanır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kuzey",
+            "deger": "Hausa ve Fulani, yer fıstığı ve emirlikler",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Batı",
+            "deger": "Yoruba şehirleri ve kakao",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Doğu",
+            "deger": "İgbo yurdu, palmiye ve petrol",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Lagos",
+            "deger": "Federal başkent ve liman",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), First Nigerian Republic",
+      "not": "Bağımsızlık, önderler, bölgeler, partiler, 1963 nüfusu, cumhuriyet ve darbe",
+      "adres": "https://en.wikipedia.org/wiki/First_Nigerian_Republic",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Petrol, tarım, okullar, Kamerun oylaması, televizyon, edebiyat ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
+      "karsilastirildi": false
+    }
+  ]
+}

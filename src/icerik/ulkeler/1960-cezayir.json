@@ -1,0 +1,286 @@
+{
+  "yil": 1960,
+  "ad": "Cezayir (Fransa)",
+  "altBaslik": "Altıncı yılındaki bağımsızlık savaşının ortasında, bir milyon Avrupalının da yurt saydığı ülke",
+  "konum": [2.8, 30],
+  "baskent": {
+    "ad": "Cezayir",
+    "konum": [3.06, 36.75]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "1960’ta Cezayir, Fransa yasalarına göre sömürge değil, Fransa’nın bir parçasıydı. Halkın yaklaşık onda dokuzu Müslümandı, ama siyasette ve toprakta bir milyon kadar Avrupalının ağırlığı vardı.",
+          "Ulusal Kurtuluş Cephesi (FLN) 1 Kasım 1954’te silahlı savaşı başlatmıştı. Fransız ordusu yüz binlerce askerle şehirleri denetim altına aldı. İşkence ve köylerin boşaltılması ise Fransa’yı da ikiye böldü.",
+          "Bu yıl dönüm noktası oldu. Ocak’ta Avrupalı yerleşimciler Başkan de Gaulle’e karşı barikat kurdu. Aralık’ta on binlerce Müslüman bağımsızlık bayraklarıyla sokağa çıktı. Cezayir 1962’de bağımsız oldu."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Avrupalı nüfus",
+            "deger": "1.025.000 dolayında",
+            "not": "1959",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Taşınan köylüler",
+            "deger": "2 milyondan çok",
+            "not": "1957–60, kamplara ve yeni köylere",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Savaşta ölen Cezayirliler",
+            "deger": "400 bin–1,5 milyon",
+            "not": "Kaynaklar çok farklı sayılar verir",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Yönetim merkezi",
+            "deger": "Cezayir",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "1830",
+            "metin": "Fransa’nın işgali başladı"
+          },
+          {
+            "tarih": "8 Mayıs 1945",
+            "metin": "Sétif’te gösteri ve ardından toplu öldürmeler"
+          },
+          {
+            "tarih": "1 Kasım 1954",
+            "metin": "Bağımsızlık savaşı başladı"
+          },
+          {
+            "tarih": "1956–57",
+            "metin": "Cezayir Çarpışması"
+          },
+          {
+            "tarih": "Eylül 1958",
+            "metin": "Geçici Cezayir hükûmeti kuruldu"
+          },
+          {
+            "tarih": "24 Ocak 1960",
+            "metin": "Yerleşimcilerin barikat haftası"
+          },
+          {
+            "tarih": "Aralık 1960",
+            "metin": "Büyük bağımsızlık gösterileri"
+          },
+          {
+            "tarih": "8 Ocak 1961",
+            "metin": "Kendi geleceğini belirleme oylaması: Fransa ile toplamda %75, Cezayir’de %69,51 evet"
+          },
+          {
+            "tarih": "18 Mart 1962",
+            "metin": "Evian Antlaşması imzalandı"
+          },
+          {
+            "tarih": "1 Temmuz 1962",
+            "metin": "Bağımsızlık için %99,72 evet"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "De Gaulle 1959’da Cezayirlilere kendi geleceklerini seçme hakkı tanıyacağını söyledi. Onu iş başına getiren subay ve yerleşimcilerin bir bölümü ihanete uğradığını düşündü. Sonradan gizli OAS örgütünü kurdular.",
+          "Cephenin hükûmeti Tunus’taydı ve Birleşmiş Milletler’de destek arıyordu. İçeride cephe, rakip Cezayirli örgütlerle de kanlı bir savaş yürüttü."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Fransa",
+            "deger": "De Gaulle ve Genel Valilik",
+            "not": "Karar Paris’te"
+          },
+          {
+            "ad": "Ordu",
+            "deger": "400 bin dolayında asker",
+            "not": "Köy ve şehirleri denetler"
+          },
+          {
+            "ad": "Cephe",
+            "deger": "FLN ve silahlı kolu",
+            "not": "Tunus ve Fas’ta da üsleri var"
+          },
+          {
+            "ad": "Yerleşimciler",
+            "deger": "“Kara ayaklar”",
+            "not": "Fransız kalmak isterler"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Kaç kişi öldü?",
+            "deger": "400 bin mi, 1,5 milyon mu?",
+            "not": "Cezayir 1,5 milyon şehit der. Fransız yetkililer 350 bin dolayında sayı verdi, birçok tarihçi arada bir yere işaret eder",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "Nasıl anlatılmalı?",
+            "deger": "Savaş mı, “düzeni sağlama” mı?",
+            "not": "Fransa devleti “savaş” sözünü ancak 1999’da yasaya koydu. Cezayir ise bunu bir devrim olarak anar",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "En iyi ovalar Avrupalı büyük çiftliklerdeydi. Üzüm ve şarap başlıca dış satımdı. Müslüman köylüler ise yorgun, küçük tarlalarda ya da çiftliklerde gündelikçiydi.",
+          "1956’da Sahra’da petrol ve doğal gaz bulundu. Fransa’nın çölü elinde tutmak istemesinin bir nedeni de buydu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Hassi Messaoud",
+            "deger": "Büyük petrol alanı",
+            "not": "Boru hattı 1959’da Akdeniz’e ulaştı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Constantine Planı",
+            "deger": "1958’de açıklandı",
+            "not": "İş, konut ve okul sözü",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Çalışmaya gidenler",
+            "deger": "Fransa’da 300 binden çok Cezayirli",
+            "not": "Cepheye ödenti de verirlerdi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tahmin"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Şehirler ikiye bölünmüştü. Avrupalı mahallesinde geniş caddeler ve kahveler, eski Kasbah’ta daracık sokaklar ve asker denetim noktaları vardı.",
+          "Savaş kadınların yerini de değiştirdi. Kimi bomba taşıdı, kimi hemşirelik yaptı, çok kişi hapse ve işkenceye uğradı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Harkiler",
+            "deger": "Fransa yanında savaşan Cezayirliler",
+            "not": "1962’den sonra on binlercesi öldürüldü",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Reggan",
+            "deger": "Fransa’nın ilk atom denemesi",
+            "not": "13 Şubat 1960, Sahra’da",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Futbol",
+            "deger": "Cephenin kendi takımı",
+            "not": "Fransa’da oynayan yıldızlar 1958’de kaçıp kurdu",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Köyden koparılan aileler dikenli telle çevrili yerleşimlerde un sırası beklerdi. Tarlasına gidebilmek için izin kâğıdı gerekirdi.",
+          "Kasbah’ta kuskus cuma günü pişer, Mısır radyosu kısık sesle dinlenirdi. Deniz kıyısında yerleşimci gençler yüzmeye giderdi."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Halkın çoğu Akdeniz kıyısındaki dar şeritte yaşardı. Güneyde dağlar, sonra dünyanın en büyük sıcak çölü başlardı. Haritadaki sınır bugünkü Cezayir’le hemen hemen aynıdır."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Kıyı ovaları",
+            "deger": "Cezayir, Oran ve bağlar",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kabiliye",
+            "deger": "Berberi köyleri ve direnişin merkezi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Aures Dağları",
+            "deger": "Savaşın ilk ateşi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Sahra",
+            "deger": "Petrol, gaz ve deneme alanı",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), Algerian War",
+      "not": "Savaş, Sétif, işkence, barikatlar, geçici hükûmet, taşınan köylüler, oylamalar, Evian ve kayıplar",
+      "adres": "https://en.wikipedia.org/wiki/Algerian_War",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Aralık 1960 yürüyüşleri, asker sayısı, petrol, plan, atom denemesi, futbol ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
+      "karsilastirildi": false
+    }
+  ]
+}

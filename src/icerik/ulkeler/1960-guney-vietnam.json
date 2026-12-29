@@ -1,0 +1,281 @@
+{
+  "yil": 1960,
+  "ad": "Güney Vietnam",
+  "altBaslik": "Diem ailesinin yönettiği, köylerinde yeni bir savaşın büyüdüğü bölünmüş ülke",
+  "konum": [108, 13],
+  "baskent": {
+    "ad": "Saygon",
+    "konum": [106.66, 10.78]
+  },
+  "sekmeler": {
+    "Özet": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Vietnam 1954’te 17. enlemden ikiye ayrıldı. Kuzeyi Hanoi’deki komünist yönetim, güneyi ise ABD’nin desteklediği Başkan Ngo Dinh Diem yönetiyordu. Ülkeyi birleştirecek 1956 seçimi yapılmadı.",
+          "1960’ta güneyin köylerinde savaş yeniden büyüyordu. Silahlı gruplar yöneticileri öldürüyor, hükûmet de şüphelileri hapse atıyordu. 20 Aralık’ta Ulusal Kurtuluş Cephesi kuruldu. ABD ve Saygon ona “Viet Cong” dedi.",
+          "Kasım’da kendi paraşütçüleri de Diem’e karşı ayaklandı ve sarayı kuşattı. Diem dayandı, reform sözü verdi, destek gelince ayaklananları dağıttı."
+        ]
+      },
+      {
+        "tur": "rakam",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Ngo Dinh Diem",
+            "not": "1955–1963",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Kuzeyden güneye göçenler",
+            "deger": "1 milyon dolayında",
+            "not": "1954–55, en az 500 bini Katolik",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Nüfus, 1955",
+            "deger": "12 milyon dolayında",
+            "kaynak": "Vikipedi",
+            "kesinlik": "tahmin"
+          },
+          {
+            "ad": "Başkent",
+            "deger": "Saygon",
+            "not": "Bugünkü Ho Chi Minh Kenti",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "olay",
+        "baslik": "O yıllarda neler oldu?",
+        "olaylar": [
+          {
+            "tarih": "21 Temmuz 1954",
+            "metin": "Cenevre’de ülke geçici olarak bölündü"
+          },
+          {
+            "tarih": "23 Ekim 1955",
+            "metin": "Hileli halk oylamasıyla Diem başa geçti"
+          },
+          {
+            "tarih": "1956",
+            "metin": "Birleşme seçimi yapılmadı"
+          },
+          {
+            "tarih": "Mayıs 1959",
+            "metin": "Kuzey, Ho Şi Minh Yolu’nu kurmaya başladı"
+          },
+          {
+            "tarih": "Ocak 1960",
+            "metin": "Mekong Deltası’nda Ben Tre ayaklanması"
+          },
+          {
+            "tarih": "11 Kasım 1960",
+            "metin": "Paraşütçülerin başarısız darbesi"
+          },
+          {
+            "tarih": "20 Aralık 1960",
+            "metin": "Ulusal Kurtuluş Cephesi kuruldu"
+          },
+          {
+            "tarih": "1–2 Kasım 1963",
+            "metin": "Diem darbeyle devrildi, ertesi gün öldürüldü"
+          },
+          {
+            "tarih": "30 Nisan 1975",
+            "metin": "Saygon düştü"
+          }
+        ]
+      }
+    ],
+    "Siyaset": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Yönetim bir aile işine dönmüştü. Kardeşi Ngo Dinh Nhu gizli polisi ve partiyi, başka kardeşleri orta bölgeyi ve kiliseyi etkiliyordu. Nhu’nun eşi ise sert sözleriyle ünlüydü.",
+          "1959’da çıkan bir yasa gezici askerî mahkemelere idam yetkisi verdi. Yalnız komünistler değil, başka karşıtlar da hapse girdi. Nisan 1960’ta on sekiz siyasetçi açık mektupla reform istedi."
+        ]
+      },
+      {
+        "tur": "guc",
+        "baslik": "Güç nasıl paylaşılıyor?",
+        "satirlar": [
+          {
+            "ad": "Başkan",
+            "deger": "Ngo Dinh Diem",
+            "not": "Katolik ve milliyetçi"
+          },
+          {
+            "ad": "Aile",
+            "deger": "Nhu ve kardeşleri",
+            "not": "Polis, parti ve bölgeler"
+          },
+          {
+            "ad": "Cephe",
+            "deger": "Ulusal Kurtuluş Cephesi",
+            "not": "Köylerde kendi yönetimini kurar"
+          },
+          {
+            "ad": "ABD",
+            "deger": "Para ve danışman",
+            "not": "1960’ta 900 kadar askerî danışman"
+          }
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Görüş ayrılığı olan konular",
+        "satirlar": [
+          {
+            "ad": "Cepheyi kim yönetti?",
+            "deger": "Güneyli direniş mi, Hanoi mi?",
+            "not": "Üyelerin çoğu güneyliydi ve yerel öfkeden beslendi. Belgeler ise kararın ve yönetimin Hanoi’den geldiğini gösteriyor",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tartismali"
+          },
+          {
+            "ad": "1956 seçimi neden yapılmadı?",
+            "deger": "Diem mi kaçtı, özgür seçim mi olanaksızdı?",
+            "not": "Diem Cenevre’yi imzalamadığını ve kuzeyde özgür oy olmayacağını söyledi. Karşıtları kaybedeceğini bildiğini savunur",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "tartismali"
+          }
+        ]
+      }
+    ],
+    "Ekonomi": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Mekong Deltası Asya’nın pirinç ambarlarındandı. Kauçuk plantasyonları hâlâ çoğunlukla Fransız şirketlerindeydi. Şehirleri ise ABD yardımıyla gelen mallar besliyordu.",
+          "Toprak reformu yavaş ve sınırlı kaldı. Cephenin denetlediği köylerde toprak dağıtılması köylüleri etkiledi."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Nasıl işliyordu?",
+        "satirlar": [
+          {
+            "ad": "Toprak sınırı",
+            "deger": "Kişi başına 100 hektar",
+            "kaynak": "Vikipedi",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yardım malları",
+            "deger": "Motosiklet, kumaş ve süt",
+            "not": "Satış geliri orduya giderdi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Yeni köyler",
+            "deger": "“Agrovil” denemesi, 1959–60",
+            "not": "Zorla taşınan köylüler öfkelendi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ],
+    "Toplum": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Nüfusun çoğu Budist gelenekteydi, yönetimde ise Katolikler ağır basıyordu. Bu gerginlik 1963’te patladı. Keşiş Thich Quang Duc kendini yakarak dünyayı sarstı.",
+          "Köyde gündüz hükûmetin, gece ise cephenin sözü geçerdi. Aileler iki yana birden vergi verdiği için ağır yük altındaydı."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Yaşam",
+        "satirlar": [
+          {
+            "ad": "Dinler",
+            "deger": "Budizm, Katoliklik, Cao Dai ve Hoa Hao",
+            "not": "Son ikisi güneyde doğdu",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Saygon",
+            "deger": "Fransız yapıları ve kahveler",
+            "not": "“Doğunun Paris’i” denirdi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Giysi",
+            "deger": "Ao dai",
+            "not": "Uzun tunik, liseli kızların forması",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gündelik hayat",
+        "paragraflar": [
+          "Delta köyünde gün pirinç tarlasında başlar, çocuklar mandaya biner, pazar kayıkların üstünde kurulurdu. Balık sosu her yemekteydi.",
+          "Saygon’da sabah erişte çorbası içilir, akşam bisiklet ve motosikletler ırmak kıyısını doldururdu."
+        ]
+      }
+    ],
+    "Coğrafya": [
+      {
+        "tur": "metin",
+        "paragraflar": [
+          "Ülke ince uzundu. Doğuda uzun bir kıyı, batıda Laos ve Kamboçya sınırındaki ormanlı dağlar vardı. Kuzeyden inen gizli yol bu dağlardan geçiyordu."
+        ]
+      },
+      {
+        "tur": "satir",
+        "baslik": "Bölgeler",
+        "satirlar": [
+          {
+            "ad": "Mekong Deltası",
+            "deger": "Pirinç, kanallar ve ilk ayaklanmalar",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Saygon",
+            "deger": "Yönetim, liman ve göçmenler",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Orta Yaylalar",
+            "deger": "Yerli halklar, orman ve kahve",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          },
+          {
+            "ad": "Hue ve kıyı",
+            "deger": "Eski imparator şehri ve sınır",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kesinlik": "kayitli"
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "ad": "Vikipedi (İngilizce), South Vietnam",
+      "not": "Bölünme, göç, halk oylaması, Diem ailesi, toprak reformu, yol, cephe ve darbe",
+      "adres": "https://en.wikipedia.org/wiki/South_Vietnam",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Kasım 1960 darbesi, Ben Tre, 1959 yasası, açık mektup, danışman sayısı, yeni köyler ve gündelik hayat tek tek karşılaştırılmadı. Kaynağında “Genel bilgi, karşılaştırılmadı” yazan satırlar da böyledir",
+      "karsilastirildi": false
+    }
+  ]
+}
