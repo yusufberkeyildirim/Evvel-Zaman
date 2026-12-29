@@ -23,25 +23,25 @@
           {
             "ad": "Nüfus, yaklaşık",
             "deger": "12 milyon",
-            "kaynak": "Barkan",
+            "kaynak": "Vikipedi",
             "kesinlik": "tahmin"
           },
           {
             "ad": "Hükümdar, 1520–1566",
             "deger": "I. Süleyman",
-            "kaynak": "İnalcık",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Başkent",
             "deger": "İstanbul",
-            "kaynak": "İnalcık",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Toprakların yayıldığı alan",
             "deger": "3 kıta",
-            "kaynak": "İnalcık",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
         ]
@@ -143,14 +143,14 @@
             "ad": "Sadrazam",
             "deger": "Pargalı İbrahim Paşa",
             "not": "1523–1536 arasında görevde kaldı",
-            "kaynak": "İnalcık",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Taşra",
             "deger": "Beylerbeyilikler ve sancaklar",
             "not": "Bölgeleri merkezden atanan yöneticiler yönetir",
-            "kaynak": "İnalcık",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
         ]
@@ -162,8 +162,8 @@
           {
             "ad": "Halifeliğin devri",
             "deger": "1517’de tören yapıldı mı?",
-            "not": "Dönem kaynaklarında açık bir devir töreni yer almaz, anlatı sonraki yüzyıllarda yaygınlaşır",
-            "kaynak": "İnalcık",
+            "not": "Dönem kaynaklarında böyle bir tören geçmez, anlatı ilk kez 1790’da yazılmıştır",
+            "kaynak": "Vikipedi",
             "kesinlik": "tartismali"
           }
         ]
@@ -185,21 +185,21 @@
             "ad": "Toprak",
             "deger": "Tımar sistemi",
             "not": "Tarım toprağının çoğu devlete aittir, köylü işler ve vergi öder",
-            "kaynak": "İnalcık",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Para",
             "deger": "Gümüş akçe, altın sultani",
             "not": "Mısır ve Suriye’de yerel paralar da kullanılır",
-            "kaynak": "Pamuk",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Ticaret",
             "deger": "İpek ve baharat",
             "not": "Bursa, Halep ve Kahire başlıca duraklardır",
-            "kaynak": "İnalcık",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -221,14 +221,14 @@
             "ad": "Dinler",
             "deger": "Müslüman, Hristiyan, Yahudi",
             "not": "Oranlar bölgeden bölgeye çok değişir",
-            "kaynak": "Barkan",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Diller",
             "deger": "Türkçe, Arapça, Rumca, Slav dilleri",
             "not": "Ermenice, Kürtçe ve başka diller de konuşulur",
-            "kaynak": "İnalcık",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -313,19 +313,34 @@
       "karsilastirildi": true
     },
     {
-      "ad": "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600)",
-      "not": "Sayfa numaraları eklenecek",
-      "karsilastirildi": false
+      "ad": "Vikipedi (İngilizce), Demographics of the Ottoman Empire",
+      "not": "1520 nüfusu: 11,7 milyon",
+      "adres": "https://en.wikipedia.org/wiki/Demographics_of_the_Ottoman_Empire",
+      "karsilastirildi": true
     },
     {
-      "ad": "Ömer Lütfi Barkan, tahrir defterleri üzerine çalışmalar",
-      "not": "Nüfus tahmini karşılaştırılacak",
-      "karsilastirildi": false
+      "ad": "Vikipedi (İngilizce), Ottoman Empire",
+      "not": "Başkent, üç kıta, taşra yönetimi ve dinler",
+      "adres": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+      "karsilastirildi": true
     },
     {
-      "ad": "Şevket Pamuk, Osmanlı İmparatorluğu’nda Paranın Tarihi",
-      "not": "Sayfa numaraları eklenecek",
-      "karsilastirildi": false
+      "ad": "Vikipedi (İngilizce), Ottoman Caliphate",
+      "not": "Halifeliğin devri anlatısı",
+      "adres": "https://en.wikipedia.org/wiki/Ottoman_Caliphate",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Capture of Baghdad (1534)",
+      "not": "Bağdat’ın Safevîlerden alınması",
+      "adres": "https://en.wikipedia.org/wiki/Capture_of_Baghdad_(1534)",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Devshirme",
+      "not": "Çocukların alınması, ailelerin tepkisi ve yükselme yolu",
+      "adres": "https://en.wikipedia.org/wiki/Devshirme",
+      "karsilastirildi": true
     },
     {
       "ad": "historical-basemaps, 1530 sınırları",
@@ -349,6 +364,11 @@
       "not": "Yemek, sanat ve eğlence",
       "adres": "https://en.wikipedia.org/wiki/Culture_of_the_Ottoman_Empire",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Tımar, para, ticaret ve diller tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

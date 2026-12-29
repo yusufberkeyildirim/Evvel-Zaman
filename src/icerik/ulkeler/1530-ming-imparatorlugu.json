@@ -220,7 +220,7 @@
             "ad": "Büyük Çin Seddi",
             "deger": "Duvarlar birleştirilip güçlendirildi",
             "not": "İşçilerin çoğu zorunlu çalıştırıldı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -233,6 +233,11 @@
       "not": "Yönetim, nüfus, sınavlar, ticaret ve toplum",
       "adres": "https://en.wikipedia.org/wiki/Ming_dynasty",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Çin Seddi’nin yapımı tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

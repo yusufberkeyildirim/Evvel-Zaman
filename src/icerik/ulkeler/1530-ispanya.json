@@ -163,7 +163,7 @@
             "ad": "Amerika ticareti",
             "deger": "Sevilla üzerinden",
             "not": "Bütün mallar tek limanda kayda geçerdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -182,7 +182,7 @@
           {
             "ad": "Fiyatlar",
             "deger": "Yüzyıl boyunca yükseldi",
-            "not": "Gümüş akışı ve nüfus artışı en çok yoksulu zorladı",
+            "not": "Amerika’dan gelen gümüş fiyatları yükseltti, bu en çok yoksulu zorladı",
             "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
@@ -218,7 +218,7 @@
             "ad": "Amerika’nın yerlileri",
             "deger": "Hastalık ve zorla çalıştırma",
             "not": "Din adamı Las Casas bu düzene karşı çıktı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -247,14 +247,14 @@
             "ad": "Avrupa’daki öteki topraklar",
             "deger": "Napoli, Sicilya, Sardinya ve Aşağı Ülkeler",
             "not": "Haritada kendi adlarıyla ayrı görünebilir",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Amerika",
             "deger": "Karayipler ve Yeni İspanya",
             "not": "Peru birkaç yıl sonra eklendi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -285,6 +285,17 @@
       "not": "Yargılama ve sürgün tahminleri",
       "adres": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
       "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), Morisco",
+      "not": "Aragon topraklarındaki 1526 buyruğu",
+      "adres": "https://en.wikipedia.org/wiki/Morisco",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Genel tarih bilgisi",
+      "not": "Amerika ticaretinin kaydı, yerlilerin durumu ve bölgeler tek tek karşılaştırılmadı",
+      "karsilastirildi": false
     }
   ]
 }

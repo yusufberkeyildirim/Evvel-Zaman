@@ -30,7 +30,7 @@
             "ad": "Sonraki hükümdar",
             "deger": "Hümayun",
             "not": "Aralık 1530’da başa geçti",
-            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           },
           {
@@ -131,7 +131,7 @@
           {
             "ad": "Ayodhya",
             "deger": "Cami bir tapınağın yerine mi yapıldı?",
-            "not": "Babür adına yapılan cami 1992’de Hindu milliyetçilerce yıkıldı. Hindistan Yüksek Mahkemesi 2019’da, caminin yapımı için bir tapınağın yıkıldığının kanıtlanmadığını belirtti ve yeri Hindulara verdi",
+            "not": "Babür adına yapılan cami 1992’de Hindu milliyetçilerce yıkıldı. Hindistan Yüksek Mahkemesi 2019’da, caminin yapımı için bir tapınağın yıkıldığının kanıtlanmadığını belirtti ve yeri tapınak yapılması için ayırdı",
             "kaynak": "Vikipedi",
             "kesinlik": "tartismali"
           },
@@ -139,7 +139,7 @@
             "ad": "Babür’ün mirası",
             "deger": "Kurucu mu, istilacı mı?",
             "not": "Orta Asya’da ulusal kahraman sayılır. Hindistan’da görüşler ayrılır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -161,14 +161,14 @@
             "ad": "Toprak geliri",
             "deger": "Komutanlara dağıtılırdı",
             "not": "Karşılığında atlı asker hazır tutarlardı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kabil yolu",
             "deger": "At, kuru meyve ve ipek gelirdi",
             "not": "Hindistan’dan kumaş ve şeker giderdi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -197,14 +197,14 @@
             "ad": "Bahçeler",
             "deger": "Dörde bölünmüş çarbağ",
             "not": "Hint sıcağında Kabil’i özlediği için yaptırdı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Diller",
             "deger": "Sarayda Türkçe ve Farsça",
             "not": "Halk Hintçenin çeşitlerini konuşurdu",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -232,25 +232,25 @@
           {
             "ad": "Agra ve Delhi",
             "deger": "Yönetim ve hazine",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Pencap",
             "deger": "Orta Asya’ya giden yolun üstünde",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Kabil",
             "deger": "Hanedanın eski merkezi ve yazlık",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Doğu Ganj",
             "deger": "Afgan beylerinin güçlü olduğu sınır",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -262,6 +262,12 @@
       "ad": "Vikipedi (İngilizce), Babur",
       "not": "Tarihler, savaşlar, Babürname, bahçeler, Ayodhya ve paylaşım",
       "adres": "https://en.wikipedia.org/wiki/Babur",
+      "karsilastirildi": true
+    },
+    {
+      "ad": "Vikipedi (İngilizce), 2019 Supreme Court verdict on Ayodhya dispute",
+      "not": "Mahkemenin caminin yeri için verdiği karar",
+      "adres": "https://en.wikipedia.org/wiki/2019_Supreme_Court_verdict_on_Ayodhya_dispute",
       "karsilastirildi": true
     },
     {

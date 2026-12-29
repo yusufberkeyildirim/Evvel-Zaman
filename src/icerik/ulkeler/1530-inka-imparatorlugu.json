@@ -152,7 +152,7 @@
           {
             "ad": "Kipu",
             "deger": "Düğümlü iplerle onluk hesap",
-            "not": "Sayım ve vergi kaydı. Öykü de saklayıp saklamadığı bilinmiyor",
+            "not": "Sayım ve vergi kaydı. Tarih ve öykü de sakladığını düşünenler var",
             "kaynak": "Vikipedi",
             "kesinlik": "tartismali"
           },
@@ -160,14 +160,14 @@
             "ad": "Yük taşıma",
             "deger": "Lama ve insan sırtı",
             "not": "Lama yaklaşık 25–30 kilo taşırdı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tahmin"
           },
           {
             "ad": "Haberciler",
             "deger": "Chasqui koşucuları",
             "not": "Haberi yol boyunca birbirine devrederlerdi",
-            "kaynak": "Genel bilgi, karşılaştırılmadı",
+            "kaynak": "Vikipedi",
             "kesinlik": "kayitli"
           }
         ]
@@ -202,7 +202,7 @@
             "ad": "Çocuk kurbanı",
             "deger": "Olağanüstü olaylarda yapılırdı",
             "not": "Dağ zirvelerinde bulunan mumyalar bunu doğruluyor",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
@@ -231,7 +231,7 @@
             "ad": "Kuzey",
             "deger": "Bugünkü Ekvador, Quito çevresi",
             "not": "Atahualpa’nın dayanağı",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
@@ -244,7 +244,7 @@
           {
             "ad": "Güney",
             "deger": "Titikaka Gölü, Bolivya, Şili ve Arjantin’in kuzeyi",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]

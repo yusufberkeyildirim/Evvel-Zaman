@@ -23,7 +23,7 @@
           {
             "ad": "Nüfus, 1600 dolayı",
             "deger": "Yaklaşık 15–17 milyon",
-            "not": "1530 için güvenilir bir sayı bulunamadı",
+            "not": "1530 için güvenilir bir sayı bulunamadı. Bir başka tahmin 1600 için 20 milyona yakındır",
             "kaynak": "Vikipedi",
             "kesinlik": "tahmin"
           },
@@ -147,7 +147,7 @@
             "ad": "İmparatorluk zayıf mıydı?",
             "deger": "Dağınık bir kalıntı mı, uyum sağlayan bir düzen mi?",
             "not": "Yeni araştırmalar kurumların küçük devletleri koruduğunu daha çok vurgular",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "tartismali"
           }
         ]
@@ -247,14 +247,14 @@
           {
             "ad": "Seçici prenslikler",
             "deger": "Saksonya, Brandenburg, Pfalz ve Ren boyundaki başpiskoposluklar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           },
           {
             "ad": "Özgür şehirler",
             "deger": "Augsburg, Nürnberg, Frankfurt, Strazburg",
             "not": "Doğrudan imparatora bağlıydılar",
-            "kaynak": "Vikipedi",
+            "kaynak": "Genel bilgi, karşılaştırılmadı",
             "kesinlik": "kayitli"
           }
         ]
