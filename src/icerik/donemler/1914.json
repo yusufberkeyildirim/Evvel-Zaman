@@ -340,8 +340,8 @@
         }
       },
       "sonuc": "Rus zaferi",
-      "neOldu": "Osmanlı birlikleri ağır kış koşullarında dağları aşarak Rusları kuşatmaya çalıştı. Kayıpların büyük bölümü soğuk ve hastalıktan oldu.",
-      "nedenOnemli": "Doğu cephesi Rus ilerleyişine açıldı. Kayıp sayısı için verilen rakamlar kaynaklara göre çok değişir.",
+      "neOldu": "Osmanlı birlikleri ağır kış koşullarında dağları aşarak Rusları kuşatmaya çalıştı. Çarpışmaların yanında donma, açlık ve tifüs de çok sayıda askerin ölümüne yol açtı.",
+      "nedenOnemli": "Osmanlı 3. Ordusu çok ağır kayıp verdi. Kafkas cephesinin kuzeyi 1915’te büyük ölçüde sakin kaldı, Ruslar Erzurum’u Şubat 1916’da aldı.",
       "devletler": ["Osmanlı İmparatorluğu", "Rus İmparatorluğu"],
       "kesinlik": "kayitli",
       "evreler": [
@@ -369,7 +369,7 @@
           ]
         },
         {
-          "tarih": "22–25 Aralık 1914",
+          "tarih": "22–28 Aralık 1914",
           "ad": "Dağları aşma",
           "metin": "İki kolordu Oltu ve Bardız üzerinden kuzeyden dolandı. Dağlarda dondurucu soğuk vardı.",
           "oklar": [
@@ -400,7 +400,7 @@
         {
           "tarih": "Ocak 1915",
           "ad": "Geri çekiliş",
-          "metin": "Sarıkamış alınamadı. Ruslar karşı saldırıya geçti, ordunun büyük bölümü yok oldu.",
+          "metin": "Sarıkamış alınamadı. Ruslar karşı saldırıya geçti, Osmanlı ordusu çok ağır kayıp verip çekildi.",
           "oklar": [
             {
               "taraf": "b",
@@ -421,6 +421,27 @@
               "konum": [43.1, 40.6]
             }
           ]
+        }
+      ],
+      "not": "Osmanlı ölüleri için 23 binden 90 bine kadar sayılar verilir. TDV İslâm Ansiklopedisi 90 bin sayısını doğru bulmuyor.",
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Sarıkamış Harekâtı",
+          "not": "Köprüköy, kolorduların yolu, günler, geri çekiliş ve kayıp sayılarının tartışması",
+          "adres": "https://islamansiklopedisi.org.tr/sarikamis-harekati",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Amsterdam Üniversitesi, Sarıkamış, Battle of (ansiklopedi maddesinin özeti)",
+          "not": "Sonuç ve Osmanlı ordusunun ağır kaybı",
+          "adres": "https://dare.uva.nl/id/0ea1aa99-69fa-41e2-9726-3452e4ca0dcd",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Erzurum offensive",
+          "not": "Cephenin 1915’teki durumu ve Erzurum’un 1916’da alınması",
+          "adres": "https://en.wikipedia.org/wiki/Erzurum_offensive",
+          "karsilastirildi": true
         }
       ]
     },
@@ -538,6 +559,26 @@
             }
           ],
           "yerler": []
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Çanakkale Muharebeleri",
+          "not": "18 Mart, batan zırhlılar, Arıburnu ve Seddülbahir, Anafartalar, Mustafa Kemal ve boşaltma günleri",
+          "adres": "https://islamansiklopedisi.org.tr/canakkale-muharebeleri",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "1914-1918-online, Gallipoli Campaign and Battle of",
+          "not": "Kumkale oyalaması, Suvla, boşaltma ve sonuç",
+          "adres": "https://encyclopedia.1914-1918-online.net/article/gallipoli-campaign-and-battle-of/?format=pdf",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Avustralya Gaziler Bakanlığı, Gelibolu zaman çizelgesi (İngilizce)",
+          "not": "18 Mart, 25 Nisan ve boşaltma günleri",
+          "adres": "https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/gallipoli/timeline",
+          "karsilastirildi": true
         }
       ]
     },

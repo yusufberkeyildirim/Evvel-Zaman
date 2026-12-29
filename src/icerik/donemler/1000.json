@@ -506,7 +506,7 @@
       "kesinlik": "kayitli",
       "evreler": [
         {
-          "tarih": "İlkbahar 1071",
+          "tarih": "Mart–Haziran 1071",
           "ad": "Romanos doğuya yürüyor",
           "metin": "İmparator büyük bir orduyla İstanbul’dan çıktı ve Sivas ile Erzurum üzerinden ilerledi.",
           "oklar": [
@@ -577,6 +577,26 @@
               "konum": [42.54, 39.14]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Malazgirt Muharebesi",
+          "not": "Alparslan’ın Halep’ten dönüşü, sahte geri çekiliş, imparatorun esareti, anlaşma ve sonuçlar",
+          "adres": "https://islamansiklopedisi.org.tr/malazgirt-muharebesi",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "World History Encyclopedia, Battle of Manzikert",
+          "not": "İmparatorun esareti, anlaşma ve Bizans’taki taht kavgası",
+          "adres": "https://www.worldhistory.org/article/1189/battle-of-manzikert/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Manzikert",
+          "not": "Bizans ordusunun Sivas ve Erzurum üzerinden yürüyüşü",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+          "karsilastirildi": true
         }
       ]
     }
