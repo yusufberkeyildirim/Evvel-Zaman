@@ -125,8 +125,38 @@
     ]
   },
   "haritaNotu": {
-    "metin": "Moğollar, Oyratlar, Cürçenler, Turfan ve Yarkent hanlıkları kaynak haritada yoktu, onları biz ekledik. Ming’in kuzey sınırını Çin Seddi ile Liaodong’a, Kore’ninkini bütün yarımadaya göre çizdik. Bozkırda kesin bir sınır çizgisi olmadığı için bu sınırlar yaklaşıktır.",
+    "metin": "Moğollar, Oyratlar, Cürçenler, Turfan ve Yarkent hanlıkları kaynak haritada yoktu, onları biz ekledik. Ming’in kuzey sınırını Çin Seddi ile Liaodong’a, Kore’ninkini bütün yarımadaya göre çizdik. Bozkırda kesin bir sınır çizgisi olmadığı için bu sınırlar yaklaşıktır. Kaynak harita Osmanlı’yı yaklaşık 60 yıl sonraki sınırlarıyla gösteriyordu. Osmanlı, Safevî, Macar, Gürcü, Venedik ve Kuzey Afrika sınırlarını 1530’a göre biz çizdik. Şirvan bağlı bir beylik olarak Safevî, Eflak ve Boğdan da Osmanlı renginde. Yemen’de o yıl yönetim karışıktı. Trablusgarp ile Lahsa da henüz Osmanlı’da değildi. Bu üç yeri bir devlete boyamadık. Dubrovnik, Vehrân, Bicâye ve Ceneviz’in elindeki Sakız gibi küçük yerler ayrı gösterilmiyor.",
     "kaynaklar": [
+      {
+        "ad": "Vikipedi (İngilizce): Eastern Hungarian Kingdom",
+        "not": "Macaristan’ın iki kral arasında bölünmesi",
+        "adres": "https://en.wikipedia.org/wiki/Eastern_Hungarian_Kingdom",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce): Capture of Baghdad (1534)",
+        "not": "Bağdat’ın Osmanlı’ya geçtiği yıl",
+        "adres": "https://en.wikipedia.org/wiki/Capture_of_Baghdad_(1534)",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce): Hafsid dynasty",
+        "not": "Tunus’un 1530’daki yöneticileri",
+        "adres": "https://en.wikipedia.org/wiki/Hafsid_dynasty",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "Vikipedi (İngilizce): Karpathos",
+        "not": "Kerpe’nin 1538’e kadar Venedikli Cornaro ailesinde kalması",
+        "adres": "https://en.wikipedia.org/wiki/Karpathos",
+        "karsilastirildi": true
+      },
+      {
+        "ad": "TDV İslâm Ansiklopedisi: Oniki Ada",
+        "not": "Rodos ve çevresinin 1522’de alınması",
+        "adres": "https://islamansiklopedisi.org.tr/oniki-ada",
+        "karsilastirildi": true
+      },
       {
         "ad": "Vikipedi (İngilizce): Northern Yuan",
         "not": "Moğolların ve Oyratların yaşadığı yerler",
