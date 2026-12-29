@@ -944,6 +944,9 @@ body:has(main.acik) {
 .dip {
   color: var(--soluk);
 }
+.dip a {
+  color: var(--vurgu);
+}
 .dip button {
   min-height: 44px;
   color: var(--vurgu);

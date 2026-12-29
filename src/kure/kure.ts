@@ -124,6 +124,9 @@ export class Kure {
   private birlikteDonuyor = false;
   /** Bugünkü haritanın kimlikleri, 0 denizdir. */
   private kara: Awaited<ReturnType<typeof kimlikAl>> | null = null;
+  private ilkHaritaGeldi = () => {};
+  /** İlk harita gelince tamamlanır. */
+  readonly ilkHarita = new Promise<void>((tamam) => (this.ilkHaritaGeldi = tamam));
 
   constructor(
     private haritaT: HTMLCanvasElement,
@@ -141,12 +144,6 @@ export class Kure {
         () => this.yuzeyiYenile(),
         () => this.yuzeyiTazele()
       ) ?? new IslemciRessami(haritaT);
-    dogaAl()
-      .then((doga) => {
-        this.doga = doga;
-        this.yenile();
-      })
-      .catch(() => {}); // nehirler gelmezse harita onlarsız çalışır
     dokunmayiDinle(yaziT, this, (nokta) => {
       const olay = this.olayBul(nokta);
       if (olay) return olayTiklandi(olay.sira);
@@ -160,8 +157,6 @@ export class Kure {
     kimlikAl(BUGUN)
       .then((kimlik) => (this.kara = kimlik))
       .catch(() => {});
-    // İl sınırları önceden iner, böylece ilk ülke açılınca sonradan belirmez
-    setTimeout(() => void ilAl('').catch(() => {}), 2500);
     new ResizeObserver(() => this.boyutla()).observe(haritaT.parentElement!);
     this.boyutla();
   }
@@ -184,7 +179,21 @@ export class Kure {
     this.secili = this.savas = this.ustunde = this.iller = null;
     this.boyaAyarla(null);
     this.adlar.temizle();
+    this.ilkHaritaGeldi();
+    if (!this.doga) void this.ayrintilariGetir();
     return harita;
+  }
+
+  /** Nehirler, şehirler ve il sınırları ilk haritayı bekletmesin diye ondan sonra iner. */
+  private async ayrintilariGetir(): Promise<void> {
+    try {
+      this.doga = await dogaAl();
+      this.yenile();
+    } catch {
+      // nehirler gelmezse harita onlarsız çalışır
+    }
+    // İl sınırları önceden iner, böylece ilk ülke açılınca sonradan belirmez
+    await ilAl('').catch(() => {});
   }
 
   /** Verilen yılların haritalarını sırayla ve arka planda hazırlar. */
