@@ -1,4 +1,4 @@
-import { dizindeAra, type Sonuc } from '../model/aramaDizini';
+import { benzerleriBul, dizindeAra, type Sonuc } from '../model/aramaDizini';
 import { BUGUN } from '../model/depo';
 import type { Savas } from '../model/turler';
 import { yilAdi } from '../model/yil';
@@ -106,32 +106,34 @@ export class Arama {
     const harita = this.harita();
     const adlar = [...new Set(harita?.buyuktenKucuge.map((u) => u.ad))];
     // Yazılar ve savaşlar harita inmeden de bulunur
-    const bulunan = dizindeAra(
-      sorgu,
-      harita?.yil ?? BUGUN,
-      adlar,
-      KITALAR.map(([ad]) => ad)
-    );
+    const kitalar = KITALAR.map(([ad]) => ad);
+    let bulunan = dizindeAra(sorgu, harita?.yil ?? BUGUN, adlar, kitalar);
+    let yok = '';
+    if (sorgu && !bulunan.length) {
+      if (harita) bulunan = benzerleriBul(sorgu, harita.yil, adlar, kitalar);
+      yok = !harita
+        ? 'Bunu henüz bulamadık. Harita açılınca yeniden bakılacak.'
+        : bulunan.length
+          ? 'Bunu bulamadık. Şunu mu arıyordun?'
+          : 'Bunu bulamadık. Daha kısa yazmayı dene ya da bir kıtadan başla.';
+    }
     this.oneriler = bulunan.length ? bulunan : KITA_SONUCLARI;
     const satirlar = this.oneriler.map(
       (o, i) =>
         `<button type="button" role="option" tabindex="-1" id="oneri-${i}" data-oneri="${i}">${temiz(o.ad)}<span>${aciklama(o)}</span></button>`
     );
-    const yok = harita
-      ? '<p role="status">Bunu bulamadık. Daha kısa yazmayı dene ya da bir kıtadan başla.</p>'
-      : '<p role="status">Bunu henüz bulamadık. Harita açılınca yeniden bakılacak.</p>';
-    this.liste.innerHTML = `${sorgu && !bulunan.length ? yok : ''}<div role="listbox" id="oneriListesi" aria-label="Öneriler">${satirlar.join('')}</div>`;
+    this.liste.innerHTML = `${yok && `<p role="status">${yok}</p>`}<div role="listbox" id="oneriListesi" aria-label="Öneriler">${satirlar.join('')}</div>`;
     this.liste.hidden = false;
     this.kutu.setAttribute('aria-expanded', 'true');
     this.sec(bulunan.length ? 0 : -1);
   }
 }
 
-/** Adın yanındaki yazı. Ülkede açılacak yıl kalın, yazısı olan öteki yıllar arkasındadır. */
+/** Adın yanındaki yazı. Ülkede açılacak yıl kalın, yazısı olan öteki yıllar arkasındadır. Açılacak yılın yazısı yoksa söylenir. */
 function aciklama(o: Sonuc): string {
   const ilgili = o.ilgili ? 'ilgili, ' : '';
   if (o.tur === 'kita') return 'Kıta';
   if (o.tur === 'savas') return ilgili + temiz(o.savas.tarih);
   const [ilk, ...oteki] = o.yillar.map(yilAdi);
-  return ilgili + [`<b>${ilk}</b>`, ...oteki].join(', ');
+  return ilgili + [`<b>${ilk}</b>${o.yazili ? '' : ' yalnız haritada'}`, ...oteki].join(', ');
 }

@@ -254,7 +254,7 @@ svg {
   position: absolute;
   top: 50px;
   right: 0;
-  left: 0;
+  width: max(100%, 330px); /* dar kutuda "Bugün yalnız haritada, 1914" bölünmesin */
   padding: 6px;
   border-radius: 6px;
   background: var(--sayfa);
