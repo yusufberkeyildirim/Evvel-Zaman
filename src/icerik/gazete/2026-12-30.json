@@ -3,7 +3,7 @@
   "haberler": [
     {
       "baslik": "Rusya ile Ukrayna ateşkes öncesinde 350’şer esir değiştirdi",
-      "metin": "Rusya ile Ukrayna, Belarus’ta karşılıklı 350’şer savaş esirini serbest bıraktı. Birleşik Arap Emirlikleri ile ABD’nin aracılık ettiği değişimin 31 Aralık’ta sürmesi bekleniyor. Yeni yıl için kararlaştırılan 48 saatlik ateşkes de gece yarısı başlayacak.\n\nAteşkesten önceki saatler ağır geçti. Rusya, Ukrayna’nın enerji tesislerine füze ve insansız hava araçlarıyla saldırdı, yüz binlerce ev elektriksiz kaldı ve Kiev bölgesinde bir kişi öldü. Rusya’nın Kursk bölgesindeki Lgov kentinde ise bir Ukrayna saldırısı bir markete ve polis merkezine isabet etti. Bölge valisi en az 15 kişinin öldüğünü açıkladı.",
+      "metin": "Rusya ile Ukrayna, Belarus’ta karşılıklı 350’şer savaş esirini serbest bıraktı. Birleşik Arap Emirlikleri ile ABD’nin aracılık ettiği bu takas, önceden duyurulan 700’er kişilik değişimin ilk yarısı. Kalanı 31 Aralık’ta bekleniyor. Yeni yıl için kararlaştırılan 48 saatlik ateşkes de Moskova saatiyle gece yarısı başlayacak.\n\nAteşkesten önceki saatler ağır geçti. Rusya, Ukrayna’nın enerji tesislerine füze ve insansız hava araçlarıyla saldırdı, yüz binlerce ev elektriksiz kaldı ve Kiev bölgesinde bir kişi öldü. Rusya’nın Kursk bölgesindeki Lgov kentinde ise bir Ukrayna saldırısı bir markete ve polis merkezine isabet etti. Bölge valisi en az 15 kişinin öldüğünü açıkladı.",
       "yer": {
         "ad": "Lgov",
         "konum": [35.26, 51.66]
@@ -57,7 +57,7 @@
         "ad": "Hürmüz Boğazı",
         "konum": [56.4, 26.5]
       },
-      "not": "Tankerlerin sayısı ve yangınların nedeni yalnızca İran’ın açıklamasına dayanıyor. Gemilerin adları ve can kaybı olup olmadığı bildirilmedi.",
+      "not": "Tankerlerin sayısı ve yangınların nedeni yalnızca İran’ın açıklamasına dayanıyor, bağımsız olarak doğrulanmadı. Britanya’nın deniz güvenliği kurumu UKMTO, salı akşamı boğazda bir tankere bilinmeyen bir merminin çarptığını ve mürettebatın sağ olduğunu bildirdi. Bunun İran’ın saydığı tankerlerden biri olup olmadığı belli değil.",
       "kaynaklar": [
         {
           "ad": "Xinhua",
@@ -70,6 +70,10 @@
         {
           "ad": "El Cezire",
           "adres": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+        },
+        {
+          "ad": "The Defense Post",
+          "adres": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
         }
       ]
     },
@@ -123,7 +127,7 @@
     },
     {
       "baslik": "Alevilik ve Bektaşilik Ansiklopedisi erişime açıldı",
-      "metin": "Alevi-Bektaşi Kültür ve Cemevi Başkanlığının hazırladığı Alevilik ve Bektaşilik Ansiklopedisi, ilk 200 maddesiyle internette yayımlandı. Ansiklopedi için şimdilik 4.660 madde belirlendi, bunların 2.800’ü yazarlara dağıtıldı.\n\nÇalışmada 500’den fazla yazar yer alıyor. Aralarında akademisyenlerin yanı sıra araştırmacılar ve Alevi-Bektaşi toplumunun önde gelenleri de var.",
+      "metin": "Kültür ve Turizm Bakanlığına bağlı Alevi-Bektaşi Kültür ve Cemevi Başkanlığının hazırladığı Alevilik ve Bektaşilik Ansiklopedisi, ilk 200 maddesiyle internette yayımlandı. Ansiklopedi için şimdilik 4.660 madde belirlendi, bunların 2.800’ü yazarlara dağıtıldı.\n\nÇalışmada 500’den fazla yazar yer alıyor. Aralarında akademisyenlerin yanı sıra araştırmacılar ve Alevi-Bektaşi toplumunun önde gelenleri de var.",
       "yer": {
         "ad": "Ankara",
         "konum": [32.85, 39.93]
