@@ -542,7 +542,7 @@
         {
           "tarih": "Eylül–Kasım 1942",
           "ad": "Şehir içinde savaş",
-          "metin": "Fabrikalar ve evler günde birkaç kez el değiştirdi. Sovyet birliklerine Volga üzerinden yardım geldi.",
+          "metin": "Ana tren garı bir günde birkaç kez el değiştirdi, fabrikalarda haftalarca çarpışıldı. Sovyet birliklerine Volga üzerinden yardım geldi.",
           "oklar": [
             {
               "taraf": "a",
@@ -581,7 +581,7 @@
         {
           "tarih": "Aralık 1942–2 Şubat 1943",
           "ad": "Teslim",
-          "metin": "Dışarıdan gelen kurtarma saldırısı durduruldu. Kuşatılan ordu teslim oldu.",
+          "metin": "Dışarıdan gelen kurtarma saldırısı durduruldu. Kuşatılan son birlikler 2 Şubat’ta teslim oldu.",
           "oklar": [
             {
               "taraf": "b",
@@ -591,6 +591,26 @@
             }
           ],
           "yerler": []
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World History Encyclopedia, Battle of Stalingrad",
+          "not": "Volga’dan gelen yardım, Uranüs Harekâtı, Kalaç, kurtarma saldırısı, teslim ve esirler",
+          "adres": "https://www.worldhistory.org/article/2696/battle-of-stalingrad/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Imperial War Museums, Battle of Stalingrad",
+          "not": "Sokak savaşları, Volga, kuşatma ve esir sayısı",
+          "adres": "https://www.iwm.org.uk/history/second-world-war/eastern-front/what-you-need-to-know-about-the-battle-of-stalingrad",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Stalingrad",
+          "not": "Don’un geçilmesi, 23 Ağustos, tren garı ve fabrikalar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+          "karsilastirildi": true
         }
       ]
     },
@@ -678,7 +698,7 @@
         {
           "tarih": "Ağustos 1944",
           "ad": "Falaise ve Paris",
-          "metin": "Amerikan birlikleri batıdan çıkıp doğuya döndü. Paris 25 Ağustos’ta kurtuldu.",
+          "metin": "Amerikan birlikleri batıdan çıkıp doğuya döndü. Falaise’de Alman birlikleri kuşatıldı, Paris 25 Ağustos’ta kurtuldu.",
           "oklar": [
             {
               "taraf": "a",
@@ -703,6 +723,32 @@
               "konum": [2.35, 48.86]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World History Encyclopedia, D-Day",
+          "not": "Kumsallar, paraşütçüler, haziran sonundaki asker sayısı, Cherbourg, Caen ve Paris",
+          "adres": "https://www.worldhistory.org/D-Day/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "National Army Museum (Britanya), D-Day",
+          "not": "Beş kumsal, hava indirme ve 160 binden fazla asker",
+          "adres": "https://www.nam.ac.uk/explore/d-day",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "The D-Day Story (Portsmouth), Battle of Normandy",
+          "not": "Cherbourg, Caen, Falaise ve Paris’in günleri",
+          "adres": "https://theddaystory.com/battle-of-normandy/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Operation Overlord",
+          "not": "Denizden 132 bin, havadan 24 bin asker",
+          "adres": "https://en.wikipedia.org/wiki/Operation_Overlord",
+          "karsilastirildi": true
         }
       ]
     }

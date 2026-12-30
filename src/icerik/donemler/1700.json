@@ -115,7 +115,7 @@
           "haritadakiAdlar": ["Osmanlı İmparatorluğu"]
         },
         "b": {
-          "ad": "Habsburglar ve Lehistan",
+          "ad": "Habsburglar, Lehistan ve Alman devletleri",
           "haritadakiAdlar": ["Avusturya İmparatorluğu", "Lehistan-Litvanya", "Kutsal Roma İmparatorluğu"]
         }
       },
@@ -193,6 +193,26 @@
               "konum": [19.94, 50.06]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Belleten, 1683 Viyana Kuşatması üzerine makale",
+          "not": "Belgrad’dan yürüyüş, 14 Temmuz ve 12 Eylül",
+          "adres": "https://belleten.gov.tr/tam-metin/2828/tur",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "EBSCO Research Starters, Defeat of the Ottomans at Vienna",
+          "not": "Lağımlar, Sobieski’nin komutası, Kahlenberg ve Karlofça",
+          "adres": "https://www.ebsco.com/research-starters/history/defeat-ottomans-vienna",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Encyclopedia.com, Vienna, Sieges of",
+          "not": "Kuşatmanın süresi, gedikler ve asker sayıları",
+          "adres": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/vienna-sieges",
+          "karsilastirildi": true
         }
       ]
     },

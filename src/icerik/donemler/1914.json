@@ -321,6 +321,20 @@
             }
           ]
         }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World History Encyclopedia, First Battle of the Marne",
+          "not": "Belçika yolu, iki Alman ordusunun arasındaki boşluk, Britanyalılar, Aisne’ye çekilme ve siper savaşı",
+          "adres": "https://www.worldhistory.org/article/2891/first-battle-of-the-marne/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "EBSCO Research Starters, First Battle of the Marne",
+          "not": "5–9 Eylül, boşluk, Britanyalılar, Aisne ve siper savaşı",
+          "adres": "https://www.ebsco.com/research-starters/military-history-and-science/first-battle-marne",
+          "karsilastirildi": true
+        }
       ]
     },
     {
@@ -605,7 +619,7 @@
       "kesinlik": "kayitli",
       "evreler": [
         {
-          "tarih": "21 Şubat 1916",
+          "tarih": "21–25 Şubat 1916",
           "ad": "Alman saldırısı",
           "metin": "Yoğun top ateşinin ardından Almanlar Meuse’ün doğu yakasında ilerledi ve Douaumont’u aldı.",
           "oklar": [
@@ -630,7 +644,7 @@
         {
           "tarih": "Mart–Temmuz 1916",
           "ad": "İki yakada çarpışma",
-          "metin": "Fransa birlikleri sırayla cepheye sürdü. İkmal tek yoldan, sonradan Kutsal Yol denen yoldan geldi.",
+          "metin": "Fransa birlikleri sırayla cepheye sürdü. İkmal, sonradan Kutsal Yol denen karayolundan ve dar bir demiryolundan geldi.",
           "oklar": [
             {
               "taraf": "b",
@@ -666,6 +680,26 @@
           ],
           "yerler": []
         }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Verdun Anıtı (Mémorial de Verdun), La bataille de Verdun",
+          "not": "Savaşın günleri, Douaumont, batı yakası, birliklerin sırayla sürülmesi, Kutsal Yol, kalelerin geri alınması ve kayıplar",
+          "adres": "https://memorial-verdun.fr/en/ressources/la-bataille-de-verdun",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "World History Encyclopedia, Battle of Verdun",
+          "not": "Savaşın süresi, Bar-le-Duc yolu, kaleler ve kayıplar",
+          "adres": "https://www.worldhistory.org/article/2878/battle-of-verdun/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Fransız Ordu Müzesi, Kutsal Yol yazısı",
+          "not": "Yolun adı ve yanındaki dar demiryolu",
+          "adres": "https://actualites.musee-armee.fr/expositions-en/lhyperbataille-de-verdun-huitieme-episode-la-voie-sacree-2/?lang=en",
+          "karsilastirildi": true
+        }
       ]
     },
     {
@@ -685,7 +719,7 @@
         }
       },
       "sonuc": "Osmanlı zaferi",
-      "neOldu": "Bağdat’a ilerlerken geri çekilen Britanya ordusu Kut’ta kuşatıldı. Yiyeceği biten yaklaşık 13 bin asker teslim oldu.",
+      "neOldu": "Bağdat’a ilerlerken geri çekilen Townshend’in birlikleri Kut’ta kuşatıldı. Yiyeceği biten yaklaşık 13 bin kişi teslim oldu, bunların 3 binden fazlası asker olmayan Hintli görevlilerdi.",
       "nedenOnemli": "Britanya’nın savaştaki en ağır yenilgilerinden biriydi. Bağdat ertesi yıl Britanya’nın eline geçti.",
       "devletler": ["Osmanlı İmparatorluğu", "Birleşik Krallık", "Britanya Hindistanı"],
       "kesinlik": "kayitli",
@@ -751,6 +785,27 @@
             }
           ],
           "yerler": []
+        }
+      ],
+      "not": "Esirlerin en az üçte biri tutsaklıkta öldü. Bazı araştırmalar daha yüksek bir oran verir.",
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Kûtül’amâre",
+          "not": "Selmanpak, kuşatmanın başlangıcı, komutanlar, yardım girişimleri, teslim ve Bağdat",
+          "adres": "https://islamansiklopedisi.org.tr/kutulamare",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "1914-1918-online, Kut al-Amara",
+          "not": "Selmanpak, kuşatmanın süresi, açlık, teslim olanların dağılımı ve Bağdat",
+          "adres": "https://encyclopedia.1914-1918-online.net/article/kut-al-amara/?format=pdf",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "National Army Museum (Britanya), Mesopotamia Campaign",
+          "not": "Kuşatma, yardım birliklerinin kaybı, esirlerin durumu ve Bağdat",
+          "adres": "https://www.nam.ac.uk/explore/mesopotamia-campaign",
+          "karsilastirildi": true
         }
       ]
     }
