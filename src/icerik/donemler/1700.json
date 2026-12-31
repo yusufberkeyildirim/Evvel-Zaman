@@ -599,9 +599,9 @@
       "kesinlik": "kayitli",
       "evreler": [
         {
-          "tarih": "İlkbahar 1711",
+          "tarih": "İlkbahar–yaz 1711",
           "ad": "Petro Boğdan’a giriyor",
-          "metin": "Rus ordusu Dinyester’i geçip Yaş’a ulaştı. Beklenen yardım ve yiyecek gelmedi.",
+          "metin": "Rus ordusu Yaş’a ulaştı. Beklenen yardım ve yiyecek gelmedi.",
           "oklar": [
             {
               "taraf": "b",
@@ -618,9 +618,9 @@
           ]
         },
         {
-          "tarih": "Temmuz 1711",
+          "tarih": "19–20 Temmuz 1711",
           "ad": "Kuşatma",
-          "metin": "Baltacı Mehmed Paşa Tuna’yı geçti, Kırım Hanlığı süvarileri geri yolunu kesti.",
+          "metin": "Baltacı Mehmed Paşa Tuna’yı geçti. Kırım Hanlığı süvarileri de Prut’u yüzerek aşıp saldırınca Rus ordusu kuşatıldı.",
           "oklar": [
             {
               "taraf": "a",
@@ -643,7 +643,7 @@
           ]
         },
         {
-          "tarih": "Temmuz 1711",
+          "tarih": "21–23 Temmuz 1711",
           "ad": "Antlaşma",
           "metin": "Petro Azak’ı geri vermeyi ve bazı kaleleri yıkmayı kabul etti. Ordusu geri döndü.",
           "oklar": [
@@ -660,6 +660,26 @@
               "konum": [39.42, 47.11]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Prut Antlaşması",
+          "not": "Yaş, erzak sıkıntısı, Kırım kuvvetleri, kuşatmanın günleri ve antlaşmanın maddeleri",
+          "adres": "https://islamansiklopedisi.org.tr/prut-antlasmasi",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Encyclopedia.com, Pruth River, Campaign and Treaty of",
+          "not": "Haziranda Prut’a varış, gelmeyen yardım, kuşatma, Azak ve kaleler",
+          "adres": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pruth-river-campaign-and-treaty",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Pruth River Campaign",
+          "not": "Tuna’nın geçilmesi, Yaş, Stănilești ve antlaşma",
+          "adres": "https://en.wikipedia.org/wiki/Pruth_River_Campaign",
+          "karsilastirildi": true
         }
       ]
     },

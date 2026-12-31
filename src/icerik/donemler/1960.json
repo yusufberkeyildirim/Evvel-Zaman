@@ -1574,17 +1574,17 @@
           "haritadakiAdlar": ["Kıbrıs", "Yunanistan"]
         }
       },
-      "sonuc": "Ada ikiye bölündü",
-      "neOldu": "Yunanistan’daki cuntanın desteklediği darbenin ardından Türkiye adaya asker çıkardı.",
-      "nedenOnemli": "Türkiye harekâtı garantörlük hakkına dayandırır. BM kararları ve birçok devlet adanın kuzeyini işgal altında sayar.",
+      "sonuc": "Ada fiilen ikiye ayrıldı",
+      "neOldu": "Yunanistan’daki cuntanın yönlendirdiği darbenin ardından Türkiye adaya asker çıkardı. Yaklaşık 165 bin Kıbrıslı Rum kuzeyden güneye, 45 bin Kıbrıslı Türk güneyden kuzeye geçerek evinden oldu. 1963–64 ve 1974 olaylarında 1.510 Kıbrıslı Rum ve 492 Kıbrıslı Türk kayıp olarak bildirildi.",
+      "nedenOnemli": "Türkiye harekâtı 1960 Garanti Antlaşması’ndaki garantörlük hakkına dayandırır, 1963–64’te 20 binden fazla Kıbrıslı Türk’ün evinden edildiğini hatırlatır. Kıbrıs Cumhuriyeti ise bunu yasa dışı bir istila sayar, darbenin bahane edildiğini söyler. BM Güvenlik Konseyi 1984’teki 550 sayılı kararında adanın kuzeyi için “işgal altındaki bölüm” der.",
       "devletler": ["Türkiye"],
       "kesinlik": "tartismali",
-      "not": "Harita 1960’taki sınırları gösterir. Bugün Kuzey Kıbrıs’ı yalnızca Türkiye tanıyor.",
+      "not": "Harita 1960’taki sınırları gösterir. Türkiye bu olaya Kıbrıs Barış Harekâtı, Kıbrıs Cumhuriyeti ile Yunanistan ise Türk istilası der. Bugün Kuzey Kıbrıs’ı yalnızca Türkiye tanıyor, BM üyelerinin çoğu bütün adada Kıbrıs Cumhuriyeti’ni tanıyor.",
       "evreler": [
         {
           "tarih": "15 Temmuz 1974",
           "ad": "Darbe",
-          "metin": "Yunanistan’daki cuntanın desteklediği darbe Cumhurbaşkanı Makarios’u devirdi.",
+          "metin": "Yunanistan’daki cuntanın yönlendirdiği Ulusal Muhafızlar, adayı Yunanistan’a bağlamak isteyen EOKA-B ile birlikte Cumhurbaşkanı Makarios’u devirdi.",
           "oklar": [],
           "yerler": [
             {
@@ -1619,7 +1619,7 @@
         {
           "tarih": "14–16 Ağustos 1974",
           "ad": "İkinci harekât",
-          "metin": "Cenevre görüşmeleri sonuçsuz kalınca birlikler doğuya ve batıya ilerledi. Bugünkü ayrım çizgisi oluştu.",
+          "metin": "Cenevre görüşmeleri sonuçsuz kalınca Türk birlikleri doğuya ve batıya ilerledi, adanın yaklaşık yüzde 37’sini denetimine aldı. Bugünkü ayrım çizgisi oluştu.",
           "oklar": [
             {
               "taraf": "a",
@@ -1646,7 +1646,51 @@
           ]
         }
       ],
-      "bugunkuDevletler": ["Türkiye"]
+      "bugunkuDevletler": ["Türkiye"],
+      "kaynaklar": [
+        {
+          "ad": "BM Kıbrıs Barış Gücü (UNFICYP), About UNFICYP",
+          "not": "1964, darbe, Türkiye’nin askerî müdahalesi, ağustos ateşkesi ve ara bölge",
+          "adres": "https://unficyp.unmissions.org/en/about-unficyp",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Security Council Report, Cyprus: New Hope after 45 Years",
+          "not": "1963–64, darbe, 20 Temmuz, 16 Ağustos, yüzde 37, iki toplumdan göç edenler ve tanınma",
+          "adres": "https://www.securitycouncilreport.org/research-reports/lookup-c-glkwlemtisg-b-4474149.php",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "BM Güvenlik Konseyi, 550 (1984) sayılı karar",
+          "not": "İşgal altındaki bölüm sözü ve tanımama çağrısı",
+          "adres": "https://www.refworld.org/legal/resolution/unsc/1984/en/59801",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Kıbrıs Kayıp Şahıslar Komitesi",
+          "not": "1963–64 ve 1974 olaylarında iki toplumdan kayıp olanlar",
+          "adres": "https://www.cmp-cyprus.org/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Kıbrıs Cumhuriyeti Dışişleri Bakanlığı, Turkish Military Invasion and Occupation",
+          "not": "Kıbrıs Cumhuriyeti’nin görüşü: olayın adı, göç edenler ve kuzeyin durumu",
+          "adres": "https://mfa.gov.cy/turkish-military-invasion-and-occupation.html",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Türkiye Dışişleri Bakanlığı, Cyprus (Historical Overview)",
+          "not": "Türkiye’nin görüşü: garantörlük hakkı ve 1974 öncesi",
+          "adres": "https://www.mfa.gov.tr/cyprus-_historical-overview_.en.mfa",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Turkish invasion of Cyprus",
+          "not": "İki tarafın verdiği adlar, darbeyi yapanlar, Cenevre görüşmeleri ve harekâtın günleri",
+          "adres": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+          "karsilastirildi": true
+        }
+      ]
     },
     {
       "id": "1960-12",

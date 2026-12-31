@@ -417,7 +417,7 @@
         {
           "tarih": "1035–1038",
           "ad": "Selçuklular Horasan’da",
-          "metin": "Tuğrul ve Çağrı beyler Ceyhun’u geçip Horasan’a yerleşti. Tuğrul Bey Nişabur’a girdi.",
+          "metin": "Tuğrul ve Çağrı beyler 1035’te Horasan’a yerleşti. Tuğrul Bey Nişabur’a girdi.",
           "oklar": [
             {
               "taraf": "a",
@@ -436,7 +436,7 @@
         {
           "tarih": "Mayıs 1040",
           "ad": "Çöl yürüyüşü",
-          "metin": "Sultan Mesud Merv’e doğru ilerledi. Selçuklular kuyuları tutarak orduyu susuz bıraktı.",
+          "metin": "Sultan Mesud Merv’e doğru ilerledi. Selçuklular yol üstündeki kuyuları kapatarak orduyu susuz bıraktı.",
           "oklar": [
             {
               "taraf": "b",
@@ -459,7 +459,7 @@
         {
           "tarih": "23 Mayıs 1040",
           "ad": "Gazneli ordusu dağılıyor",
-          "metin": "Selçuklu süvarileri yorgun orduyu bozguna uğrattı. Mesud Gazne’ye çekildi.",
+          "metin": "Üç gün süren savaşın sonunda Selçuklu süvarileri yorgun orduyu bozguna uğrattı. Mesud küçük bir birlikle kaçabildi.",
           "oklar": [
             {
               "taraf": "a",
@@ -480,6 +480,32 @@
               "konum": [68.42, 33.55]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Dandanakan Savaşı",
+          "not": "Savaşın günü, kuyuların kapatılması, Mesud’un kaçışı ve devletin kuruluşu",
+          "adres": "https://islamansiklopedisi.org.tr/dandanakan-savasi",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Encyclopaedia Iranica, Dandānqān",
+          "not": "Yer, 23 Mayıs 1040, susuzluk, Selçuklu asker sayısı ve Horasan’ın el değiştirmesi",
+          "adres": "https://www.iranicaonline.org/articles/dandanqan-a-small-town-of-medieval-khorasan-in-the-qara-qum-or-sandy-desert-between-marv-and-saraks-10-farsaks-from-",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Gazneliler",
+          "not": "1035’te Horasan’a geçiş ve Mesud’un sonu",
+          "adres": "https://islamansiklopedisi.org.tr/gazneliler",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "TDV İslâm Ansiklopedisi, Tuğrul Bey",
+          "not": "Nişabur’a giriş",
+          "adres": "https://islamansiklopedisi.org.tr/tugrul-bey",
+          "karsilastirildi": true
         }
       ]
     },

@@ -1392,7 +1392,7 @@
           ]
         },
         {
-          "tarih": "10–13 Eylül 1921",
+          "tarih": "8–13 Eylül 1921",
           "ad": "Karşı saldırı",
           "metin": "Türk ordusu saldırıya geçti, Yunan ordusu ırmağın batısına döndü.",
           "oklar": [
@@ -1415,6 +1415,26 @@
               "konum": [31.9, 39.55]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "1914-1918-online, Greco-Turkish War 1919-1922",
+          "not": "Savaşın günleri, 22 gün sürmesi ve Yunan ordusunun Ankara’ya ulaşamaması",
+          "adres": "https://encyclopedia.1914-1918-online.net/article/greco-turkish-war-1919-1922/?format=pdf",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "HistoryNet, The Battle That Made Kemal Atatürk",
+          "not": "Haymana, Çal Dağı, 8 Eylül, Yunan çekilmesi ve kayıplar",
+          "adres": "https://historynet.com/the-battle-that-made-kemal-ataturk/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of the Sakarya",
+          "not": "Temmuzdaki çekilme, karşı saldırı, dönüm noktası ve sonraki antlaşmalar",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_the_Sakarya",
+          "karsilastirildi": true
         }
       ]
     },
@@ -1489,7 +1509,7 @@
         {
           "tarih": "9 Eylül 1922",
           "ad": "İzmir",
-          "metin": "Birlikler iki haftada Ege kıyısına ulaştı ve İzmir’e girdi.",
+          "metin": "Birlikler iki haftada Ege kıyısına ulaştı ve İzmir’e girdi. Birkaç gün sonra çıkan yangın en çok Hristiyan mahallelerini yaktı, kimin çıkardığı tartışmalıdır.",
           "oklar": [
             {
               "taraf": "a",
@@ -1504,6 +1524,26 @@
               "konum": [27.14, 38.42]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "M. S. Erkan, Büyük Taarruz ve 30 Ağustos (21. Yüzyılda Eğitim ve Toplum, 2022)",
+          "not": "26 Ağustos, Afyon’un 27 Ağustos’ta alınması, Dumlupınar’daki kuşatma ve esir düşen komutanlar",
+          "adres": "https://dergipark.org.tr/tr/download/article-file/2740651",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "1914-1918-online, Greco-Turkish War 1919-1922",
+          "not": "26–30 Ağustos, 9 Eylül İzmir, yangın ve Lozan",
+          "adres": "https://encyclopedia.1914-1918-online.net/article/greco-turkish-war-1919-1922/?format=pdf",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Great Offensive",
+          "not": "Taarruzun günleri, kuşatılan birlikler ve İzmir",
+          "adres": "https://en.wikipedia.org/wiki/Great_Offensive",
+          "karsilastirildi": true
         }
       ]
     },

@@ -233,7 +233,7 @@
         {
           "tarih": "Eylül–Ekim 1805",
           "ad": "Ulm",
-          "metin": "Napolyon orduyu Manş kıyısından Tuna’ya taşıdı ve bir Avusturya ordusunu kuşattı.",
+          "metin": "Napolyon orduyu Manş kıyısından Tuna’ya taşıdı ve bir Avusturya ordusunu kuşatıp teslim aldı.",
           "oklar": [
             {
               "taraf": "a",
@@ -302,6 +302,20 @@
               "konum": [16.76, 49.13]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World History Encyclopedia, Battle of Austerlitz",
+          "not": "Boulogne, Ulm, Viyana, zayıf gösterilen sağ kanat, Pratzen, Pressburg ve Kutsal Roma İmparatorluğu",
+          "adres": "https://www.worldhistory.org/article/2253/battle-of-austerlitz/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Encyclopedia.com, Austerlitz",
+          "not": "Ulm, Pratzen, merkeze saldırı ve Pressburg Antlaşması",
+          "adres": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/austerlitz",
+          "karsilastirildi": true
         }
       ]
     },
@@ -444,7 +458,7 @@
         }
       },
       "sonuc": "Müttefik zaferi",
-      "neOldu": "Yarım milyona yakın askerin katıldığı üç günlük savaş, Birinci Dünya Savaşı’na kadar Avrupa’nın en büyük çarpışmasıydı.",
+      "neOldu": "Yarım milyondan fazla askerin katıldığı dört günlük savaş, Birinci Dünya Savaşı’na kadar Avrupa’nın en büyük çarpışmasıydı.",
       "nedenOnemli": "Napolyon Almanya’dan çekildi ve ertesi yıl tahttan ayrıldı.",
       "devletler": ["Fransa", "Rus İmparatorluğu", "Prusya", "Avusturya İmparatorluğu"],
       "kesinlik": "kayitli",
@@ -497,7 +511,7 @@
         {
           "tarih": "16–19 Ekim 1813",
           "ad": "Milletler Savaşı",
-          "metin": "Kalabalık müttefikler şehre girdi. Fransız ordusu batıya, Ren’e çekildi.",
+          "metin": "Kalabalık müttefikler şehre girdi. Köprü erken havaya uçurulunca yaklaşık 30 bin Fransız askeri esir düştü, kalanlar Ren’e çekildi.",
           "oklar": [
             {
               "taraf": "b",
@@ -512,6 +526,20 @@
               "konum": [8.27, 50]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World History Encyclopedia, Battle of Leipzig",
+          "not": "Dört gün, asker sayıları, Dresden, komutanların yenilgileri, köprü ve sonuçlar",
+          "adres": "https://worldhistory.org/article/2287/battle-of-leipzig",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Encyclopedia.com, Leipzig, Battle of",
+          "not": "Dört gün, asker sayıları, kayıplar, köprü ve Ren’e çekilme",
+          "adres": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/leipzig-battle-0",
+          "karsilastirildi": true
         }
       ]
     },
