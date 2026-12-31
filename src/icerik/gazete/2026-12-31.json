@@ -3,7 +3,7 @@
   "haberler": [
     {
       "baslik": "Erzurum’da tur otobüsü uçuruma yuvarlandı: 23 ölü",
-      "metin": "Diyarbakır’dan Gürcistan’ın başkenti Tiflis’e giden bir tur otobüsü, gece saat 02.30 sularında Erzurum’un Tortum ilçesinde yoldan çıkarak yaklaşık 50 metrelik uçuruma yuvarlandı. 23 kişi öldü, 26 kişi yaralandı.\n\nOtobüs, aynı firmanın yedi otobüsten oluşan kafilesindeydi. Bölgede kar yağışı ve buzlanma vardı. Vali Aydın Baruş, ilk değerlendirmesinde aracın yol ve hava koşullarına uygun sürülmediğini söyledi. Savcılık soruşturma başlattı, üç kişilik bir bilirkişi heyeti kuruldu.",
+      "metin": "Diyarbakır’dan Gürcistan’ın başkenti Tiflis’e giden bir tur otobüsü, gece saat 02.30 sularında Erzurum’un Tortum ilçesinde yoldan çıkarak yaklaşık 50 metrelik uçuruma yuvarlandı. 23 kişi öldü, 26 kişi yaralandı.\n\nOtobüs, aynı firmanın yedi otobüsten oluşan kafilesindeydi. Bölgede kar yağışı ve buzlanma vardı. Vali Aydın Baruş ilk açıklamasında aracın yol ve hava koşullarına uygun sürülmediğini söyledi, sonra kesin bir neden gösteremediklerini, nedenin inceleme sonunda belli olacağını belirtti. Savcılık soruşturma başlattı, üç kişilik bir bilirkişi heyeti kuruldu.",
       "yer": {
         "ad": "Tortum",
         "konum": [41.55, 40.3]
@@ -52,12 +52,12 @@
     },
     {
       "baslik": "Türkiye, S-400’leri göndermesinin ardından F-35 programına dönmek istiyor",
-      "metin": "Millî Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye’den ayrıldığını 30 Aralık’ta duyurmuştu. Bakanlık bugün sistemlerin hangi ülkeye verildiğini güvenlik gerekçesiyle açıklamayacağını söyledi. ABD’den yaptırımları kaldırmasını ve Türkiye’yi F-35 savaş uçağı programına yeniden almasını beklediğini belirtti.\n\nTürkiye S-400’leri 2019’da teslim almış, ABD de bunun üzerine onu F-35 programından çıkarmış ve yaptırım uygulamıştı.",
+      "metin": "Millî Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye’den ayrıldığını 30 Aralık’ta duyurmuştu. Bakanlık bugün sistemlerin hangi ülkeye verildiğini güvenlik gerekçesiyle açıklamayacağını söyledi. ABD’den yaptırımları kaldırmasını ve Türkiye’yi F-35 savaş uçağı programına yeniden almasını beklediğini belirtti.\n\nTürkiye S-400’leri 2019’da teslim almış, ABD de onu aynı yıl F-35 programından çıkarmış, 2020’de de yaptırım uygulamıştı.",
       "yer": {
         "ad": "Ankara",
         "konum": [32.85, 39.93]
       },
-      "not": "Basında alıcı olarak Endonezya’nın adı geçti, Endonezya bunu yalanladı.",
+      "not": "Basında alıcı olarak Endonezya’nın adı geçti. Cumhurbaşkanı Erdoğan bu ülkeyle görüşüldüğünü söylemişti, Endonezya ise 26 Aralık’ta bir satın alma anlaşması olmadığını açıkladı.",
       "kaynaklar": [
         {
           "ad": "Euronews Türkçe",
@@ -71,7 +71,7 @@
     },
     {
       "baslik": "Rusya ile Ukrayna arasında yeni yıl ateşkesi başladı",
-      "metin": "Rusya ile Ukrayna arasındaki 48 saatlik yeni yıl ateşkesi gece yarısı başladı. Aynı gün iki taraf Belarus’ta 350’şer esir daha serbest bıraktı, böylece iki günde değiştirilen esirlerin sayısı 1.400’e ulaştı.\n\nTaraflar birbirini ateşkesi bozmakla suçladı. Rusya Savunma Bakanlığı 420 ihlal saydı ama cephede ateşin azaldığını da söyledi. Harkiv’de yetkililer, bir Rus insansız hava aracının bir otomobili vurduğunu, bir çocuğun öldüğünü, babasıyla başka bir çocuğun yaralandığını bildirdi.",
+      "metin": "Rusya ile Ukrayna arasındaki 48 saatlik yeni yıl ateşkesi Moskova saatiyle gece yarısı başladı. Aynı gün iki taraf Belarus’ta 350’şer esir daha serbest bıraktı, böylece iki günde değiştirilen esirlerin sayısı 1.400’e ulaştı.\n\nTaraflar birbirini ateşkesi bozmakla suçladı. Rusya Savunma Bakanlığı 420 ihlal saydı ama cephede ateşin azaldığını da söyledi. Harkiv’de yetkililer, bir Rus insansız hava aracının bir otomobili vurduğunu, bir çocuğun öldüğünü, babasıyla başka bir çocuğun yaralandığını bildirdi.",
       "yer": {
         "ad": "Harkiv",
         "konum": [36.23, 49.99]
@@ -99,7 +99,7 @@
         "ad": "Hürmüz Boğazı",
         "konum": [56.4, 26.5]
       },
-      "not": "Tankerlere ilişkin bilgi yalnızca İran’dan geliyor. ABD ordusu bu ay benzer bir iddiayı reddetmiş, ana geçiş yollarının mayından temizlendiğini söylemişti.",
+      "not": "Tankerlere ilişkin bilgi yalnızca İran’dan geliyor, bağımsız olarak doğrulanmadı. Arab News, uzmanların gemilere insansız hava araçları ve füzelerle İran’ın saldırdığını düşündüğünü yazıyor. ABD ordusu da bu ay benzer bir mayın iddiasını reddetmiş, ana geçiş yollarının mayından temizlendiğini söylemişti.",
       "kaynaklar": [
         {
           "ad": "Reuters, AnewZ",
@@ -112,12 +112,16 @@
         {
           "ad": "El Cezire",
           "adres": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+        },
+        {
+          "ad": "Arab News",
+          "adres": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"
         }
       ]
     },
     {
       "baslik": "2027’ye ilk giren yer Kiribati oldu",
-      "metin": "Yeni yıla insanların yaşadığı yerler arasında ilk olarak Büyük Okyanus’taki Kiribati’nin Kiritimati Adası girdi. Türkiye’de saat o sırada 13.00’tü. Bir saat sonra Yeni Zelanda’nın Auckland kenti 2027’yi Sky Tower’dan atılan havai fişeklerle karşıladı.\n\nSydney’de yağmura rağmen yaklaşık bir milyon kişi limandaki gösteriyi izledi. Tokyo’da Odaiba’daki geri sayım kötü hava yüzünden iptal edildi.",
+      "metin": "Yeni yıla insanların yaşadığı yerler arasında ilk olarak Büyük Okyanus’taki Kiribati’nin Kiritimati Adası girdi. Türkiye’de saat o sırada 13.00’tü. Bir saat sonra Yeni Zelanda’nın Auckland kenti 2027’yi Sky Tower’dan atılan havai fişeklerle karşıladı.\n\nAvustralya’nın Sydney kentinde de limandaki gösteride dokuz tondan fazla havai fişek kullanıldı.",
       "yer": {
         "ad": "Kiritimati",
         "konum": [-157.4, 1.87]
