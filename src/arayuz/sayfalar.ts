@@ -3,7 +3,7 @@ import { adsizYerBul, donemBul, gorselBul, savasBul, savasListesi, ulkeYazilari,
 import { savastanDevam, ulkedenDevam } from '../model/devam';
 import { DonemOzeti } from '../model/donemOzeti';
 import type { AdsizYer, Evre, Kaynak, Kesinlik, Konum, Satir, Savas, UlkeYazisi } from '../model/turler';
-import { yilAdi } from '../model/yil';
+import { yilAdi, yilYaz } from '../model/yil';
 import { haritaAl, ulkeBul, type YilHaritasi } from '../kure/veri';
 import type { Durum } from './durum';
 import {
@@ -45,6 +45,11 @@ export function acikSekme(durum: Durum): string {
   return sekmeler.includes(durum.sekme) || (yazi && durum.sekme === 'Kaynaklar') ? durum.sekme : (sekmeler[0] ?? '');
 }
 
+/** Haritada devleti olmayan yerin sayfasındaki başlık. */
+export function adsizYerinAdi(yil: number, nokta: Konum): string {
+  return adsizYerBul(yil, nokta)?.ad ?? 'Sınırı çizilmemiş topraklar';
+}
+
 export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
   const donem = donemBul(durum.yil);
   const savas = savasBul(durum.yil, durum.savasId);
@@ -65,7 +70,7 @@ export function sayfaCiz(durum: Durum, harita: YilHaritasi): string {
     govde = ulkeSayfasi(durum, sekme, yazi, harita);
   } else if (durum.adsizYer && durum.nokta) {
     const yer = adsizYerBul(durum.yil, durum.nokta);
-    baslik = yer?.ad ?? 'Sınırı çizilmemiş topraklar';
+    baslik = adsizYerinAdi(durum.yil, durum.nokta);
     altBaslik = `${yilAdi(durum.yil)} haritasında burada devlet gösterilmiyor`;
     govde = adsizYerSayfasi(durum.yil, yer);
   } else govde = donemSayfasi(durum.yil, sekme, harita);
@@ -90,9 +95,6 @@ function sekmeAdlari(durum: Durum, savasAcik: boolean, yazi: UlkeYazisi | undefi
   return yazi ? ['Özet', 'Savaşlar', 'Siyaset', 'Ekonomi', 'Toplum', 'Coğrafya'] : ['Özet', 'Savaşlar', 'Coğrafya'];
 }
 
-/** Bildirim yıllar sonra da anlaşılsın diye "Bugün" yerine yılın kendisi yazılır. */
-const yilYaz = (yil: number) => (yil === BUGUN ? String(yil) : yilAdi(yil));
-
 /** Hangi sayfada olunduğunu hazır yazan GitHub bildirimi. */
 export function bildirimAdresi(baslik: string, tarih: string, sekme = ''): string {
   const sayfa = [baslik, tarih, sekme].filter(Boolean).join(', ');
@@ -105,14 +107,17 @@ function yanlisBildir(baslik: string, tarih: string, sekme = ''): string {
   return bolum('', `<p>${baglanti} GitHub hesabı gerekir, yazdığın herkese açık olur.</p>`, 'dip');
 }
 
-/** "Dünya / Bugün" yolu, "Geniş oku" ve kapatma düğmesi. */
+/** Telefonda simge, geniş ekranda söz görünür. Bağlantı kopyalanınca ikisi de değişir. */
+const PAYLAS_DUGMESI = `<button type="button" class="paylas" data-git="paylas" aria-label="Bu sayfayı paylaş"><svg viewBox="0 0 18 18" aria-hidden="true"><path class="ok" d="M9 11V2M5.5 5L9 1.5 12.5 5M6 8H3.5v8h11V8H12"/><path class="tamam" d="M3 9.5l4 4 8-9"/></svg><span>Paylaş</span></button>`;
+
+/** "Dünya / Bugün" yolu, "Geniş oku", "Paylaş" ve kapatma düğmesi. */
 function ustYol(durum: Durum, savasAcik: boolean): string {
   const son = savasAcik ? `<button type="button" data-git="geri">${temiz(durum.ulke ?? 'Savaşlar')}</button>` : yilAdi(durum.yil);
   const genis = !savasAcik
     ? `<button type="button" class="genisDugme" data-git="genis">${durum.genis ? 'Daralt' : 'Geniş oku'}</button>`
     : '';
   return `<span><button type="button" data-git="dunya">Dünya</button><i>/</i>${son}</span>
-    <span class="sag">${genis}<button type="button" class="kapat" data-git="dunya" aria-label="Kapat ve dünyaya dön"><svg viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15"/></svg></button></span>`;
+    <span class="sag">${genis}${PAYLAS_DUGMESI}<button type="button" class="kapat" data-git="dunya" aria-label="Kapat ve dünyaya dön"><svg viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15"/></svg></button></span>`;
 }
 
 // ---------- Dönem ----------

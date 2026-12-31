@@ -1,9 +1,8 @@
 // Parçaları birbirine bağlar: tıklamalar durumu değiştirir, "ciz" ekranı duruma göre yeniler.
-import { adresOku, adresYaz, sade, SITE, type Adres } from '../model/adres';
+import { adresOku, sade, SITE, type Adres } from '../model/adres';
 import { adsizYerBul, BUGUN, donemBul, savasBul, savasinYili, ulkeYazisiBul, YILLAR } from '../model/depo';
-import { GAZETE_GUNLERI, gazeteAl, gunAdi, type Gazete } from '../model/gazete';
+import { GAZETE_GUNLERI, gazeteAl, type Gazete } from '../model/gazete';
 import type { Evre, Konum, Olay, Savas } from '../model/turler';
-import { yilAdi } from '../model/yil';
 import { sigdir, sinirla } from '../kure/geometri';
 import { Kure } from '../kure/kure';
 import { kimlikAl, type HaritaUlkesi } from '../kure/veri';
@@ -13,7 +12,8 @@ import { bosSecim, type Durum } from './durum';
 import { gazeteCiz } from './gazete';
 import { Karsilastirma } from './karsilastirma';
 import { odagiKoru, odakla, odakSecicisi } from './odak';
-import { acikSekme, evreleriCiz, gecmisAdlari, gecmisCiz, sayfaCiz } from './sayfalar';
+import { gazeteninGunu, paylas, paylasilacak, sayfaninAdi, sayfaninAdresi } from './paylas';
+import { evreleriCiz, gecmisAdlari, gecmisCiz, sayfaCiz } from './sayfalar';
 import { ZamanSeridi } from './zamanSeridi';
 
 /** "Sırayla göster" her evrede yazısı okunacak kadar bekler (ms). */
@@ -57,6 +57,7 @@ export class Uygulama {
   /** Sayfayı açan düğme. Sayfa kapanınca klavye odağı ona döner. */
   private acanDugme: Element | null = null;
   private oynatmaSayaci = 0;
+  private paylasSayaci = 0;
   readonly kure: Kure;
   private serit: ZamanSeridi;
   private karsilastirma: Karsilastirma;
@@ -257,7 +258,7 @@ export class Uygulama {
   /** Ekrandaki sayfayı adrese yazar. adim false ise geri tuşuna yeni bir adım eklenmez. */
   private adresiYaz(adim: boolean): void {
     if (this.adresOnde) return; // yoksa geri dönülen sayfanın yerine ekrandaki yazılırdı
-    const adres = this.sayfaninAdresi();
+    const adres = sayfaninAdresi(this.durum);
     const kayit: Kayit = {
       adres,
       durum: this.durum,
@@ -272,29 +273,7 @@ export class Uygulama {
     } catch {
       // Safari çok sık yazılan adresi reddeder, sayfa yine de çalışır
     }
-    document.title = this.sayfaAdi();
-  }
-
-  private sayfaninAdresi(): string {
-    const { durum } = this;
-    return adresYaz({
-      ...durum,
-      yer: durum.adsizYer ? durum.nokta : null,
-      sekme: durum.ulke || durum.donemAcik ? acikSekme(durum) : '',
-      gazeteGunu: this.gazeteAcik ? (durum.gazeteGunu ?? GAZETE_GUNLERI[GAZETE_GUNLERI.length - 1]) : null
-    });
-  }
-
-  private sayfaAdi(): string {
-    const { yil, donemAcik, gazeteGunu } = this.durum;
-    const savas = savasBul(yil, this.durum.savasId);
-    const gun = gazeteGunu ?? GAZETE_GUNLERI[GAZETE_GUNLERI.length - 1];
-    let ad = this.durum.ulke ?? (this.sayfaAcik ? this.sayfa.querySelector('h2')?.textContent : '');
-    let tarih = yil === BUGUN ? '' : yilAdi(yil);
-    if (savas) [ad, tarih] = [savas.ad, savas.tarih];
-    else if (this.gazeteAcik) [ad, tarih] = ['Günün gazetesi', gunAdi(gun)];
-    else if (donemAcik && !this.durum.ulke) ad = donemBul(yil).baslik;
-    return [[ad, tarih].filter(Boolean).join(', '), 'Evvel Zaman'].filter(Boolean).join(' | ');
+    document.title = [sayfaninAdi(this.durum), 'Evvel Zaman'].filter(Boolean).join(' | ');
   }
 
   /** Adresteki sayfayı açar: site açılırken ve geri ya da ileri tuşuna basılınca. */
@@ -382,8 +361,7 @@ export class Uygulama {
   // ---------- Gazete ----------
 
   private get gazeteAcik(): boolean {
-    const { yil, donemAcik, ulke, savasId, sekme } = this.durum;
-    return yil === BUGUN && donemAcik && !ulke && !savasId && sekme === 'Gazete';
+    return !!gazeteninGunu(this.durum);
   }
 
   private gazeteyiAc(): void {
@@ -569,6 +547,33 @@ export class Uygulama {
     else this.kure.uc({ ...this.kure.iz.bakis, k: 1.4 });
   }
 
+  // ---------- Paylaşma ----------
+
+  /** Paylaşma penceresi kendini gösterir, bağlantı kopyalandıysa ya da kopyalanamadıysa düğmede ve ekran okuyucuya söylenir. */
+  private async sayfayiPaylas(dugme: HTMLElement): Promise<void> {
+    const duyuru = bul('#duyuru');
+    duyuru.textContent = ''; // aynı söz ikinci kez de okunsun
+    const sonuc = await paylas(paylasilacak(this.durum));
+    if (sonuc === 'pencere') return;
+    const kopyalandi = sonuc === 'kopyalandi';
+    const metin = kopyalandi ? 'Bağlantı kopyalandı' : 'Bağlantı kopyalanamadı. Bir daha dene.';
+    duyuru.textContent = metin;
+    clearTimeout(this.paylasSayaci);
+    dugme.classList.toggle('kopyalandi', kopyalandi);
+    dugme.querySelector('span')!.textContent = kopyalandi ? 'Kopyalandı' : 'Paylaş';
+    if (kopyalandi) delete dugme.dataset.not;
+    else dugme.dataset.not = metin; // düğmenin altında görünür
+    this.paylasSayaci = window.setTimeout(
+      () => {
+        dugme.classList.remove('kopyalandi');
+        dugme.querySelector('span')!.textContent = 'Paylaş';
+        delete dugme.dataset.not;
+        if (duyuru.textContent === metin) duyuru.textContent = '';
+      },
+      kopyalandi ? 2000 : 5000
+    );
+  }
+
   // ---------- Ekran ----------
 
   /** yerineDon: geri dönülen sayfa, kalınan yere kaydırılacak. */
@@ -588,7 +593,7 @@ export class Uygulama {
     if (this.sayfaAcik) odagiKoru(this.sayfa, () => (this.sayfa.innerHTML = sayfaCiz(this.durum, harita)));
     // Bildirimin metni bağlantının sonundadır, sayfanın adresi ona eklenir
     const bildirim = this.sayfa.querySelector<HTMLAnchorElement>('a[href*="/issues/new?"]');
-    if (bildirim) bildirim.href += encodeURIComponent(`\nSayfanın adresi: ${SITE}${this.sayfaninAdresi()}\n`);
+    if (bildirim) bildirim.href += encodeURIComponent(`\nSayfanın adresi: ${SITE}${sayfaninAdresi(this.durum)}\n`);
     if (savas) {
       this.kure.savasGoster(savas, this.durum.evre);
       this.evreleriYaz(savas);
@@ -673,6 +678,7 @@ export class Uygulama {
     else if (git === 'donem') this.donemAcKapat();
     else if (git === 'oynat') this.oynatDurdur();
     else if (git === 'geri') this.savastanGeri();
+    else if (git === 'paylas') void this.sayfayiPaylas(dugme);
     else if (git === 'boy') this.altSayfa.ayarla(!this.altSayfa.tam);
     else if (git === 'genis') {
       this.durum.genis = !this.durum.genis;
