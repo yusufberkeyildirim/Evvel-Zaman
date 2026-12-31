@@ -512,11 +512,41 @@ body:has(main.acik) {
   gap: 8px;
   margin-right: -12px;
 }
+/* "Geniş oku" ile tek bir söz gibi okunmasın */
+.genisDugme + .paylas {
+  margin-left: 12px;
+}
 .yol .kapat {
   display: grid;
   place-items: center;
   width: 44px;
   color: var(--yazi);
+}
+.paylas {
+  position: relative;
+}
+.paylas svg,
+.paylas .tamam,
+.kopyalandi .ok {
+  display: none;
+}
+.kopyalandi .tamam {
+  display: inline;
+}
+/* Bağlantı kopyalanamadıysa ne yapılacağı düğmenin altında yazar */
+.paylas[data-not]::after {
+  content: attr(data-not);
+  content: attr(data-not) / ''; /* ekran okuyucuya zaten duyurulur */
+  position: absolute;
+  z-index: 2;
+  top: 100%;
+  right: 0;
+  width: 230px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: var(--cekmece);
+  color: var(--acik);
+  font-weight: 400;
 }
 .yol i {
   margin: 0 8px;
@@ -1105,12 +1135,16 @@ body:has(main.acik) {
     padding-top: 0;
   }
   .bas h2 {
-    padding-right: 44px;
+    padding-right: 88px;
     font-size: 27px;
   }
-  .yol .kapat {
+  .yol .kapat,
+  .yol .paylas {
     right: 8px;
     top: 14px;
+  }
+  .yol .paylas {
+    right: 52px;
   }
   .sekme {
     gap: 20px;
@@ -1201,12 +1235,16 @@ body:has(main.acik) {
     padding-top: 8px;
   }
   .bas h2 {
-    padding-right: 40px;
+    padding-right: 84px;
     font-size: 23px;
   }
-  .yol .kapat {
+  .yol .kapat,
+  .yol .paylas {
     right: 6px;
     top: 0;
+  }
+  .yol .paylas {
+    right: 50px;
   }
   .sekme {
     gap: 18px;
@@ -1319,10 +1357,40 @@ body:has(main.acik) {
   .yol .sag {
     margin: 0;
   }
-  .yol .kapat {
+  .yol .kapat,
+  .yol .paylas {
     position: absolute;
     height: 44px;
     margin: 0;
+  }
+  .yol .paylas {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    color: var(--yazi);
+  }
+  .paylas svg {
+    display: block;
+  }
+  .paylas span {
+    display: none;
+  }
+  /* Savaşın başlığı düğmelerin altında başlar, daralan üstteki yoldur */
+  .bas:has(.yol:not(.sade)) h2 {
+    padding-right: 0;
+  }
+  .yol:not(.sade) > span:first-child {
+    display: flex;
+    align-items: center;
+    max-width: calc(100% - 88px);
+    white-space: nowrap;
+  }
+  .yol:not(.sade) > span:first-child button:first-child {
+    flex: none;
+  }
+  .yol:not(.sade) > span:first-child button:last-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .yol.sade {
     min-height: 0;

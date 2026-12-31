@@ -7,3 +7,6 @@ export function yilAdi(yil: number): string {
   if (yil < 1000) return `MS ${yil}`;
   return String(yil);
 }
+
+/** Siteden çıkan yazıda "Bugün" yerine yılın kendisi yazılır ki yıllar sonra da anlaşılsın. */
+export const yilYaz = (yil: number): string => (yil === BUGUN ? String(yil) : yilAdi(yil));
