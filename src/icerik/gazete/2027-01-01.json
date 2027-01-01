@@ -1,0 +1,147 @@
+{
+  "tarih": "2027-01-01",
+  "haberler": [
+    {
+      "baslik": "İran, Türkiye’nin de aralarında olduğu beş ülkeyi Tahran’a çağırdı",
+      "metin": "İran Dışişleri Bakanlığı, Türkiye, Pakistan, Mısır, Suudi Arabistan ve Katar dışişleri bakanlarını bölge güvenliğini görüşmek üzere Tahran’da ağırlayacağını duyurdu. Bakanlığa göre amaç, ülkeler arasında güveni artırmak ve ortak tehditleri konuşmak.\n\nDuyuru, ABD’nin İran’a yeniden saldırıp saldırmayacağının tartışıldığı günlerde geldi. Başkan Trump yılbaşı gecesi, yakın zamanda yapılacak bir saldırı olmadığını söyledi. İran ise bir saldırıya hemen karşılık vereceği uyarısında bulundu.",
+      "yer": {
+        "ad": "Tahran",
+        "konum": [51.39, 35.69]
+      },
+      "not": "Toplantının günü kesin değil: bazı haberler pazar gününü veriyor, İran sözcüsünün açıklamasını aktaran TRT World ise gün belirtilmediğini yazıyor.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+        },
+        {
+          "ad": "TRT World",
+          "adres": "https://www.trtworld.com/article/877e840ca715"
+        },
+        {
+          "ad": "Reuters, GMA News",
+          "adres": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+        }
+      ]
+    },
+    {
+      "baslik": "Galata Köprüsü’nde Filistin’e destek yürüyüşü",
+      "metin": "Yılın ilk sabahında İstanbul’da büyük bir kalabalık, Filistin’e destek için Galata Köprüsü’nde toplandı. Katılanlar camilerde kılınan sabah namazının ardından köprüye yürüdü.\n\nEylemin çağrısını Milli İrade Platformu ile İnsanlık İttifakı yaptı, düzenlemeyi Türkiye Gençlik Vakfı (TÜGVA) üstlendi. Birçok bakan da eyleme katıldı.",
+      "yer": {
+        "ad": "Galata Köprüsü",
+        "konum": [28.97, 41.02]
+      },
+      "not": "Alanda yapılan anonsta 670 bin kişinin katıldığı söylendi. Bu sayının bağımsız bir doğrulaması yok.",
+      "kaynaklar": [
+        {
+          "ad": "Diken",
+          "adres": "https://www.diken.com.tr/galata-koprusunde-filistin-eylemi-670-bin-kisi-katildi/"
+        },
+        {
+          "ad": "Anadolu Ajansı",
+          "adres": "https://www.aa.com.tr/tr/gundem/filistine-destek-eylemi-icin-yaklasik-670-bin-kisi-galata-koprusunde-bulustu/4177657"
+        },
+        {
+          "ad": "Yeni Ankara",
+          "adres": "https://www.yeniankara.com.tr/guncel/istanbulda-1-ocak-2027-filistine-destek-eylemi-195890"
+        }
+      ]
+    },
+    {
+      "baslik": "Avrupa Birliği Rus sıvılaştırılmış gazını tümüyle yasakladı",
+      "metin": "Avrupa Birliği’nin Rusya’dan sıvılaştırılmış doğal gaz (LNG) alımına koyduğu yasak, yılın ilk günüyle birlikte uzun süreli sözleşmeleri de kapsadı. Rusya, 2026’nın ilk 11 ayında birliğin LNG alımının yüzde 15’ini karşılıyordu.\n\nBoru hattıyla gelen gaz şimdilik sürüyor. Onun da 30 Eylül 2027’de, depolar yeterince dolmazsa en geç 1 Kasım’da kesilmesi öngörülüyor. Macaristan ile Slovakya yasağın iptali için mahkemeye başvurdu.",
+      "yer": {
+        "ad": "Brüksel",
+        "konum": [4.35, 50.85]
+      },
+      "kaynaklar": [
+        {
+          "ad": "EU Perspectives",
+          "adres": "https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/"
+        },
+        {
+          "ad": "LB.ua",
+          "adres": "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"
+        }
+      ]
+    },
+    {
+      "baslik": "ABD, Kanada otomobillerine gümrük vergisini yüzde 35’e çıkarıyor",
+      "metin": "ABD Başkanı Trump, Kanada’dan gelen otomobillerle parçalarına uygulanan gümrük vergisini yüzde 25’ten yüzde 35’e çıkaran kararı imzaladı. Kuzey Amerika ticaret anlaşmasının koşullarına uyan araçlarda vergi yalnızca ABD dışında üretilen parçalardan alınacak.\n\nKanada Başbakanı Mark Carney kararı “tümüyle haksız” diye niteledi ve anlaşmaya aykırı olduğunu söyledi. Ülkesinin nasıl karşılık vereceğini değerlendirdiğini belirtti.",
+      "yer": {
+        "ad": "Ottawa",
+        "konum": [-75.7, 45.42]
+      },
+      "not": "Karar ABD’de 31 Aralık’ta imzalandı. Yeni oran, resmî gazetede yayımlandıktan sonra en geç bir hafta içinde yürürlüğe girecek.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        },
+        {
+          "ad": "Outlook India",
+          "adres": "https://www.outlookindia.com/international/trump-canada-auto-tariffs-35-percent-carney-usmca"
+        }
+      ]
+    },
+    {
+      "baslik": "Küba, devrimin yıl dönümünü ABD saldırısının gölgesinde kutladı",
+      "metin": "Küba, 1959 devriminin 68. yıl dönümüne girdi. Havana’da gece yarısı 21 pare top atışı yapıldı. Devlet Başkanı Miguel Díaz-Canel, yıl dönümünün “en ağır tehditler ve tehlikeler” altında geldiğini yazdı.\n\n95 yaşındaki eski devlet başkanı Raúl Castro da ABD’nin 28 Aralık’taki Havana saldırısından sonraki ilk mesajını yayımladı.",
+      "yer": {
+        "ad": "Havana",
+        "konum": [-82.36, 23.14]
+      },
+      "not": "Castro’nun mesajı için El Cezire 1 Ocak’ı, CP24 31 Aralık’ı veriyor.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack"
+        },
+        {
+          "ad": "CP24",
+          "adres": "https://www.cp24.com/news/world/2027/01/01/castro-urges-cuban-unity-in-first-message-after-us-strike/"
+        }
+      ]
+    },
+    {
+      "baslik": "Fırtına, Kaliforniya’nın ünlü Gül Geçidi’ni erteletti",
+      "metin": "Kaliforniya’daki fırtına yılın ilk gününde güneye yerleşti. Los Angeles çevresinde ani sel uyarıları verildi. Bir gün önce de Altadena’da küçük bir hortum çıkmıştı.\n\nPasadena’da her yeni yılda çiçeklerle süslü araçlarla yapılan Gül Geçidi, 138 yıllık tarihinde ilk kez hava koşulları yüzünden ertelendi. Geçidin 2 Ocak sabahı yapılması planlanıyor.",
+      "yer": {
+        "ad": "Pasadena",
+        "konum": [-118.14, 34.15]
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Weather Channel",
+          "adres": "https://weather.com/2027/01/01/forecast/regional/california-storm-new-years-flood-danger"
+        },
+        {
+          "ad": "HNGN",
+          "adres": "https://www.hngn.com/articles/274281/20270101/california-storm-swamps-bay-area-threatens-la-new-years.htm"
+        },
+        {
+          "ad": "FOX 11",
+          "adres": "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
+        }
+      ]
+    },
+    {
+      "baslik": "Viyana’nın yeni yıl konserini ilk kez Tugan Sokhiev yönetti",
+      "metin": "Viyana Filarmoni Orkestrası’nın geleneksel yeni yıl konserinde kürsüye ilk kez Rus şef Tugan Sokhiev çıktı. Programda, doğumunun 200. yılında Josef Strauss’un eserleri öne çıktı.\n\nSokhiev’in Rusya’nın Ukrayna’yı işgalini açıkça kınamamış olması tartışma yarattı. Ukrayna’da ve Baltık ülkelerinde bazı yayıncılar konseri yayımlamadı. 2028’deki konseri Letonyalı Andris Nelsons yönetecek.",
+      "yer": {
+        "ad": "Viyana",
+        "konum": [16.37, 48.2]
+      },
+      "kaynaklar": [
+        {
+          "ad": "Yahoo",
+          "adres": "https://www.yahoo.com/entertainment/music/articles/russian-conductor-leads-vienna-years-151826682.html"
+        },
+        {
+          "ad": "Ara",
+          "adres": "https://en.ara.cat/media/the-geopolitical-controversy-the-absence-of-women-and-functional-direction-mark-the-vienna-new-year-s-concert_1_5958496.html"
+        }
+      ]
+    }
+  ]
+}
