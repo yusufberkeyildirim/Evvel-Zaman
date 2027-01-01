@@ -3,12 +3,12 @@
   "haberler": [
     {
       "baslik": "İran, Türkiye’nin de aralarında olduğu beş ülkeyi Tahran’a çağırdı",
-      "metin": "İran Dışişleri Bakanlığı, Türkiye, Pakistan, Mısır, Suudi Arabistan ve Katar dışişleri bakanlarını bölge güvenliğini görüşmek üzere Tahran’da ağırlayacağını duyurdu. Bakanlığa göre amaç, ülkeler arasında güveni artırmak ve ortak tehditleri konuşmak.\n\nDuyuru, ABD’nin İran’a yeniden saldırıp saldırmayacağının tartışıldığı günlerde geldi. Başkan Trump yılbaşı gecesi, yakın zamanda yapılacak bir saldırı olmadığını söyledi. İran ise bir saldırıya hemen karşılık vereceği uyarısında bulundu.",
+      "metin": "İran Dışişleri Bakanlığı, Türkiye, Pakistan, Mısır, Suudi Arabistan ve Katar dışişleri bakanlarını bölge güvenliğini görüşmek üzere Tahran’da ağırlayacağını duyurdu. Bakanlığa göre amaç, ülkeler arasında güveni artırmak ve ortak tehditleri konuşmak.\n\nDuyuru, ABD’nin İran’a yeniden saldırıp saldırmayacağının tartışıldığı günlerde geldi. Başkan Trump yılbaşı gecesi, yakında planlanan bir saldırı olmadığını söyledi, ama İran’ın “kötü davrandığını” ve saldıracak olsa bunu zaten söylemeyeceğini ekledi. İran ise bir saldırıya hemen karşılık vereceği uyarısında bulundu.",
       "yer": {
         "ad": "Tahran",
         "konum": [51.39, 35.69]
       },
-      "not": "Toplantının günü kesin değil: bazı haberler pazar gününü veriyor, İran sözcüsünün açıklamasını aktaran TRT World ise gün belirtilmediğini yazıyor.",
+      "not": "Toplantının günü kesin değil: ABD’li haber sitesi Axios pazar gününü yazdı, İran Dışişleri Bakanlığı kesin bir gün vermedi.",
       "kaynaklar": [
         {
           "ad": "El Cezire",
@@ -26,7 +26,7 @@
     },
     {
       "baslik": "Galata Köprüsü’nde Filistin’e destek yürüyüşü",
-      "metin": "Yılın ilk sabahında İstanbul’da büyük bir kalabalık, Filistin’e destek için Galata Köprüsü’nde toplandı. Katılanlar camilerde kılınan sabah namazının ardından köprüye yürüdü.\n\nEylemin çağrısını Milli İrade Platformu ile İnsanlık İttifakı yaptı, düzenlemeyi Türkiye Gençlik Vakfı (TÜGVA) üstlendi. Birçok bakan da eyleme katıldı.",
+      "metin": "Yılın ilk sabahında İstanbul’da büyük bir kalabalık, Filistin’e destek için Galata Köprüsü’nde toplandı. Katılanlar camilerde kılınan sabah namazının ardından köprüye yürüdü.\n\nEylemin çağrısını Milli İrade Platformu ile İnsanlık İttifakı yaptı, düzenlemeye hükümete yakın Türkiye Gençlik Vakfı (TÜGVA) öncülük etti. Aralarında adalet, aile ve gençlik bakanlarının da bulunduğu siyasetçiler ve Bilal Erdoğan eyleme katıldı.",
       "yer": {
         "ad": "Galata Köprüsü",
         "konum": [28.97, 41.02]
@@ -67,7 +67,7 @@
     },
     {
       "baslik": "ABD, Kanada otomobillerine gümrük vergisini yüzde 35’e çıkarıyor",
-      "metin": "ABD Başkanı Trump, Kanada’dan gelen otomobillerle parçalarına uygulanan gümrük vergisini yüzde 25’ten yüzde 35’e çıkaran kararı imzaladı. Kuzey Amerika ticaret anlaşmasının koşullarına uyan araçlarda vergi yalnızca ABD dışında üretilen parçalardan alınacak.\n\nKanada Başbakanı Mark Carney kararı “tümüyle haksız” diye niteledi ve anlaşmaya aykırı olduğunu söyledi. Ülkesinin nasıl karşılık vereceğini değerlendirdiğini belirtti.",
+      "metin": "ABD Başkanı Trump, Kanada’dan gelen otomobillerle parçalarına uygulanan gümrük vergisini yüzde 25’ten yüzde 35’e çıkaran kararı imzaladı. Kuzey Amerika ticaret anlaşmasının koşullarına uyan araç ve parçalarda vergi yalnızca ABD dışında üretilen bölümün değerinden alınacak.\n\nKanada Başbakanı Mark Carney kararı “tümüyle haksız” diye niteledi ve anlaşmaya aykırı olduğunu söyledi. Ülkesinin nasıl karşılık vereceğini değerlendirdiğini belirtti.",
       "yer": {
         "ad": "Ottawa",
         "konum": [-75.7, 45.42]
@@ -86,7 +86,7 @@
     },
     {
       "baslik": "Küba, devrimin yıl dönümünü ABD saldırısının gölgesinde kutladı",
-      "metin": "Küba, 1959 devriminin 68. yıl dönümüne girdi. Havana’da gece yarısı 21 pare top atışı yapıldı. Devlet Başkanı Miguel Díaz-Canel, yıl dönümünün “en ağır tehditler ve tehlikeler” altında geldiğini yazdı.\n\n95 yaşındaki eski devlet başkanı Raúl Castro da ABD’nin 28 Aralık’taki Havana saldırısından sonraki ilk mesajını yayımladı.",
+      "metin": "Küba, 1959 devriminin 68. yıl dönümünü kutladı. Havana’da gece yarısı 21 pare top atışı yapıldı. Devlet Başkanı Miguel Díaz-Canel, yıl dönümünün “en ağır tehditler ve tehlikeler” altında geldiğini yazdı.\n\n95 yaşındaki eski devlet başkanı Raúl Castro da ABD’nin 28 Aralık’taki Havana saldırısından sonraki ilk mesajını yayımladı.",
       "yer": {
         "ad": "Havana",
         "konum": [-82.36, 23.14]
