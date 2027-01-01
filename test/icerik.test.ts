@@ -26,6 +26,17 @@ describe.each(donemler)('$yil dönemi', (donem) => {
     expect(yazilan.filter((ad) => !adlar.has(ad))).toEqual([]);
   });
 
+  it('savaşın tarafları haritada birbirinin rengini almıyor', () => {
+    const gecer = (ad: string, harita: string[]) => harita.some((h) => ad.includes(h.split(' ')[0]!));
+    const ters = donem.savaslar.filter(({ taraflar: { a, b } }) =>
+      [
+        [a, b],
+        [b, a]
+      ].some(([biri, oteki]) => gecer(biri!.ad, oteki!.haritadakiAdlar) && !gecer(biri!.ad, biri!.haritadakiAdlar))
+    );
+    expect(ters.map((s) => s.ad)).toEqual([]);
+  });
+
   it('savaş kimlikleri benzersiz', () => {
     const kimlikler = donem.savaslar.map((s) => s.id);
     expect(new Set(kimlikler).size).toBe(kimlikler.length);

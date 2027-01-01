@@ -113,8 +113,8 @@
         }
       },
       "sonuc": "İtalyan işgali",
-      "neOldu": "Mussolini’nin ordusu uçak ve zehirli gaz da kullanarak ülkeyi işgal etti. İmparator Haile Selassie Milletler Cemiyeti’nden yardım istedi.",
-      "nedenOnemli": "Milletler Cemiyeti’nin saldırıyı durduramadığı görüldü. Etiyopya 1941’de yeniden bağımsız oldu.",
+      "neOldu": "Mussolini’nin ordusu uçak ve 1925’te yasaklanan zehirli gazı da kullanarak ülkeyi işgal etti. İmparator Haile Selassie Milletler Cemiyeti’nden yardım istedi.",
+      "nedenOnemli": "Milletler Cemiyeti İtalya’ya yaptırım uyguladı, ama petrolü dışarıda bıraktı ve saldırıyı durduramadı. Etiyopya 1941’de yeniden bağımsız oldu.",
       "devletler": ["İtalya", "Etiyopya"],
       "kesinlik": "kayitli",
       "evreler": [
@@ -193,6 +193,32 @@
             }
           ]
         }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World History Encyclopedia: Italo-Ethiopian Wars",
+          "not": "İki koldan işgal, zehirli gaz, Maychew, Milletler Cemiyeti, direniş",
+          "adres": "https://www.worldhistory.org/Italo-Ethiopian_Wars/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "EBSCO Research Starters: League of Nations Applies Economic Sanctions Against Italy",
+          "not": "Yaptırımlar, petrolün dışarıda kalması, imparatorun konuşması, sonuç",
+          "adres": "https://ebsco.com/research-starters/history/league-nations-applies-economic-sanctions-against-italy",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "New World Encyclopedia: Second Italo-Ethiopian War",
+          "not": "Adua, gaz izni, Maychew, Addis Ababa, 1941",
+          "adres": "https://www.newworldencyclopedia.org/entry/Second_Italo-Ethiopian_War",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Second Italo-Ethiopian War",
+          "not": "Evrelerin günleri, gaz, direniş, kayıp tahminleri",
+          "adres": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War",
+          "karsilastirildi": true
+        }
       ]
     },
     {
@@ -203,11 +229,11 @@
       "konum": [114.3, 30.6],
       "taraflar": {
         "a": {
-          "ad": "Çin",
+          "ad": "Japonya",
           "haritadakiAdlar": ["Japon İmparatorluğu"]
         },
         "b": {
-          "ad": "Japonya",
+          "ad": "Çin",
           "haritadakiAdlar": ["Çin (bölünmüş)"]
         }
       },
@@ -268,7 +294,7 @@
         {
           "tarih": "1938",
           "ad": "Vuhan",
-          "metin": "Ordu Yangtze boyunca ilerledi. Çin hükûmeti Chongqing’e taşındı.",
+          "metin": "Ordu Yangtze boyunca ilerledi, Vuhan ekimde düştü. Çin hükûmeti savaşı Chongqing’den sürdürdü.",
           "oklar": [
             {
               "taraf": "a",
@@ -312,6 +338,39 @@
               "konum": [112.94, 28.23]
             }
           ]
+        }
+      ],
+      "not": "Nankin’deki katliamda ölenlerin sayısı tartışmalı. Tahminler 40 binden 300 bine uzanır; hangi alanın, hangi günlerin ve kimlerin sayıldığı sonucu değiştirir. Savaşın başlangıcı çoğunlukla 7 Temmuz 1937 sayılır. Çin’de resmî anlatım 2017’den beri Mançurya’nın işgal edildiği 1931’i esas alır.",
+      "kaynaklar": [
+        {
+          "ad": "Vikipedi (İngilizce), Second Sino-Japanese War",
+          "not": "Başlangıç günü tartışması, Pekin, Tianjin, Şanghay, Nankin, Vuhan, 1944 saldırısı, teslim",
+          "adres": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "USC US-China Institute: David Askew, Nankin araştırmaları",
+          "not": "Nankin’in düştüğü gün, ölü sayısı üzerine görüşler",
+          "adres": "https://china.usc.edu/node/20570",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "History Today: The Marco Polo Bridge Incident",
+          "not": "7 Temmuz 1937 olayı ve savaşın başlaması",
+          "adres": "https://www.historytoday.com/archive/marco-polo-bridge-incident",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Wuhan",
+          "not": "Yangtze ilerleyişi, Vuhan’ın düşüşü, başkentin taşınması",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Wuhan",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Death toll of the Nanjing Massacre",
+          "not": "Ölü sayısı tahminleri ve neden ayrıştıkları",
+          "adres": "https://en.wikipedia.org/wiki/Death_toll_of_the_Nanjing_Massacre",
+          "karsilastirildi": true
         }
       ]
     },
@@ -374,7 +433,7 @@
         {
           "tarih": "16 Kasım 1938",
           "ad": "Geri çekiliş",
-          "metin": "Cumhuriyetçiler nehrin öte yanına döndü. Birkaç ay sonra Barcelona düştü.",
+          "metin": "Cumhuriyetçiler nehrin öte yanına döndü. Ocak 1939’da Barcelona düştü.",
           "oklar": [
             {
               "taraf": "a",
@@ -395,6 +454,32 @@
               "konum": [2.17, 41.39]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "The Past: The Battle of the Ebro",
+          "not": "Gece geçişi, Gandesa, hava ve top üstünlüğü, kayıp tahminleri, Barcelona",
+          "adres": "https://the-past.com/feature/spanish-civil-war-the-battle-of-the-ebro/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Katalonya Kültür Mirası: Ebro Savaşı",
+          "not": "Tarihler, en uzun ve en kanlı savaş, geri çekiliş",
+          "adres": "https://patrimoni.gencat.cat/en/node/21475",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of the Ebro",
+          "not": "Kayıkla geçiş, Gandesa, son birliklerin dönüşü",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_the_Ebro",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "History.com: Francisco Franco",
+          "not": "Barcelona’nın düşüşü, savaşın sonu, 1975",
+          "adres": "https://www.history.com/articles/francisco-franco",
+          "karsilastirildi": true
         }
       ]
     },
@@ -454,7 +539,7 @@
         {
           "tarih": "17 Eylül 1939",
           "ad": "Sovyetler doğudan giriyor",
-          "metin": "Kızıl Ordu gizli protokoldeki paylaşıma uygun olarak ilerledi.",
+          "metin": "Kızıl Ordu doğudan girdi. Almanya ile Sovyetler Birliği, 23 Ağustos’ta imzaladıkları gizli protokolde Polonya’yı aralarında bölmüştü.",
           "oklar": [
             {
               "taraf": "a",
@@ -491,6 +576,32 @@
               "konum": [22.45, 51.64]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USHMM: Invasion of Poland, Fall 1939",
+          "not": "1 ve 17 Eylül, savaş ilanları, gizli paylaşım, Varşova’nın teslimi, 6 Ekim",
+          "adres": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Yale Avalon Project: Secret Additional Protocol, 23 Ağustos 1939",
+          "not": "Gizli protokolün Polonya maddesi",
+          "adres": "https://avalon.law.yale.edu/20th_century/addsepro.asp",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "World History Encyclopedia: The Invasion of Poland in 1939",
+          "not": "Saldırının başlaması, Sovyet girişi, gizli protokol, paylaşım",
+          "adres": "https://www.worldhistory.org/article/2559/the-invasion-of-poland-in-1939/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Invasion of Poland",
+          "not": "Saldırı yönleri, Lviv, Varşova, Kock",
+          "adres": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+          "karsilastirildi": true
         }
       ]
     },

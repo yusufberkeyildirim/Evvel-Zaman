@@ -149,13 +149,13 @@
         }
       },
       "sonuc": "Alman zaferi",
-      "neOldu": "Alman ordusu demiryolunu kullanarak hızla yer değiştirdi ve Rus 2. Ordusu’nu kuşattı.",
-      "nedenOnemli": "Rusya’nın Almanya’ya ilerleyişi durdu. Hindenburg ve Ludendorff ün kazandı.",
+      "neOldu": "Alman ordusu bir kolorduyu demiryoluyla güneye taşıdı, ötekileri yürüttü ve Rus 2. Ordusu’nu kuşattı.",
+      "nedenOnemli": "Rusya’nın Doğu Prusya’daki ilerleyişi kırıldı. Hindenburg ve Ludendorff ün kazandı.",
       "devletler": ["Alman İmparatorluğu", "Rus İmparatorluğu"],
       "kesinlik": "kayitli",
       "evreler": [
         {
-          "tarih": "17–20 Ağustos 1914",
+          "tarih": "17–21 Ağustos 1914",
           "ad": "İki Rus ordusu ilerliyor",
           "metin": "1. Ordu doğudan, 2. Ordu güneyden Doğu Prusya’ya girdi.",
           "oklar": [
@@ -180,9 +180,9 @@
           ]
         },
         {
-          "tarih": "21–26 Ağustos 1914",
-          "ad": "Trenlerle yer değiştirme",
-          "metin": "Almanlar doğudaki birliklerin çoğunu güneydeki orduya karşı taşıdı.",
+          "tarih": "22–26 Ağustos 1914",
+          "ad": "Güneye kaydırma",
+          "metin": "Almanlar doğudaki birliklerin çoğunu trenle ve yürüyerek güneydeki orduya karşı kaydırdı.",
           "oklar": [
             {
               "taraf": "a",
@@ -223,6 +223,32 @@
               "konum": [20.2, 53.5]
             }
           ]
+        }
+      ],
+      "kaynaklar": [
+        {
+          "ad": "EBSCO Research Starters: Battle of Tannenberg (1914)",
+          "not": "Orduların girişi, demiryolu, kuşatma, esirler, Samsonov",
+          "adres": "https://www.ebsco.com/research-starters/military-history-and-science/battle-tannenberg-1914",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Deutsches Historisches Museum, LeMO: Tannenberg 1914",
+          "not": "26–31 Ağustos kuşatması, esirler, Hindenburg’un ünü",
+          "adres": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/tannenberg-1914",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Encyclopedia.com: Battle of Tannenberg",
+          "not": "26–30 Ağustos, esirler, Samsonov",
+          "adres": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/tannenberg-battle",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Tannenberg",
+          "not": "Sınırın geçildiği günler, 1. Kolordu’nun taşınması, kuşatma, bugünkü yer",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Tannenberg",
+          "karsilastirildi": true
         }
       ]
     },

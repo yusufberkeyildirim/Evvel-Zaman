@@ -234,7 +234,7 @@
       },
       "sonuc": "Habsburg zaferi",
       "neOldu": "Osmanlı ordusu nehri geçerken saldırıya uğradı ve ikiye bölündü.",
-      "nedenOnemli": "Osmanlıları barışa zorladı ve Karlofça Antlaşması’na yol açtı.",
+      "nedenOnemli": "Venedik ve Rusya cephelerindeki kayıplarla birlikte Osmanlıları barışa zorladı. 1699’da Karlofça Antlaşması imzalandı.",
       "devletler": ["Osmanlı İmparatorluğu", "Kutsal Roma İmparatorluğu", "Avusturya İmparatorluğu"],
       "kesinlik": "kayitli",
       "evreler": [
@@ -260,7 +260,7 @@
         {
           "tarih": "11 Eylül 1697",
           "ad": "Nehir geçişinde baskın",
-          "metin": "Prens Eugen ordu köprüden geçerken saldırdı. Birliklerin çoğu karşı kıyıya ulaşamadı.",
+          "metin": "Prens Eugen ordu köprüden geçerken saldırdı. Padişah karşıya geçmişti, geride kalan birlikler kuşatıldı. Sadrazam Elmas Mehmed Paşa da öldü.",
           "oklar": [
             {
               "taraf": "a",
@@ -287,6 +287,33 @@
               "konum": [19.93, 45.2]
             }
           ]
+        }
+      ],
+      "not": "Osmanlı kaybı tartışmalı: Osmanlı kaynakları 7–8 bin, Habsburg kaynakları 25–30 bin ölüden söz eder.",
+      "kaynaklar": [
+        {
+          "ad": "TDV İslâm Ansiklopedisi: Mustafa II",
+          "not": "1697 seferi, köprü, kayıp, Karlofça’da bırakılan yerler",
+          "adres": "https://islamansiklopedisi.org.tr/mustafa-ii",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "TDV İslâm Ansiklopedisi: Elmas Mehmed Paşa",
+          "not": "Savaşın günü, köprüden geçenler, boğulanlar, sadrazamın ölümü",
+          "adres": "https://islamansiklopedisi.org.tr/elmas-mehmed-pasa",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "TDV İslâm Ansiklopedisi: Karlofça",
+          "not": "Zenta ile bağı, öteki nedenler, 26 Ocak 1699, Macaristan ve Erdel",
+          "adres": "https://islamansiklopedisi.org.tr/karlofca",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Zenta",
+          "not": "Belgrad’dan ilerleyiş, köprü, iki tarafın kaybı",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Zenta",
+          "karsilastirildi": true
         }
       ]
     },
@@ -514,7 +541,7 @@
         {
           "tarih": "Ekim 1708",
           "ad": "İkmal kolu yok ediliyor",
-          "metin": "Lesnaya’da Rus süvarileri orduya yiyecek ve barut taşıyan kolu dağıttı.",
+          "metin": "Lesnaya’da atlı Rus birlikleri, orduya yiyecek ve barut taşıyan kola saldırdı. İsveçliler arabaları ve topları bırakmak zorunda kaldı.",
           "oklar": [
             {
               "taraf": "a",
@@ -573,6 +600,33 @@
               "konum": [29.48, 46.83]
             }
           ]
+        }
+      ],
+      "not": "Tarihler bugünkü takvime göredir. O günkü Rus takviminde savaş 27 Haziran 1709’dadır.",
+      "kaynaklar": [
+        {
+          "ad": "Encyclopedia.com: Battle of Poltava",
+          "not": "Ukrayna’ya dönüş, Lesnaya, Karl’ın yarası, tabyalar, Perevoloçna, sonuç",
+          "adres": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/poltava-battle",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Battle of Poltava",
+          "not": "Üç takvimdeki gün, yara, tabyalar, teslim, Bender",
+          "adres": "https://en.wikipedia.org/wiki/Battle_of_Poltava",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "History of War: Battle of Lesnaja",
+          "not": "Gün, atlı Rus birlikleri, ikmal kolu, yiyecek sıkıntısı ve güneye dönüş",
+          "adres": "https://www.historyofwar.org/articles/battles_lesnaja.html",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "EBSCO Research Starters: Battle of Poltava",
+          "not": "Sert kış, Karl’ın yarası, Osmanlı topraklarına sığınma, sonuç",
+          "adres": "https://www.ebsco.com/research-starters/military-history-and-science/battle-poltava",
+          "karsilastirildi": true
         }
       ]
     },
