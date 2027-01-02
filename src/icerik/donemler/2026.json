@@ -6,7 +6,7 @@
   "metin": [
     "Dünyada sekiz milyardan fazla insan yaşıyor. Ülkelerin çoğu Birleşmiş Milletler üyesi ve ekonomileri birbirine sıkıca bağlı. Bir ülkeye tıklayarak bugünkü durumunu, yılı değiştirerek geçmişini görebilirsin.",
     "Soğuk Savaş’ın 1991’de bitmesinin ardından ABD öne çıktı. Son yirmi yılda Çin’in ekonomisi hızla büyüdü. Bölgesel güçlerin ağırlığı da arttı.",
-    "Birçok bölgede savaşlar sürüyor. Savaşlar sekmesi 22 Aralık 2026’daki durumu özetliyor. Bu bilgiler hızla değişebilir."
+    "Birçok bölgede savaşlar sürüyor. Savaşlar sekmesi 2 Ocak 2027’deki durumu özetliyor. Bu bilgiler hızla değişebilir."
   ],
   "gelismeler": [
     {
@@ -94,7 +94,7 @@
       }
     ]
   },
-  "savasNotu": "Güncel savaş bilgileri 22 Aralık 2026’da taranan haberlerden ve conflicttoday.com özetinden alındı.",
+  "savasNotu": "Güncel savaş bilgileri 2 Ocak 2027’de haberlerle ve raporlarla karşılaştırıldı. Kaynaklar her savaşın kendi sayfasında.",
   "savaslar": [
     {
       "id": "2026-0",
@@ -113,15 +113,47 @@
         }
       },
       "sonuc": "Sürüyor",
-      "neOldu": "Rusya, 2014’te Kırım’ı ilhak etmesinin ardından Şubat 2022’de geniş çaplı işgali başlattı. Kasım 2026’da Abu Dabi’de görüşmeler yeniden başladı. Yılbaşı ve Ortodoks Noeli için kısa ateşkesler açıklandı.",
+      "neOldu": "Rusya, 2014’te Kırım’ı ilhak etmesinin ardından Şubat 2022’de geniş çaplı işgali başlattı. Kasım 2026’da Abu Dabi’de görüşmeler yeniden başladı. Aralık 2026 sonundaki kısa bayram ateşkeslerinde iki taraf birbirini ihlalle suçladı.",
       "nedenOnemli": "İkinci Dünya Savaşı’ndan sonra Avrupa’daki en büyük savaş oldu.",
       "devletler": ["Ukrayna", "Rusya"],
       "kesinlik": "guncel",
+      "kaynaklar": [
+        {
+          "ad": "BM Haberleri, 27 Mart 2014",
+          "not": "Genel Kurul’un Kırım referandumuna ilişkin kararı ve oylama",
+          "adres": "https://news.un.org/en/story/2014/03/464812",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "CBS News, 1 Ocak 2027",
+          "not": "Yılbaşı ateşkesi, iki tarafın ihlal iddiaları, 6–8 Ocak ateşkesi",
+          "adres": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "PBS NewsHour, AP haberi, 31 Aralık 2026",
+          "not": "Bayram ateşkesleri, esir değişimi, Abu Dabi görüşmeleri",
+          "adres": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Yahoo News, 10 Kasım 2026",
+          "not": "Abu Dabi’de görüşmelerin yeniden başladığı gün",
+          "adres": "https://www.yahoo.com/news/us/articles/ukraine-russia-us-resume-trilateral-084000588.html",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Russo-Ukrainian war (2022–present)",
+          "not": "İşgalin yönleri, Kiev’den çekiliş, Harkiv, Herson, Bahmut, Avdiivka",
+          "adres": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "2014",
           "ad": "Kırım ve Donbas",
-          "metin": "Rusya Kırım’ı ilhak etti. BM Genel Kurulu bunu geçersiz saydı. Donbas’ta çatışmalar başladı.",
+          "metin": "Rusya Kırım’ı ilhak etti. BM Genel Kurulu oradaki referandumu geçersiz saydı ve devletlerden bu değişikliği tanımamasını istedi. Donbas’ta çatışmalar başladı.",
           "oklar": [
             {
               "taraf": "b",
@@ -248,12 +280,56 @@
           "haritadakiAdlar": ["Filistin Bölgeleri"]
         }
       },
-      "sonuc": "Ekim 2025’ten beri kırılgan ateşkes",
-      "neOldu": "Hamas’ın 7 Ekim 2023 saldırısının ardından İsrail Gazze’de geniş çaplı bir savaş başlattı. Ateşkese rağmen can kayıpları sürüyor.",
-      "nedenOnemli": "Gazze’de on binlerce insan öldü ve nüfusun büyük bölümü yerinden oldu. Savaşın hukuki niteliği uluslararası mahkemelerde tartışılıyor.",
+      "sonuc": "Ekim 2025’ten beri ateşkes var, saldırılar durmadı",
+      "neOldu": "Hamas’ın 7 Ekim 2023 saldırısının ardından İsrail Gazze’de geniş çaplı bir savaş başlattı. Gazze Sağlık Bakanlığı’na göre Ekim 2025’teki ateşkesten 2026 sonuna kadar da 1.800’den çok Filistinli öldü.",
+      "nedenOnemli": "Hamas yönetimindeki Gazze Sağlık Bakanlığı’na göre Aralık 2026 sonuna kadar 75 binden çok Filistinli öldü. Nüfusun büyük bölümü yerinden oldu.\n\nGüney Afrika’nın İsrail’e karşı Soykırım Sözleşmesi’ne dayanarak açtığı dava Uluslararası Adalet Divanı’nda sürüyor, esas hakkında karar yok. Uluslararası Ceza Mahkemesi Kasım 2024’te dönemin İsrail başbakanı Netanyahu, eski savunma bakanı Gallant ve Hamas komutanı Deif için yakalama kararı çıkardı. Deif’in öldüğü doğrulanınca dosyası Şubat 2025’te kapandı, öteki iki karar yürürlükte. İsrail suçlamaları reddediyor.",
       "devletler": ["İsrail", "Filistin Bölgeleri"],
       "kesinlik": "guncel",
       "not": "Harita Filistin Bölgeleri’nin tamamını tek renkte gösterir. Batı Şeria bu savaşın tarafı değildir.",
+      "kaynaklar": [
+        {
+          "ad": "Uluslararası Adalet Divanı: Güney Afrika–İsrail davası (192)",
+          "not": "Davanın konusu, tedbir kararları, davanın sürdüğü",
+          "adres": "https://www.icj-cij.org/case/192",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "BM Haberleri, 21 Kasım 2024",
+          "not": "Uluslararası Ceza Mahkemesi’nin üç yakalama kararı",
+          "adres": "https://news.un.org/en/story/2024/11/1157286",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "BM OCHA: Durum raporu, 31 Aralık 2026",
+          "not": "Ateşkesten beri ölü ve yaralı sayısı",
+          "adres": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "The Irish Times, 1 Ocak 2027",
+          "not": "1 Ocak saldırıları, toplam ölü sayısı, ateşkesin durumu",
+          "adres": "https://irishtimes.com/world/middle-east/2027/01/01/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Khaleej Times: savaşın zaman çizelgesi",
+          "not": "7 Ekim, Han Yunus, Refah, ocak ateşkesi, 18 Mart 2025",
+          "adres": "https://www.khaleejtimes.com/world/israel-gaza-war-a-timeline-of-key-events-since-the-october-7-attacks",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Ynet, 26 Şubat 2025",
+          "not": "Deif’in ölümünün doğrulanması ve dosyasının kapanması",
+          "adres": "https://www.ynetnews.com/article/b1khbwaqkl",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "The Times of Israel, 15 Aralık 2025",
+          "not": "İtirazın reddi, yürürlükte kalan iki karar ve İsrail’in suçlamaları reddetmesi",
+          "adres": "https://www.timesofisrael.com/icc-denies-israeli-bid-to-halt-gaza-probe-maintains-warrants-for-netanyahu-gallant/",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "7 Ekim 2023",
@@ -312,7 +388,7 @@
         {
           "tarih": "2025",
           "ad": "Ateşkesler",
-          "metin": "Ocaktaki ateşkes martta bozuldu. Ekim 2025’te yeni bir ateşkes yürürlüğe girdi.",
+          "metin": "Ocaktaki ateşkes, İsrail’in 18 Mart’ta yoğun hava saldırılarını yeniden başlatmasıyla bozuldu. İsrail bunu rehinelerin bırakılmamasına bağladı. Ekim 2025’te yeni bir ateşkes yürürlüğe girdi.",
           "oklar": [],
           "yerler": [
             {
@@ -327,7 +403,7 @@
       "id": "2026-2",
       "ad": "Sudan İç Savaşı",
       "tarih": "2023’ten beri",
-      "yerAdi": "Kordofan ve Darfur, Sudan",
+      "yerAdi": "Kordofan, Darfur ve doğuda Gedaref, Sudan",
       "konum": [30.2, 13.2],
       "taraflar": {
         "a": {
@@ -340,16 +416,48 @@
         }
       },
       "sonuc": "Sürüyor",
-      "neOldu": "Nisan 2023’te iki askerî güç arasında başladı. Arabulucuların ateşkes girişimleri kalıcı sonuç vermedi.",
-      "nedenOnemli": "Milyonlarca insan yerinden oldu ve ülkenin bazı bölgelerinde açlık baş gösterdi.",
+      "neOldu": "Nisan 2023’te iki askerî güç arasında başladı. Ağırlığı 2026’da Kordofan’daydı, aralıkta Etiyopya sınırına yakın Gedaref’e de yayıldı. Gedaref’i iki taraf da elinde tuttuğunu söylüyor. Arabulucuların ateşkes girişimleri kalıcı sonuç vermedi.",
+      "nedenOnemli": "Milyonlarca insan yerinden oldu. 2025’te El Faşir ve Kadugli’de kıtlık saptandı.",
       "devletler": ["Sudan"],
       "kesinlik": "guncel",
       "not": "Bu bir iç savaş. Harita ülkeyi tek renkte gösterir, okların rengi tarafları ayırır.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire, 1 Ocak 2027",
+          "not": "Gedaref cephesi, Etiyopya ile karşılıklı suçlamalar, ateşkes olmaması",
+          "adres": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "BM Haberleri, Şubat 2026",
+          "not": "BM araştırma kurulunun El Faşir bulguları",
+          "adres": "https://news.un.org/en/story/2026/02/1166997",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "IPC: Sudan",
+          "not": "El Faşir ve Kadugli’de kıtlık",
+          "adres": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-137/en/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "El Cezire, 11 Ocak 2026",
+          "not": "Yönetimin Port Sudan’dan Hartum’a dönüşü, Hartum’un geri alınması",
+          "adres": "https://www.aljazeera.com/news/2026/1/11/sudan-announces-governments-return-to-khartoum-from-wartime-capital",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Sudanese civil war (2023–present)",
+          "not": "Darfur kentleri, Vad Medeni, El Faşir kuşatması, Kordofan",
+          "adres": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "15 Nisan 2023",
           "ad": "Hartum’da başlıyor",
-          "metin": "Ordu ile Hızlı Destek Kuvvetleri başkentte çatışmaya başladı. Yönetim Port Sudan’a taşındı.",
+          "metin": "Ordu ile Hızlı Destek Kuvvetleri başkentte çatışmaya başladı. Yönetim Port Sudan’a taşındı, Ocak 2026’da Hartum’a döndü.",
           "oklar": [
             {
               "taraf": "a",
@@ -401,7 +509,7 @@
         {
           "tarih": "2025",
           "ad": "Hartum ve El Faşir",
-          "metin": "Ordu martta Hartum’u geri aldı. Hızlı Destek Kuvvetleri ekimde El Faşir’e girdi.",
+          "metin": "Ordu ocakta Vad Medeni’yi, martta Hartum’u geri aldı. Hızlı Destek Kuvvetleri ekimde, yaklaşık 18 aylık kuşatmanın ardından El Faşir’i aldı. BM araştırma kurulu, sivillerin etnik kökenine göre kitlesel olarak öldürüldüğünü ve soykırım eylemleri işlendiğini bildirdi.",
           "oklar": [
             {
               "taraf": "a",
@@ -423,7 +531,7 @@
     {
       "id": "2026-3",
       "ad": "İran Savaşı",
-      "tarih": "2026",
+      "tarih": "2026’dan beri",
       "yerAdi": "İran",
       "konum": [51.4, 35.7],
       "taraflar": {
@@ -436,18 +544,110 @@
           "haritadakiAdlar": ["İran"]
         }
       },
-      "sonuc": "Kırılgan duraklama",
-      "neOldu": "ABD ve İsrail 28 Şubat 2026’da İran’a geniş çaplı saldırılar başlattı. Haziranda anlaşma açıklandı, temmuzda saldırılar yeniden görüldü.",
-      "nedenOnemli": "Katar ve Pakistan’ın arabuluculuğu sürüyor.",
+      "sonuc": "Sürüyor. Ocak 2027’de saldırılar yeniden başladı",
+      "neOldu": "ABD ve İsrail 28 Şubat 2026’da İran’a geniş çaplı saldırılar başlattı, dinî lider Ali Hamaney öldürüldü. İran, İsrail’e ve Körfez ülkelerindeki hedeflere füze ve insansız hava araçlarıyla karşılık verdi. Haziranda imzalanan anlaşma temmuzda çöktü. Aylar süren bir yavaşlamanın ardından ABD ve İsrail 2 Ocak 2027’de yeniden saldırı başlattı.",
+      "nedenOnemli": "Hürmüz Boğazı’ndaki gemi geçişi aksadı. Savaş Körfez ülkelerini ve Lübnan’ı da etkiledi.",
       "devletler": ["İran", "İsrail", "Amerika Birleşik Devletleri"],
       "kesinlik": "guncel",
-      "cerceve": [
-        [34.8, 32],
-        [51.4, 35.7],
-        [60, 30],
-        [46, 38]
+      "not": "Haberler saatler içinde değişebiliyor. Son saldırıların sonuçları ve can kaybı henüz kesinleşmedi.",
+      "kaynaklar": [
+        {
+          "ad": "OPB, AP haberi, 1 Ocak 2027",
+          "not": "ABD ve İsrail’in yeni saldırısı, İran’ın karşılığı, savaşın geldiği nokta",
+          "adres": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Defense News, 1 Ocak 2027",
+          "not": "Aylar süren yavaşlama ve yeni saldırı",
+          "adres": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "El Cezire, 17 Ağustos 2026",
+          "not": "28 Şubat, 17 Haziran anlaşması, temmuzda çöküşü, Pakistan’ın arabuluculuğu",
+          "adres": "https://aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Birleşik Krallık Avam Kamarası Kütüphanesi: US-Iran ceasefire and nuclear talks in 2026",
+          "not": "Nisan ateşkesi, haziran anlaşması, arabulucular",
+          "adres": "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), 2026 Iran war",
+          "not": "Ali Hamaney’in ölümü, Körfez’e saldırılar, Hürmüz Boğazı, temmuz sonrası",
+          "adres": "https://en.wikipedia.org/wiki/2026_Iran_war",
+          "karsilastirildi": true
+        }
       ],
-      "evreler": []
+      "evreler": [
+        {
+          "tarih": "28 Şubat 2026",
+          "ad": "Savaşın başlaması",
+          "metin": "Görüşmeler sürerken ABD ve İsrail İran’a saldırdı. Dinî lider Ali Hamaney ve üst düzey yetkililer öldürüldü. İran, İsrail’i ve Körfez’deki ABD üslerini hedef aldı, Hürmüz Boğazı’nı gemilere kapattı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Tahran",
+              "konum": [51.39, 35.69]
+            },
+            {
+              "ad": "İsrail",
+              "konum": [34.9, 31.9]
+            },
+            {
+              "ad": "Hürmüz Boğazı",
+              "konum": [56.4, 26.6]
+            }
+          ]
+        },
+        {
+          "tarih": "Nisan–Haziran 2026",
+          "ad": "Ateşkes ve anlaşma",
+          "metin": "Pakistan’ın arabuluculuğuyla 8 Nisan’da ateşkes başladı. ABD ile İran 17 Haziran’da 14 maddelik bir mutabakat imzaladı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Tahran",
+              "konum": [51.39, 35.69]
+            },
+            {
+              "ad": "İslamabad",
+              "konum": [73.05, 33.69]
+            }
+          ]
+        },
+        {
+          "tarih": "Temmuz 2026",
+          "ad": "Anlaşmanın çökmesi",
+          "metin": "Hürmüz Boğazı’nda gemilere saldırılar oldu. ABD İran’ı sorumlu tutup hava saldırıları düzenledi, İran da anlaşmayı ABD’nin ihlal ettiğini söyledi. Temmuz başında ABD anlaşmanın bittiğini açıkladı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Hürmüz Boğazı",
+              "konum": [56.4, 26.6]
+            }
+          ]
+        },
+        {
+          "tarih": "2 Ocak 2027",
+          "ad": "Yeni saldırılar",
+          "metin": "ABD ve İsrail gece ortak bir saldırı başlattı. İsrail ordusu komutanları, füze rampalarını ve hava savunmasını hedef aldığını söyledi. İran İsrail’e füze attı.",
+          "oklar": [],
+          "yerler": [
+            {
+              "ad": "Tahran",
+              "konum": [51.39, 35.69]
+            },
+            {
+              "ad": "İsrail",
+              "konum": [34.9, 31.9]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2026-4",
@@ -466,11 +666,31 @@
         }
       },
       "sonuc": "Sürüyor",
-      "neOldu": "Ordunun Şubat 2021’de yönetime el koymasının ardından ülke çapında silahlı direniş başladı. Ordu 2026’da bazı bölgeleri geri aldı.",
-      "nedenOnemli": "Çatışmalar ülkenin birçok bölgesinde devam ediyor.",
+      "neOldu": "Ordunun Şubat 2021’de yönetime el koymasının ardından ülke çapında silahlı direniş başladı. Darbenin lideri Nisan 2026’da parlamento oyuyla cumhurbaşkanı oldu. Ordu 2026’da bazı yerleri geri aldı.",
+      "nedenOnemli": "Bir araştırma kuruluşuna (ISP-Myanmar) göre Mayıs 2026’da ülke topraklarının yaklaşık yüzde 40’ı ordunun denetimi dışındaydı.",
       "devletler": ["Myanmar (Burma)"],
       "kesinlik": "guncel",
       "not": "Bu bir iç savaş. Harita ülkeyi tek renkte gösterir, okların rengi tarafları ayırır.",
+      "kaynaklar": [
+        {
+          "ad": "International Crisis Group, 3 Haziran 2026",
+          "not": "Darbe, seçim ve yeni yönetim, ordunun kazanımları, Arakan, Laşio’nun geri verilmesi",
+          "adres": "https://www.crisisgroup.org/brf/asia-pacific/myanmar-china/b188-myanmars-new-administration-military-consolidation-not-transition",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Asia Times, 18 Aralık 2026",
+          "not": "Ordunun geri aldığı yerler, denetim oranı, Arakan Ordusu",
+          "adres": "https://asiatimes.com/2026/12/why-myanmars-military-comeback-is-weaker-than-it-looks/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Vikipedi (İngilizce), Operation 1027",
+          "not": "Üç grubun ittifakı, sınır kapıları, Laukkai, Laşio",
+          "adres": "https://en.wikipedia.org/wiki/Operation_1027",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "1 Şubat 2021",
@@ -491,7 +711,7 @@
         {
           "tarih": "27 Ekim 2023",
           "ad": "1027 Harekâtı",
-          "metin": "Üç silahlı grubun ittifakı Şan eyaletinin kuzeyinde birçok kasabayı ve sınır kapısını aldı.",
+          "metin": "Üç silahlı grubun ittifakı Şan eyaletinin kuzeyinde birçok kasabayı ve sınır kapısını aldı. Laşio Ağustos 2024’te düştü, Nisan 2025’te Çin’in arabuluculuğuyla orduya geri verildi.",
           "oklar": [
             {
               "taraf": "b",
@@ -514,7 +734,7 @@
         {
           "tarih": "2024",
           "ad": "Arakan",
-          "metin": "Arakan Ordusu batıdaki eyaletin büyük bölümünü ele geçirdi. Laşio da ağustosta düştü.",
+          "metin": "Arakan Ordusu batıdaki Arakan eyaletinin büyük bölümünü ele geçirdi.",
           "oklar": [
             {
               "taraf": "b",
@@ -544,15 +764,47 @@
           "haritadakiAdlar": ["Kongo - Kinşasa"]
         },
         "b": {
-          "ad": "M23",
+          "ad": "M23 ve bağlaşıkları (Ekim 2026’dan beri FRN)",
           "haritadakiAdlar": []
         }
       },
       "sonuc": "Sürüyor",
-      "neOldu": "M23, 2025’te Goma ve Bukavu şehirlerini aldı. Barış anlaşmaları imzalandı, ama çatışmalar durmadı.",
+      "neOldu": "M23, 2025’te Goma ve Bukavu’yu, yıl sonunda kısa süreliğine Uvira’yı aldı. Kongo ile Ruanda 2025’te Washington’da barış anlaşması imzaladı, ama çatışmalar durmadı. Hükûmet ile isyancılar 31 Aralık 2026’da bir aylık insani ara üzerinde anlaştı.",
       "nedenOnemli": "Komşu ülkelerin de karıştığı uzun bir krizin son halkası.",
       "devletler": ["Kongo - Kinşasa"],
       "kesinlik": "guncel",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire, 31 Aralık 2026",
+          "not": "Bir aylık insani ara, FRN, Goma, Bukavu, Uvira, Ruanda’nın tutumu",
+          "adres": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "BM Basın Bürosu: Güvenlik Konseyi, 21 Şubat 2025",
+          "not": "2773 sayılı karar, M23 ve Ruanda ordusundan istenenler",
+          "adres": "https://press.un.org/en/2025/sc16004.doc.htm",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "BM Uzmanlar Grubu raporu S/2022/967 (Çince çevirisi)",
+          "not": "Ruanda ordusunun M23’e desteği, Bunagana, Ruanda’nın reddi",
+          "adres": "https://documents.un.org/doc/undoc/gen/n22/757/85/pdf/n2275785.pdf",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Peace Agreements Database: Washington Accords, 4 Aralık 2025",
+          "not": "Kongo ile Ruanda arasındaki anlaşma",
+          "adres": "https://www.peaceagreements.org/agreements/2867/",
+          "karsilastirildi": true
+        },
+        {
+          "ad": "Africanews, 1 Ocak 2027",
+          "not": "İnsani aranın koşulları ve ilk ihlal iddiaları",
+          "adres": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
+          "karsilastirildi": true
+        }
+      ],
       "evreler": [
         {
           "tarih": "2021 sonu–2022",
@@ -595,7 +847,7 @@
         {
           "tarih": "Şubat 2025",
           "ad": "Bukavu",
-          "metin": "İlerleyiş gölün batısından güneye indi ve Bukavu alındı.",
+          "metin": "İlerleyiş gölün batısından güneye indi ve Bukavu alındı. BM Güvenlik Konseyi oybirliğiyle M23’ün çekilmesini, Ruanda’nın da desteğini kesip askerlerini geri çekmesini istedi. Ruanda desteklediğini reddediyor.",
           "oklar": [
             {
               "taraf": "b",

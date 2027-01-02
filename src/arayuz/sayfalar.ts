@@ -25,7 +25,7 @@ const KESINLIK_NOTU: Record<Kesinlik, string> = {
   kayitli: '',
   tahmin: 'Yeri ya da tarihi yaklaşık olarak biliniyor. ',
   tartismali: 'Bazı ayrıntılarda kaynaklar ya da taraflar aynı fikirde değil. ',
-  guncel: '22 Aralık 2026’daki durum. Hızla değişebilir.'
+  guncel: '2 Ocak 2027’deki durum. Hızla değişebilir.'
 };
 const KONTROL_NOTU =
   '<section class="dip">Yazılar kaynaklarla karşılaştırılmaya devam ediyor. Eski sınırlar yaklaşıktır, <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> verisine (GPL-3.0) dayanır.</section>';
