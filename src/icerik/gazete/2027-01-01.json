@@ -8,7 +8,7 @@
         "ad": "Tahran",
         "konum": [51.39, 35.69]
       },
-      "not": "Toplantının günü kesin değil: ABD’li haber sitesi Axios pazar gününü yazdı, İran Dışişleri Bakanlığı kesin bir gün vermedi.",
+      "not": "Bu haberden saatler sonra, 2 Ocak gecesi ABD ile İsrail İran’a yeniden saldırdı. Toplantının günü kesin değil: ABD’li haber sitesi Axios pazar gününü yazdı, İran Dışişleri Bakanlığı kesin bir gün vermedi. Saldırıların ardından toplantının yapılıp yapılmayacağı da belirsiz.",
       "kaynaklar": [
         {
           "ad": "El Cezire",
@@ -21,6 +21,14 @@
         {
           "ad": "Reuters, GMA News",
           "adres": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+        },
+        {
+          "ad": "Reuters, Defense News",
+          "adres": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+        },
+        {
+          "ad": "AP, OPB",
+          "adres": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
         }
       ]
     },
