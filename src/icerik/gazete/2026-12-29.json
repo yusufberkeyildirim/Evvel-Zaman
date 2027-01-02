@@ -1,0 +1,162 @@
+{
+  "tarih": "2026-12-29",
+  "haberler": [
+    {
+      "baslik": "Rusya ile Ukrayna 700’er esir değiştirecek",
+      "metin": "Rusya ile Ukrayna’nın karşılıklı 700’er savaş esirini serbest bırakacağı açıklandı. Haberi Ukrayna’da iktidar partisinin meclis grubu başkanı Davyd Arahamiya duyurdu, Rus müzakereci Vladimir Medinskiy de doğruladı. Yeni yıl için de kısa bir ateşkes planlanıyor.\n\nAynı gün Rusya’nın Zaporijya’ya düzenlediği saldırılarda üç kişi öldü. Ukrayna Devlet Başkanı Zelenskiy bir gün önce, Rusya’nın bu hafta büyük bir füze saldırısına hazırlandığını söyledi.",
+      "yer": {
+        "ad": "Zaporijya",
+        "konum": [35.14, 47.84]
+      },
+      "not": "Değişimin günleri farklı veriliyor: Ukrayna’nın esir işleri merkezi 30 ve 31 Aralık’ta iki aşamada yapılacağını söylüyor, Arahamiya yalnızca çarşambayı andı. Yaralı sayısı da kaynaklara göre değişiyor.",
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+        },
+        {
+          "ad": "AP, KSAT",
+          "adres": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/"
+        },
+        {
+          "ad": "Latin Times",
+          "adres": "https://www.latintimes.com/russia-ukraine-exchange-700-prisoners-each-603599"
+        },
+        {
+          "ad": "UNITED24 Media",
+          "adres": "https://united24media.com/war-in-ukraine/russia-launches-series-of-deadly-strikes-on-zaporizhzhia-killing-three-people-25644"
+        }
+      ]
+    },
+    {
+      "baslik": "Güvenlik Konseyi Küba için toplandı",
+      "metin": "Birleşmiş Milletler Güvenlik Konseyi, ABD’nin bir gün önce Havana’ya düzenlediği saldırıyı görüşmek için New York’ta acil toplandı. Toplantıyı Küba istemiş, Rusya ile Çin de aynı istekte bulunmuştu.\n\nGenel Sekreter António Guterres saldırıyı uluslararası hukukun ihlali diye kınadı ve iki tarafı diplomasiye çağırdı. ABD’nin temsilcisi Mike Waltz ise saldırıyı savundu, Başkan Trump’ın görevini yaptığını söyledi.",
+      "yer": {
+        "ad": "New York",
+        "konum": [-73.97, 40.75]
+      },
+      "kaynaklar": [
+        {
+          "ad": "CBS",
+          "adres": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "ad": "ABC News",
+          "adres": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        },
+        {
+          "ad": "ABC7 New York",
+          "adres": "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/"
+        },
+        {
+          "ad": "Security Council Report",
+          "adres": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+        }
+      ]
+    },
+    {
+      "baslik": "Nijerya’da kamyon kazası: en az 41 ölü",
+      "metin": "Nijerya’nın Nijer eyaletinde 112 yolcu taşıyan bir kamyon denetimden çıkarak kaza yaptı. Yetkililer en az 41 kişinin öldüğünü, 71 kişinin yaralandığını açıkladı. Yaralılar çevredeki hastanelere kaldırıldı.\n\nÜlkede 2024’te 9.570 trafik kazasında 5.421 kişi hayatını kaybetmişti. Uzmanlar bozuk yolları ve gevşek denetimi sorumlu tutuyor.",
+      "yer": {
+        "ad": "Nijer eyaleti",
+        "konum": [6.9, 9.1]
+      },
+      "not": "Kaza pazartesi sabahı oldu. Nedeni kesinleşmedi: yol güvenliği kurumu aşırı hız ve denetim kaybını etken sayıyor, yerel kaynaklar fren arızasından söz ediyor.",
+      "kaynaklar": [
+        {
+          "ad": "AP, CP24",
+          "adres": "https://www.cp24.com/news/world/2026/12/29/a-road-crash-in-northern-nigeria-leaves-at-least-41-people-dead-and-71-injured/"
+        },
+        {
+          "ad": "Xinhua",
+          "adres": "https://english.news.cn/africa/20261229/dd8f4c701778410fb31e079313d505ea/c.html"
+        },
+        {
+          "ad": "Guardian Nigeria",
+          "adres": "https://guardian.ng/news/nigeria/metro/frsc-rescues-71-41-die-in-niger-truck-crash/"
+        }
+      ]
+    },
+    {
+      "baslik": "Hindistan, Hürmüz’de ölen denizcisi için saldırıyı kınadı",
+      "metin": "Hindistan, Hürmüz Boğazı’nda bir yük gemisine düzenlenen insansız hava aracı saldırısını en sert biçimde kınadı. Antigua ve Barbuda bayraklı gemide çalışan Hint denizci Tudar Bellarmine Fernando hayatını kaybetti, gemideki öteki 16 Hint denizci sağ kurtuldu.\n\nHindistan Dışişleri Bakanlığı, ticaret gemilerine yönelik saldırıların sürmesini büyük bir kaygı kaynağı olarak niteledi ve durdurulmasını istedi.",
+      "yer": {
+        "ad": "Hürmüz Boğazı",
+        "konum": [56.4, 26.5]
+      },
+      "not": "Saldırı pazartesi günü oldu, açıklama salı günü geldi. Okuduğumuz iki haberde saldırıyı kimin yaptığı belirtilmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "AFP, The Sun Malaysia",
+          "adres": "https://thesun.my/news/world-news/india-says-sailor-killed-in-drone-attack-on-ship-in-hormuz/"
+        },
+        {
+          "ad": "Gulf News",
+          "adres": "https://gulfnews.com/world/mena/india-condemns-hormuz-ship-attack-that-killed-seafarer-16-other-indians-safe-1.500799685"
+        }
+      ]
+    },
+    {
+      "baslik": "Bangladeş, Türkiye’den altı ATAK helikopteri alıyor",
+      "metin": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), Bangladeş Hava Kuvvetleri’ne altı T129 ATAK taarruz helikopteri satacak. Sözleşme Bangladeş’in başkenti Dakka’da imzalandı.\n\nBangladeş, Filipinler ve Nijerya’dan sonra bu helikopteri alan üçüncü ülke oluyor. Anlaşmanın tutarı açıklanmadı. Anadolu Ajansı’na göre teslimatların 2027’de başlaması planlanıyor.",
+      "yer": {
+        "ad": "Dakka",
+        "konum": [90.41, 23.81]
+      },
+      "kaynaklar": [
+        {
+          "ad": "Euronews Türkçe",
+          "adres": "https://tr.euronews.com/2026/12/29/turkiye-bangladese-alti-atak-helikopteri-satacak"
+        },
+        {
+          "ad": "Bloomberg HT",
+          "adres": "https://www.bloomberght.com/tusastan-bangladese-atak-ihracati-3799142"
+        },
+        {
+          "ad": "Anadolu Ajansı",
+          "adres": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296"
+        }
+      ]
+    },
+    {
+      "baslik": "Avustralya’nın güneyinde sıcak ve yangın alarmı",
+      "metin": "Avustralya’nın Victoria ve Güney Avustralya eyaletlerinin bazı bölgelerinde yangın tehlikesi en üst düzeye çıkarıldı. Melbourne’de sıcaklık 40 dereceyi buldu, denetim dışı yangınlar yüzünden bazı yerleşimlere boşaltma çağrısı yapıldı.\n\nVictoria’da on binlerce abone elektriksiz kaldı. Eyaletin başbakan yardımcısı Danny O’Brien, en kötüsünün atlatılmış göründüğünü ama tehlikenin geçmediğini söyledi.",
+      "yer": {
+        "ad": "Victoria",
+        "konum": [143.5, -37.5]
+      },
+      "kaynaklar": [
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
+        },
+        {
+          "ad": "Xinhua",
+          "adres": "https://english.news.cn/20261229/325a1d5df5e2451e9fd56ee1dbbbd4fe/c.html"
+        },
+        {
+          "ad": "AAP, Michael West",
+          "adres": "https://michaelwest.com.au/terrifying-firefighters-brace-for-summers-worst-day-aap"
+        }
+      ]
+    },
+    {
+      "baslik": "Ediz Gürel, yıldırım satrançta ilk günü zirvenin yarım puan ardında bitirdi",
+      "metin": "İstanbul’daki Dünya Yıldırım Satranç Şampiyonası’nın ilk gününde 13 tur oynandı. ABD’li Hans Niemann 10,5 puanla tek başına önde. Türkiye’den Ediz Gürel ile ABD’li Jeffery Xiong 10’ar puanla hemen arkasında.\n\nSon şampiyon Magnus Carlsen günü 9,5 puanla kapattı, altıncı turda Hint oyuncu Praggnanandhaa’ya yenildi. Kadınlarda Çinli Song Yuxin 10 turda 9 puanla lider, 11 yaşındaki Bodhana Sivanandan yarım puan geride. Şampiyona 30 Aralık’ta sona eriyor.",
+      "yer": {
+        "ad": "İstanbul",
+        "konum": [28.98, 41.01]
+      },
+      "kaynaklar": [
+        {
+          "ad": "Chess.com",
+          "adres": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
+        },
+        {
+          "ad": "IANS",
+          "adres": "https://ianslive.in/praggnanandhaa-stuns-carlsen-placed-in-top-10-on-first-day-of-world-blitz-chess-championship--20261229234906"
+        }
+      ]
+    }
+  ]
+}

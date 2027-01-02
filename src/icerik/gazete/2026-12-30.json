@@ -1,0 +1,161 @@
+{
+  "tarih": "2026-12-30",
+  "haberler": [
+    {
+      "baslik": "Rusya ile Ukrayna ateşkes öncesinde 350’şer esir değiştirdi",
+      "metin": "Rusya ile Ukrayna, Belarus’ta karşılıklı 350’şer savaş esirini serbest bıraktı. Birleşik Arap Emirlikleri ile ABD’nin aracılık ettiği bu takas, önceden duyurulan 700’er kişilik değişimin ilk yarısı. Kalanı 31 Aralık’ta bekleniyor. Yeni yıl için kararlaştırılan 48 saatlik ateşkes de Moskova saatiyle gece yarısı başlayacak.\n\nAteşkesten önceki saatler ağır geçti. Rusya, Ukrayna’nın enerji tesislerine füze ve insansız hava araçlarıyla saldırdı, yüz binlerce ev elektriksiz kaldı ve Kiev bölgesinde bir kişi öldü. Rusya’nın Kursk bölgesindeki Lgov kentinde ise bir Ukrayna saldırısı bir markete ve polis merkezine isabet etti. Bölge valisi en az 15 kişinin öldüğünü açıkladı.",
+      "yer": {
+        "ad": "Lgov",
+        "konum": [35.26, 51.66]
+      },
+      "not": "Lgov’daki ölü sayısını Rus yetkililer verdi, gün içinde 3’ten 15’e çıktı. Okuduğumuz haberlerde Ukrayna’nın bu saldırıya ilişkin bir açıklaması yok.",
+      "kaynaklar": [
+        {
+          "ad": "PBS",
+          "adres": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+        },
+        {
+          "ad": "Ukrinform",
+          "adres": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+        },
+        {
+          "ad": "The Moscow Times",
+          "adres": "https://www.themoscowtimes.com/2026/12/30/at-least-15-killed-in-ukrainian-strike-on-kursk-region-a812641"
+        },
+        {
+          "ad": "Meduza",
+          "adres": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people"
+        }
+      ]
+    },
+    {
+      "baslik": "Elektrik kesilince yer altında kalan 332 madenci çıkarıldı",
+      "metin": "Ukrayna’da Rus saldırılarının ardından yaşanan büyük elektrik kesintisi, Krıvıy Rih çevresindeki ve Kirovohrad bölgesindeki madenleri durdurdu. Yüzlerce madenci yerin 465 ile 1.135 metre altında mahsur kaldı.\n\nKurtarma ekipleri asansörlerin fren düzenini jeneratörlerle çalıştırdı ve 332 madenciyi yeryüzüne çıkardı.",
+      "yer": {
+        "ad": "Krıvıy Rih",
+        "konum": [33.39, 47.91]
+      },
+      "kaynaklar": [
+        {
+          "ad": "Interfax-Ukraine",
+          "adres": "https://en.interfax.com.ua/news/general/1259895.html"
+        },
+        {
+          "ad": "Euronews",
+          "adres": "https://www.euronews.com/2026/12/30/ukrainian-miners-trapped-underground-by-blackout-in-kryvyi-rih-rescue-ongoing"
+        },
+        {
+          "ad": "PBS",
+          "adres": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+        }
+      ]
+    },
+    {
+      "baslik": "İran: Hürmüz’de altı tanker alev aldı",
+      "metin": "İran, Hürmüz Boğazı ve çevresinde altı petrol tankerinin alev aldığını duyurdu. Devrim Muhafızları iki tankerin izinsiz yollardan petrol kaçırırken patladığını, İran donanması ise dört tankerin yasak bölgeye girip mayına çarptığını öne sürdü.\n\nİran, bölgedeki deniz birliğinin görev alanını Hürmüz’e doğru genişleten Güney Kore’yi de uyardı. Güney Kore meclisi bu kararı bir gün önce 215’e karşı 14 oyla almıştı.",
+      "yer": {
+        "ad": "Hürmüz Boğazı",
+        "konum": [56.4, 26.5]
+      },
+      "not": "Tankerlerin sayısı ve yangınların nedeni yalnızca İran’ın açıklamasına dayanıyor, bağımsız olarak doğrulanmadı. Britanya’nın deniz güvenliği kurumu UKMTO, salı akşamı boğazda bir tankere bilinmeyen bir merminin çarptığını ve mürettebatın sağ olduğunu bildirdi. Bunun İran’ın saydığı tankerlerden biri olup olmadığı belli değil.",
+      "kaynaklar": [
+        {
+          "ad": "Xinhua",
+          "adres": "https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html"
+        },
+        {
+          "ad": "AA, A News",
+          "adres": "https://www.anews.com.tr/middle-east/2026/12/30/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz"
+        },
+        {
+          "ad": "El Cezire",
+          "adres": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+        },
+        {
+          "ad": "The Defense Post",
+          "adres": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+        }
+      ]
+    },
+    {
+      "baslik": "Kaliforniya’yı sel ve kar fırtınası vurdu",
+      "metin": "Pasifik’ten gelen güçlü bir yağış kuşağı, ABD’nin Kaliforniya eyaletinin kuzeyinde selle, dağlarda kar fırtınasıyla etkili oldu. Santa Cruz çevresinde bazı mahalleler boşaltıldı, on binlerce ev ve iş yeri elektriksiz kaldı. Yosemite Ulusal Parkı ziyaretçilerin çoğuna kapatıldı.\n\nFırtına güneye iniyor. Los Angeles’ta geçmiş yangınların çıplak bıraktığı yamaçların altındaki mahalleler için boşaltma uyarısı yapıldı. En şiddetli yağış yılın ilk günlerinde bekleniyor.",
+      "yer": {
+        "ad": "Kaliforniya",
+        "konum": [-121.9, 37.0]
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Watchers",
+          "adres": "https://watchers.news/2026/12/30/california-atmospheric-river-flooding/"
+        },
+        {
+          "ad": "Yahoo News",
+          "adres": "https://www.yahoo.com/news/weather-news/articles/atmospheric-river-floods-northern-california-133247678.html"
+        },
+        {
+          "ad": "FOX Weather",
+          "adres": "https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions"
+        }
+      ]
+    },
+    {
+      "baslik": "Ediz Gürel yıldırım satrançta dünya ikincisi",
+      "metin": "18 yaşındaki Ediz Gürel, İstanbul’daki Dünya Yıldırım Satranç Şampiyonası’nda gümüş madalya kazandı. Turnuvaya 45. sıradan başlayan Gürel, yarı finalde ABD’li Hans Niemann’ı 2,5–0,5 yendi. Finalde Norveçli Magnus Carlsen’e aynı sonuçla yenildi. Carlsen bu unvanı onuncu kez aldı.\n\nKadınlarda Çinli Zhu Jiner, finalde İngiltere’den 11 yaşındaki Bodhana Sivanandan’ı 3–1 yenerek şampiyon oldu.",
+      "yer": {
+        "ad": "İstanbul",
+        "konum": [28.98, 41.01]
+      },
+      "kaynaklar": [
+        {
+          "ad": "Chess.com",
+          "adres": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+        },
+        {
+          "ad": "Anadolu Ajansı",
+          "adres": "https://www.aa.com.tr/en/life/norway-s-magnus-carlsen-claims-10th-world-blitz-chess-title-in-istanbul/4176173"
+        },
+        {
+          "ad": "Haberler.com",
+          "adres": "https://en.haberler.com/a-historic-day-in-turkish-chess-ediz-gurel-is-the-2369138/"
+        },
+        {
+          "ad": "Devdiscourse",
+          "adres": "https://www.devdiscourse.com/article/international/4027223-chess-norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel"
+        }
+      ]
+    },
+    {
+      "baslik": "Alevilik ve Bektaşilik Ansiklopedisi erişime açıldı",
+      "metin": "Kültür ve Turizm Bakanlığına bağlı Alevi-Bektaşi Kültür ve Cemevi Başkanlığının hazırladığı Alevilik ve Bektaşilik Ansiklopedisi, ilk 200 maddesiyle internette yayımlandı. Ansiklopedi için şimdilik 4.660 madde belirlendi, bunların 2.800’ü yazarlara dağıtıldı.\n\nÇalışmada 500’den fazla yazar yer alıyor. Aralarında akademisyenlerin yanı sıra araştırmacılar ve Alevi-Bektaşi toplumunun önde gelenleri de var.",
+      "yer": {
+        "ad": "Ankara",
+        "konum": [32.85, 39.93]
+      },
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı",
+          "adres": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-alevilik-ve-bektasilik-ansiklopedisinin-2-bin-800-maddesinin-yazarlara-dagitimi-yapildi/4175513"
+        },
+        {
+          "ad": "Takvim",
+          "adres": "https://www.takvim.com.tr/guncel/2026/12/30/alevilik-ve-bektasilik-ansiklopedisi-dijital-kultur-mirasi-erisime-acildi"
+        }
+      ]
+    },
+    {
+      "baslik": "Türkiye’de işsizlik kasımda yüzde 9,3’e çıktı",
+      "metin": "Türkiye İstatistik Kurumu (TÜİK) kasım ayının iş gücü verilerini açıkladı. İşsizlik oranı bir önceki aya göre 0,9 puan artarak yüzde 9,3 oldu. İşsiz sayısı 361 bin artışla 3 milyon 352 bine yükseldi, çalışan sayısı da 84 bin arttı.\n\n15–24 yaş arasındaki gençlerde işsizlik yüzde 18,1. Bu oran genç kadınlarda yüzde 26,4’ü buluyor.",
+      "kaynaklar": [
+        {
+          "ad": "Forbes Türkiye",
+          "adres": "https://www.forbes.com.tr/ekonomi/turkiye-de-issizlik-orani-kasimda-yuzde-9-3-e-yukseldi"
+        },
+        {
+          "ad": "Alomaliye",
+          "adres": "https://www.alomaliye.com/2026/12/30/issizlik-orani-aciklandi-kasim-2026/"
+        }
+      ]
+    }
+  ]
+}
